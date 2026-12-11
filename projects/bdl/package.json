@@ -1,6 +1,6 @@
 {
   "name": "@epogram/bdl",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Base Design Language — design system da Epogram para Angular: 89 componentes standalone, design tokens, tema claro/escuro e i18n pt/en/es.",
   "keywords": [
     "angular",
@@ -16,7 +16,7 @@
     "epogram"
   ],
   "license": "MIT",
-  "homepage": "https://github.com/epogram/DesignSystem-base-design-language#readme",
+  "homepage": "https://basedesignlanguage.vercel.app",
   "bugs": {
     "url": "https://github.com/epogram/DesignSystem-base-design-language/issues"
   },

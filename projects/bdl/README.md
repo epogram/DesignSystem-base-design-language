@@ -4,6 +4,8 @@
 
 **Base Design Language** — o design system da Epogram para Angular.
 
+[**Documentação ao vivo →**](https://basedesignlanguage.vercel.app)
+
 89 componentes _standalone_, 350 design tokens, tema claro e escuro e textos em português, inglês e espanhol, prontos para usar.
 
 [![npm](https://img.shields.io/npm/v/@epogram/bdl?color=000&label=npm)](https://www.npmjs.com/package/@epogram/bdl)
@@ -322,7 +324,7 @@ O entry point raiz, `@epogram/bdl`, traz `provideBdl`, as funções de traduçã
 
 ## Documentação
 
-O site de documentação, com todas as variações de cada componente rodando ao vivo, fica no repositório [epogram/DesignSystem-base-design-language](https://github.com/epogram/DesignSystem-base-design-language) (`npm start` → `http://localhost:4300/bdl`).
+**[basedesignlanguage.vercel.app](https://basedesignlanguage.vercel.app)**: o site de documentação, com todas as variações de cada componente rodando ao vivo, além das páginas de tokens, tipografia, cores e escrita.
 
 ## Licença
 
