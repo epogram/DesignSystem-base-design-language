@@ -77,7 +77,7 @@ Para publicar da sua máquina: `npm login`, depois `npm run publish:lib` (e a ap
 
 ## Deploy do site
 
-`npm run build` gera `dist/docs/browser`, um SPA estático. Configure o host para responder `index.html` em qualquer rota (fallback de SPA).
+`npm run build:docs` gera `dist/docs/browser`, um SPA estático. Na Vercel, o `vercel.json` já define o comando de build, o diretório de saída e o fallback de SPA (toda rota responde `index.html`). Em outro host, configure o mesmo.
 
 ## Licença
 
