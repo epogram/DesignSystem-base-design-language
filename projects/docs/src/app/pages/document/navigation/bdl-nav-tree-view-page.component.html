@@ -1,0 +1,146 @@
+<article class="bdt-page trv">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Navigation</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Tree view</h1>
+      <span class="bdt-badge">Partially stable</span>
+    </div>
+    <p class="bdt-lead">
+      The tree is a small expandable list used to display complex, nested hierarchies.
+    </p>
+  </header>
+
+  <!-- Hero — Menu items tree + Edit item -->
+  <div
+    class="trv-hero"
+    aria-hidden="true">
+    <div class="trv-panel">
+      <strong class="trv-panel__h">Menu items</strong>
+      <ul class="trv-tree">
+        <li class="trv-node">
+          <span class="trv-chev"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            ></span
+          >Meals
+        </li>
+        <li class="trv-node trv-node--l1">
+          <span class="trv-chev trv-chev--open"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >expand_more</span
+            ></span
+          >Double burger meal
+        </li>
+        <li class="trv-node trv-node--l2">
+          <span class="trv-chev trv-chev--open"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >expand_more</span
+            ></span
+          >Large double burger meal
+        </li>
+        <li class="trv-node trv-node--l3">
+          <span class="trv-chev"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            ></span
+          >Cheese
+        </li>
+        <li class="trv-node trv-node--l3">
+          <span class="trv-chev"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            ></span
+          >Special sauce
+        </li>
+        <li class="trv-node trv-node--l3">
+          <span class="trv-chev"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            ></span
+          >Shredded lettuce
+        </li>
+      </ul>
+    </div>
+    <div class="trv-panel">
+      <strong class="trv-panel__h">Edit item</strong>
+      <div class="trv-edit"><strong>Nuggets</strong><span class="trv-muted">6 count</span></div>
+      <div class="trv-edit">
+        <strong>Drink</strong><span class="trv-muted">Soda, Lemonade, Water</span>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Tree menu, expandable menu, tree, file manager</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="trv-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Usage ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use a tree view component to display complex, hierarchical data. This could include a file
+      system, a list of categories and subcategories, or items on a menu. Tree views are especially
+      useful for displaying large amounts of nested data in an organized way.
+    </p>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="trv-related">
+      <a
+        class="trv-related__item"
+        routerLink="/bdl/document/data-display/accordion"
+        >Accordion</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/navigation/tabs"
+      >&#8592; Tabs</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-and-tables/charts"
+      >Charts &#8594;</a
+    >
+  </nav>
+</article>

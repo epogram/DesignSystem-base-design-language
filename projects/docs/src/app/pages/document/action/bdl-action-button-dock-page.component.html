@@ -1,0 +1,672 @@
+<article class="bdt-page adk">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Action</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Button dock</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Button docks are buttons inside a container that stay on the screen when a user scrolls.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="adk-hero" aria-hidden="true">
+    <div class="adk-hero__pattern"></div>
+    <div class="adk-dock adk-hero__dock">
+      <div class="adk-dock__accessory">
+        <p class="adk-hero__title">A letter from our CEO</p>
+        <p class="adk-hero__copy">Read about our team's commitment to provide everyone on our global platform</p>
+      </div>
+      <span class="adk-btn adk-btn--primary">Next</span>
+      <span class="adk-dock__grabber"></span>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Sticky button, fixed button, floating button, button footer, button drawer</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      This component is made up of a container, up to 4 large rectangular buttons, and an optional accessory item. The top
+      accessory item can be replaced with any custom content. All items inside can be configured on and off, however, it's
+      advised to use at least one button inside the container.
+    </p>
+    <p class="bdt-section__desc">
+      Stick to rectangular shaped buttons for this component, and that also includes sliding and timed button components.
+    </p>
+
+    <div class="adk-anatomy" aria-hidden="true">
+      <div class="adk-anatomy__col adk-anatomy__col--left">
+        <span class="adk-anno adk-anno--accent adk-anno--left adk-anatomy__pin-accessory">Accessory view<br /><em>(Optional)</em></span>
+        <span class="adk-anno adk-anno--accent adk-anno--left adk-anatomy__pin-container">Button<br />container<br /><em>(required)</em></span>
+      </div>
+
+      <div class="adk-dock adk-anatomy__dock">
+        <label class="adk-dock__accessory adk-check">
+          <span class="adk-check__box material-symbols-rounded" aria-hidden="true">check</span>
+          <span>I agree to the <span class="adk-underline">terms and conditions.</span></span>
+        </label>
+        <span class="adk-btn adk-btn--secondary">Edit</span>
+        <span class="adk-btn adk-btn--secondary">Edit</span>
+        <span class="adk-btn adk-btn--primary">Save</span>
+        <span class="adk-btn adk-btn--tertiary">Cancel</span>
+        <span class="adk-dock__grabber"></span>
+      </div>
+
+      <div class="adk-anatomy__col adk-anatomy__col--right">
+        <span class="adk-anno adk-anno--accent adk-anatomy__pin-sec1">Secondary button<br /><em>(Optional)</em></span>
+        <span class="adk-anno adk-anno--accent adk-anatomy__pin-sec2">Secondary button<br /><em>(Optional)</em></span>
+        <span class="adk-anno adk-anno--accent adk-anatomy__pin-confirm">Confirm button<br /><em>(Recommended)</em></span>
+        <span class="adk-anno adk-anno--accent adk-anatomy__pin-dismiss">Dismiss button<br /><em>(Recommended)</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Use a button dock to keep a button visible on screen at all times. This allows users to quickly decide and act at any
+      moment without having to scroll to the very end of a page.
+    </p>
+    <p class="bdt-section__desc">
+      This component can also be helpful to ensure the button remains above the fold when devices vary greatly in size across
+      your users.
+    </p>
+
+    <h3 class="bdt-subsection__title">Button placement framework</h3>
+
+    <h4 class="adk-h4">Narrow viewports</h4>
+    <p class="bdt-section__desc">Stack secondary, then primary, then tertiary last.</p>
+    <p class="bdt-section__desc">
+      Destructive actions (when they are not primary) are placed at the top of a stack. It's the farthest from the thumb, so
+      users must select with intention. This prevents accidentally choosing a destructive option when users "button mash"
+      through screens from muscle memory.
+    </p>
+    <p class="bdt-section__desc">
+      "Cancel" or dismissive buttons should be on the bottom. This position, closest to the thumb, offers safety and
+      confidence when a user activates a view by mistake or changes their mind about taking action.
+    </p>
+
+    <div class="adk-frame" aria-hidden="true">
+      <div class="adk-frame__col adk-frame__col--left">
+        <span class="adk-anno adk-anno--accent adk-anno--left">Farthest from thumb<br /><em>(possibly destructive)</em></span>
+        <span class="adk-anno adk-anno--accent adk-anno--left adk-frame__bottom-label">Closest to thumb</span>
+      </div>
+      <div class="adk-dock adk-frame__dock">
+        <span class="adk-btn adk-btn--danger-secondary">Delete draft</span>
+        <span class="adk-btn adk-btn--secondary">Save draft</span>
+        <span class="adk-btn adk-btn--primary">Send</span>
+        <span class="adk-btn adk-btn--tertiary">Cancel</span>
+        <span class="adk-dock__grabber"></span>
+      </div>
+      <div class="adk-frame__col adk-frame__col--right">
+        <span class="adk-anno adk-anno--accent">Secondary actions</span>
+        <span class="adk-anno adk-anno--accent adk-frame__confirm">Confirming action</span>
+        <span class="adk-anno adk-anno--accent adk-frame__dismiss">Dismissive action</span>
+      </div>
+    </div>
+
+    <h4 class="adk-h4">Wide viewports</h4>
+    <div class="adk-wideframe" aria-hidden="true">
+      <div class="adk-wideframe__tags">
+        <span class="adk-anno adk-anno--accent adk-wideframe__tag-sec">Secondary actions</span>
+        <span class="adk-anno adk-anno--accent adk-wideframe__tag-dis">Dismissive<br />action</span>
+        <span class="adk-anno adk-anno--accent adk-wideframe__tag-con">Confirming<br />action</span>
+      </div>
+      <div class="adk-dock adk-dock--wide">
+        <span class="adk-btn adk-btn--danger-secondary adk-btn--hug">Delete draft</span>
+        <span class="adk-btn adk-btn--secondary adk-btn--hug">Save draft</span>
+        <span class="adk-wideframe__spacer"></span>
+        <span class="adk-btn adk-btn--tertiary adk-btn--hug">Cancel</span>
+        <span class="adk-btn adk-btn--primary adk-btn--hug">Send</span>
+        <span class="adk-dock__grabber"></span>
+      </div>
+      <div class="adk-dim adk-dim--accent adk-wideframe__dim">
+        <span class="adk-dim__label">Farthest from the right<br />(least important)</span>
+        <span class="adk-dim__line"></span>
+        <span class="adk-dim__label">Closest to right<br />(most important)</span>
+      </div>
+    </div>
+
+    <div class="adk-order" aria-hidden="true">
+      <div class="adk-dock adk-order__narrow">
+        <span class="adk-btn adk-btn--secondary">Button 4</span>
+        <span class="adk-btn adk-btn--secondary">Button 3</span>
+        <span class="adk-btn adk-btn--primary">Button 2</span>
+        <span class="adk-btn adk-btn--tertiary">Button 1</span>
+        <span class="adk-dock__grabber"></span>
+      </div>
+      <div class="adk-dock adk-dock--wide adk-order__wide">
+        <span class="adk-btn adk-btn--secondary adk-btn--hug">Button 4</span>
+        <span class="adk-btn adk-btn--secondary adk-btn--hug">Button 3</span>
+        <span class="adk-btn adk-btn--tertiary adk-btn--hug">Button 1</span>
+        <span class="adk-btn adk-btn--primary adk-btn--hug">Button 2</span>
+        <span class="adk-dock__grabber"></span>
+      </div>
+    </div>
+    <p class="adk-caption">Button order narrow and wide</p>
+  </section>
+
+  <!-- Best practices -->
+  <section class="bdt-section" aria-labelledby="best-practices-heading">
+    <h2 id="best-practices-heading" class="bdt-section__title">Best practices</h2>
+
+    <h3 class="bdt-subsection__title">Place primary buttons closest to the thumb</h3>
+    <p class="bdt-section__desc">
+      For better ergonomics on narrow screens, place primary buttons closest to the bottom on mobile devices.
+    </p>
+
+    <div class="adk-dodont">
+      <div class="adk-dodont__item">
+        <div class="adk-stage adk-stage--do">
+          <div class="adk-dock adk-dock--inline">
+            <span class="adk-btn adk-btn--secondary">Return a package</span>
+            <span class="adk-btn adk-btn--secondary">Receive a package</span>
+            <span class="adk-btn adk-btn--primary">Send a package</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">When there is no cancel button, do stack the primary action closest to the thumb.</p>
+      </div>
+      <div class="adk-dodont__item">
+        <div class="adk-stage adk-stage--dont">
+          <div class="adk-dock adk-dock--inline">
+            <span class="adk-btn adk-btn--primary">Send a package</span>
+            <span class="adk-btn adk-btn--secondary">Return a package</span>
+            <span class="adk-btn adk-btn--secondary">Receive a package</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't reverse the stacking order. In this example, the primary action is placed farther from the thumb and harder to reach.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Use 4 buttons or less</h3>
+    <p class="bdt-section__desc">
+      The component can accommodate up to four buttons, although most experiences typically need only one or two.
+    </p>
+
+    <div class="adk-dodont">
+      <div class="adk-dodont__item">
+        <div class="adk-stage adk-stage--do">
+          <div class="adk-dock adk-dock--inline">
+            <span class="adk-btn adk-btn--secondary">Share</span>
+            <span class="adk-btn adk-btn--secondary">Edit</span>
+            <span class="adk-btn adk-btn--primary">Save</span>
+            <span class="adk-btn adk-btn--tertiary">Cancel</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do stack four or fewer rectangular large buttons. Four is the max.</p>
+      </div>
+      <div class="adk-dodont__item">
+        <div class="adk-stage adk-stage--dont">
+          <div class="adk-dock adk-dock--inline">
+            <span class="adk-btn adk-btn--secondary">Copy</span>
+            <span class="adk-btn adk-btn--secondary">Share</span>
+            <span class="adk-btn adk-btn--secondary">Edit</span>
+            <span class="adk-btn adk-btn--primary">Save</span>
+            <span class="adk-btn adk-btn--tertiary">Cancel</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't stack more than four. If you get to this point, you may need to reevaluate your user experience.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Use consistent button sizes</h3>
+    <p class="bdt-section__desc">
+      For a clean and consistent appearance, use the same button size for all dock buttons.
+    </p>
+
+    <div class="adk-dodont">
+      <div class="adk-dodont__item">
+        <div class="adk-stage adk-stage--do">
+          <div class="adk-dock adk-dock--inline">
+            <span class="adk-btn adk-btn--secondary">Contact support</span>
+            <span class="adk-btn adk-btn--primary">Try again</span>
+            <span class="adk-btn adk-btn--tertiary">Close</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do stack the same size buttons, like large with large.</p>
+      </div>
+      <div class="adk-dodont__item">
+        <div class="adk-stage adk-stage--dont">
+          <div class="adk-dock adk-dock--inline">
+            <span class="adk-btn adk-btn--secondary adk-btn--sm">Contact support</span>
+            <span class="adk-btn adk-btn--primary">Try again</span>
+            <span class="adk-btn adk-btn--tertiary adk-btn--xs">Close</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't stack mixed sizes. This example mixes small, medium and large.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Avoid side-by-side buttons on mobile</h3>
+    <p class="bdt-section__desc">
+      Avoid placing buttons next to each other in narrow viewports. Labels don't localize well in this layout.
+      <a class="adk-link" href="#">Plan for text expansion</a> in buttons to prevent truncation or label wrapping.
+    </p>
+
+    <div class="adk-dodont">
+      <div class="adk-dodont__item">
+        <div class="adk-stage adk-stage--do">
+          <div class="adk-dock adk-dock--inline">
+            <span class="adk-btn adk-btn--secondary">Scansiona per iniziare</span>
+            <span class="adk-btn adk-btn--primary">Prenota</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do stack large buttons vertically, as they scale better for localization.</p>
+      </div>
+      <div class="adk-dodont__item">
+        <div class="adk-stage adk-stage--dont">
+          <div class="adk-dock adk-dock--inline">
+            <div class="adk-row">
+              <span class="adk-btn adk-btn--secondary adk-btn--truncate">Scansiona p…</span>
+              <span class="adk-btn adk-btn--primary">Prenota</span>
+            </div>
+            <div class="adk-row">
+              <span class="adk-btn adk-btn--secondary adk-btn--wrap">Scansiona per iniziare</span>
+              <span class="adk-btn adk-btn--primary">Prenota</span>
+            </div>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Avoid placing large buttons side by side. In this example, the button text "Scan to ride" fits fine in English but translates to a much longer phrase in Italian.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">A button dock sticks to the bottom of a viewport to stay on the screen when a user scrolls.</p>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <p class="bdt-section__desc">
+      If the button is placed on top of a view that scrolls, there are 2 states of the button dock depending on if content
+      overflows behind it.
+    </p>
+
+    <div class="adk-states" aria-hidden="true">
+      <figure class="adk-states__item">
+        <div class="adk-phone adk-phone--mini">
+          <div class="adk-phone__body">
+            <p class="adk-phone__h">About us</p>
+            <p class="adk-phone__lead">We ignite opportunity by setting the world in motion</p>
+            <span class="adk-skel"></span>
+            <span class="adk-skel"></span>
+            <span class="adk-skel adk-skel--sm"></span>
+            <p class="adk-phone__h adk-phone__h--sm">A letter from our CEO</p>
+            <span class="adk-skel adk-skel--sm"></span>
+          </div>
+          <div class="adk-dock adk-dock--attached adk-dock--shadow">
+            <span class="adk-btn adk-btn--primary adk-btn--sm">Next</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <figcaption class="adk-fig">
+          <strong>Overflow</strong>
+          If content overflows behind a button dock in a scroll view, there is a shadow to hint at more content below the fold.
+        </figcaption>
+      </figure>
+      <figure class="adk-states__item">
+        <div class="adk-phone adk-phone--mini">
+          <div class="adk-phone__body">
+            <span class="adk-skel"></span>
+            <span class="adk-skel"></span>
+            <span class="adk-skel adk-skel--sm"></span>
+            <p class="adk-phone__h adk-phone__h--sm">A letter from our CEO</p>
+            <span class="adk-skel"></span>
+            <span class="adk-skel adk-skel--sm"></span>
+          </div>
+          <div class="adk-dock adk-dock--attached">
+            <span class="adk-btn adk-btn--primary adk-btn--sm">Next</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <figcaption class="adk-fig">
+          <strong>No overflow</strong>
+          Once the view is completely scrolled up, the shadow disappears to signal the end of the content.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <p class="bdt-section__desc">
+      Base components are optimized for multiple screen widths. There are 2 variants of the button dock component:
+      <strong>Normal</strong> and <strong>Wide</strong>.
+    </p>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="bdt-section__desc">Use the <strong>Narrow</strong> variant of the component for screens up to 600 wide.</p>
+    <div class="adk-phones" aria-hidden="true">
+      <div class="adk-phone adk-phone--bp">
+        <span class="adk-bp-pill adk-bp-pill--accent">575</span>
+        <div class="adk-phone__bar"><span class="adk-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+        <div class="adk-phone__body">
+          <p class="adk-phone__display">Add new order</p>
+          <p class="adk-phone__lead">We ignite opportunity by setting the world in motion</p>
+          <span class="adk-skel"></span><span class="adk-skel"></span><span class="adk-skel adk-skel--sm"></span>
+          <p class="adk-phone__h adk-phone__h--sm">A letter from our CEO</p>
+          <div class="adk-dock adk-dock--attached adk-dock--shadow">
+            <span class="adk-btn adk-btn--secondary adk-btn--sm">Save draft</span>
+            <span class="adk-btn adk-btn--primary adk-btn--sm">Create order</span>
+            <span class="adk-btn adk-btn--tertiary adk-btn--sm">Cancel</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+      </div>
+      <div class="adk-phone adk-phone--bp">
+        <span class="adk-bp-pill adk-bp-pill--accent">up to 600</span>
+        <div class="adk-phone__bar"><span class="adk-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+        <div class="adk-phone__body">
+          <p class="adk-phone__display">Add new order</p>
+          <p class="adk-phone__lead">We ignite opportunity by setting the world in motion</p>
+          <span class="adk-skel"></span><span class="adk-skel adk-skel--sm"></span>
+          <p class="adk-phone__h adk-phone__h--sm">A letter from our CEO</p>
+          <div class="adk-dock adk-dock--attached adk-dock--shadow">
+            <span class="adk-btn adk-btn--secondary adk-btn--sm">Save draft</span>
+            <span class="adk-btn adk-btn--primary adk-btn--sm">Create order</span>
+            <span class="adk-btn adk-btn--tertiary adk-btn--sm">Cancel</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <p class="bdt-section__desc">Use the <strong>Wide</strong> variant of the component for screens wider than 600.</p>
+    <div class="adk-widescreen" aria-hidden="true">
+      <span class="adk-bp-pill adk-bp-pill--accent adk-widescreen__pill">688 and wider</span>
+      <div class="adk-phone__bar"><span class="adk-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+      <p class="adk-phone__display">Add new order</p>
+      <p class="adk-phone__h adk-phone__h--sm">We ignite opportunity by setting the world in motion</p>
+      <p class="adk-widescreen__copy">
+        Good things happen when people can move, whether across town or toward their dreams. Opportunities appear, open up,
+        become reality. What started as a way to tap a button to get a ride has led to billions of moments of human
+        connection as people around the world go all kinds of places in all kinds of ways with the help of our technology.
+      </p>
+      <p class="adk-phone__h adk-phone__h--sm">A letter from our CEO</p>
+      <p class="adk-widescreen__copy">
+        Read about our team's commitment to provide everyone on our global platform with the technology that can help them
+        move ahead.
+      </p>
+      <div class="adk-dock adk-dock--wide adk-dock--attached adk-dock--shadow">
+        <span class="adk-widescreen__spacer"></span>
+        <span class="adk-btn adk-btn--secondary adk-btn--hug">Save draft</span>
+        <span class="adk-btn adk-btn--primary adk-btn--hug">Create order</span>
+        <span class="adk-dock__grabber"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customizations -->
+  <section class="bdt-section" aria-labelledby="custom-heading">
+    <h2 id="custom-heading" class="bdt-section__title">Customizations</h2>
+
+    <h3 class="bdt-subsection__title">Top spacing</h3>
+    <p class="bdt-section__desc">
+      The top space can be turned off to conserve space depending on the content above.
+    </p>
+
+    <div class="adk-stage adk-stage--neutral adk-topspace" aria-hidden="true">
+      <div class="adk-dialog">
+        <p class="adk-dialog__title">Transaction details</p>
+        <p class="adk-field"><span>Balance</span><strong>$100.00</strong></p>
+        <p class="adk-field"><span>Cashout fee</span><strong>-$0.50</strong></p>
+        <p class="adk-field"><span>You receive</span><strong>$99.50</strong></p>
+        <div class="adk-dock adk-dock--attached adk-dock--flush">
+          <span class="adk-btn adk-btn--primary">Got it</span>
+          <span class="adk-dock__grabber"></span>
+        </div>
+      </div>
+      <span class="adk-anno adk-anno--accent adk-topspace__anno">Top spacing<br /><em>(optional)</em></span>
+    </div>
+    <p class="adk-caption">An example of a button dock inside a dialog component that has top spacing off.</p>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div class="adk-ex-grid" aria-hidden="true">
+      <figure class="adk-ex">
+        <div class="adk-phone adk-phone--inline">
+          <div class="adk-phone__bar"><span class="adk-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="adk-map">
+            <span class="adk-map__pin">Uber HQ</span>
+          </div>
+          <div class="adk-phone__sheet">
+            <p class="adk-phone__h">Choose a pickup location</p>
+            <p class="adk-phone__sub">Uber designated pickup area</p>
+            <p class="adk-field"><span><strong>Terminal 2</strong><br />Departures</span><span class="adk-btn adk-btn--secondary adk-btn--xs adk-btn--rounded">Edit</span></p>
+            <p class="adk-field"><span><strong>Door 2</strong></span></p>
+            <div class="adk-dock adk-dock--attached">
+              <span class="adk-btn adk-btn--primary adk-btn--sm">Confirm</span>
+              <span class="adk-dock__grabber"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="adk-ex__cap">Pickups</figcaption>
+      </figure>
+
+      <figure class="adk-ex">
+        <div class="adk-phone adk-phone--inline">
+          <div class="adk-phone__bar"><span class="adk-phone__menu material-symbols-rounded" aria-hidden="true">menu</span><span class="adk-phone__barright"><span><span class="material-symbols-rounded" aria-hidden="true">info</span> Help</span><span class="adk-avatar adk-avatar--xs"></span></span></div>
+          <div class="adk-phone__body">
+            <p class="adk-phone__h">Create program</p>
+            <p class="adk-phone__sub">Rules aren't required, but they allow you to set limits and allowances for your team. You can always change these later.</p>
+            <p class="adk-phone__h adk-phone__h--sm">Program name <span class="adk-add">+ Add description</span></p>
+            <span class="adk-input">Green Program</span>
+            <p class="adk-phone__h adk-phone__h--sm">Rules</p>
+            <p class="adk-field"><span>&#9679; Locations</span><span>Any location <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></p>
+            <p class="adk-field"><span>&#9679; Vehicle</span><span>Uber Green, Lime… <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></p>
+            <div class="adk-dock adk-dock--attached adk-dock--shadow">
+              <span class="adk-btn adk-btn--primary adk-btn--sm">Create program</span>
+              <span class="adk-btn adk-btn--tertiary adk-btn--sm">Cancel</span>
+              <span class="adk-dock__grabber"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="adk-ex__cap">Create program</figcaption>
+      </figure>
+
+      <figure class="adk-ex">
+        <div class="adk-phone adk-phone--inline">
+          <div class="adk-phone__bar"><span class="adk-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="adk-phone__title">Review delivery</span></div>
+          <div class="adk-phone__body">
+            <p class="adk-phone__h adk-phone__h--sm">Pickup</p>
+            <p class="adk-phone__sub">1234 Austin Avenue</p>
+            <p class="adk-field"><span>John Smith</span><span>909-867-5309</span></p>
+            <p class="adk-phone__h adk-phone__h--sm">Dropoff</p>
+            <p class="adk-phone__sub">1234 Chicago Circle</p>
+            <p class="adk-field"><span>Luis Brown</span><span>425-996-4885</span></p>
+            <p class="adk-phone__h adk-phone__h--sm">Protect your delivery</p>
+            <p class="adk-field"><span><span class="material-symbols-rounded" aria-hidden="true">lock</span> Value protection</span><span class="adk-toggle"></span></p>
+            <div class="adk-dock adk-dock--attached adk-dock--shadow">
+              <span class="adk-btn adk-btn--primary adk-btn--sm">Confirm order • $12.25</span>
+              <span class="adk-dock__grabber"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="adk-ex__cap">Review delivery</figcaption>
+      </figure>
+
+      <figure class="adk-ex">
+        <div class="adk-phone adk-phone--inline">
+          <div class="adk-phone__bar"><span class="adk-phone__back material-symbols-rounded" aria-hidden="true">close</span><span class="adk-phone__title">Cancel membership</span></div>
+          <div class="adk-phone__art"></div>
+          <div class="adk-phone__body adk-phone__body--center">
+            <p class="adk-phone__h2">Just so you know, you saved $19.99 since joining Uber One</p>
+            <p class="adk-phone__sub">Keep your membership active to keep the benefits coming.</p>
+            <span class="adk-skel adk-skel--xs"></span>
+            <div class="adk-dock adk-dock--attached">
+              <span class="adk-btn adk-btn--primary adk-btn--sm">Continue</span>
+              <span class="adk-btn adk-btn--tertiary adk-btn--sm">Keep Uber One</span>
+              <span class="adk-dock__grabber"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="adk-ex__cap">Uber One Cancellation</figcaption>
+      </figure>
+
+      <figure class="adk-ex">
+        <div class="adk-phone adk-phone--inline">
+          <div class="adk-phone__bar"><span class="adk-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="adk-phone__title">Cash out</span><span class="adk-phone__help">Help</span></div>
+          <div class="adk-phone__body">
+            <p class="adk-phone__sub">Current balance</p>
+            <p class="adk-phone__display adk-mono">$100.00</p>
+            <p class="adk-field"><span><span class="material-symbols-rounded" aria-hidden="true">bolt</span> Instant - $0.50 fee</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></p>
+            <p class="adk-field"><span>To: Mastercard - 1234</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></p>
+            <span class="adk-skel adk-skel--sm"></span>
+            <p class="adk-field"><span>You receive <span class="material-symbols-rounded" aria-hidden="true">info</span></span><strong>$99.50</strong></p>
+            <div class="adk-dock adk-dock--attached adk-dock--shadow">
+              <span class="adk-btn adk-btn--primary adk-btn--sm adk-btn--icon-lead"><span class="adk-ic material-symbols-rounded" aria-hidden="true">arrow_forward</span>Swipe to confirm</span>
+              <span class="adk-dock__grabber"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="adk-ex__cap">Cashout</figcaption>
+      </figure>
+
+      <figure class="adk-ex">
+        <div class="adk-phone adk-phone--inline adk-phone--dim">
+          <div class="adk-phone__bar"><span class="adk-phone__back material-symbols-rounded" aria-hidden="true">close</span><span class="adk-phone__title">Cash out</span><span class="adk-phone__help">Help</span></div>
+          <div class="adk-phone__body">
+            <p class="adk-phone__sub">Current balance</p>
+            <p class="adk-phone__display adk-mono">$100.00</p>
+            <p class="adk-field"><span><span class="material-symbols-rounded" aria-hidden="true">bolt</span> Instant - $0.50 fee</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></p>
+            <p class="adk-field"><span>To: Mastercard - 1234</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></p>
+          </div>
+          <div class="adk-dialog adk-dialog--attached">
+            <p class="adk-dialog__title">Transaction details</p>
+            <p class="adk-field"><span>Balance</span><strong>$100.00</strong></p>
+            <p class="adk-field"><span>Cashout fee</span><strong>-$0.50</strong></p>
+            <p class="adk-field"><span>You receive</span><strong>$99.50</strong></p>
+            <div class="adk-dock adk-dock--attached adk-dock--flush">
+              <span class="adk-btn adk-btn--primary adk-btn--sm">Got it</span>
+              <span class="adk-dock__grabber"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="adk-ex__cap">Cashout dialog</figcaption>
+      </figure>
+
+      <figure class="adk-ex adk-ex--wide-cell">
+        <div class="adk-phone adk-phone--inline">
+          <div class="adk-phone__bar"><span class="adk-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="adk-phone__title">Pharmacy</span><span class="adk-phone__help material-symbols-rounded" aria-hidden="true">call</span></div>
+          <div class="adk-phone__body">
+            <div class="adk-note">
+              <strong>Medical prescription</strong>
+              <span>This order includes prescription items that require pick-up at the pharmacy counter</span>
+            </div>
+            <div class="adk-product"><span class="adk-product__art"></span></div>
+            <p class="adk-phone__sub">Lamotrigina</p>
+            <p class="adk-field"><span><strong>Meganox</strong><br />200 mg · $60.50</span><span class="adk-qty">2</span></p>
+            <p class="adk-phone__h adk-phone__h--sm">Product details</p>
+            <div class="adk-dock adk-dock--attached adk-dock--shadow">
+              <span class="adk-btn adk-btn--secondary adk-btn--sm">Item unavailable</span>
+              <span class="adk-btn adk-btn--primary adk-btn--sm">Mark as found</span>
+              <span class="adk-dock__grabber"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="adk-ex__cap">Pharmacy</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div class="adk-ex-grid adk-ex-grid--wide" aria-hidden="true">
+      <figure class="adk-ex">
+        <div class="adk-dash">
+          <div class="adk-dash__top"><span class="adk-dash__brand">Uber for Business</span><span class="adk-dash__topright"><span><span class="material-symbols-rounded" aria-hidden="true">info</span> Help</span><span class="adk-avatar adk-avatar--xs"></span></span></div>
+          <div class="adk-dash__body">
+            <p class="adk-phone__h">Create program</p>
+            <p class="adk-phone__sub">Rules aren't required, but they allow you to set limits and allowances for your team. You can always change these later.</p>
+            <p class="adk-phone__h adk-phone__h--sm">Program name <span class="adk-add">+ Add description</span></p>
+            <span class="adk-input">Green Program</span>
+            <p class="adk-phone__h adk-phone__h--sm">Rules</p>
+            <p class="adk-field"><span>&#9679; Locations</span><span>Any location <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></p>
+            <p class="adk-field"><span>&#9679; Vehicle</span><span>Uber Green, Lime Scooters, Transit <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></p>
+            <p class="adk-field"><span>&#9679; Time</span><span>Weekdays <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></p>
+            <p class="adk-phone__h adk-phone__h--sm">Who can use this program?</p>
+            <p class="adk-radio adk-radio--on"><span class="material-symbols-rounded" aria-hidden="true">radio_button_checked</span> Everyone in your organization</p>
+            <p class="adk-radio"><span class="material-symbols-rounded" aria-hidden="true">radio_button_unchecked</span> Specific group(s) of people</p>
+          </div>
+          <div class="adk-dock adk-dock--wide adk-dock--attached adk-dock--shadow">
+            <span class="adk-widescreen__spacer"></span>
+            <span class="adk-btn adk-btn--tertiary adk-btn--hug adk-btn--sm">Cancel</span>
+            <span class="adk-btn adk-btn--primary adk-btn--hug adk-btn--sm">Create program</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <figcaption class="adk-ex__cap">Program setup</figcaption>
+      </figure>
+
+      <figure class="adk-ex">
+        <div class="adk-dash">
+          <div class="adk-dash__top"><span class="adk-dash__brand">Uber Eats <em>for Merchants</em></span><span class="adk-dash__topright"><span>The Pizza Place — 325 Fake Street, California, USA</span><span>Help · Log out</span></span></div>
+          <div class="adk-dash__body">
+            <p class="adk-steps"><span class="adk-step adk-step--done"><span class="material-symbols-rounded" aria-hidden="true">check</span> Choose a plan</span><span class="adk-step adk-step--on">2 Set up store</span><span class="adk-step">3 Payment</span></p>
+            <p class="adk-phone__h">Enter your business information</p>
+            <span class="adk-input">321 Fake Street</span>
+            <div class="adk-grid3">
+              <span class="adk-input adk-input--sm">CA <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+              <span class="adk-input adk-input--sm">94103</span>
+              <span class="adk-input adk-input--sm adk-input--ghost">Floor/Suite</span>
+            </div>
+            <p class="adk-phone__h adk-phone__h--sm">Legal entity name</p>
+            <span class="adk-input">The Pizza Place</span>
+            <p class="adk-phone__h adk-phone__h--sm">Tax identification number</p>
+            <span class="adk-input">123456789</span>
+          </div>
+          <div class="adk-dock adk-dock--wide adk-dock--attached adk-dock--split adk-dock--shadow">
+            <span class="adk-btn adk-btn--secondary adk-btn--hug adk-btn--sm">Previous</span>
+            <span class="adk-widescreen__spacer"></span>
+            <span class="adk-btn adk-btn--primary adk-btn--hug adk-btn--sm">Next</span>
+            <span class="adk-dock__grabber"></span>
+          </div>
+        </div>
+        <figcaption class="adk-ex__cap">Become a merchant</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="adk-related">
+      <a class="adk-related__item" routerLink="/bdl/document/action/button">Button</a>
+      <a class="adk-related__item" routerLink="/bdl/document/action/button-group">Button group</a>
+      <a class="adk-related__item" routerLink="/bdl/document/action/sliding-button">Sliding button</a>
+      <a class="adk-related__item" routerLink="/bdl/document/action/timed-button">Timed button</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/action/button">&#8592; Button</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/action/button-group">Button group &#8594;</a>
+  </nav>
+
+</article>

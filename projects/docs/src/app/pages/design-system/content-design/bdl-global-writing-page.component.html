@@ -1,0 +1,276 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Content design</p>
+    <h1 class="bdt-title">Global writing</h1>
+    <p class="bdt-lead">
+      Localization (L10n) is the process of adapting a product to meet the linguistic, cultural, and technical
+      requirements of international markets (locales). Writing for an international audience requires that we compose
+      text using methods that make it easier for the L10n team to localize our content.
+    </p>
+  </header>
+
+  <section class="bdt-section" aria-labelledby="tldr-heading">
+    <h2 id="tldr-heading" class="bdt-section__title">TL;DR</h2>
+    <div class="gw-tldr">
+      <ul class="bdt-list">
+        <li>US English text can expand by 40% in translation, so keep it short</li>
+        <li>Avoid idioms, jokes, wordplay, jargon, and colloquialisms</li>
+        <li>Avoid using variables, as these can expand content</li>
+        <li>Don't rely on nuanced versions of the same concept, for example <strong>offer</strong> and <strong>deal</strong>, to translate well</li>
+        <li>Avoid using directional words like <strong>right</strong>, <strong>left</strong>, and <strong>below</strong> to refer to UI elements</li>
+        <li>Think beyond translation to adapting experiences to different places and cultures</li>
+        <li>Avoid abbreviations, acronyms, and initialisms</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Highest priority -->
+  <section class="bdt-section" aria-labelledby="priority-heading">
+    <h2 id="priority-heading" class="bdt-section__title">Highest priority</h2>
+    <p class="bdt-section__desc">
+      Our business is global, and we translate our content (most of which is written in US English first) into more
+      than 50 languages. Over half of our users engage with our apps in a language other than English.
+    </p>
+    <p class="bdt-section__desc">
+      Localization is a time-consuming and expensive process. Anything we can do to ensure that our content is
+      localized effectively helps us meet the needs of our users and impacts our bottom line.
+    </p>
+  </section>
+
+  <!-- Writing guidelines -->
+  <section class="bdt-section" aria-labelledby="guidelines-heading">
+    <h2 id="guidelines-heading" class="bdt-section__title">Writing guidelines</h2>
+
+    <h3 class="bdt-subsection__title">Plan for text expansion</h3>
+    <p class="bdt-section__desc">
+      <strong>Keep it short.</strong> Text can be up to 40% longer in other languages than in English. This can result
+      in translated text that blows up the screen design by pushing content into too many lines and causing CTAs to
+      wrap.
+    </p>
+    <p class="gw-caption">Example CTA (English to French)</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody><tr><td>Start = Commencez</td><td>Start now = Commencez maintenant</td></tr></tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Write for a 4th grader</h3>
+    <p class="bdt-section__desc">
+      This isn't talking down to our users but rather about making our content very easy to understand and translate.
+      It also helps writers consider what users really need to know.
+    </p>
+    <ul class="bdt-list">
+      <li>Avoid using big words</li>
+      <li>Use simple sentences with basic syntax</li>
+      <li>Simplify difficult concepts, splitting long sentences into short ones</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Be careful with idioms, jokes, wordplay, jargon, and colloquialisms</h3>
+    <p class="bdt-section__desc">Nonliteral usage of words in English can lead to awkward or even nonsensical translations.</p>
+    <p class="bdt-section__desc">
+      For example, if we use the term <em>night owl</em> in Uber Eats to promote restaurants that are open very late,
+      it's likely that it would be translated literally, which would make no sense in places that don't use that
+      colloquialism.
+    </p>
+    <p class="bdt-section__desc">
+      However, we don't want to strip our apps of all interesting or engaging language choices or nuanced voice and
+      tone. So how do we proceed?
+    </p>
+    <ul class="bdt-list">
+      <li>Stay attuned to language that may lose translation issues. If possible, use less-problematic words while still retaining the flavor you want.</li>
+      <li>If you need to use language creatively, be sure to write clear notes for the Localization team to explain the meaning and tone they need to capture in their translation.</li>
+      <li>If you use metaphors like <em>home</em> or <em>feed</em>, check how they'll translate by submitting a localization query. Using <em>casa</em> to mean <em>homescreen</em> in the Spanish version of our app would read as strange, for instance, so make sure to provide localization notes (sometimes referred to as a Rosetta description) to avoid such issues.</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Understand how to use variables (dynamic content)</h3>
+    <p class="bdt-section__desc">
+      We use variables out of necessity as stand-ins for things like names, numeric values, or statuses like
+      <em>expired</em> or <em>pending</em>.
+    </p>
+    <p class="bdt-section__desc">
+      Variables are useful for limiting the number of strings that have to be translated. For example, by using
+      <strong>Drive with Uber in [city name]</strong>, we have to translate the string only once instead of, say,
+      10,500 times (once for each city where Uber operates).
+    </p>
+    <p class="bdt-section__desc">
+      But variables can be problematic, too, since we can't be sure how long the text will be that replaces them.
+      Therefore, when using variables in content with strict character counts, remember to account for the maximum
+      possible character count of the variables.
+    </p>
+    <p class="bdt-section__desc">
+      Besides impacting character count, variables can also cause problems with non-English grammar due to dependencies
+      on the text around the variable. For example, if there's an adjective modifying a noun or a person's name, and we
+      don't know the noun's grammatical gender or the person's gender, the translation of that text could be impeded.
+    </p>
+
+    <h3 class="bdt-subsection__title">Be careful with syntax</h3>
+    <p class="bdt-section__desc">
+      English syntax doesn't apply to every language, and many of the typical ways we write sentences and phrases,
+      including how we use punctuation, can create problems for translators. That means it's important to think beyond
+      just how individual words are localized and consider how the structure of our content can affect localization
+      efforts.
+    </p>
+    <p class="bdt-section__desc">See also <a class="bdt-link">Concatenation</a> for more information.</p>
+    <ul class="bdt-list">
+      <li>Avoid constructions with an incomplete introductory phrase. In menus or other lists of choices, don't use an introductory phrase that relies on the choices to complete its meaning. The introductory phrase should stand on its own as a full idea.</li>
+    </ul>
+    <div class="gw-dodont" aria-hidden="true">
+      <div class="gw-dodont__item gw-dodont__item--do">
+        <span class="gw-dodont__tag gw-dodont__tag--do">&#10003; Do</span>
+        <div class="gw-drop">
+          <span class="gw-drop__label">Choose a date range</span>
+          <span class="gw-drop__field">Select <span class="gw-drop__caret">&#9662;</span></span>
+          <span class="gw-drop__opt">Today</span>
+          <span class="gw-drop__opt">Last 7 days</span>
+          <span class="gw-drop__opt">Last 12 weeks</span>
+          <span class="gw-drop__opt">Last 12 months</span>
+        </div>
+      </div>
+      <div class="gw-dodont__item gw-dodont__item--dont">
+        <span class="gw-dodont__tag gw-dodont__tag--dont">&#10005; Don't</span>
+        <div class="gw-drop">
+          <span class="gw-drop__label">Date is:</span>
+          <span class="gw-drop__field">Select <span class="gw-drop__caret">&#9662;</span></span>
+          <span class="gw-drop__opt">Today</span>
+          <span class="gw-drop__opt">Last 7 days</span>
+          <span class="gw-drop__opt">Last 12 weeks</span>
+          <span class="gw-drop__opt">Last 12 months</span>
+        </div>
+      </div>
+    </div>
+    <ul class="bdt-list">
+      <li>Include placeholders for variables (dynamic content) that will be translated, and put them in a single string so translators can move the words around as needed. This lets them create the proper word order for their language.</li>
+    </ul>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody><tr><td><code>"$&#123;color&#125; $&#123;make&#125; $&#123;model&#125;"</code></td><td><code>"$&#123;color&#125;" + "$&#123;make&#125;" + "&#123;$model&#125;"</code></td></tr></tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Be careful of using multiple words with similar meanings</h3>
+    <p class="bdt-section__desc">
+      Don't rely on nuanced versions of the same concept to translate well. For example, there might be several
+      synonyms for the word <strong>offer</strong> in English but only one term in other languages. In the following
+      bad example, for many languages, the words <strong>deals</strong>, <strong>discounts</strong>, and
+      <strong>promotions</strong> (each a synonym for <strong>offers</strong>) would all be translated as the same
+      word.
+    </p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody><tr><td>Join Uber One to get exclusive offers</td><td>Uber One members get deals, while nonmembers get discounts and promotions</td></tr></tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Avoid directional language</h3>
+    <p class="bdt-section__desc">
+      Because we translate our apps into some right-to-left languages, avoid using words like <strong>left</strong>,
+      <strong>right</strong>, <strong>above</strong>, and <strong>below</strong> when referring to elements of the UI.
+      These words can lead to mistranslations that result in a confusing UI.
+    </p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody><tr><td>Check your earnings</td><td>Check your earnings below</td></tr></tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Avoid acronyms, abbreviations, and initialisms</h3>
+    <p class="bdt-section__desc">
+      Because acronyms and abbreviations are specific to individual languages and cultures, they're often problematic
+      for translators. For example, the abbreviation <strong>pt</strong> for <strong>points</strong> has no equivalent
+      in Asian languages. So spell out words when you can.
+    </p>
+    <p class="bdt-section__desc">
+      If you must shorten words, follow our <a class="bdt-link">guidelines</a> for how and when to use abbreviations in
+      English content.
+    </p>
+
+    <h3 class="bdt-subsection__title">Define homonyms</h3>
+    <p class="bdt-section__desc">
+      Be aware of words that are spelled the same but have multiple meanings, like <strong>lead</strong>,
+      <strong>close</strong>, <strong>minute</strong>, <strong>accent</strong>, <strong>object</strong>, and
+      <strong>produce</strong>. If you use a homonym that might be misunderstood, it's a good idea to work with
+      Localization to make sure the translation captures the intended meaning of the term.
+    </p>
+  </section>
+
+  <!-- Sending content for translation -->
+  <section class="bdt-section" aria-labelledby="sending-heading">
+    <h2 id="sending-heading" class="bdt-section__title">Sending content for translation</h2>
+    <p class="bdt-section__desc">
+      The Localization team uses a content management system called Rosetta to manage English source text and all
+      relevant text displayed in the apps in Rosetta. Content Design's Localization contact is
+      <a class="bdt-link">Emily Randall</a>. (For quick answers on the localizability of specific English strings, use
+      the <a class="bdt-link">Localization query spreadsheet</a>.)
+    </p>
+    <p class="bdt-section__desc">
+      In Rosetta, each string is a key with a unique name. In most cases, engineers create keys in Rosetta. Several
+      teams can edit keys, including Content Design, Eng, Localization, and Global Scaled Solutions (GSO). When keys get
+      created or updated, that action cues the L10n team to create or update the translation.
+    </p>
+    <p class="bdt-section__desc">
+      Keys are organized into repositories. If you're searching for a key, knowing which repo the key is in
+      (Engineering can usually help with this) can help you find it.
+    </p>
+    <p class="bdt-section__desc">
+      Text should be final before keys in Rosetta are created or updated. Having a single source-of-truth document for
+      text makes this process much easier.
+    </p>
+    <p class="bdt-section__desc">Here's an example of a Rosetta key that has been translated into Arabic:</p>
+
+    <div class="gw-rosetta" aria-hidden="true">
+      <p class="gw-rosetta__crumb">eats-notifier &#8250; eats.helix_webview.orderstatus.assigned</p>
+      <p class="gw-rosetta__title">
+        <span class="gw-rosetta__locale">ar-SA</span> Arabic (Saudi Arabia)
+        <span class="gw-rosetta__badge">Translated</span>
+      </p>
+      <p class="gw-rosetta__meta">Product Line: Eats, Content Type: Product UI</p>
+      <div class="gw-rosetta__tabs"><span class="gw-rosetta__tab gw-rosetta__tab--active">Overview</span><span class="gw-rosetta__tab">Activity</span><span class="gw-rosetta__tab">Distribution status</span></div>
+      <div class="gw-rosetta__cols">
+        <div class="gw-rosetta__col">
+          <span class="gw-rosetta__lang">en English</span>
+          <p>$&#123;restaurant&#125; is preparing your order. Tap to follow along.</p>
+        </div>
+        <div class="gw-rosetta__col">
+          <span class="gw-rosetta__lang">ar-SA Arabic (Saudi Arabia)</span>
+          <p dir="rtl" lang="ar">يُجَهِّز &#123;restaurant&#125;$ طلبك. اضغط لتتابع مراحل إعداده</p>
+        </div>
+      </div>
+      <p class="gw-rosetta__desc">Shown to the user when the restaurant has started to prepare an order. $&#123;restaurant&#125; is the restaurant name.</p>
+    </div>
+
+    <p class="bdt-section__desc">
+      From the top left: This key is in the <strong>eats-notifier</strong> repository. The key's name is
+      <strong>eats.helix_webview.orderstatus.assigned</strong>. The green <strong>Translated</strong> badge means
+      translation into all our supported languages is complete. (New or recently updated keys — before being
+      translated — have a blue <strong>In translation</strong> badge.)
+    </p>
+    <p class="bdt-section__desc">
+      You can see the English source text alongside the Arabic translation. Below that, the description, usually
+      written by a content designer or engineer, gives translators context about when and where the content shows up.
+    </p>
+    <p class="bdt-section__desc">
+      Translators aim to retain the meaning of the string while adding local and cultural nuances. To support this,
+      descriptions should include:
+    </p>
+    <ul class="bdt-list">
+      <li>What specific meaning you're looking to convey</li>
+      <li>Who will see the content — for example, riders, eaters, drivers, couriers, or merchants</li>
+      <li>What other relevant content is on the screen (translators will see only individual strings rather than the wider experience)</li>
+      <li>Whether there are specific synonyms to avoid</li>
+    </ul>
+  </section>
+
+  <!-- Related resources -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related resources</h2>
+    <div class="gw-related">
+      <span class="gw-related__card"><strong class="gw-related__title">L10n &amp; I18N for All</strong><em class="gw-related__sub">Uber Learning course about localization &amp; internalization</em></span>
+      <span class="gw-related__card"><strong class="gw-related__title">Rosetta</strong></span>
+      <span class="gw-related__card"><strong class="gw-related__title">Localization query</strong><em class="gw-related__sub">Quick guidance about how specific English content will localize</em></span>
+      <span class="gw-related__card"><strong class="gw-related__title">Abbreviations</strong></span>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/content-design/product-tone">&#8592; Product tone</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/content-design/content-heuristics">Content heuristics &#8594;</a>
+  </nav>
+
+</article>

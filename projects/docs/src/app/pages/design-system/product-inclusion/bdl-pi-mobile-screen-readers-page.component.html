@@ -1,0 +1,531 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Product inclusion / Accessibility</p>
+    <h1 class="bdt-title">Mobile screen readers</h1>
+    <p class="bdt-lead">
+      This guide covers the world of mobile accessibility. Learn to craft excellent experiences for
+      screen reader users by grouping elements, defining accessibility attributes, and providing
+      text alternatives.
+    </p>
+  </header>
+
+  <!-- ── Accessibility elements ─────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="a11y-elements-heading">
+    <h2
+      id="a11y-elements-heading"
+      class="bdt-section__title">
+      Accessibility elements
+    </h2>
+    <p class="bdt-paragraph">
+      An accessibility element is what gets focused and read out loud when users touch the screen.
+      Think of it as a rectangle with metadata that is spoken as users navigate through an
+      experience.
+    </p>
+
+    <!-- VoiceOver / TalkBack attribute diagram -->
+    <div class="pi-attr-diagram">
+      <div class="pi-attr-diagram__visual">
+        <div class="pi-phone-mockup">
+          <div class="pi-phone-item">
+            <span class="pi-phone-icon">&#9825;</span>
+            <span>Favorites</span>
+            <span class="pi-phone-chevron">&#8250;</span>
+          </div>
+          <div class="pi-phone-item pi-phone-item--active">
+            <span class="pi-phone-icon">&#9881;</span>
+            <span>Help</span>
+            <span class="pi-phone-chevron">&#8250;</span>
+          </div>
+          <div class="pi-phone-item">
+            <span class="pi-phone-icon">&#9881;</span>
+            <span>Settings</span>
+            <span class="pi-phone-chevron">&#8250;</span>
+          </div>
+        </div>
+      </div>
+      <div class="pi-attr-diagram__labels">
+        <div class="pi-attr-platform">
+          <strong>VoiceOver</strong>
+          <p class="bdt-paragraph">Voiced preview: &#8220;Help, Button.&#8221;</p>
+          <p class="bdt-paragraph">Label: Help</p>
+          <p class="bdt-paragraph">Value: n/a</p>
+          <p class="bdt-paragraph">Trait: Button</p>
+          <p class="bdt-paragraph">Hint: n/a</p>
+        </div>
+        <div class="pi-attr-platform">
+          <strong>TalkBack</strong>
+          <p class="bdt-paragraph">
+            Voiced preview: &#8220;Help, Button, Double-tap to activate.&#8221;
+          </p>
+          <p class="bdt-paragraph">ContentDescription: Help</p>
+          <p class="bdt-paragraph">Value: n/a</p>
+          <p class="bdt-paragraph">Role: Button</p>
+          <p class="bdt-paragraph">Action: Double-tap to activate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Grouping elements ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="grouping-heading">
+    <h2
+      id="grouping-heading"
+      class="bdt-section__title">
+      Grouping elements
+    </h2>
+    <p class="bdt-paragraph">
+      Navigating an experience with a screen reader is very time-intensive. Grouping elements that
+      go to the same destination reduces the number of items a user has to swipe through and ensures
+      the meaning and relationships between content are clear.
+    </p>
+    <blockquote class="bdt-blockquote">
+      <p>Group elements that go to the same destination to save users time.</p>
+    </blockquote>
+
+    <!-- Do / Don't — ride list -->
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do group elements to reduce the number of items a user has to swipe through.</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't leave elements ungrouped. In this example, users have to navigate through 6 elements
+          that are all related to the same action. 6 swipes for one list item!
+        </p>
+      </div>
+    </div>
+
+    <p class="bdt-paragraph">
+      By default, screen readers read from the leading to the trailing edge, but for some layouts,
+      this can make the meaning of content unclear.
+    </p>
+
+    <!-- Do / Don't — cards -->
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do group elements to preserve the meaning of related content.</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't leave elements ungrouped, it may make the relationships and meaning of the content
+          unclear.
+        </p>
+        <p class="bdt-caption">
+          In this example the button under &#8220;Get a ride&#8221; (3) is read directly after the
+          &#8220;Order food&#8221; label, making it sound like the button that corresponds to Eats.
+          Additionally, users have to navigate through 4 elements when there are only 2 actions they
+          can take.
+        </p>
+      </div>
+    </div>
+
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Meaningful sequence</strong>
+        <span>W3C Success criterion 1.3.2</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Focus order</strong>
+        <span>W3C Success criterion 2.4.3</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Hiding elements ────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="hiding-heading">
+    <h2
+      id="hiding-heading"
+      class="bdt-section__title">
+      Hiding elements
+    </h2>
+    <p class="bdt-paragraph">
+      You can specify that something isn't an accessibility element when you don't want it read by
+      mobile screen readers. This can be helpful for elements that are already represented in the UI
+      text and might slow people down. Images or decorative elements are often hidden when not
+      important for understanding the current screen.
+    </p>
+    <p class="bdt-paragraph"><strong>VoiceOver</strong></p>
+    <code class="pi-code">.accessibilityElementsHidden = YES;</code>
+    <p class="bdt-paragraph"><strong>Android:</strong></p>
+    <code class="pi-code"
+      >importantForAccessibility=&#123;&#8220;no/yes/noHideDescendants&#8221;&#125;</code
+    >
+  </section>
+
+  <!-- ── Accessibility attributes ───────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="attributes-heading">
+    <h2
+      id="attributes-heading"
+      class="bdt-section__title">
+      Accessibility attributes
+    </h2>
+    <p class="bdt-paragraph">
+      For each group, accessibility attributes are defined. These get chained together to speak
+      audible descriptions of what's on your screen. Each attribute helps the user answer key
+      questions like: Who are you? What are you? How do I interact with you?
+    </p>
+    <p class="bdt-paragraph">
+      VoiceOver and TalkBack have different attributes, but many of them are similar.
+    </p>
+
+    <!-- TalkBack attribute diagram -->
+    <div class="pi-attr-diagram pi-attr-diagram--centered">
+      <div class="pi-attr-annotated">
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--red">
+          <span>contentDescription</span>
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--green">
+          <span>action</span>
+        </div>
+        <div class="pi-attr-annotated__sample">
+          <span class="pi-attr-icon">&#128266;</span>
+          &#8220;<code>On</code>, <code class="pi-attr-box pi-attr-box--red">Setting</code>,
+          <code class="pi-attr-box pi-attr-box--green">Switch</code>, Double-tap to
+          <code class="pi-attr-box pi-attr-box--green">activate</code>.&#8221;
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--blue">
+          <span>value / (stateDescription)</span>
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--teal">
+          <span>role</span>
+        </div>
+        <div class="pi-toggle-mockup">
+          <div class="pi-toggle-track">
+            <div class="pi-toggle-thumb"></div>
+          </div>
+        </div>
+      </div>
+      <p class="bdt-caption"><strong>TalkBack attributes</strong></p>
+    </div>
+
+    <!-- VoiceOver attribute diagram -->
+    <div class="pi-attr-diagram pi-attr-diagram--centered">
+      <div class="pi-attr-annotated">
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--red">
+          <span>Label</span>
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--blue">
+          <span>Hint</span>
+        </div>
+        <div class="pi-attr-annotated__sample">
+          <span class="pi-attr-icon">&#128266;</span>
+          &#8220;<code>On</code>, <code class="pi-attr-box pi-attr-box--red">Setting</code>,
+          <code class="pi-attr-box pi-attr-box--teal">Switch</code>, Double-tap to toggle.&#8221;
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--blue">
+          <span>value</span>
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--teal">
+          <span>trait</span>
+        </div>
+        <div class="pi-toggle-mockup">
+          <div class="pi-toggle-track pi-toggle-track--on">
+            <div class="pi-toggle-thumb"></div>
+          </div>
+        </div>
+      </div>
+      <p class="bdt-caption"><strong>VoiceOver attributes</strong></p>
+    </div>
+
+    <!-- Attributes table -->
+    <div class="pi-table-wrap">
+      <table class="pi-table">
+        <thead>
+          <tr>
+            <th>VoiceOver Attributes</th>
+            <th>TalkBack attributes*</th>
+            <th>Definition</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>label</code></td>
+            <td><code>contentDescription</code></td>
+            <td>The UI text or a description of the content</td>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td><code>value/stateDescription</code></td>
+            <td>Usually a number, or sometimes a state</td>
+          </tr>
+          <tr>
+            <td><code>trait</code></td>
+            <td><code>role</code></td>
+            <td>What your element is and how to interact with it, ie a button or image</td>
+          </tr>
+          <tr>
+            <td><code>hint</code></td>
+            <td><code>action</code></td>
+            <td>
+              Explains what happens after you interact with an element or how to use non-standard
+              controls
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="bdt-caption">
+      *Depending on the operating system, there are more attributes to be aware of. Learn about
+      accessibility attributes in more detail for either VoiceOver or TalkBack:
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>VoiceOver</strong>
+        <span>Accessibility attributes</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>TalkBack</strong>
+        <span>Accessibility attributes</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Custom action menus ────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="custom-actions-heading">
+    <h2
+      id="custom-actions-heading"
+      class="bdt-section__title">
+      Custom action menus
+    </h2>
+    <p class="bdt-paragraph">
+      Menus allow for reducing clutter and improving the convenience and speed of more complex
+      interactions in an app, especially those that involve swipe gestures.
+    </p>
+
+    <h3 class="bdt-subsection__title">VoiceOver</h3>
+    <p class="bdt-paragraph">
+      VoiceOver users can access custom actions using the actions rotor. For elements with a custom
+      action menu, VoiceOver will speak, &#8220;Actions available.&#8221; Swiping up and down with
+      one finger speaks an item in a menu, and double-tapping takes the action currently selected.
+    </p>
+
+    <h3 class="bdt-subsection__title">TalkBack</h3>
+    <p class="bdt-paragraph">
+      TalkBack users can access custom actions using the TalkBack menu. For elements that have more
+      than two actions available, TalkBack will say, &#8220;Actions available. Tap with three
+      fingers to view.&#8221; After tapping with three fingers to open the TalkBack menu, an
+      &#8220;Actions&#8221; section will be at the top of the menu list. The custom actions are
+      within that section.
+    </p>
+    <p class="bdt-paragraph">
+      The commands are different if Android users are on older devices with Voice Assistant. Users
+      will swipe up and down to select custom actions and double-tap to activate.
+    </p>
+
+    <h3 class="bdt-subsection__title">Use cases for custom actions</h3>
+    <ol class="bdt-list bdt-list--ordered">
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Swipe actions</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Repetitive actions</a
+        >
+      </li>
+    </ol>
+
+    <h4 class="bdt-subsection__title">Swipe actions</h4>
+    <p class="bdt-paragraph">
+      A list item with swipe actions is a common use case for an action menu. Since screen reader
+      users swipe left and right to navigate, these gesture actions wouldn't be accessible without a
+      menu.
+    </p>
+
+    <h4 class="bdt-subsection__title">Repetitive actions</h4>
+    <p class="bdt-paragraph">
+      If you have many items in a list with identical actions, you might tuck them into a custom
+      action menu. This can save users from having to hear the same actions repeated over and over
+      as they navigate to find an item in a list.
+    </p>
+
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Talkback menus</strong>
+        <span>Designing alternative interfaces: a Tweet view with custom actions</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>VoiceOver custom...</strong>
+        <span>Making Apps More Accessible With Custom Actions (Video - WWDC 2019)</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Custom Accessibilit...</strong>
+        <span>YouTube Accessibility on Android</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>iOS Custom...</strong>
+        <span>
+          Learn about situations where hiding repetitive buttons and turning them into...
+        </span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Add accessibility...</strong>
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Announcements ──────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="announcements-heading">
+    <h2
+      id="announcements-heading"
+      class="bdt-section__title">
+      Announcements
+    </h2>
+    <p class="bdt-paragraph">
+      When you focus on an accessibility element, a screen reader announces the output of the
+      attributes to you. But you can also tell a screen reader to automatically announce an element
+      without the user explicitly highlighting it.
+    </p>
+    <p class="bdt-paragraph">
+      It's a good practice to announce dynamic content that appears in the UI, like notifications,
+      system alerts, toasts, snackbars, and more.
+    </p>
+    <p class="bdt-paragraph">
+      For example, the app might announce to a rider when the driver is arriving.
+    </p>
+    <p class="bdt-paragraph">
+      Or a new walking direction might be announced to the user in response to their location
+      changing.
+    </p>
+    <p class="bdt-paragraph">
+      A new message could be announced to the rider when a driver sends a new message.
+    </p>
+  </section>
+
+  <!-- ── Focus ──────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="focus-heading">
+    <h2
+      id="focus-heading"
+      class="bdt-section__title">
+      Focus
+    </h2>
+    <blockquote class="bdt-blockquote">
+      <p>Most of the time, don't mess with the default system focus.</p>
+    </blockquote>
+    <p class="bdt-paragraph">
+      Most of the time, don't mess with the focus or focus order. Let the operating system do its
+      thing. This is the expected behavior from users using a screen reader. However, you may find
+      some rare cases where changing the focus will improve the experience.
+    </p>
+
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do change focus when</span>
+        <ul class="bdt-list">
+          <li>
+            Tapping on a tab (cases when ViewController segue events don't happen but most of the
+            screen changes).
+          </li>
+          <li>
+            Dismissing a modal or message and returning to a previous context. In other words, take
+            users back to where they left off. For example, if returning to a long scrolling feed,
+            take them back to where they scrolled.
+          </li>
+          <li>Expanding an accordion.</li>
+        </ul>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't change focus when</span>
+        <ul class="bdt-list">
+          <li>
+            Users navigate to a new screen. People expect the first element like the navigation icon
+            or the title.
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="bdt-caption"><strong>Focus accordion example</strong></p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Deque University</strong>
+        <span>When to Manage Accessibility Focus</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Escape ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="escape-heading">
+    <h2
+      id="escape-heading"
+      class="bdt-section__title">
+      Escape
+    </h2>
+    <p class="bdt-paragraph">
+      All screen readers have an escape gesture that they use to exit or go back. Any view presented
+      modally should use the escape gesture to return to the previous context. Make sure the escape
+      gesture works on all your experiences.
+    </p>
+    <p class="bdt-paragraph">
+      VoiceOver users can use two fingers in a Z gesture (or double finger scrub) to go back to the
+      previous screen or close a modal window.
+    </p>
+    <p class="bdt-paragraph">
+      TalkBack users can slide down-left to activate the back button (browser only), and close the
+      app (apps only).
+    </p>
+  </section>
+
+  <!-- ── Additional ─────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="additional-heading">
+    <h2
+      id="additional-heading"
+      class="bdt-section__title">
+      Additional
+    </h2>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Focus order, groupings, headings</strong>
+        <span>Designing for accessibility Part 1</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Attributes, custom actions, and alternative text</strong>
+        <span>Designing for accessibility Part 2</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Pagination ─────────────────────────────────────────────────────── -->
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/product-inclusion/a11y-first-process"
+      >&#8592; A11y first process</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/product-inclusion/voiceover"
+      >VoiceOver &#8594;</a
+    >
+  </nav>
+</article>

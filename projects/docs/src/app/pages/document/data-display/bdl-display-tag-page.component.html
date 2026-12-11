@@ -1,0 +1,1241 @@
+<article class="bdt-page tgp">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Tag</h1>
+    </div>
+    <p class="bdt-lead">
+      A tag is a static and actionable component that displays an element's status, key properties,
+      or categories, and allows users to input information for filtering content.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="tgp-hero"
+    aria-hidden="true">
+    <div class="tgp-hero__art"></div>
+    <div class="tgp-card tgp-hero__card">
+      <strong class="tgp-h">Choose flavors</strong>
+      <p class="tgp-muted">Select up to 4</p>
+      <div class="tgp-row">
+        <div class="tgp-tile tgp-tile--sel">
+          <span class="tgp-tile__art"
+            ><span class="tag-chip tag-chip--green tgp-tile__tag">New</span></span
+          ><strong>Passion fruit</strong>
+        </div>
+        <div class="tgp-tile"><span class="tgp-tile__art"></span><strong>Lemon zest</strong></div>
+      </div>
+    </div>
+    <div class="tgp-hero__art"></div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Highlight, key information, chip, stamp, flag, signpost, status label, lozenge, filter tag, new
+    tag, icon tag, promotional tag, text badge, input chips
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="tgp-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <div class="tgp-callout">
+    <strong class="tgp-callout__title">Introducing new badges and tags</strong>
+    <p>
+      In the near future, badges will be used for notifications, and tags will filter or communicate
+      key information, such as categories, statuses, and more. Tags are getting a facelift and will
+      support more sizes, hierarchies, and better colors. We hope this new distinction will make it
+      easier to choose between components. See also,
+      <a
+        class="tgp-link"
+        href="#"
+        >Tag versus badge?</a
+      >
+    </p>
+    <p>
+      These docs reflect new updates we've made to badges and tags. Some of these changes are still
+      pending implementation.
+    </p>
+  </div>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      A tag, at minimum, is made of a container and label. It supports a leading and trailing icon.
+    </p>
+    <div
+      class="tgp-stage tgp-stage--tall tgp-anatomy"
+      aria-hidden="true">
+      <div class="tgp-anatomy__row">
+        <span class="tgp-pin">Container <span>(required)</span></span>
+        <span class="tag-chip tag-chip--solid">Label</span>
+        <span class="tgp-pin">Label <span>(required)</span></span>
+      </div>
+      <div class="tgp-anatomy__row">
+        <span class="tgp-pin">Container <span>(required)</span></span>
+        <span class="tag-chip tag-chip--solid">Label<span class="tag-chip__x">&#10005;</span></span>
+        <span class="tgp-pin tgp-pin--two"
+          >Trailing icon <span>(required for actionable tags)</span></span
+        >
+      </div>
+      <div class="tgp-anatomy__row">
+        <span class="tgp-pin">Leading icon <span>(optional)</span></span>
+        <span class="tag-chip tag-chip--solid"
+          ><span class="tag-chip__lead">&#9873;</span>Label<span class="tag-chip__x"
+            >&#10005;</span
+          ></span
+        >
+        <span class="tgp-pin tgp-pin--two"
+          >Trailing icon <span>(required for actionable tags)</span></span
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use tags to display an element's status, key properties, or categories. They contain keywords
+      assigned to an object, aiding in identification, categorization, or content filtering based on
+      a single word or phrase.
+    </p>
+    <p class="bdt-section__desc">
+      There are two types of tags: <strong>Display tags</strong> and
+      <strong>Selection tags</strong>. Display tags visually represent information, while selection
+      tags allow users to input information and filter content.
+    </p>
+
+    <h3 class="bdt-subsection__title">Display tags</h3>
+    <p class="bdt-section__desc">
+      Text tags are static keywords or labels attached to an element to provide information or
+      identification. Use a text tag to highlight an element's <strong>status</strong>,
+      <strong>promotions</strong>, and <strong>key properties or categories</strong>.
+    </p>
+
+    <div class="tgp-twocol">
+      <div class="tgp-card tgp-mock">
+        <strong class="tgp-h tgp-h--sm">Choose flavors</strong>
+        <p class="tgp-muted">Select up to 4</p>
+        <div class="tgp-row">
+          <div class="tgp-tile tgp-tile--sel">
+            <span class="tgp-tile__art"
+              ><span class="tag-chip tag-chip--green tgp-tile__tag">New</span></span
+            ><strong>Passion Fruit</strong>
+          </div>
+          <div class="tgp-tile"><span class="tgp-tile__art"></span><strong>Lemon zest</strong></div>
+        </div>
+      </div>
+      <div class="tgp-copy">
+        <strong>Promotions</strong>
+        <p class="tgp-muted">
+          Text tags can display discounts, rewards, or promotions related to an item
+        </p>
+      </div>
+    </div>
+
+    <div class="tgp-twocol">
+      <div class="tgp-card tgp-mock">
+        <strong>Neiman Marcus</strong>
+        <p class="tgp-muted">Women's, 25, Denim &amp; Jeans Wide Leg Jeans</p>
+        <div class="tgp-tags">
+          <span class="tag-chip">Women's clothing</span><span class="tag-chip">Jeans</span
+          ><span class="tag-chip">Denim</span>
+        </div>
+      </div>
+      <div class="tgp-copy">
+        <strong>Properties or categories</strong>
+        <p class="tgp-muted">
+          Text tags can highlight the properties of an item or categories it belongs to.
+        </p>
+      </div>
+    </div>
+
+    <div class="tgp-twocol">
+      <div class="tgp-card tgp-mock">
+        <strong class="tgp-h tgp-h--sm">Heading</strong>
+        <div class="tgp-li">
+          <span class="tgp-thumb"></span
+          ><span class="tgp-grow"
+            ><span class="tag-chip tag-chip--greenlight">&#10003; Found</span><br /><strong
+              >Hunt's Whole Peeled Plum Tomatoes, Keto Friendly - 28 oz</strong
+            ></span
+          ><span class="tgp-muted">x 2</span>
+        </div>
+        <div class="tgp-li">
+          <span class="tgp-thumb"></span
+          ><span class="tgp-grow"
+            ><span class="tag-chip tag-chip--negative">&#8635; Refunded</span><br /><strong
+              >Cento San Marzano Whole Peeled Tomatoes with Basil Leaf, Certified - 28 oz</strong
+            ></span
+          ><span class="tgp-muted">x 2</span>
+        </div>
+        <div class="tgp-li">
+          <span class="tag-chip tag-chip--greenlight">&#10003; Substituted</span>
+        </div>
+      </div>
+      <div class="tgp-copy">
+        <strong>Status</strong>
+        <p class="tgp-muted">Text tags display the status or ranking of an item.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Selection tags</h3>
+    <p class="bdt-section__desc">
+      Tags can also <strong>filter</strong> data to show only items within that particular category.
+      Filter tags can be entered or added by the user to refine search results by excluding or
+      including specific preferences in search queries.
+    </p>
+
+    <h4 class="tgp-h4">Search input with tags</h4>
+    <p class="bdt-section__desc">
+      Tags can be used as pieces of metadata to provide quick access to specific categories of
+      content by classifying objects. A filter tag will group similar objects together to sort
+      search results.
+    </p>
+    <div
+      class="tgp-stage"
+      aria-hidden="true">
+      <div class="tgp-card tgp-mock">
+        <strong class="tgp-h tgp-h--sm">Dinner</strong>
+        <div class="tgp-search">
+          <span class="tgp-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >search</span
+            ></span
+          ><span class="tag-chip tag-chip--filter"
+            >Choice of toppings<span class="tag-chip__x">&#10005;</span></span
+          >
+        </div>
+        <strong>Choice of toppings</strong>
+        <p class="tgp-muted">4 results</p>
+        <div class="tgp-li">
+          <span class="tgp-thumb"></span
+          ><span class="tgp-grow"
+            ><strong>House pizza</strong><br /><span class="tgp-muted"
+              >Choice of side, <strong>choice of toppings</strong></span
+            ></span
+          ><span class="tgp-price">$ 11.00</span>
+        </div>
+        <div class="tgp-li">
+          <span class="tgp-thumb"></span
+          ><span class="tgp-grow"
+            ><strong>Margherita pizza</strong><br /><span class="tgp-muted"
+              >Choice of side, <strong>choice of toppings</strong></span
+            ></span
+          ><span class="tgp-price">$ 11.00</span>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="tgp-h4">Dismiss tags</h4>
+    <p class="bdt-section__desc">
+      The dismiss icon allows for any tag to be actively removed by the user. If a user can remove
+      or dismiss a tag, the application should provide a way for the users to add the tag back
+      easily.
+    </p>
+    <div
+      class="tgp-stage"
+      aria-hidden="true">
+      <div class="tgp-card tgp-mock">
+        <strong class="tgp-h tgp-h--sm">Settings</strong>
+        <strong>Opt-In Invite Settings</strong>
+        <p class="tgp-muted">
+          When you share a link to invite people to join you team, they'll be asked for an email
+          address. Here, You can configure how to handle requests from trusted domains and other
+          domains.
+        </p>
+        <strong>Trusted Domains</strong>
+        <div class="tgp-field tgp-field--row">
+          <span class="tgp-grow tgp-muted">Approve all requests</span
+          ><span class="tgp-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >expand_more</span
+            ></span
+          >
+        </div>
+        <div class="tgp-field tgp-field--row tgp-field--focus">
+          <span class="tgp-grow tgp-muted">Add a trusted domain</span
+          ><span class="tgp-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            ></span
+          >
+        </div>
+        <div class="tgp-tags">
+          <span class="tag-chip tag-chip--solid"
+            >uber.au<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--solid"
+            >uber.ph<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--solid"
+            >uber.jp<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--solid"
+            >uber.uk<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--solid"
+            >uber.fr<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--solid"
+            >uber.ge<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--solid"
+            >uber.do<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--solid"
+            >uber.be<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--solid"
+            >uber.ag<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--solid"
+            >uber.com<span class="tag-chip__x">&#10005;</span></span
+          >
+        </div>
+      </div>
+    </div>
+
+    <h4 class="tgp-h4">Tags outside of an input field</h4>
+    <p class="bdt-section__desc">
+      Tags should be close to or within the input control that allows the user to add and remove
+      tags
+    </p>
+    <div
+      class="tgp-stage"
+      aria-hidden="true">
+      <div class="tgp-card tgp-mock">
+        <strong>Items</strong>
+        <div class="tgp-tags">
+          <span class="tag-chip tag-chip--filter"
+            >House pizza<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--filter"
+            >Margherita pizza<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--filter"
+            >Funghi pizza<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--filter"
+            >4 cheese pizza<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--filter"
+            >Garden pizza<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--filter"
+            >Broccoli pizza<span class="tag-chip__x">&#10005;</span></span
+          >
+          <span class="tag-chip tag-chip--outline">&#43;</span>
+        </div>
+        <div class="tgp-menu">
+          <div class="tgp-menu__row">
+            <span class="tgp-check tgp-check--on"></span>Broccoli pizza
+          </div>
+          <div class="tgp-menu__row"><span class="tgp-check tgp-check--on"></span>Funghi pizza</div>
+          <div class="tgp-menu__row"><span class="tgp-check tgp-check--on"></span>Garden pizza</div>
+          <div class="tgp-menu__row"><span class="tgp-check"></span>Hawaiian pizza</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hierarchy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="hierarchy-heading">
+    <h2
+      id="hierarchy-heading"
+      class="bdt-section__title">
+      Hierarchy
+    </h2>
+    <p class="bdt-section__desc">
+      Text tags come in 3 levels of hierarchy depending on the emphasis needed to highlight the
+      item.
+    </p>
+
+    <div class="tgp-twocol">
+      <div class="tgp-stage tgp-stage--plain">
+        <span class="tag-chip tag-chip--green">New</span>
+      </div>
+      <div class="tgp-copy">
+        <strong>Primary</strong>
+        <p class="tgp-muted">
+          Primary tags are commonly used to highlight promotions, status, and new features. They're
+          often positioned on top of the artwork or in line with the content.
+        </p>
+      </div>
+    </div>
+    <div class="tgp-twocol">
+      <div class="tgp-stage tgp-stage--plain">
+        <span class="tgp-tags"
+          ><span class="tag-chip">&#128694; 7 min walk</span
+          ><span class="tag-chip">Closest stop</span
+          ><span class="tag-chip">Fastest route</span></span
+        >
+      </div>
+      <div class="tgp-copy">
+        <strong>Secondary</strong>
+        <p class="tgp-muted">
+          Secondary tags are more commonly used for properties or categories of an item. They
+          usually appear with other content alongside other properties.
+        </p>
+      </div>
+    </div>
+
+    <p class="bdt-section__desc">
+      Avoid littering a page with too many primary tags, as this will reduce the effectiveness of
+      the tag's ability to grab the user's attention. If everything is highlighted, then nothing
+      is.*
+    </p>
+    <p class="bdt-section__desc">
+      *There may be exceptions to this. For example, showing categories like transit lines where the
+      standard colors used in stations are already established or showing high-priority statuses.
+    </p>
+
+    <div class="tgp-dodont">
+      <div class="tgp-dodont__item">
+        <div class="tgp-stage tgp-stage--do">
+          <div class="tgp-phone tgp-phone--sm">
+            <div class="tgp-phone__body">
+              <strong class="tgp-h tgp-h--sm">Grocery</strong>
+              <div class="tgp-li">
+                <span class="tgp-logo"></span
+                ><span class="tgp-grow"
+                  ><strong>Target</strong><br /><span class="tgp-muted">30-40min</span>
+                  <div class="tgp-tags">
+                    <span class="tag-chip tag-chip--xs">In store prices</span
+                    ><span class="tag-chip tag-chip--xs">Accepts EBT</span
+                    ><span class="tag-chip tag-chip--xs">1mi away</span>
+                  </div></span
+                >
+              </div>
+              <div class="tgp-li">
+                <span class="tgp-logo"></span
+                ><span class="tgp-grow"
+                  ><strong>Marina Supermarket</strong><br /><span class="tgp-muted">30-40min</span>
+                  <div class="tgp-tags">
+                    <span class="tag-chip tag-chip--xs">In store prices</span
+                    ><span class="tag-chip tag-chip--xs">7.8mi away</span>
+                  </div></span
+                >
+              </div>
+              <div class="tgp-li">
+                <span class="tgp-logo"></span
+                ><span class="tgp-grow"
+                  ><strong>Smart &amp; Final</strong><br /><span class="tgp-muted">40-55min</span>
+                  <div class="tgp-tags">
+                    <span class="tag-chip tag-chip--xs">In store prices</span
+                    ><span class="tag-chip tag-chip--xs">&#9873; Offers</span>
+                  </div></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Do use secondary and tertiary tags for groups of tags that highlight the properties of an
+          item.
+        </p>
+      </div>
+      <div class="tgp-dodont__item">
+        <div class="tgp-stage tgp-stage--dont">
+          <div class="tgp-phone tgp-phone--sm">
+            <div class="tgp-phone__body">
+              <strong class="tgp-h tgp-h--sm">Grocery</strong>
+              <div class="tgp-li">
+                <span class="tgp-logo"></span
+                ><span class="tgp-grow"
+                  ><strong>Target</strong><br /><span class="tgp-muted">30-40min</span>
+                  <div class="tgp-tags">
+                    <span class="tag-chip tag-chip--xs tag-chip--green">In store prices</span
+                    ><span class="tag-chip tag-chip--xs tag-chip--green">Accepts EBT</span
+                    ><span class="tag-chip tag-chip--xs tag-chip--green">1mi away</span>
+                  </div></span
+                >
+              </div>
+              <div class="tgp-li">
+                <span class="tgp-logo"></span
+                ><span class="tgp-grow"
+                  ><strong>Marina Supermarket</strong><br /><span class="tgp-muted">30-40min</span>
+                  <div class="tgp-tags">
+                    <span class="tag-chip tag-chip--xs tag-chip--green">In store prices</span
+                    ><span class="tag-chip tag-chip--xs tag-chip--green">7.8mi away</span>
+                  </div></span
+                >
+              </div>
+              <div class="tgp-li">
+                <span class="tgp-logo"></span
+                ><span class="tgp-grow"
+                  ><strong>Smart &amp; Final</strong><br /><span class="tgp-muted">40-55min</span>
+                  <div class="tgp-tags">
+                    <span class="tag-chip tag-chip--xs tag-chip--green">In store prices</span
+                    ><span class="tag-chip tag-chip--xs tag-chip--green">&#9873; Offers</span>
+                  </div></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't litter a page with primary tags as they end up competing with each other. If
+          everything is highlighted, then nothing is.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tag versus badge -->
+  <section
+    class="bdt-section"
+    aria-labelledby="vs-heading">
+    <h2
+      id="vs-heading"
+      class="bdt-section__title">
+      Tag versus badge?
+    </h2>
+    <p class="bdt-section__desc">
+      A tag is often confused with a badge, but these differences may help clarify the distinction.
+    </p>
+    <div class="tgp-grid2">
+      <div class="tgp-vs">
+        <div class="tgp-card tgp-mock">
+          <div class="tgp-li">
+            <span class="tgp-thumb tgp-thumb--dk"></span
+            ><span class="tgp-grow"
+              ><strong>Marionberry Coconut Sherbet</strong>
+              <div class="tgp-tags">
+                <span class="tag-chip tag-chip--green">Most popular</span
+                ><span class="tag-chip tag-chip--greenlight">&#9829; Vegan</span
+                ><span class="tag-chip tag-chip--accent">&#127870; Dairy-free</span>
+              </div>
+              <br /><strong>$13.50</strong><br /><span class="tgp-muted"
+                >Coconut cream and a little sugar are the only things we need to let the sweet-tart
+                complexity of the marionberries shine in this creamy, refreshing flavor.</span
+              ></span
+            >
+          </div>
+        </div>
+        <p class="tgp-vs__name">Tag</p>
+        <ul class="tgp-list">
+          <li>Rectangle</li>
+          <li>To highlight, to categorize</li>
+          <li>Usually text</li>
+        </ul>
+      </div>
+      <div class="tgp-vs">
+        <div class="tgp-stage tgp-stage--plain">
+          <div class="tgp-account">
+            <span class="tgp-account__ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >person</span
+              ><span class="tgp-badge">2</span></span
+            ><span>Account</span>
+          </div>
+        </div>
+        <p class="tgp-vs__name">Badge</p>
+        <ul class="tgp-list">
+          <li>Circle</li>
+          <li>To notify</li>
+          <li>Usually numbers</li>
+        </ul>
+      </div>
+    </div>
+    <table
+      class="bdt-table"
+      aria-label="Tag versus badge comparison">
+      <thead>
+        <tr>
+          <th>&nbsp;</th>
+          <th>Tags</th>
+          <th>Badges</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Actionable</td>
+          <td>Static and actionable</td>
+          <td>Static</td>
+        </tr>
+        <tr>
+          <td>States</td>
+          <td>Enabled, pressed/hover, active, disabled</td>
+          <td>None</td>
+        </tr>
+        <tr>
+          <td>Hierarchy</td>
+          <td>Primary, secondary</td>
+          <td>Primary</td>
+        </tr>
+        <tr>
+          <td>Sized</td>
+          <td>Small, medium, and large</td>
+          <td>Small and medium</td>
+        </tr>
+        <tr>
+          <td>Shape</td>
+          <td>Rectangle</td>
+          <td>Dot, circle, pill</td>
+        </tr>
+        <tr>
+          <td>Usage</td>
+          <td>
+            Highlight an element's status, key properties, or categories. Allow users to input
+            information, filter, and navigate.
+          </td>
+          <td>Indicate new notifications, counts, or status</td>
+        </tr>
+        <tr>
+          <td>Color</td>
+          <td>All primitive colors per content's needs</td>
+          <td>Branded colors</td>
+        </tr>
+        <tr>
+          <td>Content</td>
+          <td>Numbers, letters, and icons</td>
+          <td>Numbers, icons</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      Tags are often used statically. However, tags can also be interactive.
+    </p>
+    <h3 class="bdt-subsection__title">States</h3>
+    <div class="tgp-states">
+      <div class="tgp-state">
+        <div class="tgp-stage tgp-stage--plain">
+          <span class="tag-chip tag-chip--solid"
+            ><span class="tag-chip__lead">&#9829;</span>Label</span
+          >
+        </div>
+        <div class="tgp-state__info">
+          <strong>Enabled</strong>
+          <p class="tgp-muted">
+            The state before a user interacts with the tag. Different colors in this state can be
+            found on the
+            <a
+              class="tgp-link"
+              href="#"
+              >Specs page</a
+            >.
+          </p>
+        </div>
+      </div>
+      <div class="tgp-state">
+        <div class="tgp-stage tgp-stage--plain">
+          <span class="tag-chip tag-chip--solid tag-chip--hover"
+            >Label<span class="tag-chip__x">&#10005;</span></span
+          >
+        </div>
+        <div class="tgp-state__info">
+          <strong>Hover</strong>
+          <p class="tgp-muted">
+            Only primary and secondary tags are actionable. A <strong>4% black overlay</strong> is
+            applied on the mouse over.
+          </p>
+        </div>
+      </div>
+      <div class="tgp-state">
+        <div class="tgp-stage tgp-stage--plain">
+          <span class="tag-chip tag-chip--solid tag-chip--pressed"
+            >Label<span class="tag-chip__x">&#10005;</span></span
+          >
+        </div>
+        <div class="tgp-state__info">
+          <strong>Pressed</strong>
+          <p class="tgp-muted">
+            Only primary and secondary tags are actionable. An <strong>8% black overlay</strong> is
+            applied on pressed or mouse down.
+          </p>
+        </div>
+      </div>
+      <div class="tgp-state">
+        <div class="tgp-stage tgp-stage--plain">
+          <span class="tag-chip tag-chip--solid tag-chip--focus"
+            >Label<span class="tag-chip__x">&#10005;</span></span
+          >
+        </div>
+        <div class="tgp-state__info">
+          <strong>Focus</strong>
+          <p class="tgp-muted">
+            Focus states for tags show when a user highlights them using a keyboard or voice.
+            <strong>3px border borderAccent</strong>
+          </p>
+        </div>
+      </div>
+      <div class="tgp-state">
+        <div class="tgp-stage tgp-stage--plain">
+          <span class="tag-chip tag-chip--solid"
+            >Label<span class="tag-chip__x">&#10005;</span></span
+          >
+        </div>
+        <div class="tgp-state__info">
+          <strong>Selected</strong>
+          <p class="tgp-muted">
+            Selected states indicate which tag from a group of tags is being selected. Further
+            actions, such as removing or unselecting, can be done from here. Different colors in
+            this state can be found on the Specs page.
+          </p>
+        </div>
+      </div>
+      <div class="tgp-state">
+        <div class="tgp-stage tgp-stage--plain">
+          <span class="tag-chip tag-chip--solid tag-chip--disabled"
+            ><span class="tag-chip__lead">&#9829;</span>Label</span
+          >
+        </div>
+        <div class="tgp-state__info">
+          <strong>Disabled</strong>
+          <p class="tgp-muted">
+            A disabled state indicates when an actionable tag isn't interactive. The disabled state
+            is visually the same for both primary and secondary Tags. Different colors in this state
+            can be found on the Specs page.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Positioning -->
+  <section
+    class="bdt-section"
+    aria-labelledby="positioning-heading">
+    <h2
+      id="positioning-heading"
+      class="bdt-section__title">
+      Positioning
+    </h2>
+    <p class="bdt-section__desc">
+      All Tags can be absolute-positioned to overlay assets, sit in line with other content, and
+      take up space in the layout.
+    </p>
+    <div
+      class="tgp-row tgp-row--cards"
+      aria-hidden="true">
+      <div class="tgp-card tgp-mock tgp-mock--sm">
+        <span class="tgp-photo"><span class="tag-chip tag-chip--green tgp-abs">New</span></span
+        ><strong>Bud Light</strong><span class="tgp-muted">$10.99 · 12 cans</span>
+      </div>
+      <div class="tgp-card tgp-mock tgp-mock--sm">
+        <span class="tgp-photo tgp-photo--food"
+          ><span class="tag-chip tag-chip--green tgp-abs">Trending</span></span
+        ><strong>Classic Smash&#174; Burger</strong><span class="tgp-muted">$8.96 - 640 Cal.</span>
+      </div>
+      <div class="tgp-card tgp-mock tgp-mock--sm">
+        <span class="tgp-photo tgp-photo--map"><span class="tgp-mappin">&#9873;</span></span>
+      </div>
+    </div>
+    <p class="tgp-cap">Absolute positioned</p>
+
+    <div
+      class="tgp-twocol"
+      aria-hidden="true">
+      <div class="tgp-card tgp-mock">
+        <span class="tgp-photo tgp-photo--food"></span>
+        <strong>Classic Smash&#174; Burger</strong>
+        <div class="tgp-tags">
+          <span class="tag-chip tag-chip--green">Trending</span
+          ><span class="tag-chip tag-chip--greenlight">&#9889; Organic</span
+          ><span class="tag-chip tag-chip--accent">&#10052; Gluten free</span>
+        </div>
+        <span class="tgp-muted">$8.96 · 640 Cal.</span>
+        <span class="tgp-muted"
+          >Certified Angus Beef, American cheese, lettuce, tomatoes, red onions, pickles, Smash
+          Sauce&#174;, ketchup, toasted bun.</span
+        >
+      </div>
+      <div class="tgp-cards-col">
+        <div class="tgp-card tgp-mock">
+          <div class="tgp-li">
+            <span class="tgp-thumb"></span
+            ><span class="tgp-grow"
+              ><strong>Bud Light</strong>
+              <span class="tag-chip tag-chip--accent tag-chip--xs">Popular</span><br /><span
+                class="tgp-muted"
+                >$10.99 · 12 Cans · K&amp; L Wines + 2 stores</span
+              ></span
+            ><span class="tgp-check tgp-check--on"></span>
+          </div>
+        </div>
+        <div class="tgp-card tgp-mock">
+          <div class="tgp-li">
+            <span class="tgp-grow"><strong>Account information</strong></span
+            ><span class="tag-chip tag-chip--greenlight">&#10003; Complete</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="tgp-cap">Inline positioned*</p>
+    <p class="bdt-section__desc">
+      Tags added via text attribution are not yet supported on mobile platforms.
+    </p>
+  </section>
+
+  <!-- Width -->
+  <section
+    class="bdt-section"
+    aria-labelledby="width-heading">
+    <h2
+      id="width-heading"
+      class="bdt-section__title">
+      Width
+    </h2>
+    <p class="bdt-section__desc">
+      Tags don't support fixed-width behavior, so their container shouldn't stretch to fill a layout
+      they're placed in.
+    </p>
+    <div class="tgp-dodont">
+      <div class="tgp-dodont__item">
+        <div class="tgp-stage tgp-stage--do">
+          <div class="tgp-card tgp-mock">
+            <div class="tgp-li">
+              <span class="tgp-grow"><strong>Account information</strong></span
+              ><span class="tag-chip tag-chip--greenlight">&#10003; Complete</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+      </div>
+      <div class="tgp-dodont__item">
+        <div class="tgp-stage tgp-stage--dont">
+          <div class="tgp-card tgp-mock">
+            <div class="tgp-li">
+              <span class="tgp-grow"><strong>Account information</strong></span
+              ><span class="tag-chip tag-chip--greenlight tag-chip--stretch"
+                >&#10003; Complete</span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      Tags hug the content inside them (intrinsic width). A tag will keep growing with the length of
+      the label until it reaches the edge of its layout. Beyond that, the tag will start to
+      truncate.
+    </p>
+    <p class="bdt-section__desc">
+      Tags can't wrap to more than one line of text. Labels or keywords in tags should remain
+      concise but descriptive.
+    </p>
+    <div
+      class="tgp-stage"
+      aria-hidden="true">
+      <span class="tag-chip tag-chip--solid tgp-trunc">Label</span>
+    </div>
+
+    <h3 class="bdt-subsection__title">Be concise</h3>
+    <p class="bdt-section__desc">Keep tags short, ideally, use less than 2 words.</p>
+    <div class="tgp-dodont">
+      <div class="tgp-dodont__item">
+        <div class="tgp-stage tgp-stage--do">
+          <div class="tgp-card tgp-mock">
+            <span class="tgp-photo tgp-photo--food"></span><strong>4505 Burgers &amp; BBQ</strong>
+            <div class="tgp-tags">
+              <span class="tag-chip tag-chip--greenlight">&#9829; Local favorite</span
+              ><span class="tgp-muted">4.6 (208) · 20-30 min</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">Do use concise labels on a tag, ideally 2 words or less.</p>
+      </div>
+      <div class="tgp-dodont__item">
+        <div class="tgp-stage tgp-stage--caution">
+          <div class="tgp-card tgp-mock">
+            <span class="tgp-photo tgp-photo--food"></span><strong>4505 Burgers &amp; BBQ</strong>
+            <div class="tgp-tags">
+              <span class="tag-chip tag-chip--accent">&#9873; Locals order offers</span
+              ><span class="tgp-muted">4.6 · 4 out of 106 reviews · Delivery in 20-30 min</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution">&#33; Caution</span>
+        <p class="bdt-dodont__caption">Avoid using overly verbose labels on a tag.</p>
+      </div>
+    </div>
+
+    <div class="tgp-dodont">
+      <div class="tgp-dodont__item">
+        <div class="tgp-stage tgp-stage--do"><span class="tag-chip">Sugar-concious</span></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">Labels in tags should be concise</p>
+      </div>
+      <div class="tgp-dodont__item">
+        <div class="tgp-stage tgp-stage--dont">
+          <span class="tag-chip">Sugar-concious, vegetarian, and local</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">Avoid using long labels inside tags to describe items.</p>
+      </div>
+    </div>
+
+    <div class="tgp-dodont">
+      <div class="tgp-dodont__item">
+        <div class="tgp-stage tgp-stage--do">
+          <span class="tgp-tags"
+            ><span class="tag-chip">Sugar-concious</span><span class="tag-chip">Vegetarian</span
+            ><span class="tag-chip">Keto-friendly</span
+            ><span class="tag-chip">Dairy-free</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">Tags should stack horizontally</p>
+      </div>
+      <div class="tgp-dodont__item">
+        <div class="tgp-stage tgp-stage--dont">
+          <span class="tag-chip tag-chip--wrap"
+            >Sugar-concious, Vegetarian, Keto-friendly, Dairy-free</span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Refrain from having a tag wrap into two lines. Separate keywords into multiple tags as
+          possible
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <p class="bdt-section__desc">
+      Tags hug the content inside them so that an individual tag will behave similarly in narrow and
+      wide viewports. However, when tags are clustered, they respond by dropping to the next row
+      when the viewport is smaller.
+    </p>
+    <div
+      class="tgp-stage"
+      aria-hidden="true">
+      <div class="tgp-bp">
+        <div class="tgp-dim tgp-dim--red">
+          <span class="tgp-dim__line"></span><span class="tgp-dim__label">viewport width 375</span
+          ><span class="tgp-dim__line"></span>
+        </div>
+        <div class="tgp-bp__box tgp-bp__box--narrow">
+          <span class="tag-chip">Tag 1</span><span class="tag-chip">Tag 2</span
+          ><span class="tag-chip">Tag 3</span><span class="tag-chip">Tag 4</span
+          ><span class="tag-chip">Tag 5</span><span class="tag-chip">Tag 6</span
+          ><span class="tag-chip">Tag 7</span>
+        </div>
+        <p class="tgp-dim__note">Tags drop to the next row &#8594;</p>
+      </div>
+    </div>
+    <div
+      class="tgp-stage"
+      aria-hidden="true">
+      <div class="tgp-bp">
+        <div class="tgp-dim tgp-dim--red">
+          <span class="tgp-dim__line"></span><span class="tgp-dim__label">viewport width 600</span
+          ><span class="tgp-dim__line"></span>
+        </div>
+        <div class="tgp-bp__box">
+          <span class="tag-chip">Tag 1</span><span class="tag-chip">Tag 2</span
+          ><span class="tag-chip">Tag 3</span><span class="tag-chip">Tag 4</span
+          ><span class="tag-chip">Tag 5</span><span class="tag-chip">Tag 6</span
+          ><span class="tag-chip">Tag 7</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="tgp-ex-grid"
+      aria-hidden="true">
+      <figure class="tgp-ex">
+        <div class="tgp-phone">
+          <div class="tgp-phone__body">
+            <div class="tgp-row">
+              <span class="tgp-grow tgp-muted">Deliver now &#8226; 1400 Broadway</span>
+            </div>
+            <div class="tgp-search">
+              <span class="tgp-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >search</span
+                ></span
+              ><span class="tgp-grow tgp-muted">Food, groceries, drinks, etc.</span>
+            </div>
+            <div class="tgp-row">
+              <span class="tgp-thumb"></span><span class="tgp-thumb"></span>
+            </div>
+            <div class="tgp-li">
+              <span class="tgp-grow"
+                ><strong>$0 Delivery Fee + up to 10% off</strong><br /><span
+                  class="tag-chip tag-chip--xs tag-chip--green"
+                  >2 month deal</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <figcaption class="tgp-ex__cap">Eats home feed</figcaption>
+      </figure>
+
+      <figure class="tgp-ex">
+        <div class="tgp-phone">
+          <div class="tgp-phone__body">
+            <strong class="tgp-h tgp-h--sm">Choose a ride</strong>
+            <div class="tgp-card tgp-mock">
+              <div class="tgp-li">
+                <span class="tgp-grow"
+                  ><span class="tag-chip tag-chip--greenlight tag-chip--xs">&#9889; 20% off</span
+                  ><br /><strong>UberX</strong><br /><span class="tgp-muted"
+                    >Fastest ride</span
+                  ></span
+                ><span class="tgp-price">$8.57</span>
+              </div>
+            </div>
+            <div class="tgp-li">
+              <span class="tgp-grow"><strong>UberX Share</strong></span
+              ><span class="tgp-price">$7.03</span>
+            </div>
+            <span class="tgp-btn tgp-btn--dark">Choose UberX</span>
+          </div>
+        </div>
+        <figcaption class="tgp-ex__cap">Rides product selection</figcaption>
+      </figure>
+
+      <figure class="tgp-ex">
+        <div class="tgp-phone">
+          <div class="tgp-photo tgp-photo--map"></div>
+          <div class="tgp-card tgp-mock tgp-card--float">
+            <span class="tgp-btn tgp-btn--green"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >shopping_cart</span
+              >
+              Shop &amp; Pay</span
+            >
+            <strong class="tgp-h">$27.50</strong>
+            <p class="tgp-muted">Includes expected tip</p>
+            <div class="tgp-li"><span class="tgp-grow">4 items (6 units)</span></div>
+            <div class="tgp-li"><span class="tgp-grow">36 min (3.5 mi) total</span></div>
+            <span class="tag-chip">&#128230; Large &amp; heavy</span>
+          </div>
+        </div>
+        <figcaption class="tgp-ex__cap">Connect offer</figcaption>
+      </figure>
+
+      <figure class="tgp-ex">
+        <div class="tgp-phone">
+          <div class="tgp-phone__body">
+            <div class="tgp-seg">
+              <span class="tgp-seg__opt tgp-seg__opt--on">Shop</span
+              ><span class="tgp-seg__opt">Pending</span><span class="tgp-seg__opt">Complete</span>
+            </div>
+            <strong class="tgp-h tgp-h--sm">Produce</strong>
+            <div class="tgp-li">
+              <span class="tgp-thumb"></span
+              ><span class="tgp-grow"
+                ><strong>Red Cara Navel Orange</strong><br /><span class="tgp-muted"
+                  >$1.49 / ea</span
+                ></span
+              ><span class="tag-chip tag-chip--xs">x 1</span>
+            </div>
+            <strong class="tgp-h tgp-h--sm">Deli</strong>
+            <div class="tgp-li">
+              <span class="tgp-thumb"></span
+              ><span class="tgp-grow"
+                ><strong>Oven Roasted Chicken Breast</strong><br /><span class="tgp-muted"
+                  >&#8599; Aisle 6</span
+                ></span
+              ><span class="tag-chip tag-chip--xs">x 5.50 lb</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="tgp-ex__cap">Earner</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="tgp-ex-grid tgp-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="tgp-ex">
+        <div class="tgp-dash">
+          <div class="tgp-dash__top">
+            <span class="tgp-dash__brand">Uber for Business</span><span class="tgp-grow"></span
+            ><span class="tgp-muted">Help</span><span class="tgp-avatar"></span>
+          </div>
+          <div class="tgp-dash__cols">
+            <div class="tgp-dash__nav">
+              <span>Home</span><span>Travel program</span><span>Meal program</span
+              ><span>Vouchers</span><span class="tgp-dash__nav--on">People</span
+              ><span>Insights</span><span>Billing</span>
+            </div>
+            <div class="tgp-dash__main">
+              <strong class="tgp-h">People &amp; groups</strong>
+              <div class="tgp-tabs">
+                <span class="tgp-tabs--on">People</span><span>Groups</span>
+              </div>
+              <div class="tgp-tags">
+                <span class="tag-chip tag-chip--solid">Approved</span
+                ><span class="tag-chip">Awaiting approval</span>
+              </div>
+              <div class="tgp-li tgp-li--line">
+                <span class="tgp-grow"><strong>Javiera Montealegre</strong></span
+                ><span class="tag-chip tag-chip--greenlight tag-chip--xs">Active</span
+                ><span class="tgp-muted">Employee</span>
+              </div>
+              <div class="tgp-li tgp-li--line">
+                <span class="tgp-grow"><strong>Charlie Waite</strong></span
+                ><span class="tag-chip tag-chip--greenlight tag-chip--xs">Active</span
+                ><span class="tgp-muted">Employee</span>
+              </div>
+              <div class="tgp-li tgp-li--line">
+                <span class="tgp-grow"><strong>Cole Welty</strong></span
+                ><span class="tag-chip tag-chip--greenlight tag-chip--xs">Active</span
+                ><span class="tgp-muted">Employee</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="tgp-ex__cap">People &amp; groups</figcaption>
+      </figure>
+
+      <figure class="tgp-ex">
+        <div class="tgp-dash">
+          <div class="tgp-dash__top">
+            <span class="tgp-dash__brand">Uber for Business</span><span class="tgp-grow"></span
+            ><span class="tgp-muted">Help</span><span class="tgp-avatar"></span>
+          </div>
+          <div class="tgp-dash__main tgp-dash__main--full">
+            <strong class="tgp-h"
+              >Acme Inc
+              <span class="tag-chip tag-chip--greenlight tag-chip--xs">Active</span></strong
+            >
+            <div class="tgp-row">
+              <span class="tgp-stat"
+                ><span class="tgp-muted">Active employees</span><strong>120/200</strong></span
+              ><span class="tgp-stat"
+                ><span class="tgp-muted">Active Admin</span><strong>10</strong></span
+              ><span class="tgp-stat"
+                ><span class="tgp-muted">Statement totals</span><strong>20</strong></span
+              ><span class="tgp-stat"
+                ><span class="tgp-muted">Current balance</span><strong>$ 10,000</strong></span
+              >
+            </div>
+            <strong>Organisation Status</strong>
+            <div class="tgp-tags">
+              <span class="tag-chip tag-chip--greenlight">Active</span
+              ><span class="tag-chip">Suspend</span><span class="tag-chip">Delete</span>
+            </div>
+            <strong>Manual Review Status</strong>
+            <div class="tgp-tags">
+              <span class="tag-chip tag-chip--greenlight">Active</span
+              ><span class="tag-chip">Escalate to Review</span><span class="tag-chip">Reject</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="tgp-ex__cap">Acme Inc</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="tgp-related">
+      <a
+        class="tgp-related__item"
+        routerLink="/bdl/document/data-display/badge"
+        >Badge</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/section-heading"
+      >&#8592; Section heading</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/tooltip"
+      >Tooltip &#8594;</a
+    >
+  </nav>
+</article>

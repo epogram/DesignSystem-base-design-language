@@ -1,0 +1,300 @@
+<article class="bdt-page asd">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Slider</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">A slider allows users to select a single numeric value or a range between minimum and maximum values.</p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="asd-hero" aria-hidden="true">
+    <div class="asd-hero__pattern"></div>
+    <div class="asd-card asd-hero__card">
+      <p class="asd-card__h asd-card__h--sm">Package value</p>
+      <p class="asd-sub">The value to which your package will be insured. Our insurance partner insures in increments of $100 USD.</p>
+      <p class="asd-card__row"><span class="asd-big">$200</span><span class="asd-sub">Est. fee <strong>$14.00</strong></span></p>
+      <div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:40%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:40%"></span></div>
+      <span class="asd-btn asd-btn--primary">Save</span>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common Alternative names</h3>
+  <p class="bdt-section__desc">Range, range input, range slider</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">A slider is, at minimum, made of a track and knob(s).</p>
+    <p class="bdt-section__desc">The slider can have one knob for the user to select a single value or two knobs to select a range.</p>
+
+    <div class="asd-anat-row">
+      <div class="asd-stage asd-stage--diagram" aria-hidden="true">
+        <span class="asd-anno asd-anno--accent asd-pin-knob">Knob <em>(Required)</em></span>
+        <span class="asd-anno asd-anno--accent asd-pin-base">Track Base <em>(Required)</em></span>
+        <div class="asd-slider asd-slider--ends"><span class="asd-tick"></span><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:45%"></span><span class="asd-slider__knob" style="left:45%"></span><span class="asd-tick"></span></div>
+        <span class="asd-anno asd-anno--accent asd-pin-active">Track Active <em>(Required)</em></span>
+      </div>
+      <div class="asd-anat-copy"><h4 class="asd-h4">Simple</h4></div>
+    </div>
+
+    <div class="asd-anat-row">
+      <div class="asd-stage asd-stage--diagram" aria-hidden="true">
+        <span class="asd-anno asd-anno--accent asd-pin-lead">Leading icon <em>(Optional)</em></span>
+        <div class="asd-slider asd-slider--icons"><span class="asd-ic"><span class="material-symbols-rounded" aria-hidden="true">brightness_low</span></span><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:45%"></span><span class="asd-slider__knob" style="left:45%"></span><span class="asd-ic asd-ic--neg"><span class="material-symbols-rounded" aria-hidden="true">brightness_high</span></span></div>
+        <span class="asd-anno asd-anno--accent asd-pin-trail">Trailing icon <em>(Optional)</em></span>
+      </div>
+      <div class="asd-anat-copy"><h4 class="asd-h4">Icons</h4><p class="bdt-section__desc">Icons can be placed on the ends of the track to illustrate maximum and minimum values.</p></div>
+    </div>
+
+    <div class="asd-anat-row">
+      <div class="asd-stage asd-stage--diagram" aria-hidden="true">
+        <span class="asd-vlabel" style="left:50%">Label</span>
+        <span class="asd-anno asd-anno--accent asd-pin-vlabel">Value Label <em>(Optional)</em></span>
+        <div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:50%"></span></div>
+        <span class="asd-anno asd-anno--accent asd-pin-knob2">Knob <em>(Required)</em></span>
+      </div>
+      <div class="asd-anat-copy"><h4 class="asd-h4">Label</h4><p class="bdt-section__desc">Knobs can include Label values for a more precise selection for the user.</p></div>
+    </div>
+
+    <div class="asd-anat-row">
+      <div class="asd-stage asd-stage--diagram" aria-hidden="true">
+        <span class="asd-anno asd-anno--accent asd-pin-base-l">Track Base <em>(Required)</em></span>
+        <span class="asd-anno asd-anno--accent asd-pin-knob-a">Knob <em>(Required)</em></span>
+        <span class="asd-anno asd-anno--accent asd-pin-knob-b">Knob <em>(Required)</em></span>
+        <span class="asd-anno asd-anno--accent asd-pin-base-r">Track Base <em>(Required)</em></span>
+        <div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="left:33%;width:34%"></span><span class="asd-slider__knob" style="left:33%"></span><span class="asd-slider__knob" style="left:67%"></span></div>
+        <span class="asd-anno asd-anno--accent asd-pin-active2">Track Active <em>(Required)</em></span>
+      </div>
+      <div class="asd-anat-copy"><h4 class="asd-h4">Range</h4><p class="bdt-section__desc">The slider can have two knobs for the user to select a range.</p></div>
+    </div>
+
+    <div class="asd-anat-row">
+      <div class="asd-stage asd-stage--diagram" aria-hidden="true">
+        <span class="asd-anno asd-anno--accent asd-pin-seg">Segment <em>(Optional)</em></span>
+        <span class="asd-anno asd-anno--accent asd-pin-knob3">Knob <em>(Required)</em></span>
+        <span class="asd-anno asd-anno--accent asd-pin-base3">Track Base <em>(Required)</em></span>
+        <div class="asd-slider asd-slider--seg"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:45%"></span><span class="asd-slider__knob asd-slider__knob--sq" style="left:45%"></span></div>
+        <span class="asd-anno asd-anno--accent asd-pin-active3">Track Active <em>(Required)</em></span>
+      </div>
+      <div class="asd-anat-copy"><h4 class="asd-h4">Segment</h4><p class="bdt-section__desc">The track can have ticks for a more precise and accurate experience.</p></div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Use sliders to allow users to select a value or range from all the options available. Icons or labels can be placed on
+      the ends of the track to represent a numeric or relative range.
+    </p>
+    <p class="bdt-section__desc">Use sliders when users could benefit from receiving immediate feedback.</p>
+
+    <h3 class="bdt-subsection__title">Types of sliders</h3>
+    <h4 class="asd-h4">Continuous</h4>
+    <p class="bdt-section__desc">Users select a value from a continuous horizontal track.</p>
+    <div class="asd-stage" aria-hidden="true"><div class="asd-slider asd-card asd-card--tight"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:55%"></span><span class="asd-slider__knob" style="left:55%"></span></div></div>
+
+    <h4 class="asd-h4">Discrete</h4>
+    <p class="bdt-section__desc">
+      Users select a value from a segmented horizontal track with predefined values. Discrete sliders makes it easier for the
+      user to select a specific value in the range.
+    </p>
+    <div class="asd-stage" aria-hidden="true"><div class="asd-slider asd-slider--seg asd-card asd-card--tight"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:55%"></span><span class="asd-slider__knob" style="left:55%"></span></div></div>
+
+    <div class="asd-dodont">
+      <div class="asd-dodont__item">
+        <div class="asd-stage asd-stage--do"><div class="asd-slider asd-slider--icons asd-card asd-card--tight"><span class="asd-ic material-symbols-rounded" aria-hidden="true">remove</span><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:45%"></span><span class="asd-slider__knob" style="left:45%"></span><span class="asd-ic material-symbols-rounded" aria-hidden="true">add</span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use a continuous slider to allow users to select from a subjective range.</p>
+      </div>
+      <div class="asd-dodont__item">
+        <div class="asd-stage asd-stage--dont"><div class="asd-slider asd-slider--seg asd-slider--icons asd-card asd-card--tight"><span class="asd-ic material-symbols-rounded" aria-hidden="true">remove</span><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:45%"></span><span class="asd-slider__knob" style="left:45%"></span><span class="asd-ic material-symbols-rounded" aria-hidden="true">add</span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use a discrete slider to allow users to select from a subjective range.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Provide context</h3>
+    <div class="asd-dodont">
+      <div class="asd-dodont__item">
+        <div class="asd-stage asd-stage--do">
+          <div class="asd-phone asd-phone--inline">
+            <p class="asd-phone__h asd-phone__h--center">Choose times</p>
+            <div class="asd-phone__body">
+              <p class="asd-field"><span><strong>Pickup</strong> · Fri, Mar 28</span><strong>12:00 PM</strong></p>
+              <div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:55%"></span><span class="asd-slider__knob" style="left:55%"></span></div>
+              <p class="asd-field"><span><strong>Dropoff</strong> · Sun, Mar 30</span><strong>5:00 PM</strong></p>
+              <div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:45%"></span><span class="asd-slider__knob" style="left:45%"></span></div>
+              <span class="asd-btn asd-btn--primary">Next</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do provide context with labels and/or icons.</p>
+      </div>
+      <div class="asd-dodont__item">
+        <div class="asd-stage asd-stage--dont">
+          <div class="asd-phone asd-phone--inline">
+            <p class="asd-phone__h asd-phone__h--center">Choose times</p>
+            <div class="asd-phone__body">
+              <div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:55%"></span><span class="asd-slider__knob" style="left:55%"></span></div>
+              <span class="asd-btn asd-btn--primary">Next</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't exclude labels and/or icons because users may be uncertain of the purpose of the slider.</p>
+      </div>
+    </div>
+
+    <div class="asd-dodont">
+      <div class="asd-dodont__item">
+        <div class="asd-stage asd-stage--do"><div class="asd-card asd-card--tight"><p class="asd-field"><span>Opacity</span><strong>50%</strong></p><div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:50%"></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do write short and concise instructional labels in sentence case for easy readability.</p>
+      </div>
+      <div class="asd-dodont__item">
+        <div class="asd-stage asd-stage--dont"><div class="asd-card asd-card--tight"><p class="asd-field"><span>Opacity For Your Image</span><strong>50%</strong></p><div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob" style="left:50%"></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't write long labels in title case, since it is more difficult for the user to read.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Immediate feedback</h3>
+    <p class="bdt-section__desc">
+      Sliders should demonstrate the full range of options that are available to the user and provide immediate feedback to
+      allow users to make their decision. Consider providing live feedback for the user as the value changes.
+    </p>
+
+    <h3 class="bdt-subsection__title">Placement of leading and trailing values or icons</h3>
+    <p class="bdt-section__desc">Users expect the placement of minimum and maximum value of the slider to be consistent across all apps.</p>
+    <p class="bdt-section__desc">For languages that are displayed from left-to-right, the smallest value for the range is placed on the left and the largest value is placed on the right.</p>
+    <div class="asd-stage" aria-hidden="true"><div class="asd-card asd-card--tight"><p class="asd-field"><span>Opacity</span><strong>50%</strong></p><div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob" style="left:50%"></span></div></div></div>
+    <p class="bdt-section__desc">For languages that are displayed from right to left, the smallest value for the range is placed on the right and the largest value is placed on the left.</p>
+    <div class="asd-stage" aria-hidden="true"><div class="asd-card asd-card--tight asd-rtl"><p class="asd-field"><strong>%50</strong></p><div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="left:50%;width:50%"></span><span class="asd-slider__knob" style="left:50%"></span></div></div></div>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">
+      Users can select a value with sliders by dragging the knob, selecting directly from the track, or selecting the knob and
+      navigating along the track with keyboard navigation.
+    </p>
+    <p class="bdt-section__desc">As the value on the slider increases, the section of the track between the minimum value to the knob is filled.</p>
+
+    <div class="asd-states">
+      <div class="asd-states__row">
+        <div class="asd-states__demo" aria-hidden="true"><div class="asd-slider asd-slider--icons"><span class="asd-ic"><span class="material-symbols-rounded" aria-hidden="true">brightness_low</span></span><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:55%"></span><span class="asd-slider__knob asd-slider__knob--drag" style="left:55%"></span><span class="asd-ic"><span class="material-symbols-rounded" aria-hidden="true">circle</span></span></div></div>
+        <div class="asd-states__copy"><strong>Dragging the knob</strong><p>User selects a value by dragging the knob along the track.</p></div>
+      </div>
+      <div class="asd-states__row">
+        <div class="asd-states__demo" aria-hidden="true"><div class="asd-slider asd-slider--icons"><span class="asd-ic"><span class="material-symbols-rounded" aria-hidden="true">brightness_low</span></span><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:40%"></span><span class="asd-slider__knob" style="left:40%"></span><span class="asd-slider__tap" style="left:55%"></span><span class="asd-ic"><span class="material-symbols-rounded" aria-hidden="true">circle</span></span></div></div>
+        <div class="asd-states__copy"><strong>Select directly from the track</strong><p>User selects a value by tapping on the track.</p></div>
+      </div>
+      <div class="asd-states__row">
+        <div class="asd-states__demo" aria-hidden="true"><div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="left:25%;width:45%"></span><span class="asd-slider__knob" style="left:25%"></span><span class="asd-slider__knob asd-slider__knob--focus" style="left:70%"></span></div></div>
+        <div class="asd-states__copy"><strong>Select and move with keyboard</strong><p>Use <code class="asd-code">tab</code> and <code class="asd-code">shift+tab</code> to navigate between knobs. Use <code class="asd-code">page up</code> and <code class="asd-code">page down</code> or <code class="asd-code">fn + arrow up</code> or <code class="asd-code">fn + arrow down</code> to navigate forward or backwards by ten steps.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <p class="bdt-section__desc">
+      Labels for sliders should be three words or less, but can be longer in specific contexts. In this scenario, long labels
+      will wrap to the next line and should be top aligned with the value (if applicable).
+    </p>
+    <div class="asd-stage" aria-hidden="true"><div class="asd-card asd-card--tight"><p class="asd-field asd-field--top"><span>This is an example of a slider label with an extremely long label</span><strong>50%</strong></p><div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob" style="left:50%"></span></div></div></div>
+  </section>
+
+  <!-- States -->
+  <section class="bdt-section" aria-labelledby="states-heading">
+    <h2 id="states-heading" class="bdt-section__title">States</h2>
+
+    <h3 class="bdt-subsection__title">Simple</h3>
+    <div class="asd-states">
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob" style="left:50%"></span></div></div><div class="asd-states__copy"><strong>Enabled</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:50%"></span></div></div><div class="asd-states__copy"><strong>Active</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><span class="asd-vlabel" style="left:50%">Label</span><div class="asd-slider asd-slider--labeled"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:50%"></span></div></div><div class="asd-states__copy"><strong>Active + value label</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider asd-slider--disabled"><span class="asd-slider__rail"></span><span class="asd-slider__knob asd-slider__knob--disabled" style="left:50%"></span></div></div><div class="asd-states__copy"><strong>Disabled</strong></div></div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Segment</h3>
+    <div class="asd-states">
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider asd-slider--seg"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob" style="left:50%"></span></div></div><div class="asd-states__copy"><strong>Enabled</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider asd-slider--seg"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:50%"></span></div></div><div class="asd-states__copy"><strong>Active</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><span class="asd-vlabel" style="left:50%">Label</span><div class="asd-slider asd-slider--seg asd-slider--labeled"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:50%"></span></div></div><div class="asd-states__copy"><strong>Active + value label</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider asd-slider--seg asd-slider--disabled"><span class="asd-slider__rail"></span><span class="asd-slider__knob asd-slider__knob--disabled" style="left:50%"></span></div></div><div class="asd-states__copy"><strong>Disabled</strong></div></div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Range</h3>
+    <div class="asd-states">
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="left:33%;width:34%"></span><span class="asd-slider__knob" style="left:33%"></span><span class="asd-slider__knob" style="left:67%"></span></div></div><div class="asd-states__copy"><strong>Enabled</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="left:33%;width:34%"></span><span class="asd-slider__knob" style="left:33%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:67%"></span></div></div><div class="asd-states__copy"><strong>Active</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><span class="asd-vlabel" style="left:67%">Label</span><div class="asd-slider asd-slider--labeled"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="left:33%;width:34%"></span><span class="asd-slider__knob" style="left:33%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:67%"></span></div></div><div class="asd-states__copy"><strong>Active + value label</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider asd-slider--disabled"><span class="asd-slider__rail"></span><span class="asd-slider__knob asd-slider__knob--disabled" style="left:33%"></span><span class="asd-slider__knob asd-slider__knob--disabled" style="left:67%"></span></div></div><div class="asd-states__copy"><strong>Disabled</strong></div></div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Icons</h3>
+    <div class="asd-states">
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider asd-slider--icons"><span class="asd-ic"><span class="material-symbols-rounded" aria-hidden="true">brightness_low</span></span><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob" style="left:50%"></span><span class="asd-ic asd-ic--neg"><span class="material-symbols-rounded" aria-hidden="true">brightness_high</span></span></div></div><div class="asd-states__copy"><strong>Enabled</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider asd-slider--icons"><span class="asd-ic"><span class="material-symbols-rounded" aria-hidden="true">brightness_low</span></span><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:50%"></span><span class="asd-ic asd-ic--neg"><span class="material-symbols-rounded" aria-hidden="true">brightness_high</span></span></div></div><div class="asd-states__copy"><strong>Active</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><span class="asd-vlabel" style="left:50%">Label</span><div class="asd-slider asd-slider--icons asd-slider--labeled"><span class="asd-ic"><span class="material-symbols-rounded" aria-hidden="true">brightness_low</span></span><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:50%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:50%"></span><span class="asd-ic asd-ic--neg"><span class="material-symbols-rounded" aria-hidden="true">brightness_high</span></span></div></div><div class="asd-states__copy"><strong>Active + value label</strong></div></div>
+      <div class="asd-states__row"><div class="asd-states__demo" aria-hidden="true"><div class="asd-slider asd-slider--icons asd-slider--disabled"><span class="asd-ic asd-ic--dim"><span class="material-symbols-rounded" aria-hidden="true">brightness_low</span></span><span class="asd-slider__rail"></span><span class="asd-slider__knob asd-slider__knob--disabled" style="left:50%"></span><span class="asd-ic asd-ic--dim"><span class="material-symbols-rounded" aria-hidden="true">brightness_high</span></span></div></div><div class="asd-states__copy"><strong>Disabled</strong></div></div>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div class="asd-ex-grid" aria-hidden="true">
+      <figure class="asd-ex">
+        <div class="asd-phone asd-phone--inline">
+          <div class="asd-phone__bar"><span class="asd-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="asd-phone__body">
+            <p class="asd-phone__h">How much time do you need?</p>
+            <p class="asd-sub">Drag the slider to set how long you'll need the vehicle.</p>
+            <p class="asd-field"><span>Duration</span><strong>4 hours</strong></p>
+            <div class="asd-slider asd-slider--icons"><span class="asd-ic material-symbols-rounded" aria-hidden="true">remove</span><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:45%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:45%"></span><span class="asd-ic material-symbols-rounded" aria-hidden="true">add</span></div>
+            <span class="asd-btn asd-btn--primary">Confirm</span>
+          </div>
+        </div>
+        <figcaption class="asd-ex__cap">Reserve duration</figcaption>
+      </figure>
+      <figure class="asd-ex">
+        <div class="asd-phone asd-phone--inline">
+          <div class="asd-phone__body">
+            <p class="asd-phone__h asd-phone__h--sm">Package value</p>
+            <p class="asd-sub">The value to which your package will be insured.</p>
+            <p class="asd-card__row"><span class="asd-big">$200</span><span class="asd-sub">Est. fee <strong>$14.00</strong></span></p>
+            <div class="asd-slider"><span class="asd-slider__rail"></span><span class="asd-slider__fill" style="width:40%"></span><span class="asd-slider__knob asd-slider__knob--active" style="left:40%"></span></div>
+            <span class="asd-btn asd-btn--primary">Save</span>
+          </div>
+        </div>
+        <figcaption class="asd-ex__cap">Insurance value</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="asd-related">
+      <a class="asd-related__item" routerLink="/bdl/document/input-control/stepper">Stepper</a>
+      <a class="asd-related__item" routerLink="/bdl/document/input-control/text-field">Text field</a>
+      <a class="asd-related__item" routerLink="/bdl/document/input-control/segmented-control">Segmented control</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/select">&#8592; Select</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/star-rating">Star rating &#8594;</a>
+  </nav>
+
+</article>

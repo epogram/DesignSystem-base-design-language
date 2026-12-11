@@ -1,0 +1,536 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Styles</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Layout grids</h1>
+    </div>
+    <p class="bdt-lead">
+      We use Layout grids to ensure that our content aligns properly on the page.
+    </p>
+  </header>
+
+  <h2 class="bdt-section__title bdt-section__title--lead">Building layouts</h2>
+  <p class="bdt-section__desc">Let's build layouts and walk through some common scenarios.</p>
+
+  <!-- 1. Fluid grid -->
+  <section class="bdt-section" aria-labelledby="step-fluid">
+    <h3 id="step-fluid" class="bdt-step__title">1. Fluid grid</h3>
+    <p class="bdt-section__desc">
+      The container size, in this case, the screen width, defines the base grid. In this case, the screen width is
+      1136, which is the breakpoint for the <code>Large</code> layout grid.
+    </p>
+    <figure class="bdl-fig" aria-hidden="true">
+      <div class="bdl-dim bdl-dim--accent bdl-fig__top-dim">
+        <span class="bdl-dim__line"></span><span class="bdl-dim__label">fluid</span><span class="bdl-dim__line"></span>
+      </div>
+      <div class="bdl-grid bdl-grid--accent">
+        <span class="bdl-badge bdl-badge--accent">Large</span>
+        @for (c of cols12; track $index) { <span class="bdl-grid__col"></span> }
+      </div>
+    </figure>
+  </section>
+
+  <!-- 2. Navigation element -->
+  <section class="bdt-section" aria-labelledby="step-nav">
+    <h3 id="step-nav" class="bdt-step__title">2. Navigation element</h3>
+    <p class="bdt-section__desc">
+      The top navigation element takes the full grid size and spans the entire 12-column width.
+    </p>
+    <figure class="bdl-fig" aria-hidden="true">
+      <div class="bdl-dim bdl-dim--accent bdl-fig__top-dim">
+        <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = [12]</span><span class="bdl-dim__line"></span>
+      </div>
+      <div class="bdl-grid bdl-grid--accent">
+        <span class="bdl-badge bdl-badge--accent">Large</span>
+        @for (c of cols12; track $index) { <span class="bdl-grid__col"></span> }
+        <div class="bdl-grid__overlay">
+          <div class="bdl-navbar"><span class="bdl-navbar__avatar"></span></div>
+        </div>
+      </div>
+    </figure>
+  </section>
+
+  <!-- 3. Content -->
+  <section class="bdt-section" aria-labelledby="step-content">
+    <h3 id="step-content" class="bdt-step__title">3. Content</h3>
+    <p class="bdt-section__desc">Content can then be placed on the grid.</p>
+    <figure class="bdl-fig" aria-hidden="true">
+      <div class="bdl-mock">
+        <div class="bdl-mock__chrome">
+          <span class="bdl-bar bdl-bar--logo"></span>
+          <span class="bdl-mock__avatar"></span>
+        </div>
+        <div class="bdl-mock__body">
+          <aside class="bdl-sidenav">
+            @for (r of navRows; track $index) {
+              <span class="bdl-sidenav__row"><span class="bdl-heart material-symbols-rounded" aria-hidden="true">favorite</span><span class="bdl-bar"></span></span>
+            }
+          </aside>
+          <div class="bdl-mock__main">
+            <div class="bdl-grid bdl-grid--accent bdl-grid--overlay-cols">
+              @for (c of cols8; track $index) { <span class="bdl-grid__col"></span> }
+            </div>
+            <div class="bdl-mock__rows">
+              <span class="bdl-bar bdl-bar--line"></span>
+              <span class="bdl-bar bdl-bar--line"></span>
+              <span class="bdl-bar bdl-bar--line"></span>
+            </div>
+            <div class="bdl-mock__cards bdl-mock__cards--accent">
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </figure>
+  </section>
+
+  <!-- 4. Fixed-sized element -->
+  <section class="bdt-section" aria-labelledby="step-fixed">
+    <h3 id="step-fixed" class="bdt-step__title">4. Fixed-sized element</h3>
+    <p class="bdt-section__desc">
+      Occasionally we'll need to deal with fixed-width elements that do not perfectly fit on the grid. These elements
+      will not scale along with its container's columns, which means we'll need to take special consideration when
+      positioning content next to it.
+    </p>
+    <figure class="bdl-fig" aria-hidden="true">
+      <div class="bdl-grid bdl-grid--accent">
+        <span class="bdl-badge bdl-badge--accent">Large</span>
+        @for (c of cols12; track $index) { <span class="bdl-grid__col"></span> }
+        <div class="bdl-grid__overlay bdl-grid__overlay--padded">
+          <span class="bdl-bar bdl-bar--logo"></span>
+          <div class="bdl-fixed">
+            @for (r of navRows; track $index) {
+              <span class="bdl-fixed__row"><span class="bdl-heart bdl-heart--accent material-symbols-rounded" aria-hidden="true">favorite</span><span class="bdl-bar bdl-bar--accent"></span></span>
+            }
+          </div>
+          <span class="bdl-mock__avatar bdl-mock__avatar--corner"></span>
+        </div>
+      </div>
+      <div class="bdl-dim bdl-dim--purple bdl-fixed__dim">
+        <span class="bdl-dim__line"></span><span class="bdl-dim__label"><span class="material-symbols-rounded" aria-hidden="true">lock</span> fixed</span><span class="bdl-dim__line"></span>
+      </div>
+    </figure>
+  </section>
+
+  <!-- 5. Positioning content -->
+  <section class="bdt-section" aria-labelledby="step-positioning">
+    <h3 id="step-positioning" class="bdt-step__title">5. Positioning content</h3>
+    <p class="bdt-section__desc">
+      In this example, we position our content next to the side nav using the parent's gutter as space between the 2.
+      The content cell extends all the way to the last column.
+    </p>
+    <figure class="bdl-fig" aria-hidden="true">
+      <div class="bdl-grid bdl-grid--accent">
+        <span class="bdl-badge bdl-badge--accent">Large</span>
+        @for (c of cols12; track $index) { <span class="bdl-grid__col"></span> }
+        <div class="bdl-grid__overlay bdl-pos">
+          <div class="bdl-pos__nav">
+            <span class="bdl-bar bdl-bar--logo"></span>
+            @for (r of navRows; track $index) {
+              <span class="bdl-sidenav__row"><span class="bdl-heart material-symbols-rounded" aria-hidden="true">favorite</span><span class="bdl-bar"></span></span>
+            }
+          </div>
+          <div class="bdl-pos__auto"></div>
+        </div>
+      </div>
+      <div class="bdl-pos__dims">
+        <div class="bdl-dim bdl-dim--purple bdl-pos__dim-fixed">
+          <span class="bdl-dim__line"></span><span class="bdl-dim__label"><span class="material-symbols-rounded" aria-hidden="true">lock</span> fixed</span><span class="bdl-dim__line"></span>
+        </div>
+        <div class="bdl-dim bdl-dim--gutter bdl-pos__dim-gutter">
+          <span class="bdl-dim__label bdl-dim__label--below">parent's gutter</span>
+        </div>
+        <div class="bdl-dim bdl-dim--accent bdl-pos__dim-auto">
+          <span class="bdl-dim__line"></span><span class="bdl-dim__label">auto</span><span class="bdl-dim__line"></span>
+        </div>
+      </div>
+    </figure>
+  </section>
+
+  <!-- 6. Sub-grid -->
+  <section class="bdt-section" aria-labelledby="step-subgrid">
+    <h3 id="step-subgrid" class="bdt-step__title">6. Sub-grid</h3>
+    <p class="bdt-section__desc">
+      In order to position content in our content cell, we'll need to use another set of layout grids. Which grid to
+      use will depend on the size of the container, and the same breakpoints will be used.
+    </p>
+    <p class="bdt-section__desc">
+      In this case, the container is 820 wide and, therefore, will be using the <code>Medium - no margins grid</code>.
+    </p>
+    <p class="bdt-section__desc">
+      For subgrids like this, we use the "no margins" variant to allow it to align with the outer margins of the base
+      grid.
+    </p>
+    <figure class="bdl-fig" aria-hidden="true">
+      <div class="bdl-mock">
+        <div class="bdl-mock__chrome">
+          <span class="bdl-bar bdl-bar--logo"></span>
+          <span class="bdl-mock__avatar"></span>
+        </div>
+        <div class="bdl-mock__body">
+          <aside class="bdl-sidenav">
+            @for (r of navRows; track $index) {
+              <span class="bdl-sidenav__row"><span class="bdl-heart material-symbols-rounded" aria-hidden="true">favorite</span><span class="bdl-bar"></span></span>
+            }
+          </aside>
+          <div class="bdl-mock__main">
+            <div class="bdl-grid bdl-grid--positive bdl-grid--overlay-cols">
+              <span class="bdl-badge bdl-badge--positive">Medium / Margins off</span>
+              @for (c of cols8; track $index) { <span class="bdl-grid__col"></span> }
+            </div>
+            <div class="bdl-dim bdl-dim--positive bdl-mock__bottom-dim">
+              <span class="bdl-dim__line"></span><span class="bdl-dim__label">auto</span><span class="bdl-dim__line"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </figure>
+  </section>
+
+  <!-- 7. Content on sub-grid -->
+  <section class="bdt-section" aria-labelledby="step-subgrid-content">
+    <h3 id="step-subgrid-content" class="bdt-step__title">7. Content on sub-grid</h3>
+    <p class="bdt-section__desc">Layout content as you would normally do on the new grid.</p>
+    <figure class="bdl-fig" aria-hidden="true">
+      <div class="bdl-mock">
+        <div class="bdl-mock__chrome">
+          <span class="bdl-bar bdl-bar--logo"></span>
+          <span class="bdl-mock__avatar"></span>
+        </div>
+        <div class="bdl-mock__body">
+          <aside class="bdl-sidenav">
+            @for (r of navRows; track $index) {
+              <span class="bdl-sidenav__row"><span class="bdl-heart material-symbols-rounded" aria-hidden="true">favorite</span><span class="bdl-bar"></span></span>
+            }
+          </aside>
+          <div class="bdl-mock__main">
+            <div class="bdl-grid bdl-grid--positive bdl-grid--overlay-cols">
+              <span class="bdl-badge bdl-badge--positive">Medium / Margins off</span>
+              @for (c of cols8; track $index) { <span class="bdl-grid__col"></span> }
+            </div>
+            <div class="bdl-mock__cards bdl-mock__cards--positive bdl-mock__cards--2x2">
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+            </div>
+            <div class="bdl-mock__split-dims">
+              <div class="bdl-dim bdl-dim--positive">
+                <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = [4]</span><span class="bdl-dim__line"></span>
+              </div>
+              <div class="bdl-dim bdl-dim--positive">
+                <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = [4]</span><span class="bdl-dim__line"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </figure>
+  </section>
+
+  <!-- 8. Resizing containers -->
+  <section class="bdt-section" aria-labelledby="step-resize">
+    <h3 id="step-resize" class="bdt-step__title">8. Resizing containers</h3>
+    <p class="bdt-section__desc">Resizing the screen to a smaller breakpoint causes a new grid to be applied.</p>
+    <p class="bdt-section__desc">
+      In this example, the screen is resized from 1136 to 906, which is in the breakpoint range for the
+      <code>Medium</code> layout grid. The medium grid is now applied as the base grid.
+    </p>
+    <figure class="bdl-fig" aria-hidden="true">
+      <div class="bdl-dim bdl-dim--positive bdl-fig__top-dim">
+        <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = [8]</span><span class="bdl-dim__line"></span>
+      </div>
+      <div class="bdl-mock bdl-mock--narrow">
+        <div class="bdl-mock__chrome">
+          <span class="bdl-bar bdl-bar--logo"></span>
+          <span class="bdl-mock__avatar"></span>
+        </div>
+        <div class="bdl-mock__body">
+          <aside class="bdl-sidenav">
+            @for (r of navRows; track $index) {
+              <span class="bdl-sidenav__row"><span class="bdl-heart material-symbols-rounded" aria-hidden="true">favorite</span><span class="bdl-bar"></span></span>
+            }
+          </aside>
+          <div class="bdl-mock__main">
+            <div class="bdl-grid bdl-grid--positive bdl-grid--overlay-cols">
+              <span class="bdl-badge bdl-badge--positive">Medium / Margins off <em>600-1135</em></span>
+              @for (c of cols8; track $index) { <span class="bdl-grid__col"></span> }
+            </div>
+            <div class="bdl-mock__cards bdl-mock__cards--positive bdl-mock__cards--2x2">
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bdl-dim bdl-dim--negative bdl-fig__side-dim">
+        <span class="bdl-dim__line"></span><span class="bdl-dim__label">resize</span><span class="bdl-dim__line"></span>
+      </div>
+    </figure>
+  </section>
+
+  <!-- 9. Resizing sub-grids -->
+  <section class="bdt-section" aria-labelledby="step-resize-subgrid">
+    <h3 id="step-resize-subgrid" class="bdt-step__title">9. Resizing sub-grids</h3>
+    <p class="bdt-section__desc">Sub-grids also should be updated when their container is updated.</p>
+    <p class="bdt-section__desc">
+      Scaling the screen down further to 760, causes the content cell to be resized to 500. This means that the grid on
+      the content cell would update to <code>Small - no margins</code>.
+    </p>
+    <p class="bdt-section__desc">The content readjusts itself to follow the new grid.</p>
+    <figure class="bdl-fig" aria-hidden="true">
+      <div class="bdl-mock bdl-mock--narrow">
+        <div class="bdl-mock__chrome">
+          <span class="bdl-bar bdl-bar--logo"></span>
+          <span class="bdl-mock__avatar"></span>
+        </div>
+        <div class="bdl-mock__body">
+          <aside class="bdl-sidenav">
+            @for (r of navRows; track $index) {
+              <span class="bdl-sidenav__row"><span class="bdl-heart material-symbols-rounded" aria-hidden="true">favorite</span><span class="bdl-bar"></span></span>
+            }
+          </aside>
+          <div class="bdl-mock__main">
+            <div class="bdl-grid bdl-grid--magenta bdl-grid--overlay-cols">
+              <span class="bdl-badge bdl-badge--magenta">Small / Margins off</span>
+              @for (c of cols4; track $index) { <span class="bdl-grid__col"></span> }
+            </div>
+            <div class="bdl-mock__cards bdl-mock__cards--magenta bdl-mock__cards--2x2">
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bdl-dim bdl-dim--negative bdl-fig__side-dim">
+        <span class="bdl-dim__line"></span><span class="bdl-dim__label">resize</span><span class="bdl-dim__line"></span>
+      </div>
+    </figure>
+  </section>
+
+  <!-- 10. Dividing columns -->
+  <section class="bdt-section" aria-labelledby="step-dividing">
+    <h3 id="step-dividing" class="bdt-step__title">10. Dividing columns</h3>
+    <p class="bdt-section__desc">
+      Sometimes we want to place an odd number of content blocks on an even number of columns. In this case, we need to
+      position 3 content cards on a 4 column grid. For this, use the container's gutter size to space your content.
+    </p>
+    <figure class="bdl-fig" aria-hidden="true">
+      <div class="bdl-mock bdl-mock--narrow">
+        <div class="bdl-mock__chrome">
+          <span class="bdl-bar bdl-bar--logo"></span>
+          <span class="bdl-mock__avatar"></span>
+        </div>
+        <div class="bdl-mock__body">
+          <aside class="bdl-sidenav">
+            @for (r of navRows; track $index) {
+              <span class="bdl-sidenav__row"><span class="bdl-heart material-symbols-rounded" aria-hidden="true">favorite</span><span class="bdl-bar"></span></span>
+            }
+          </aside>
+          <div class="bdl-mock__main">
+            <div class="bdl-grid bdl-grid--magenta bdl-grid--overlay-cols">
+              <span class="bdl-badge bdl-badge--magenta">Small / Margins off</span>
+              @for (c of cols4; track $index) { <span class="bdl-grid__col"></span> }
+            </div>
+            <div class="bdl-mock__cards bdl-mock__cards--magenta">
+              <span class="bdl-card bdl-card--wide"></span>
+              <span class="bdl-card bdl-card--wide"></span>
+            </div>
+            <div class="bdl-mock__thirds">
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+              <span class="bdl-card"></span>
+            </div>
+            <div class="bdl-mock__thirds-dims">
+              <span class="bdl-dim__label bdl-dim__label--below">parent's gutter</span>
+              <span class="bdl-dim__label bdl-dim__label--below">parent's gutter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </figure>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <!-- Example 1 — Uber Wallet, Large -->
+    <figure class="bdl-fig bdl-fig--wire" aria-hidden="true">
+      <div class="bdl-dim bdl-dim--accent bdl-wire__top">
+        <span class="bdl-dim__label bdl-dim__label--badge bdl-dim__label--accent">Large (12 columns)</span>
+      </div>
+      <div class="bdl-wire">
+        <div class="bdl-dim bdl-dim--mono bdl-wire__span">
+          <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = &#123;12&#125;</span><span class="bdl-dim__line"></span>
+        </div>
+        <div class="bdl-wire__row">
+          <div class="bdl-wire__block bdl-wire__block--fixed">
+            <div class="bdl-dim bdl-dim--mono bdl-wire__inner-dim">
+              <span class="bdl-dim__line"></span><span class="bdl-dim__label"><span class="material-symbols-rounded" aria-hidden="true">lock</span> fixed</span><span class="bdl-dim__line"></span>
+            </div>
+          </div>
+          <div class="bdl-wire__block bdl-wire__block--auto">
+            <div class="bdl-dim bdl-dim--mono bdl-wire__inner-dim">
+              <span class="bdl-dim__line"></span><span class="bdl-dim__label">auto</span><span class="bdl-dim__line"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </figure>
+
+    <figure class="bdl-fig bdl-fig--app" aria-hidden="true">
+      <div class="bdl-app">
+        <div class="bdl-app__chrome">
+          <span class="bdl-app__brand">Uber Wallet</span>
+          <span class="bdl-app__avatar"></span>
+        </div>
+        <div class="bdl-app__body">
+          <nav class="bdl-app__nav">
+            <span class="bdl-app__nav-item bdl-app__nav-item--active">Home</span>
+            <span class="bdl-app__nav-item">Transactions</span>
+            <span class="bdl-app__nav-item">Help</span>
+          </nav>
+          <div class="bdl-app__main">
+            <div class="bdl-app__promos">
+              <span class="bdl-promo bdl-promo--blue">Get $50 Uber Cash every month with AMEX</span>
+              <span class="bdl-promo bdl-promo--dark">Earn more Uber Cash with our partners</span>
+            </div>
+            <div class="bdl-app__chips">
+              <span class="bdl-chip">&#8595; Add funds</span>
+              <span class="bdl-chip">Redeem gift card</span>
+              <span class="bdl-chip">Send a gift card</span>
+            </div>
+            <h4 class="bdl-app__h">Balances</h4>
+            <div class="bdl-app__list-row">
+              <span class="bdl-app__list-label">Uber Cash</span>
+              <span class="bdl-app__list-value">$236.92 &#8250;</span>
+            </div>
+            <h4 class="bdl-app__h">Payment methods</h4>
+            <div class="bdl-app__list-row"><span class="bdl-app__list-label">Mastercard &bull;&bull;&bull;&bull;3849</span><span>&#8250;</span></div>
+            <div class="bdl-app__list-row"><span class="bdl-app__list-label">Mastercard &bull;&bull;&bull;&bull;3748</span><span>&#8250;</span></div>
+            <div class="bdl-app__list-row"><span class="bdl-app__list-label">Bank name &bull;&bull;&bull;&bull;&bull;12</span><span>&#8250;</span></div>
+            <span class="bdl-chip">Add payment method</span>
+          </div>
+        </div>
+      </div>
+    </figure>
+
+    <!-- Example 2 — Medium with Small sub-grid -->
+    <figure class="bdl-fig bdl-fig--wire" aria-hidden="true">
+      <div class="bdl-dim bdl-dim--positive bdl-wire__top">
+        <span class="bdl-dim__label bdl-dim__label--badge bdl-dim__label--positive">Medium (8 columns)</span>
+      </div>
+      <div class="bdl-wire">
+        <div class="bdl-dim bdl-dim--mono bdl-wire__span">
+          <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = &#123;8&#125;</span><span class="bdl-dim__line"></span>
+        </div>
+        <div class="bdl-wire__row">
+          <div class="bdl-wire__block bdl-wire__block--fixed bdl-wire__block--tall">
+            <div class="bdl-dim bdl-dim--mono bdl-wire__inner-dim">
+              <span class="bdl-dim__line"></span><span class="bdl-dim__label"><span class="material-symbols-rounded" aria-hidden="true">lock</span> fixed</span><span class="bdl-dim__line"></span>
+            </div>
+          </div>
+          <div class="bdl-wire__sub">
+            <div class="bdl-dim bdl-dim--magenta bdl-wire__sub-top">
+              <span class="bdl-dim__label bdl-dim__label--badge bdl-dim__label--magenta">Small (4 columns)</span>
+            </div>
+            <div class="bdl-wire__sub-row">
+              <div class="bdl-wire__block bdl-wire__block--half">
+                <div class="bdl-dim bdl-dim--mono bdl-wire__inner-dim">
+                  <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = &#123;2&#125;</span><span class="bdl-dim__line"></span>
+                </div>
+              </div>
+              <div class="bdl-wire__block bdl-wire__block--half">
+                <div class="bdl-dim bdl-dim--mono bdl-wire__inner-dim">
+                  <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = &#123;2&#125;</span><span class="bdl-dim__line"></span>
+                </div>
+              </div>
+            </div>
+            <div class="bdl-wire__block bdl-wire__block--full">
+              <div class="bdl-dim bdl-dim--mono bdl-wire__inner-dim">
+                <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = &#123;4&#125;</span><span class="bdl-dim__line"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </figure>
+
+    <!-- Example 3 — Uber Experiments, Large -->
+    <figure class="bdl-fig bdl-fig--wire" aria-hidden="true">
+      <div class="bdl-dim bdl-dim--accent bdl-wire__top">
+        <span class="bdl-dim__label bdl-dim__label--badge bdl-dim__label--accent">Large (12 columns)</span>
+      </div>
+      <div class="bdl-wire">
+        <div class="bdl-dim bdl-dim--mono bdl-wire__span">
+          <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = &#123;12&#125;</span><span class="bdl-dim__line"></span>
+        </div>
+        <div class="bdl-wire__halves">
+          <div class="bdl-wire__block bdl-wire__block--auto">
+            <div class="bdl-dim bdl-dim--mono bdl-wire__inner-dim">
+              <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = &#123;6&#125;</span><span class="bdl-dim__line"></span>
+            </div>
+          </div>
+          <div class="bdl-wire__block bdl-wire__block--auto">
+            <div class="bdl-dim bdl-dim--mono bdl-wire__inner-dim">
+              <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = &#123;6&#125;</span><span class="bdl-dim__line"></span>
+            </div>
+          </div>
+        </div>
+        <div class="bdl-wire__block bdl-wire__block--full bdl-wire__block--tall">
+          <div class="bdl-dim bdl-dim--mono bdl-wire__inner-dim">
+            <span class="bdl-dim__line"></span><span class="bdl-dim__label">span = &#123;12&#125;</span><span class="bdl-dim__line"></span>
+          </div>
+        </div>
+      </div>
+    </figure>
+
+    <figure class="bdl-fig bdl-fig--app" aria-hidden="true">
+      <div class="bdl-app">
+        <div class="bdl-app__chrome">
+          <span class="bdl-app__brand">Uber Experiments</span>
+          <span class="bdl-app__search">Search for experiment key or owner</span>
+          <span class="bdl-app__avatar"></span>
+        </div>
+        <div class="bdl-app__exp">
+          <nav class="bdl-app__nav">
+            <span class="bdl-app__nav-item bdl-app__nav-item--active">+ New experiment</span>
+            <span class="bdl-app__nav-item">My experiments</span>
+            <span class="bdl-app__nav-item">Starred experiments</span>
+            <span class="bdl-app__nav-item">Recently viewed</span>
+            <span class="bdl-app__nav-item">All experiments</span>
+          </nav>
+          <div class="bdl-app__main">
+            <table class="bdl-exp-table">
+              <thead>
+                <tr><th>Experiment key</th><th>Timeframe</th><th>Owner</th><th>Team</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Base_color_token</td><td>Dec 2022</td><td>Henry T</td><td>Marketplace</td><td><span class="bdl-tag bdl-tag--active">Active</span></td></tr>
+                <tr><td>Messagecard_background</td><td>Dec 2022</td><td>Com hazel</td><td>Rider</td><td><span class="bdl-tag bdl-tag--done">Completed</span></td></tr>
+                <tr><td>Home_test_AB</td><td>Dec 2022</td><td>Tkeesa Bernart</td><td>Earner</td><td><span class="bdl-tag bdl-tag--draft">Draft</span></td></tr>
+                <tr><td>Testing_things_05</td><td>Dec 2022</td><td>Aura C</td><td>Eats</td><td><span class="bdl-tag bdl-tag--pending">Pending</span></td></tr>
+                <tr><td>Just_another_test</td><td>Dec 2022</td><td>Sergiy G.</td><td>Marketplace</td><td><span class="bdl-tag bdl-tag--active">Active</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </figure>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/styles/layout-grids">&#8592; Layout grids</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/styles/corner-radius">Corner radius &#8594;</a>
+  </nav>
+
+</article>

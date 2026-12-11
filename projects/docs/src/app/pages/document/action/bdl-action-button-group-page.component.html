@@ -1,0 +1,707 @@
+<article class="bdt-page agp">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Action</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Button group</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      A button group is a collection of buttons combined to allow users to filter content, make selections, or trigger
+      actions.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="agp-hero" aria-hidden="true">
+    <div class="agp-hero__pattern"></div>
+    <div class="agp-phone agp-hero__phone">
+      <div class="agp-phone__status"><span>9:41</span><span>&#9646;&#9646;&#9646;</span></div>
+      <div class="agp-phone__bar"><span class="agp-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+      <div class="agp-phone__body">
+        <p class="agp-phone__display">Inbox</p>
+        <div class="agp-group">
+          <span class="agp-chip agp-chip--icon"><span class="material-symbols-rounded" aria-hidden="true">search</span></span>
+          <span class="agp-chip agp-chip--on">All</span>
+          <span class="agp-chip">Priority</span>
+          <span class="agp-chip">Your crash</span>
+          <span class="agp-chip">Social</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Filters, choice, chips, radio chips, check chips</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">A button group consists of 2 or more buttons inside a container.</p>
+
+    <div class="agp-anatomy" aria-hidden="true">
+      <span class="agp-anno agp-anno--accent agp-anatomy__top">Container<br /><em>(Required)</em></span>
+      <div class="agp-anatomy__stage">
+        <span class="agp-anno agp-anno--accent agp-anatomy__gap">8</span>
+        <div class="agp-group agp-group--bordered">
+          <span class="agp-chip">Label</span>
+          <span class="agp-chip">Label</span>
+          <span class="agp-chip agp-chip--on">Label</span>
+          <span class="agp-chip">Label</span>
+        </div>
+      </div>
+      <span class="agp-anno agp-anno--accent agp-anatomy__bottom">Buttons<br /><em>(Required)</em></span>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Use a button group to allow users to make selections, filter content, or trigger actions. Button groups fit great in a
+      compact space. They can be used instead of radio buttons and select menus when space is limited.
+    </p>
+  </section>
+
+  <!-- Use cases -->
+  <section class="bdt-section" aria-labelledby="use-cases-heading">
+    <h2 id="use-cases-heading" class="bdt-section__title">Use cases</h2>
+    <h3 class="bdt-subsection__title">Make selections</h3>
+
+    <div class="agp-cols">
+      <div class="agp-col">
+        <div class="agp-stage" aria-hidden="true">
+          <div class="agp-card">
+            <div class="agp-map agp-map--sm"></div>
+            <div class="agp-card__body">
+              <p class="agp-phone__h2">Hello, Button Group</p>
+              <span class="agp-search"><span class="material-symbols-rounded" aria-hidden="true">search</span> Where are you going?</span>
+              <div class="agp-group">
+                <span class="agp-chip agp-chip--on">Now</span>
+                <span class="agp-chip">In 5 min</span>
+                <span class="agp-chip">In 15 min</span>
+                <span class="agp-chip">Later</span>
+              </div>
+              <p class="agp-phone__row"><span class="agp-ic"><span class="material-symbols-rounded" aria-hidden="true">place</span></span> Home</p>
+            </div>
+          </div>
+        </div>
+        <h4 class="agp-h4">Single-select</h4>
+        <p class="agp-mini">(Radio button)</p>
+        <p class="bdt-section__desc">
+          A single select button group can allow only one item to be chosen from a set. Selecting one button will
+          automatically deselect all other items in the collection.
+        </p>
+      </div>
+
+      <div class="agp-col">
+        <div class="agp-stage" aria-hidden="true">
+          <div class="agp-card">
+            <div class="agp-card__art"></div>
+            <div class="agp-card__body">
+              <p class="agp-phone__h2">Tap any bike part that applies</p>
+              <div class="agp-group agp-group--wrap">
+                <span class="agp-chip">Hand brake</span>
+                <span class="agp-chip">Front wheel</span>
+                <span class="agp-chip">Handlebars</span>
+                <span class="agp-chip">Bell</span>
+                <span class="agp-chip">Neck</span>
+                <span class="agp-chip">Seat</span>
+                <span class="agp-chip agp-chip--on">Rear wheel</span>
+              </div>
+              <p class="agp-phone__h agp-phone__h--sm">Note for mechanic <span class="agp-count">0/100</span></p>
+              <span class="agp-input agp-input--ghost">Add note</span>
+            </div>
+          </div>
+        </div>
+        <h4 class="agp-h4">Multi-select</h4>
+        <p class="agp-mini">(Checkbox)</p>
+        <p class="bdt-section__desc">
+          A multi-select button group allows multiple items to be chosen from a set. A selected button can be tapped again to
+          be deselected.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Filter content</h3>
+    <p class="bdt-section__desc">Groups of buttons can be configured to filter a collection of content.</p>
+    <p class="bdt-section__desc">
+      Tapping a button in the set can remove or rearrange content by a specific parameter. One or multiple filters can be
+      selected at a time.
+    </p>
+    <p class="bdt-section__desc">Filters are generally placed above or near the content they alter.</p>
+
+    <div class="agp-stage agp-stage--narrow" aria-hidden="true">
+      <div class="agp-phone agp-phone--inline">
+        <div class="agp-phone__status"><span>9:41</span><span>&#9646;&#9646;&#9646;</span></div>
+        <div class="agp-phone__bar"><span class="agp-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="agp-phone__title">Search</span></div>
+        <div class="agp-phone__body">
+          <div class="agp-group">
+            <span class="agp-chip agp-chip--icon agp-chip--on"><span class="material-symbols-rounded" aria-hidden="true">filter_list</span></span>
+            <span class="agp-chip">Most popular <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+            <span class="agp-chip">Max $4 fee <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+            <span class="agp-chip">Diet…</span>
+          </div>
+          <p class="agp-phone__h">Top Results for "Noodle"</p>
+          <div class="agp-thumb"></div>
+          <p class="agp-phone__h agp-phone__h--sm">Indian Chaat Corner</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Trigger actions</h3>
+    <p class="bdt-section__desc">A group of single buttons that are related can be grouped.</p>
+    <p class="bdt-section__desc">These are actions that independently trigger a new activity or task.</p>
+
+    <div class="agp-stage agp-stage--narrow" aria-hidden="true">
+      <div class="agp-card agp-card--md">
+        <div class="agp-card__art agp-card__art--car"><span class="agp-rating">4.9 <span class="material-symbols-rounded filled" aria-hidden="true">star</span></span></div>
+        <p class="agp-phone__display agp-mono">3M53AF2</p>
+        <p class="agp-phone__sub">Silver Honda Civic</p>
+        <div class="agp-group">
+          <span class="agp-chip">Send a message</span>
+          <span class="agp-chip agp-chip--icon"><span class="material-symbols-rounded" aria-hidden="true">call</span></span>
+          <span class="agp-chip agp-chip--icon"><span class="material-symbols-rounded" aria-hidden="true">chat_bubble</span></span>
+          <span class="agp-chip agp-chip--icon"><span class="material-symbols-rounded" aria-hidden="true">mail</span></span>
+        </div>
+        <p class="agp-phone__h agp-phone__h--sm">Your route</p>
+        <p class="agp-field"><span><span class="material-symbols-rounded" aria-hidden="true">place</span> 32 Jesse St.</span><span class="agp-chip agp-chip--xs">Edit</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best practices -->
+  <section class="bdt-section" aria-labelledby="best-practices-heading">
+    <h2 id="best-practices-heading" class="bdt-section__title">Best practices</h2>
+
+    <h3 class="bdt-subsection__title">Secondary hierarchy only</h3>
+    <p class="bdt-section__desc">Any style of secondary buttons can be assembled together to make a button group.</p>
+
+    <div class="agp-dodont">
+      <div class="agp-dodont__item">
+        <div class="agp-stage agp-stage--do">
+          <div class="agp-card agp-card--inline">
+            <p class="agp-phone__h agp-phone__h--sm">Seats</p>
+            <div class="agp-group">
+              <span class="agp-chip agp-chip--round">1</span>
+              <span class="agp-chip agp-chip--round">2</span>
+              <span class="agp-chip agp-chip--round agp-chip--on">3</span>
+              <span class="agp-chip agp-chip--round">4</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do group secondary style buttons together in Button groups.</p>
+      </div>
+      <div class="agp-dodont__item">
+        <div class="agp-stage agp-stage--dont">
+          <div class="agp-card agp-card--inline">
+            <p class="agp-phone__h agp-phone__h--sm">Seats</p>
+            <div class="agp-group">
+              <span class="agp-chip agp-chip--round agp-chip--ghost">1</span>
+              <span class="agp-chip agp-chip--round agp-chip--ghost">2</span>
+              <span class="agp-chip agp-chip--round agp-chip--on">3</span>
+              <span class="agp-chip agp-chip--round agp-chip--ghost">4</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't group tertiary (transparent) buttons together in a Button group.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Same height and corner radius</h3>
+    <p class="bdt-section__desc">
+      Buttons of the same size and the same corner radius work better together. For example, circle and pill buttons of the
+      same height can be combined as well as square buttons and rectangular buttons of the same height.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>*On iOS</strong>, only one button shape is currently supported inside a button group. Supporting circle and pill
+      are not yet supported.
+    </p>
+
+    <div class="agp-dodont">
+      <div class="agp-dodont__item">
+        <div class="agp-stage agp-stage--do">
+          <div class="agp-group">
+            <span class="agp-chip agp-chip--icon agp-chip--on"><span class="material-symbols-rounded" aria-hidden="true">swap_vert</span></span>
+            <span class="agp-chip">Sort <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+            <span class="agp-chip">Max. delivery fee <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+            <span class="agp-chip">$-$$-$</span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do group buttons with the same height and corner radius together. For example, here a small circle button is grouped with small pill buttons.</p>
+      </div>
+      <div class="agp-dodont__item">
+        <div class="agp-stage agp-stage--dont">
+          <div class="agp-group">
+            <span class="agp-chip agp-chip--icon agp-chip--square"><span class="material-symbols-rounded" aria-hidden="true">search</span></span>
+            <span class="agp-chip agp-chip--square">Sun</span>
+            <span class="agp-chip agp-chip--square">Mon</span>
+            <span class="agp-chip agp-chip--square agp-chip--on">Tues</span>
+            <span class="agp-chip agp-chip--square">Wed</span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't group buttons of different heights or corner radius.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Button group versus Segmented control -->
+  <section class="bdt-section" aria-labelledby="vs-segmented-heading">
+    <h2 id="vs-segmented-heading" class="bdt-section__title">Button group versus Segmented control?</h2>
+    <p class="bdt-section__desc">
+      A segmented control and a button group often have overlapping use cases and behaviors, so they can be interchangeable.
+    </p>
+    <p class="bdt-section__desc">
+      A segmented control has a connected background, which creates the impression that only one choice is possible. In
+      contrast, a button group has separate backgrounds for each button, which may signal to users that they can make
+      multiple selections.
+    </p>
+    <p class="bdt-section__desc">
+      However, a segmented control can be limiting in terms of the number of options (only 3), character count, localization,
+      and accessibility features like text resizing. In cases with more than 3 options and longer strings, a scrolling or
+      clustered single-select button group can be a better choice.
+    </p>
+  </section>
+
+  <!-- Button groups versus tabs -->
+  <section class="bdt-section" aria-labelledby="vs-tabs-heading">
+    <h2 id="vs-tabs-heading" class="bdt-section__title">Button groups versus tabs?</h2>
+    <p class="bdt-section__desc">
+      Button groups are typically used differently than <a class="agp-link" href="#">tabs</a>. Tabs are primarily for
+      organizing content and navigating, whereas button groups are for making a choice, filtering, or taking an action.
+    </p>
+    <p class="bdt-section__desc">
+      Tapping a tab slides in a new view (left or right) to reveal new content, whereas tapping a button in a group filters
+      existing content in that view, selects a choice, or triggers a new task.
+    </p>
+
+    <div class="agp-stage agp-stage--neutral" aria-hidden="true">
+      <div class="agp-card agp-card--inline">
+        <div class="agp-group agp-group--center">
+          <span class="agp-chip">Label</span>
+          <span class="agp-chip">Label</span>
+          <span class="agp-chip agp-chip--on">Label</span>
+          <span class="agp-chip">Label</span>
+        </div>
+        <div class="agp-tabbar">
+          <span class="agp-tab agp-tab--on"><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Tab</span>
+          <span class="agp-tab"><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Tab2</span>
+        </div>
+      </div>
+    </div>
+
+    <bdl-semantic-table
+      [columns]="comparisonCols"
+      [data]="comparisonRows"
+      aria-label="Component comparison"
+    />
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">
+      Tapping a button inside a button group will make selections (like a checkbox or radio button), filter content on a
+      screen, or trigger an action.
+    </p>
+
+    <h3 class="bdt-subsection__title">Clustering</h3>
+    <p class="bdt-section__desc">
+      Button groups can be clustered and stacked to break overflow to the next line. They can be aligned to the center or the
+      leading edge.
+    </p>
+
+    <div class="agp-cols" aria-hidden="true">
+      <figure class="agp-ex">
+        <div class="agp-card agp-card--inline">
+          <div class="agp-card__art agp-card__art--sm"></div>
+          <p class="agp-mono agp-center">360&deg;</p>
+          <p class="agp-phone__h agp-phone__h--sm agp-center">Tap any bike part that applies</p>
+          <div class="agp-group agp-group--wrap agp-group--center">
+            <span class="agp-chip">Hand brake</span><span class="agp-chip">Front wheel</span><span class="agp-chip">Handlebars</span>
+            <span class="agp-chip">Bell</span><span class="agp-chip">Neck</span><span class="agp-chip">Seat</span><span class="agp-chip agp-chip--on">Rear wheel</span>
+          </div>
+          <p class="agp-phone__h agp-phone__h--sm">Add note <span class="agp-count">0/100</span></p>
+          <span class="agp-input agp-input--ghost">Tell us about the issue</span>
+        </div>
+        <figcaption class="agp-ex__cap">Cluster and centered</figcaption>
+      </figure>
+      <figure class="agp-ex">
+        <div class="agp-card agp-card--inline">
+          <div class="agp-card__art agp-card__art--sm"></div>
+          <p class="agp-mono">360&deg;</p>
+          <p class="agp-phone__h agp-phone__h--sm">Tap any bike part that applies</p>
+          <div class="agp-group agp-group--wrap">
+            <span class="agp-chip">Hand brake</span><span class="agp-chip">Front wheel</span><span class="agp-chip">Handlebars</span>
+            <span class="agp-chip">Bell</span><span class="agp-chip">Neck</span><span class="agp-chip">Seat</span><span class="agp-chip agp-chip--on">Rear wheel</span>
+          </div>
+          <p class="agp-phone__h agp-phone__h--sm">Add note <span class="agp-count">0/100</span></p>
+          <span class="agp-input agp-input--ghost">Tell us about the issue</span>
+        </div>
+        <figcaption class="agp-ex__cap">Clustered to leading-edge</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Horizontal scroll</h3>
+    <p class="bdt-section__desc">
+      When not all the buttons fit in the viewport, they can scroll horizontally to allow overflow. This behavior is
+      beneficial when labels need to localize in many languages.
+    </p>
+    <div class="agp-stage agp-stage--narrow" aria-hidden="true">
+      <div class="agp-card agp-card--inline">
+        <div class="agp-phone__bar"><span class="agp-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+        <p class="agp-phone__display">Opportunities</p>
+        <div class="agp-group agp-group--scroll">
+          <span class="agp-chip agp-chip--on">All</span><span class="agp-chip">Saved</span><span class="agp-chip">Active</span>
+          <span class="agp-chip">Quest</span><span class="agp-chip">More</span>
+        </div>
+        <p class="agp-field"><span>Select next week's Partner Quest</span><strong>$80.00</strong></p>
+        <p class="agp-pill agp-pill--warn"><span class="material-symbols-rounded" aria-hidden="true">schedule</span> by Sunday</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Vertical scroll</h3>
+    <p class="bdt-section__desc">
+      Button groups can be pinned to the header and allow content to scroll beneath or with the page's content.
+    </p>
+    <div class="agp-cols" aria-hidden="true">
+      <figure class="agp-ex">
+        <div class="agp-card agp-card--inline">
+          <div class="agp-phone__bar"><span class="agp-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="agp-phone__title">Inbox</span><span class="agp-phone__help material-symbols-rounded" aria-hidden="true">info</span></div>
+          <div class="agp-group agp-group--scroll">
+            <span class="agp-chip agp-chip--icon"><span class="material-symbols-rounded" aria-hidden="true">search</span></span><span class="agp-chip agp-chip--on">All</span><span class="agp-chip">Priority</span><span class="agp-chip">Your crash</span><span class="agp-chip">Social</span>
+          </div>
+          <p class="agp-phone__h agp-phone__h--sm">Uber Pro changes</p>
+          <p class="agp-phone__sub">Jun 15 · Updates on your Uber Pro status</p>
+          <p class="agp-phone__h agp-phone__h--sm">Crash insurance update</p>
+          <p class="agp-phone__sub">Jun 15 · Contacting your dealer</p>
+        </div>
+        <figcaption class="agp-ex__cap">Content scrolls beneath</figcaption>
+      </figure>
+      <figure class="agp-ex">
+        <div class="agp-card agp-card--inline">
+          <div class="agp-phone__bar"><span class="agp-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="agp-phone__title">Inbox</span><span class="agp-phone__help material-symbols-rounded" aria-hidden="true">info</span></div>
+          <div class="agp-group agp-group--scroll">
+            <span class="agp-chip agp-chip--icon"><span class="material-symbols-rounded" aria-hidden="true">search</span></span><span class="agp-chip agp-chip--on">All</span><span class="agp-chip">Priority</span><span class="agp-chip">Your crash</span><span class="agp-chip">Social</span>
+          </div>
+          <p class="agp-phone__h agp-phone__h--sm">Uber Pro changes</p>
+          <p class="agp-phone__sub">Jun 15 · Updates on your Uber Pro status</p>
+          <p class="agp-phone__h agp-phone__h--sm">App update available</p>
+          <p class="agp-phone__sub">Jun 14 · Keep your app updated for the best…</p>
+        </div>
+        <figcaption class="agp-ex__cap">Scrolling with content</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- States -->
+  <section class="bdt-section" aria-labelledby="states-heading">
+    <h2 id="states-heading" class="bdt-section__title">States</h2>
+
+    <div class="agp-states">
+      <div class="agp-states__row">
+        <div class="agp-group" aria-hidden="true">
+          <span class="agp-chip">Label</span><span class="agp-chip">Label</span><span class="agp-chip agp-chip--on">Label</span>
+          <span class="agp-chip">Label</span><span class="agp-chip">Label</span>
+        </div>
+        <div class="agp-states__copy">
+          <h3 class="bdt-subsection__title">Enabled</h3>
+          <p class="bdt-section__desc">
+            The button group is enabled by default. Every individual button in the group can have different states of a
+            button. <a class="agp-link" href="#">See button states.</a>
+          </p>
+        </div>
+      </div>
+      <div class="agp-states__row">
+        <div class="agp-group" aria-hidden="true">
+          <span class="agp-chip agp-chip--disabled">Label</span><span class="agp-chip agp-chip--disabled">Label</span><span class="agp-chip agp-chip--disabled">Label</span>
+          <span class="agp-chip agp-chip--disabled">Label</span><span class="agp-chip agp-chip--disabled">Label</span>
+        </div>
+        <div class="agp-states__copy">
+          <h3 class="bdt-subsection__title">Disabled</h3>
+          <p class="bdt-section__desc">
+            When the button group is disabled, all of the buttons in the group are defaulted to disabled.
+          </p>
+          <p class="bdt-section__desc">
+            <strong>Background:</strong> <code class="agp-code">backgroundStateDisabled</code><br />
+            <strong>Content:</strong> <code class="agp-code">contentStateDisabled</code>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <p class="bdt-section__desc">
+      Avoid buttons that take up more than &frac34; of the container size on mobile. Truncation is supported but should be
+      avoided when possible.
+    </p>
+    <p class="bdt-section__desc">
+      If a button label is excessively long, the affordance to scroll is lost because it won't show the next button.
+    </p>
+
+    <div class="agp-peek" aria-hidden="true">
+      <div class="agp-card agp-card--inline">
+        <p class="agp-phone__h agp-phone__h--sm">Select all that apply</p>
+        <div class="agp-group agp-group--scroll">
+          <span class="agp-chip agp-chip--on agp-chip--long">Excellent conversationalist that was fun to…</span>
+          <span class="agp-chip agp-chip--cut">Professional</span>
+        </div>
+      </div>
+      <div class="agp-dim agp-dim--accent agp-peek__dim">
+        <span class="agp-dim__label">Peeking at minimum &#8531; of the next button</span>
+        <span class="agp-dim__line"></span>
+      </div>
+    </div>
+
+    <p class="bdt-section__desc">
+      *Truncation is not recommended for most use cases because users with text enlarged for accessibility features may not be
+      able to read the message. Truncation can also be problematic for localization, especially in languages with longer
+      character lengths. However, it can be okay for some content when the view has limited real estate.
+    </p>
+
+    <div class="agp-dodont">
+      <div class="agp-dodont__item">
+        <div class="agp-stage agp-stage--do">
+          <div class="agp-card agp-card--inline">
+            <p class="agp-phone__h agp-phone__h--sm">Select all that apply</p>
+            <div class="agp-group">
+              <span class="agp-chip agp-chip--on">Good conversation</span><span class="agp-chip">Professional</span><span class="agp-chip">Great music</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use short, succinct labels to ensure buttons are visible without truncation.</p>
+      </div>
+      <div class="agp-dodont__item">
+        <div class="agp-stage agp-stage--caution">
+          <div class="agp-card agp-card--inline">
+            <p class="agp-phone__h agp-phone__h--sm">Select all that apply</p>
+            <div class="agp-group agp-group--scroll">
+              <span class="agp-chip agp-chip--on agp-chip--long">Excellent conversationalist that was fun to…</span>
+              <span class="agp-chip agp-chip--cut">Pro</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">Avoid using extremely long labels. The affordance to scroll to the next button is lost. Avoid truncation when possible.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <p class="bdt-section__desc">
+      Button groups can be placed in any of our responsible layout grids but are most commonly placed in
+      <code class="agp-code">compact</code> layouts. The following are examples of how the button groups can be laid out for
+      the different grid sizes <strong>Small</strong>, <strong>Medium</strong>, and <strong>Large</strong>.
+    </p>
+
+    <h3 class="bdt-subsection__title">Small</h3>
+    <p class="bdt-section__desc">
+      At the small grid size, horizontal scrolling button groups work really well to preserve space The container is
+      configured to stretch to the trailing edge of the viewport. Labels for buttons inside grow with the character length,
+      and buttons get clipped when they extend beyond the container.
+    </p>
+    <div class="agp-bp agp-bp--magenta" aria-hidden="true">
+      <div class="agp-phone agp-phone--bp">
+        <div class="agp-phone__status"><span>9:41</span><span>&#9646;&#9646;&#9646;</span></div>
+        <div class="agp-phone__bar"><span class="agp-skel agp-skel--sq"></span><span class="agp-skel agp-skel--sm"></span></div>
+        <div class="agp-bp__cols">
+          <div class="agp-group agp-group--scroll agp-bp__group">
+            <span class="agp-chip">Button 1</span><span class="agp-chip">Button 2</span><span class="agp-chip agp-chip--on">Button 3</span><span class="agp-chip">Button 4</span>
+          </div>
+        </div>
+        <span class="agp-bp__badge agp-bp__badge--magenta">Compact / Small / Margins off (320 to 599)</span>
+      </div>
+    </div>
+    <p class="agp-caption">Compact Small Margins off (320 to 599)</p>
+
+    <h3 class="bdt-subsection__title">Medium</h3>
+    <p class="bdt-section__desc">
+      At the medium grid size, setting the behavior of the buttons to clustered works really well when there is space on the
+      sides of the main content. Labels for buttons inside grow with the character length; however, the buttons drop to the
+      next line when they reach the trailing edge of the container.
+    </p>
+    <div class="agp-bp agp-bp--green" aria-hidden="true">
+      <div class="agp-dash">
+        <div class="agp-dash__top"><span class="agp-skel agp-skel--sm"></span><span class="agp-avatar agp-avatar--xs"></span></div>
+        <div class="agp-dash__body">
+          <div class="agp-dash__nav"><span></span><span></span><span></span><span></span></div>
+          <div class="agp-bp__cols agp-bp__cols--green">
+            <div class="agp-group agp-group--wrap agp-bp__group agp-bp__group--green">
+              <span class="agp-chip">Button 1</span><span class="agp-chip">Button 2</span><span class="agp-chip agp-chip--on">Button 3</span><span class="agp-chip">Button 4</span>
+              <span class="agp-chip">Button 5</span><span class="agp-chip">Button 6</span><span class="agp-chip">Button 7</span><span class="agp-chip">Button 8</span><span class="agp-chip">Button 9</span>
+            </div>
+            <span class="agp-bp__badge agp-bp__badge--green">Compact / Medium / Margins off (600-1135)</span>
+            <div class="agp-dim agp-dim--green agp-bp__width"><span class="agp-dim__line"></span><span class="agp-dim__label">Content width</span><span class="agp-dim__line"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="agp-caption">Compact Medium Margins off (600-1135)</p>
+    <div class="agp-stage agp-stage--caution agp-stage--flat">
+      <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+      <p class="bdt-dodont__caption">Avoid horizontal scrolling in wide viewports, especially when white space is on either side of the browser. In this case, it's better to cluster buttons instead of clipping buttons at the edge of the content.</p>
+    </div>
+
+    <h3 class="bdt-subsection__title">Large</h3>
+    <p class="bdt-section__desc">
+      In this example, the button group is set to cluster but collapses to one row when the viewport is stretched.
+    </p>
+    <div class="agp-bp agp-bp--blue" aria-hidden="true">
+      <div class="agp-dash">
+        <div class="agp-dash__top"><span class="agp-skel agp-skel--sm"></span><span class="agp-avatar agp-avatar--xs"></span></div>
+        <div class="agp-dash__body">
+          <div class="agp-dash__nav"><span></span><span></span></div>
+          <div class="agp-bp__cols agp-bp__cols--blue">
+            <div class="agp-group agp-group--scroll agp-bp__group agp-bp__group--blue">
+              <span class="agp-chip">Button 1</span><span class="agp-chip">Button 2</span><span class="agp-chip agp-chip--on">Button 3</span><span class="agp-chip">Button 4</span>
+              <span class="agp-chip">Button 5</span><span class="agp-chip">Button 6</span><span class="agp-chip">Button 7</span><span class="agp-chip">Button 8</span><span class="agp-chip">Button 9</span>
+            </div>
+            <span class="agp-bp__badge agp-bp__badge--blue">Compact / Large / Margins off (1136-…)</span>
+            <div class="agp-dim agp-dim--blue agp-bp__width"><span class="agp-dim__line"></span><span class="agp-dim__label">Content width</span><span class="agp-dim__line"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="agp-caption">Compact Large Margins off (1136-…)</p>
+
+    <div class="agp-related agp-related--single">
+      <a class="agp-related__item" routerLink="/bdl/design-system/styles/layout-grids">Layout grids</a>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div class="agp-ex-grid" aria-hidden="true">
+      <figure class="agp-ex">
+        <div class="agp-phone agp-phone--inline">
+          <div class="agp-phone__status"><span>9:41</span><span>&#9646;&#9646;&#9646;</span></div>
+          <div class="agp-phone__bar"><span class="agp-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="agp-phone__title">Issues</span></div>
+          <div class="agp-phone__body agp-phone__body--center">
+            <div class="agp-card__art agp-card__art--scooter"></div>
+            <p class="agp-mono">360&deg;</p>
+            <p class="agp-phone__h agp-phone__h--sm">Tap any bike part that applies</p>
+            <div class="agp-group agp-group--wrap agp-group--center">
+              <span class="agp-chip">Hand brake</span><span class="agp-chip">Front wheel</span><span class="agp-chip">Handlebars</span>
+              <span class="agp-chip">Bell</span><span class="agp-chip">Neck</span><span class="agp-chip">Seat</span><span class="agp-chip agp-chip--on">Rear wheel</span>
+            </div>
+            <span class="agp-input agp-input--ghost">Add note · Tell us about the issue</span>
+            <span class="agp-btn agp-btn--primary">Send</span>
+          </div>
+        </div>
+        <figcaption class="agp-ex__cap"><strong>Jump</strong><br />Multi-select example</figcaption>
+      </figure>
+
+      <figure class="agp-ex">
+        <div class="agp-phone agp-phone--inline">
+          <div class="agp-phone__status"><span>9:41</span><span>&#9646;&#9646;&#9646;</span></div>
+          <div class="agp-phone__body">
+            <span class="agp-search"><span class="material-symbols-rounded" aria-hidden="true">search</span> Near you &#8594; Anywhere</span>
+            <div class="agp-group agp-group--scroll">
+              <span class="agp-chip agp-chip--icon"><span class="material-symbols-rounded" aria-hidden="true">swap_vert</span></span><span class="agp-chip">All filters</span><span class="agp-chip"><span class="material-symbols-rounded" aria-hidden="true">calendar_today</span> Date</span><span class="agp-chip">Sort <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><span class="agp-chip">Equipment</span>
+            </div>
+            <div class="agp-tabbar"><span class="agp-tab agp-tab--on">Loads <em>108</em></span><span class="agp-tab">Dedicated lanes <em>36</em></span></div>
+            <p class="agp-field"><span><strong>$662</strong></span><span>Van/Reefer · 48.5k lbs<br />196 mi total</span></p>
+            <p class="agp-phone__sub">5 mi deadhead</p>
+            <p class="agp-phone__h agp-phone__h--sm">San Francisco, CA</p>
+            <p class="agp-phone__sub">Oct 8, 10:30 PST</p>
+            <div class="agp-promo">A faster way to get paid</div>
+            <div class="agp-tabbar agp-tabbar--bottom"><span>Find</span><span>Pending</span><span class="agp-tab--on">Booked</span><span>Carrier</span><span>Account</span></div>
+          </div>
+        </div>
+        <figcaption class="agp-ex__cap"><strong>Freight</strong><br />Filtering example</figcaption>
+      </figure>
+
+      <figure class="agp-ex">
+        <div class="agp-phone agp-phone--inline">
+          <div class="agp-phone__art agp-phone__art--food"></div>
+          <div class="agp-phone__body">
+            <p class="agp-phone__h2">sweetgreen <span class="agp-avatar agp-avatar--xs"></span></p>
+            <p class="agp-phone__sub"><span class="material-symbols-rounded filled" aria-hidden="true">star</span> 4.6 (208 ratings) · Salads · $$</p>
+            <div class="agp-group">
+              <span class="agp-chip agp-chip--icon"><span class="material-symbols-rounded" aria-hidden="true">group</span></span><span class="agp-chip">Group order</span><span class="agp-chip"><span class="material-symbols-rounded" aria-hidden="true">calendar_today</span> Schedule</span><span class="agp-chip"><span class="material-symbols-rounded filled" aria-hidden="true">star</span> Review sto…</span>
+            </div>
+            <p class="agp-phone__h agp-phone__h--sm">Order again</p>
+            <p class="agp-field"><span>Chicken chimichurri</span><span>$12.95</span></p>
+          </div>
+        </div>
+        <figcaption class="agp-ex__cap"><strong>Eats storefront</strong><br />Trigger actions example</figcaption>
+      </figure>
+
+      <figure class="agp-ex">
+        <div class="agp-phone agp-phone--inline">
+          <div class="agp-phone__bar"><span class="agp-phone__back material-symbols-rounded" aria-hidden="true">close</span></div>
+          <div class="agp-phone__body">
+            <p class="agp-phone__h2">How was your trip?</p>
+            <p class="agp-field"><span class="agp-avatar agp-avatar--xs"></span><span><strong>Joaquin</strong><br />4.90 <span class="material-symbols-rounded filled" aria-hidden="true">star</span> Platinum</span></p>
+            <p class="agp-phone__h agp-phone__h--sm">Add a tip</p>
+            <p class="agp-phone__sub">Your fare was $14.50</p>
+            <div class="agp-group">
+              <span class="agp-chip agp-chip--round">$1</span><span class="agp-chip agp-chip--round">$2</span><span class="agp-chip agp-chip--round">$3</span>
+            </div>
+            <p class="agp-phone__sub"><span class="material-symbols-rounded" aria-hidden="true">edit</span> Custom tip</p>
+            <p class="agp-phone__h agp-phone__h--sm">Rate your trip</p>
+            <p class="agp-stars"><span class="material-symbols-rounded" aria-hidden="true">star</span> <span class="material-symbols-rounded" aria-hidden="true">star</span> <span class="material-symbols-rounded" aria-hidden="true">star</span> <span class="material-symbols-rounded" aria-hidden="true">star</span> <span class="material-symbols-rounded" aria-hidden="true">star</span></p>
+            <span class="agp-btn agp-btn--primary">Done</span>
+          </div>
+        </div>
+        <figcaption class="agp-ex__cap"><strong>Rides Tipping</strong><br />Single select example</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div class="agp-ex-grid agp-ex-grid--wide" aria-hidden="true">
+      <figure class="agp-ex">
+        <div class="agp-dash agp-dash--browser">
+          <div class="agp-dash__chrome"><span></span><span></span><span></span><span class="agp-dash__url">https://uber.com/uberorder</span></div>
+          <div class="agp-dash__top agp-dash__top--dark"><span class="agp-dash__brand">Uber Eats <em>for Merchants</em></span><span class="agp-dash__topright">Help · Logout</span></div>
+          <div class="agp-dash__body agp-dash__body--row">
+            <div class="agp-dash__nav agp-dash__nav--list"><span class="agp-input adk-input--sm">The Pizza Place – Compa. <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><span><span class="material-symbols-rounded" aria-hidden="true">credit_card</span> Payments</span><span><span class="material-symbols-rounded" aria-hidden="true">restaurant</span> Menu</span><span><span class="material-symbols-rounded" aria-hidden="true">calendar_today</span> Holiday Hours</span><span><span class="material-symbols-rounded" aria-hidden="true">label</span> Marketing</span><span><span class="material-symbols-rounded" aria-hidden="true">timer</span> Preparation Times</span></div>
+            <div class="agp-dash__main">
+              <p class="agp-phone__h">Orders</p>
+              <div class="agp-group">
+                <span class="agp-chip agp-chip--sm">2020/02/05 – 2020/02/08 <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><span class="agp-chip agp-chip--sm">All stores <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><span class="agp-chip agp-chip--sm">Sort <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><span class="agp-chip agp-chip--sm agp-chip--on">Customer refunded by store</span><span class="agp-chip agp-chip--sm"><span class="material-symbols-rounded" aria-hidden="true">confirmation_number</span> Eats pass</span>
+              </div>
+              <p class="agp-phone__sub">1,234 Orders</p>
+              <p class="agp-field"><span><span class="material-symbols-rounded" aria-hidden="true">payments</span> Sharon Y · 2O&CD · Delivery · Uber Eats</span><span>$87.14</span></p>
+              <p class="agp-field"><span><span class="material-symbols-rounded" aria-hidden="true">payments</span> Sharon Y · 2O&CD · Delivery · Uber Eats</span><span>$87.14</span></p>
+              <p class="agp-field"><span><span class="material-symbols-rounded" aria-hidden="true">payments</span> Sharon Y · 2O&CD · Delivery · Uber Eats</span><span>$87.14</span></p>
+            </div>
+          </div>
+        </div>
+        <figcaption class="agp-ex__cap"><strong>Merchant orders</strong><br />Filtering example</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="agp-related">
+      <a class="agp-related__item" routerLink="/bdl/document/input-control/segmented-control">Segmented control</a>
+      <a class="agp-related__item" routerLink="/bdl/document/input-control/check">Check</a>
+      <a class="agp-related__item" routerLink="/bdl/document/input-control/radio">Radio</a>
+      <a class="agp-related__item" routerLink="/bdl/document/action/button">Button</a>
+      <a class="agp-related__item" routerLink="/bdl/document/navigation/tabs">Tabs</a>
+      <a class="agp-related__item" routerLink="/bdl/document/action/tile">Tile</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/action/button-dock">&#8592; Button dock</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/action/link">Link &#8594;</a>
+  </nav>
+
+</article>

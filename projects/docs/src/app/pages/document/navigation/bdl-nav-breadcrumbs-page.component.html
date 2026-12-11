@@ -1,0 +1,429 @@
+<article class="bdt-page bcr">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Navigation</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Breadcrumbs</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Breadcrumbs are a trail of links showing the user's current location within a website or
+      application. Use breadcrumbs to allow users to quickly navigate back to a previous page or a
+      higher-level page in a navigation hierarchy.
+    </p>
+  </header>
+
+  <!-- Hero — Uber Eats SF breadcrumb over a dark surface -->
+  <div
+    class="bcr-hero"
+    aria-hidden="true">
+    <div class="bcr-card">
+      <nav class="bcr-crumbs">
+        <a class="bcr-crumb">United States</a><span class="bcr-sep">&#8250;</span>
+        <a class="bcr-crumb">California</a><span class="bcr-sep">&#8250;</span>
+        <a class="bcr-crumb">Northern California</a><span class="bcr-sep">&#8250;</span>
+        <a class="bcr-crumb">Bay Area</a><span class="bcr-sep">&#8250;</span>
+        <span class="bcr-crumb bcr-crumb--current">San Francisco</span>
+      </nav>
+      <strong class="bcr-card__h">San Francisco</strong>
+      <span class="bcr-muted"
+        >Have your favorite San Francisco Bay Area restaurant food delivered to your door with Uber
+        Eats. Whatever you want to…</span
+      >
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Breadcrumb trail, hierarchical link, navigation path</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="bcr-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      Breadcrumbs consist of parent page links and the current page label. Parent links are paired
+      with chevron icons to show the navigation path. All elements are required to create a
+      breadcrumb component.
+    </p>
+
+    <div class="bcr-figure bcr-figure--anatomy">
+      <nav
+        class="bcr-crumbs bcr-crumbs--anatomy"
+        aria-hidden="true">
+        <span class="bcr-parents">
+          <span class="bcr-crumb bcr-anno-pl">Link</span
+          ><span class="bcr-sep bcr-anno-ch">&#8250;</span> <span class="bcr-crumb">Link</span
+          ><span class="bcr-sep">&#8250;</span> <span class="bcr-crumb">Link</span
+          ><span class="bcr-sep">&#8250;</span> <span class="bcr-crumb">Link</span
+          ><span class="bcr-sep">&#8250;</span> <span class="bcr-crumb">Link</span
+          ><span class="bcr-sep">&#8250;</span> <span class="bcr-crumb">Link</span
+          ><span class="bcr-sep">&#8250;</span>
+          <span class="bcr-bracket bcr-bracket--parents"
+            ><span>Parent pages</span><span class="bcr-req">(Required)</span></span
+          >
+        </span>
+        <span class="bcr-current-wrap"
+          ><span class="bcr-crumb bcr-crumb--current">Current page</span
+          ><span class="bcr-bracket bcr-bracket--current"
+            ><span>Current page</span><span class="bcr-req">(Required)</span></span
+          ></span
+        >
+      </nav>
+    </div>
+    <ul class="bcr-legend">
+      <li>
+        <b>Parent</b> — A parent link element is a link to a category that contains child
+        categories. The order of the parent links always follows the structure of the navigation.
+      </li>
+      <li>
+        <b>Current page</b> — A non-clickable element showing the title of the current page the user
+        is on.
+      </li>
+    </ul>
+  </section>
+
+  <!-- ── Usage ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use breadcrumbs to show users where they are in a navigation hierarchy and allow them to visit
+      previous pages if needed. Breadcrumbs are best suited for deep, multi-level navigation
+      hierarchies rather than shallow ones.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="When to use breadcrumbs">
+      <thead>
+        <tr>
+          <th>Use for</th>
+          <th>Don't use for</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Deep navigation hierarchies</td>
+          <td>Shallow navigation hierarchies that are 1-2 levels deep</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="bdt-section__desc">
+      When entering deep into a site from a search engine, the breadcrumbs can help users move up
+      the navigation path to see more information about a topic in a higher-level category.
+    </p>
+    <p class="bdt-section__desc">
+      Breadcrumb components can be combined with other navigation components, such as top navigation
+      or side navigation.
+    </p>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <h4 class="bcr-h4">Ecommerce</h4>
+    <p class="bdt-section__desc">
+      Breadcrumbs allow shoppers to quickly and easily return to their cart or a specific product
+      page.
+    </p>
+    <h4 class="bcr-h4">Search results</h4>
+    <p class="bdt-section__desc">
+      Breadcrumbs can help users quickly navigate to a search results page or a specific category
+      page.
+    </p>
+    <h4 class="bcr-h4">Content management systems or tools</h4>
+    <p class="bdt-section__desc">
+      Breadcrumbs allow content editors quickly and easily return to the page they are editing or to
+      a specific section within a tool.
+    </p>
+  </section>
+
+  <!-- ── Behavior ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      Clicking on a parent link will navigate users to that page (higher in the navigation). Then
+      the link changes to a label to reflect the current page they're on, and any child categories
+      past the current page are removed from the path.
+    </p>
+    <h3 class="bdt-subsection__title">Prototype</h3>
+    <div
+      class="bcr-hero bcr-hero--proto"
+      aria-hidden="true">
+      <div class="bcr-card bcr-card--proto">
+        <nav class="bcr-crumbs">
+          <a class="bcr-crumb">Parent Page</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Sub-Parent Page</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Sub-Parent Page</a><span class="bcr-sep">&#8250;</span>
+          <span class="bcr-crumb bcr-crumb--current">Current page</span>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── States ──────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="states-heading">
+    <h2
+      id="states-heading"
+      class="bdt-section__title">
+      States
+    </h2>
+    <p class="bdt-section__desc">
+      See link
+      <a
+        class="bcr-link"
+        routerLink="/bdl/document/action/link"
+        >states</a
+      >.
+    </p>
+  </section>
+
+  <!-- ── Wrapping and truncation ─────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      Individual breadcrumb links hug the content inside them (intrinsic width) and grow with the
+      length of the label.
+    </p>
+    <p class="bdt-section__desc">
+      However, if a single breadcrumb label is very long and exceeds the viewport width, it will
+      start to break by word.
+    </p>
+    <div class="bcr-figure bcr-figure--bp">
+      <p
+        class="bcr-vp"
+        data-vp="viewport width 375"></p>
+      <p class="bcr-anno-label">
+        When length exceeds the viewport width, breadcrumb links break by word
+      </p>
+      <div class="bcr-vpbox bcr-vpbox--375">
+        <nav
+          class="bcr-crumbs bcr-crumbs--wrap"
+          aria-hidden="true">
+          <a class="bcr-crumb bcr-crumb--break"
+            >Womens Outerwear, Clothing, Shoes &amp; Accessories</a
+          ><span class="bcr-sep">&#8250;</span> <a class="bcr-crumb">Level 3</a
+          ><span class="bcr-sep">&#8250;</span> <a class="bcr-crumb">Level 4</a
+          ><span class="bcr-sep">&#8250;</span> <a class="bcr-crumb">Level 5</a
+          ><span class="bcr-sep">&#8250;</span>
+          <span class="bcr-crumb bcr-crumb--current">Current page</span>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Breakpoints ─────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="bp-heading">
+    <h2
+      id="bp-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <div class="bcr-figure bcr-figure--bp">
+      <p
+        class="bcr-vp"
+        data-vp="viewport width 600"></p>
+      <div class="bcr-vpbox bcr-vpbox--600">
+        <nav
+          class="bcr-crumbs"
+          aria-hidden="true">
+          <a class="bcr-crumb">Level 1</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Level 2</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Level 3</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Level 4</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Level 5</a><span class="bcr-sep">&#8250;</span>
+          <span class="bcr-crumb bcr-crumb--current">Current page</span>
+        </nav>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      When the viewport is resized smaller, breadcrumb links respond by dropping to the next line
+      within their container.
+    </p>
+    <div class="bcr-figure bcr-figure--bp">
+      <p
+        class="bcr-vp"
+        data-vp="viewport width 375"></p>
+      <p class="bcr-anno-label">Breadcrumbs drop to the next line</p>
+      <div class="bcr-vpbox bcr-vpbox--375">
+        <nav
+          class="bcr-crumbs bcr-crumbs--wrap"
+          aria-hidden="true">
+          <a class="bcr-crumb">Level 1</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Level 2</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Level 3</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Level 4</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Level 5</a><span class="bcr-sep">&#8250;</span>
+          <span class="bcr-crumb bcr-crumb--current">Current page</span>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Examples ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="bcr-phone"
+      aria-hidden="true">
+      <div class="bcr-phone__bar">
+        <span class="bcr-iconbtn"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >menu</span
+          ></span
+        ><strong>Uber Eats</strong>
+      </div>
+      <span class="bcr-thumb"></span>
+      <nav class="bcr-crumbs bcr-crumbs--wrap">
+        <a class="bcr-crumb">United States</a><span class="bcr-sep">&#8250;</span>
+        <a class="bcr-crumb">California</a><span class="bcr-sep">&#8250;</span>
+        <a class="bcr-crumb">Northern California</a><span class="bcr-sep">&#8250;</span>
+        <a class="bcr-crumb">Bay Area</a><span class="bcr-sep">&#8250;</span>
+        <span class="bcr-crumb bcr-crumb--current">San Francisco</span>
+      </nav>
+      <strong class="bcr-card__h">San Francisco</strong>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="bcr-wide"
+      aria-hidden="true">
+      <div class="bcr-wide__nav">
+        <strong>Uber for Business</strong><span class="bcr-muted">Renaissance</span>
+      </div>
+      <div class="bcr-wide__main">
+        <nav class="bcr-crumbs">
+          <a class="bcr-crumb">Notification queues</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Channel notification list</a><span class="bcr-sep">&#8250;</span>
+          <span class="bcr-crumb bcr-crumb--current">Channel notification</span>
+        </nav>
+        <strong class="bcr-card__h">Create notification</strong>
+        <span class="bcr-skel"></span><span class="bcr-skel bcr-skel--70"></span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Eats</h3>
+    <div
+      class="bcr-wide"
+      aria-hidden="true">
+      <div class="bcr-wide__nav">
+        <span class="bcr-iconbtn"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >menu</span
+          ></span
+        ><strong>Uber Eats</strong>
+      </div>
+      <div class="bcr-wide__main">
+        <nav class="bcr-crumbs">
+          <a class="bcr-crumb">Link</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Home</a><span class="bcr-sep">&#8250;</span>
+          <a class="bcr-crumb">Candy &amp; chocolate</a><span class="bcr-sep">&#8250;</span>
+          <span class="bcr-crumb bcr-crumb--current">Rocky Road Chocolate, 2.8 Oz</span>
+        </nav>
+        <div class="bcr-eats">
+          <span class="bcr-thumb bcr-thumb--sm"></span
+          ><span
+            ><strong>Ravishing Rocky Road Chocolate, 2.8 oz</strong><br /><span class="bcr-muted"
+              >Chuao Chocolatier &#183; $6.29</span
+            ></span
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="bcr-related">
+      <a
+        class="bcr-related__item"
+        routerLink="/bdl/document/action/link"
+        >Link</a
+      >
+      <a
+        class="bcr-related__item"
+        routerLink="/bdl/document/navigation/tabs"
+        >Top navigation</a
+      >
+      <a
+        class="bcr-related__item"
+        routerLink="/bdl/document/action/button-group"
+        >Button group</a
+      >
+      <a
+        class="bcr-related__item"
+        routerLink="/bdl/document/action/button"
+        >Button</a
+      >
+      <a
+        class="bcr-related__item"
+        routerLink="/bdl/document/navigation/side-navigation"
+        >Side navigation</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/navigation/bottom-navigation"
+      >&#8592; Bottom navigation</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/navigation/navigation-header"
+      >Navigation header &#8594;</a
+    >
+  </nav>
+</article>

@@ -1,0 +1,193 @@
+/* List — clone de baseui/list styled-components. */
+
+/* O Base Web não reseta box-sizing (usa o default content-box do UA), mas o clone tem
+   `* { box-sizing: border-box }` global. Restauramos content-box nos elementos estruturais
+   do List para a borda/padding somarem por fora (ex.: Content min-height 64 + borda 1 = 65),
+   batendo o original. Não atinge filhos projetados (botões/ícones mantêm seu box-sizing). */
+.bdl-li__root,
+.bdl-li__content,
+.bdl-li__artwork,
+.bdl-li__end,
+.bdl-li-label__root,
+.bdl-li-label__content,
+.bdl-li-label__desc,
+.bdl-li-label__sublist,
+.bdl-lh__root,
+.bdl-lh__content,
+.bdl-lh__row,
+.bdl-lh__heading,
+.bdl-lh__subheading,
+.bdl-lh__end,
+.bdl-lh__end-desc {
+  box-sizing: content-box;
+}
+
+/* ── ListItem Root (<li>) ─────────────────────────────────────────────────── */
+.bdl-li__root {
+  align-items: center;
+  background-color: var(--bdl-background-primary);
+  display: flex;
+  list-style-type: none;
+  width: 100%;
+  overflow: hidden;
+}
+.bdl-li__root--round {
+  border-radius: var(--bdl-radius-400); /* radius400 = 12px */
+}
+.bdl-li__root--menu {
+  cursor: pointer;
+}
+.bdl-li__root--menu:hover {
+  background-color: var(--bdl-background-secondary); /* menuFillHover */
+}
+
+/* ── Content ──────────────────────────────────────────────────────────────── */
+.bdl-li__content {
+  /* border100 só na base (top/right/left ficam style:none no original) */
+  border-bottom: 1px solid hsla(0, 0%, 0%, 0.04);
+  align-items: center;
+  display: flex;
+  flex-grow: 1;
+  justify-content: space-between;
+  min-height: var(--bdl-sizing-scale1600); /* 64px */
+  padding-right: var(--bdl-sizing-scale600); /* 16px */
+}
+.bdl-li__content--sublist {
+  min-height: initial;
+}
+.bdl-li__content--mleft {
+  margin-left: var(--bdl-sizing-scale600);
+}
+[dir='rtl'] .bdl-li__content {
+  padding-right: 0;
+  padding-left: var(--bdl-sizing-scale600);
+}
+[dir='rtl'] .bdl-li__content--mleft {
+  margin-left: 0;
+  margin-right: var(--bdl-sizing-scale600);
+}
+
+/* ── Artwork container ────────────────────────────────────────────────────── */
+.bdl-li__artwork {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  width: var(--bdl-sizing-scale1600); /* 64px (size ≤ 36) */
+}
+.bdl-li__artwork--wide {
+  /* size > 36: sem largura fixa, padding lateral scale600 */
+  justify-content: normal;
+  width: auto;
+  padding-left: var(--bdl-sizing-scale600);
+  padding-right: var(--bdl-sizing-scale600);
+}
+
+/* ── End enhancer container ───────────────────────────────────────────────── */
+.bdl-li__end {
+  align-items: center;
+  display: flex;
+}
+
+/* ── Label ────────────────────────────────────────────────────────────────── */
+.bdl-li-label__root {
+  padding-top: var(--bdl-sizing-scale500); /* 12px */
+  padding-bottom: var(--bdl-sizing-scale500);
+}
+.bdl-li-label__content {
+  font: var(--bdl-font-LabelMedium);
+  color: var(--bdl-content-primary);
+  margin: 0;
+}
+.bdl-li-label__desc {
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-primary);
+  margin: 0;
+}
+.bdl-li-label__sublist {
+  font: var(--bdl-font-LabelMedium);
+  color: var(--bdl-content-primary);
+  margin-top: var(--bdl-sizing-scale500);
+  margin-bottom: var(--bdl-sizing-scale500);
+}
+
+/* ── Heading ──────────────────────────────────────────────────────────────── */
+.bdl-lh__root {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background-color: var(--bdl-background-primary);
+  overflow: hidden;
+  min-height: var(--bdl-sizing-scale1600); /* 64px */
+}
+.bdl-lh__content {
+  flex-grow: 1;
+  width: 100%;
+  min-width: 0;
+  padding-top: var(--bdl-sizing-scale600); /* 16px */
+  padding-bottom: var(--bdl-sizing-scale300); /* 8px */
+  padding-right: var(--bdl-sizing-scale600);
+  margin-left: var(--bdl-sizing-scale600);
+}
+[dir='rtl'] .bdl-lh__content {
+  padding-right: 0;
+  padding-left: var(--bdl-sizing-scale600);
+  margin-left: 0;
+  margin-right: var(--bdl-sizing-scale600);
+}
+.bdl-lh__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  width: 100%;
+}
+.bdl-lh__heading {
+  font: var(--bdl-font-HeadingXSmall);
+  color: var(--bdl-content-primary);
+  margin: 0;
+  margin-right: var(--bdl-sizing-scale600);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.bdl-lh__subheading {
+  font: var(--bdl-font-ParagraphMedium);
+  color: var(--bdl-content-secondary);
+  margin: 0;
+  margin-right: var(--bdl-sizing-scale600);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.bdl-lh__end {
+  font: var(--bdl-font-LabelMedium);
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.bdl-lh__end--text {
+  align-items: flex-end;
+}
+.bdl-lh__end-desc {
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-secondary);
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── Container de menu (story menu-adapter) ───────────────────────────────── */
+.bdl-list-menu {
+  background-color: var(--bdl-background-primary); /* menuFill */
+  margin: 0;
+  padding: var(--bdl-sizing-scale300) 0; /* 8px TB */
+  border-radius: var(--bdl-popover-border-radius); /* 8px */
+  box-shadow: var(--bdl-shadow-600);
+  overflow: auto;
+  list-style: none;
+}

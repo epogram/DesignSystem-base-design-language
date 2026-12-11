@@ -1,0 +1,527 @@
+<article class="bdt-page atx">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Text field</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Text fields are used to gather text-based input using a keyboard. They are a type of input that allows users to enter
+      and edit text. The page typically represents this as a rectangular box where the user can type their input.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="atx-hero" aria-hidden="true">
+    <div class="atx-hero__pattern"></div>
+    <div class="atx-card atx-hero__card">
+      <div class="atx-field"><p class="atx-field__label">First name</p><span class="atx-control"><span class="atx-control__val">Roberto</span></span></div>
+      <div class="atx-field"><p class="atx-field__label">Last name</p><span class="atx-control"><span class="atx-control__val">Gonzales</span></span></div>
+      <div class="atx-field"><p class="atx-field__label">Email address</p><span class="atx-control"><span class="atx-control__ph">rgonazales@gmail.com</span></span></div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Input, Input field, Form control</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      A text field, like most form controls, contains 3 main elements – a form label, Input control, and form hint.
+    </p>
+    <div class="atx-stage atx-stage--diagram" aria-hidden="true">
+      <div class="atx-field atx-field--demo">
+        <p class="atx-field__label">Label <span class="atx-anno atx-anno--accent atx-pin-label">Label (Optional)</span><span class="atx-count">0/100 <span class="atx-anno atx-anno--accent atx-pin-count">Char count (Optional)</span></span></p>
+        <span class="atx-control"><span class="atx-ic atx-ic--lead"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atx-affix">$</span><span class="atx-control__ph">Placeholder</span><span class="atx-affix">USD</span><span class="atx-ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></span>
+        <p class="atx-field__hint">Hint <span class="atx-anno atx-anno--accent atx-pin-hint">Hint (Optional)</span></p>
+        <span class="atx-anno atx-anno--accent atx-pin-lead">Leading Enhancers (Optional)</span>
+        <span class="atx-anno atx-anno--accent atx-pin-trail">Trailing Enhancers (Optional)</span>
+        <span class="atx-anno atx-anno--accent atx-pin-ph">Placeholder (Required)</span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Leading enhancer (optional)</h3>
+    <div class="atx-optgrid atx-optgrid--3" aria-hidden="true">
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-ic atx-ic--lead"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div><figcaption>Artwork</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-affix">$</span><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div><figcaption>Label</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-ic atx-ic--lead"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atx-affix">$</span><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div><figcaption>Artwork + label</figcaption></figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Trailing enhancer (optional)</h3>
+    <div class="atx-optgrid atx-optgrid--3" aria-hidden="true">
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span><span class="atx-ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></span><p class="atx-field__hint">Hint</p></div><figcaption>Artwork</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span><span class="atx-affix">USD</span></span><p class="atx-field__hint">Hint</p></div><figcaption>Label</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span><span class="atx-affix">USD</span><span class="atx-ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></span><p class="atx-field__hint">Hint</p></div><figcaption>Label + artwork</figcaption></figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Leading + trailing enhancer (optional)</h3>
+    <div class="atx-optgrid atx-optgrid--3" aria-hidden="true">
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-ic atx-ic--lead"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atx-control__ph">Placeholder</span><span class="atx-ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></span><p class="atx-field__hint">Hint</p></div><figcaption>Artwork</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-affix">$</span><span class="atx-control__ph">Placeholder</span><span class="atx-affix">USD</span></span><p class="atx-field__hint">Hint</p></div><figcaption>Label</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-ic atx-ic--lead"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atx-affix">$</span><span class="atx-control__ph">Placeholder</span><span class="atx-affix">USD</span><span class="atx-ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></span><p class="atx-field__hint">Hint</p></div><figcaption>Label and artwork</figcaption></figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Content types</h3>
+    <div class="atx-optgrid atx-optgrid--2" aria-hidden="true">
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-control--active"><span class="atx-control__val">Auto</span><span class="atx-control__ph">complete</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint">Hint</p></div><figcaption>Plaintext</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-control--active"><span class="atx-chip">Label <span class="material-symbols-rounded" aria-hidden="true">close</span></span><span class="atx-chip">Label <span class="material-symbols-rounded" aria-hidden="true">close</span></span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint">Hint</p></div><figcaption>Tags</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Prebuilt configurations -->
+  <section class="bdt-section" aria-labelledby="prebuilt-heading">
+    <h2 id="prebuilt-heading" class="bdt-section__title">Prebuilt configurations</h2>
+    <p class="bdt-section__desc">
+      We recommend using our common component configurations whenever possible to ensure consistency and predictability
+      across our product ecosystem.
+    </p>
+    <div class="atx-optgrid atx-optgrid--4" aria-hidden="true">
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label atx-field__label--row">Label <span class="atx-count">0/100</span></p><span class="atx-control atx-control--tall"><span class="atx-control__ph">Placeholder</span></span></div><figcaption>Textarea</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-control--round"><span class="atx-ic atx-ic--lead"><span class="material-symbols-rounded" aria-hidden="true">search</span></span><span class="atx-control__ph">Placeholder</span></span></div><figcaption>Search field</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-affix">&#127482;&#127480; <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><span class="atx-control__ph">(900) 000-9999</span></span></div><figcaption>Country field</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-cc material-symbols-rounded" aria-hidden="true">credit_card</span><span class="atx-control__ph">1234 1234 1234 1234</span></span></div><figcaption>Payment card field</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-affix">Mr <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><span class="atx-control__ph">John Doe</span></span></div><figcaption>Field group</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-pin"><span class="atx-slot"></span><span class="atx-slot"></span><span class="atx-slot"></span><span class="atx-slot"></span><span class="atx-slot"></span><span class="atx-slot"></span></span></div><figcaption>PIN code</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <p class="bdt-section__desc">
+      Text fields are the most complex components in the system, providing endless configurations to fit multiple use cases.
+      Some of the most common ones include <strong>inputting personal information</strong>, <strong>searching for
+      information</strong>, <strong>message composition</strong>, <strong>entering password/security information</strong>, and
+      <strong>completing a form</strong>.
+    </p>
+    <p class="bdt-section__desc">
+      <em>If you're looking for specific guidance on any of these, we recommend checking out the other documentation pages in
+      the Input and selection category.</em>
+    </p>
+    <ul class="bdt-list">
+      <li><strong>Input personal information</strong> — Text fields can be used to collect a user's personal information. This can include name, address, phone number, email, etc.</li>
+      <li><strong>Searching for information</strong> — Text fields can also allow users to enter search terms into a text field to search for specific information within a database.</li>
+      <li><strong>Message composition</strong> — Text fields can be used to allow users to compose and send messages on the platform.</li>
+      <li><strong>Login and authentication</strong> — Text fields can be used to gather user credentials, such as usernames and passwords, for authentication purposes.</li>
+      <li><strong>Input longer form content</strong> — Use a text field to allow users to leave comments, feedback, or instructions on content.</li>
+      <li><strong>Input location data</strong> — Use text fields to collect location data like Pickup, dropoff, delivery address, airport terminal, etc.</li>
+    </ul>
+  </section>
+
+  <!-- Placeholder always visible -->
+  <section class="bdt-section" aria-labelledby="placeholder-heading">
+    <h2 id="placeholder-heading" class="bdt-section__title">Placeholder always visible</h2>
+    <p class="bdt-section__desc">
+      Placeholder text plays a crucial role in ensuring our Input components have a clear interaction target and are
+      accessible to users with different visual disabilities.
+    </p>
+    <p class="bdt-section__desc">
+      For guidelines on writing helpful Placeholder text, refer to the <a class="atx-link" href="#">Content tab</a> in the
+      documentation.
+    </p>
+    <div class="atx-stage atx-stage--narrow" aria-hidden="true">
+      <div class="atx-field"><p class="atx-field__label">Phone number</p><span class="atx-control"><span class="atx-affix">&#127482;&#127480; <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><span class="atx-control__ph">(999) 999-9999</span></span></div>
+    </div>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--do"><div class="atx-field"><p class="atx-field__label">Postcode</p><span class="atx-control"><span class="atx-control__ph">eg. 94109</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Use Placeholder text to help the user understand what type of data is expected by the field.</p>
+      </div>
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--dont"><div class="atx-field"><p class="atx-field__label">Name</p><span class="atx-control"><span class="atx-control__ph">Must match ID on file</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not put important information in the Placeholder text – it will disappear when the user starts typing. Use the Hint instead.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timely validation -->
+  <section class="bdt-section" aria-labelledby="validation-heading">
+    <h2 id="validation-heading" class="bdt-section__title">Timely validation</h2>
+    <p class="bdt-section__desc">
+      Validating user inputs in real-time as the user enters data into a text field provides instant feedback, ensuring that
+      the data entered is valid and meets the required criteria before the user submits the form.
+    </p>
+    <div class="atx-stage atx-stage--narrow" aria-hidden="true">
+      <div class="atx-field"><p class="atx-field__label">Card number</p><span class="atx-control atx-control--err"><span class="atx-cc material-symbols-rounded" aria-hidden="true">credit_card</span><span class="atx-control__val">One two three</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint atx-field__hint--err"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Card number cannot contain letter</p></div>
+    </div>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--do"><div class="atx-field"><p class="atx-field__label">Confirm email</p><span class="atx-control atx-control--active"><span class="atx-control__val">potato@gmail.com</span><span class="atx-control__ph">complete</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint atx-field__hint--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Matches previous entry</p></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Display validation messages near the associated field to make it easy for the user to understand and edit if needed.</p>
+      </div>
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--dont"><div class="atx-field"><p class="atx-field__label">Item value</p><span class="atx-control atx-control--err"><span class="atx-affix">$</span><span class="atx-control__val">36.20</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint atx-field__hint--err"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Item value cannot be over $30<br /><span class="material-symbols-rounded" aria-hidden="true">warning</span> Item value must be round number</p></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Avoid showing multiple validation messages at once, this can lead to frustration and increase the likelihood that the user will drop off.</p>
+      </div>
+    </div>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--dont"><div class="atx-field"><p class="atx-field__label">Offer length</p><span class="atx-control atx-control--active"><span class="atx-control__val">36</span><span class="atx-control__ph">complete</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span><span class="atx-affix">months</span></span><p class="atx-field__hint atx-field__hint--err">Offer cannot be longer than 12 months</p></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not remove or modify the provided styling for validation, as it's required for accessibility.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Required and optional fields -->
+  <section class="bdt-section" aria-labelledby="required-heading">
+    <h2 id="required-heading" class="bdt-section__title">Required and optional fields</h2>
+    <p class="bdt-section__desc">
+      Mark <strong>only the less common fields</strong> – if you have 5 required and 1 optional, indicate the optional field
+      to reduce unnecessary cognitive load.
+    </p>
+    <p class="bdt-section__desc">Use one of the two supported styling options:</p>
+    <ul class="bdt-list">
+      <li>Spell it out "(required)" (recommended)</li>
+      <li>Use an asterisk symbol (for long labels)</li>
+    </ul>
+    <div class="atx-stage atx-stage--narrow" aria-hidden="true">
+      <div class="atx-field"><p class="atx-field__label">E-mail (required)</p><span class="atx-control atx-control--err"><span class="atx-control__ph">E.g. name@mail.com</span><span class="atx-dot">!</span></span><p class="atx-field__hint">eg. maria@gmail.com</p></div>
+    </div>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--dont"><div class="atx-field"><p class="atx-field__label">E-mail</p><span class="atx-control"><span class="atx-control__ph">E.g. name@mail.com</span></span><p class="atx-field__hint">Required</p></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not use the Hint text to indicate whether a field is required. That space is reserved for additional information for formatting and error/success text.</p>
+      </div>
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--caution"><div class="atx-card atx-card--inline"><p class="atx-card__h atx-card__h--sm">Contact information</p><p class="atx-sub">* Required</p><div class="atx-field"><p class="atx-field__label">E-mail *</p><span class="atx-control"><span class="atx-control__ph">E.g. name@mail.com</span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">Make sure to include an explicit legend, when using an asterisk (*) to indicate a required field. This ensures better comprehension for all users.</p>
+      </div>
+    </div>
+    <div class="atx-stage atx-stage--narrow" aria-hidden="true">
+      <div class="atx-card atx-card--inline"><p class="atx-card__h atx-card__h--sm">Contact information</p><p class="atx-sub">* Required</p><div class="atx-field"><p class="atx-field__label">Full name (required)</p><span class="atx-control"><span class="atx-control__ph">E.g. Jane Doe</span></span></div><div class="atx-field"><p class="atx-field__label">E-mail *</p><span class="atx-control"><span class="atx-control__ph">E.g. name@mail.com</span></span></div></div>
+    </div>
+    <p class="bdt-dodont__caption"><span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span> Do not mix the two indicator styling options – this creates unnecessary complexity and affects user comprehension.</p>
+  </section>
+
+  <!-- Character count -->
+  <section class="bdt-section" aria-labelledby="charcount-heading">
+    <h2 id="charcount-heading" class="bdt-section__title">Character count</h2>
+    <p class="bdt-section__desc">You can define a max-character count for all Inputs, but be mindful of the type of content you need.</p>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--dont"><div class="atx-field"><p class="atx-field__label atx-field__label--row">Street address <span class="atx-count atx-count--over"><span class="material-symbols-rounded" aria-hidden="true">favorite</span> 28/24</span></p><span class="atx-control"><span class="atx-control__ph">Carolina Macqillavrylaan 182</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not restrict address length – setting a character limit can result in important information being omitted or truncated, which can negatively affect a user's experience regarding pickup/dropoff and delivery.</p>
+      </div>
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--dont"><div class="atx-field"><p class="atx-field__label atx-field__label--row">Full name <span class="atx-count atx-count--over"><span class="material-symbols-rounded" aria-hidden="true">favorite</span> 21/18</span></p><span class="atx-control"><span class="atx-control__ph">Sarah Fernandes Ribeiro</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not have a restrictive max character count on inputs collecting people's names. They can vary significantly in length and can be culturally specific.</p>
+      </div>
+    </div>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--caution"><div class="atx-field"><p class="atx-field__label atx-field__label--row">Message (required) <span class="atx-count">50/250</span></p><span class="atx-control atx-control--tall atx-control--active"><span class="atx-control__val">Thanks for supporting our business! We are delighted to hear about your positive experience…</span></span><p class="atx-field__hint atx-field__hint--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Great length!</p></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">Consider a higher character limit when restricting message composition – limiting how many characters a user can use to describe a situation happening or leave a review might prevent users from fully expressing their thoughts.</p>
+      </div>
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--do"><div class="atx-field"><p class="atx-field__label atx-field__label--row">Item description <span class="atx-count">64/100</span></p><span class="atx-control"><span class="atx-control__val">Black t-shirt that says "Uber" on the front, bought on uber.com</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use character count to help users provide concise and easy-to-read content. This applies to users setting up a name and description for a food item or naming.</p>
+      </div>
+    </div>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--dont"><div class="atx-field"><p class="atx-field__label atx-field__label--row">Budget <span class="atx-count">$2,000,000 limit</span></p><span class="atx-control"><span class="atx-affix">$</span><span class="atx-control__ph">1,400,00</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use the character count space to display secondary information. It's not a field you can use instead of a hint.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior / States -->
+  <section class="bdt-section" aria-labelledby="states-heading">
+    <h2 id="states-heading" class="bdt-section__title">Behavior</h2>
+    <h3 class="bdt-subsection__title">Prototype</h3>
+    <div class="atx-figma-embed" aria-hidden="true"><span class="atx-figma-embed__mark">&#9670;</span><p>Log in to Figma to view this file</p><span class="atx-btn atx-btn--primary atx-btn--sm">Log in</span></div>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <p class="bdt-section__desc">
+      Text field components are one of the most complex components when it comes to states – they support 13 different ones!
+      However, this doesn't mean every text field goes through all of them in a single interaction.
+    </p>
+    <div class="atx-states">
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><span class="atx-skel atx-skel--sm"></span><span class="atx-skel"></span></div></div><div class="atx-states__copy"><strong>Preloading</strong><p>A placeholder view replaces each element in the component</p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div></div><div class="atx-states__copy"><strong>Enabled</strong><p>Label text is <code class="atx-code">contentPrimary</code>. Text field background has <code class="atx-code">backgroundTertiary</code> fill and placeholder text is <code class="atx-code">contentTertiary</code>. Hint text is <code class="atx-code">contentTertiary</code></p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-control--active"><span class="atx-cursor"></span><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div></div><div class="atx-states__copy"><strong>Active</strong><p>Text field container has a 3 <code class="atx-code">borderSelected</code> outline and fill of <code class="atx-code">backgroundPrimary</code>.</p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-control--active"><span class="atx-control__val">Auto</span><span class="atx-control__ph">complete</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint">Hint</p></div></div><div class="atx-states__copy"><strong>Active-Typing</strong><p>Text field container has an 3 <code class="atx-code">borderSelected</code> outline and a fill of <code class="atx-code">backgroundPrimary</code>. User input is <code class="atx-code">contentPrimary</code>, while placeholder text or Autocomplete remains <code class="atx-code">contentTertiary</code></p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-control--err"><span class="atx-control__val">Auto</span><span class="atx-control__ph">complete</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint atx-field__hint--err"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Hint</p></div></div><div class="atx-states__copy"><strong>Error</strong><p>Text field container has an 3 <code class="atx-code">borderNegative</code> outline and <code class="atx-code">backgroundPrimary</code> fill. Hint text and supporting iconography become <code class="atx-code">contentNegative</code>.</p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-control--ok"><span class="atx-control__val">Auto</span><span class="atx-control__ph">complete</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint atx-field__hint--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Hint</p></div></div><div class="atx-states__copy"><strong>Success</strong><p>Text field container has a 3 <code class="atx-code">borderPositive</code> outline and <code class="atx-code">backgroundPrimary</code> fill. Hint text and supporting iconography become <code class="atx-code">contentPositive</code>.</p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span><span class="atx-dot atx-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span></span><p class="atx-field__hint">Hint</p></div></div><div class="atx-states__copy"><strong>Complete</strong><p>The text field receives a <code class="atx-code">circle_check</code> icon with a <code class="atx-code">contentPositive</code> fill at the trailing position.</p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span><span class="atx-dot">!</span></span><p class="atx-field__hint">Hint</p></div></div><div class="atx-states__copy"><strong>Incomplete</strong><p>The text field receives a <code class="atx-code">circle_x</code> icon with a <code class="atx-code">contentNegative</code> fill at the trailing position.</p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-st--hover"><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div></div><div class="atx-states__copy"><strong>Hover</strong><p>Text field container receives a 4% black overlay fill.</p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-st--pressed"><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div></div><div class="atx-states__copy"><strong>Pressed</strong><p>Text field container receives a 8% black overlay fill.</p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field atx-field--disabled"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div></div><div class="atx-states__copy"><strong>Disabled</strong><p>All text is <code class="atx-code">contentDisabled</code>. Container has a background fill of <code class="atx-code">contentDisabled</code>.</p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-control--readonly"><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div></div><div class="atx-states__copy"><strong>Read-only</strong><p>The container receives an 3px <code class="atx-code">borderOpaque</code> outline. All text is <code class="atx-code">contentPrimary</code></p></div></div>
+      <div class="atx-states__row"><div class="atx-states__demo" aria-hidden="true"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span><span class="atx-spinner"></span></span><p class="atx-field__hint">Hint</p></div></div><div class="atx-states__copy"><strong>Loading</strong><p>The text field receives a <code class="atx-code">Progress circle</code> (Spinner) component at the trailing position.</p></div></div>
+    </div>
+  </section>
+
+  <!-- Error/Success vs Incomplete/Complete -->
+  <section class="bdt-section" aria-labelledby="vs-validation-heading">
+    <h2 id="vs-validation-heading" class="bdt-section__title">Error/Success versus Incomplete/Complete?</h2>
+    <p class="bdt-section__desc">
+      A common confusion with text fields is around the different usage between Error/Incomplete and Success/Complete states.
+      We can break the usage down into 2 categories: Input and Field validation.
+    </p>
+    <bdl-semantic-table
+      [columns]="validationCols"
+      [data]="validationRows"
+      aria-label="Validation usage"
+    />
+    <h4 class="atx-h4">Input validation (Error/Success)</h4>
+    <p class="bdt-section__desc">
+      Use Input validation to provide continuous data validation to users, as they're typing. For example, if a form requires
+      the user to enter a valid phone number, the text field may display an error or success message depending on whether the
+      input is a valid number or not.
+    </p>
+    <div class="atx-twocol" aria-hidden="true">
+      <div class="atx-field"><p class="atx-field__label">Phone number</p><span class="atx-control atx-control--err"><span class="atx-affix">&#127482;&#127480; <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><span class="atx-control__val">(999)999-999</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint atx-field__hint--err"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Invalid phone number</p></div>
+      <div class="atx-field"><p class="atx-field__label">Phone number</p><span class="atx-control atx-control--ok"><span class="atx-affix">&#127482;&#127480; <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><span class="atx-control__val">(999)999-9999</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint atx-field__hint--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Valid phone number</p></div>
+    </div>
+    <h4 class="atx-h4">Field validation (Incomplete/Complete)</h4>
+    <p class="bdt-section__desc">
+      Use Field validation to indicate which fields have been filled out. This pattern is most commonly used to check whether
+      the field string is empty or not. It does not replace inline error validation but rather compliments it.
+    </p>
+    <div class="atx-twocol" aria-hidden="true">
+      <div class="atx-field"><p class="atx-field__label">Item value (required)</p><span class="atx-control"><span class="atx-affix">$</span><span class="atx-control__val">30</span><span class="atx-dot atx-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span></span></div>
+      <div class="atx-field"><p class="atx-field__label">Item value (required)</p><span class="atx-control"><span class="atx-affix">$</span><span class="atx-control__val">99</span><span class="atx-dot">!</span></span></div>
+    </div>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--do"><div class="atx-card atx-card--inline"><div class="atx-field"><p class="atx-field__label">Product category</p><span class="atx-control"><span class="atx-control__val">Canned goods</span><span class="atx-dot atx-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span><span class="atx-ic"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span></div><div class="atx-field"><p class="atx-field__label">Item price</p><span class="atx-control"><span class="atx-affix">$</span><span class="atx-control__val">3.99</span><span class="atx-dot atx-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Leverage Incomplete/Complete fields to help users scan a long form to focus their attention on what jobs need to be done.</p>
+      </div>
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--dont"><div class="atx-card atx-card--inline"><div class="atx-field"><p class="atx-field__label">Item description</p><span class="atx-control"><span class="atx-control__ph">Tell us more about the type of item you're sending</span><span class="atx-dot">!</span></span></div><div class="atx-field"><p class="atx-field__label">Item value</p><span class="atx-control"><span class="atx-affix">$</span><span class="atx-control__val">30.00</span><span class="atx-dot">!</span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not mark fields as "Incomplete" before a user has even interacted with them. This will make it more stressful and potentially lead to dropoff.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Disabled versus Read-only -->
+  <section class="bdt-section" aria-labelledby="vs-disabled-heading">
+    <h2 id="vs-disabled-heading" class="bdt-section__title">Disabled versus Read-only?</h2>
+    <p class="bdt-section__desc">
+      The main difference between a Disabled and Read-only attribute is that the former disables the entire input, as opposed
+      to the latter prohibits any changes to it.
+    </p>
+    <p class="bdt-section__desc"><a class="atx-link" href="#">W3 Disabled and Read-only controls →</a></p>
+    <bdl-semantic-table
+      [columns]="disabledCols"
+      [data]="disabledRows"
+      aria-label="Disabled versus read-only"
+    />
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--do"><div class="atx-card atx-card--inline atx-card--dim"><div class="atx-field"><p class="atx-field__label">Account holder's name</p><span class="atx-control"><span class="atx-control__val">Sam Goldhar</span></span></div><div class="atx-field"><p class="atx-field__label">Address</p><span class="atx-control"><span class="atx-control__val">921 Auer Orchard</span></span></div><span class="atx-btn atx-btn--primary"><span class="atx-spinner atx-spinner--inv"></span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use a Disabled state for all Input fields while submitting a form – this ensures users don't accidentally modify any field input.</p>
+      </div>
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--dont"><div class="atx-card atx-card--inline"><div class="atx-field atx-field--disabled"><p class="atx-field__label">Select tax classification</p><span class="atx-control"><span class="atx-control__val">413-61-2976</span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not use Disabled states for fields that have an input that cannot be edited, but its value still needs to be passed on Submit. Use Read only instead.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Read only versus Plaintext -->
+  <section class="bdt-section" aria-labelledby="vs-readonly-heading">
+    <h2 id="vs-readonly-heading" class="bdt-section__title">Read only versus Plaintext/List item?</h2>
+    <p class="bdt-section__desc">There are two ways to display information that's 'locked in', depending on where the user is in the flow.</p>
+    <bdl-semantic-table
+      [columns]="readonlyCols"
+      [data]="readonlyRows"
+      aria-label="Read-only versus plaintext"
+    />
+    <div class="atx-twocol-cap" aria-hidden="true">
+      <figure class="atx-opt">
+        <div class="atx-card atx-card--inline"><p class="atx-card__h atx-card__h--sm">Account information</p><p class="atx-sub">If you need to update your account information, please contact support.</p><div class="atx-field atx-field--inline2"><div><p class="atx-field__label">First name</p><span class="atx-control atx-control--readonly"><span class="atx-control__val">Pieter</span></span></div><div><p class="atx-field__label">Last name</p><span class="atx-control atx-control--readonly"><span class="atx-control__val">Rouwhorst</span></span></div></div><div class="atx-field"><p class="atx-field__label">Email</p><span class="atx-control"><span class="atx-control__ph">peter@mail.com</span></span></div></div>
+        <figcaption>Individual field data is locked</figcaption>
+      </figure>
+      <figure class="atx-opt">
+        <div class="atx-card atx-card--inline"><p class="atx-card__h atx-card__h--sm">Review account information</p><p class="atx-readrow"><span>First name</span><strong>Pieter</strong></p><p class="atx-readrow"><span>Last name</span><strong>Rouwhorst</strong></p><p class="atx-readrow"><span>Email</span><strong>pieter@mail.com</strong></p></div>
+        <figcaption>List form</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Secure (masked) content</h3>
+    <p class="bdt-section__desc">
+      Use the Secure property to enable optional content masking for sensitive/private information that should remain hidden
+      (ex: bank account, card PIN code)
+    </p>
+  </section>
+
+  <!-- Interacting with enhancers -->
+  <section class="bdt-section" aria-labelledby="enhancers-heading">
+    <h2 id="enhancers-heading" class="bdt-section__title">Interacting with enhancers</h2>
+    <p class="bdt-section__desc">
+      Depending on whether the user can interact with the enhancers or not, we categorize them into <strong>Decorative</strong>
+      and <strong>Actionable</strong> (irrespective of whether they're Artwork or Label enhancers).
+    </p>
+    <h4 class="atx-h4">Actionable</h4>
+    <p class="bdt-section__desc">Actionable enhancers are used to provide additional functionality to a text field, improving its efficiency and overall usability.</p>
+    <div class="atx-stage atx-stage--narrow" aria-hidden="true">
+      <div class="atx-field"><p class="atx-field__label">Debit card number</p><span class="atx-control"><span class="atx-cc material-symbols-rounded" aria-hidden="true">credit_card</span><span class="atx-control__val">1234 1234 1234 1234</span><span class="atx-ic material-symbols-rounded" aria-hidden="true">photo_camera</span></span></div>
+    </div>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--do"><div class="atx-field"><p class="atx-field__label">Flight number</p><span class="atx-control"><span class="atx-ic atx-ic--lead material-symbols-rounded" aria-hidden="true">flight</span><span class="atx-control__val">UA 1212</span><span class="atx-affix atx-affix--action">Paste</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Provide additional, faster ways of inputting data (Scanning a debit card, pasting a flight number etc.)</p>
+      </div>
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--do"><div class="atx-stack"><span class="atx-control atx-control--round"><span class="atx-ic atx-ic--lead"><span class="material-symbols-rounded" aria-hidden="true">search</span></span><span class="atx-control__ph">Search resturants</span></span><span class="atx-control atx-control--round"><span class="atx-ic atx-ic--lead material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="atx-control__val">Sushi</span></span><span class="atx-control atx-control--round"><span class="atx-ic atx-ic--lead material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="atx-control__val">California roll</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Streamline multi-level navigation patterns by replacing decorative enhancers.</p>
+      </div>
+    </div>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--caution"><div class="atx-field"><span class="atx-control atx-control--active"><span class="atx-ic atx-ic--lead material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="atx-control__val">…nkatsu ramen</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span><span class="atx-affix atx-affix--action">Paste</span><span class="atx-ic material-symbols-rounded" aria-hidden="true">photo_camera</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">Use actionable enhancers sparingly. Additional actions increase the chances of accidentally performing a task, and reduce the space for the actual input (usually causing overflow).</p>
+      </div>
+    </div>
+    <h4 class="atx-h4">Decorative enhancers</h4>
+    <div class="atx-stage atx-stage--narrow" aria-hidden="true">
+      <div class="atx-field"><p class="atx-field__label">Owner</p><span class="atx-control"><span class="atx-avatar atx-avatar--xs"></span><span class="atx-control__ph">Ruth Spencer</span></span></div>
+    </div>
+    <div class="atx-dodont">
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--do"><div class="atx-stack"><div class="atx-seg"><span class="atx-seg__on"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span> One way</span><span class="atx-seg__off"><span class="material-symbols-rounded" aria-hidden="true">sync_alt</span> Round trip</span></div><span class="atx-control"><span class="atx-ic atx-ic--lead material-symbols-rounded" aria-hidden="true">trip_origin</span><span class="atx-control__ph">Home</span></span><span class="atx-control atx-control--active"><span class="atx-ic atx-ic--lead material-symbols-rounded" aria-hidden="true">square</span><span class="atx-control__ph">Dropoff location</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Provide visual context and differentiation between otherwise similar looking text fields. Specially if the visual elements are used in other places in the flow and have high recognizability.</p>
+      </div>
+      <div class="atx-dodont__item">
+        <div class="atx-stage atx-stage--do"><div class="atx-field"><p class="atx-field__label">Word count guidelines</p><span class="atx-control"><span class="atx-control__val">24</span><span class="atx-affix">characters</span></span></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Since decorative enhancers are non interactable, they can be used to display secondary text that supports the main text field input data.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <h3 class="bdt-subsection__title">Input container</h3>
+    <p class="bdt-section__desc">
+      Text fields respond to longer input (for both plaintext and tags content types) in 2 ways – by truncating or allowing
+      for vertical overflow.
+    </p>
+    <div class="atx-twocol-cap" aria-hidden="true">
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-control--active"><span class="atx-control__val atx-trunc">…string about potatoes keeps going</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint">Hint</p></div><figcaption><strong>Leading truncation</strong> As the cursor reaches the right field edge, text longer than the input line automatically scrolls left.</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><p class="atx-field__label">Label</p><span class="atx-control atx-control--active atx-control--tall"><span class="atx-control__val">This is a super long string about…</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span><p class="atx-field__hint">Hint</p></div><figcaption><strong>Overflow</strong> Text field overflow can also be set to expand vertically, as text wraps onto a new line.</figcaption></figure>
+    </div>
+    <div class="bdt-callout bdt-callout--warning">
+      <strong>Vertical overflow vs Text area</strong> — Use the vertical overflow sparingly – although we allow for a text
+      field to wrap to multiple line, we do not recommend using it for long-form input.
+    </div>
+    <h3 class="bdt-subsection__title">Hint</h3>
+    <div class="atx-twocol-cap" aria-hidden="true">
+      <figure class="atx-opt"><div class="atx-field"><span class="atx-control"><span class="atx-ic atx-ic--lead"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Lorem ipsum dolor sit amet, consectetur</p></div><figcaption>1 line</figcaption></figure>
+      <figure class="atx-opt"><div class="atx-field"><span class="atx-control"><span class="atx-ic atx-ic--lead"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus dui facilisis mauris nunc/</p></div><figcaption>2 lines</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div class="atx-bp atx-bp--magenta" aria-hidden="true">
+      <span class="atx-bp__badge atx-bp__badge--magenta">Compact / Small / Margins off (320 to 599)</span>
+      <div class="atx-bp__cols atx-bp__cols--magenta"></div>
+      <div class="atx-field atx-bp__field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div>
+      <div class="atx-field atx-bp__field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div>
+    </div>
+    <p class="atx-caption">Full width / Single column layout</p>
+    <h3 class="bdt-subsection__title">Medium</h3>
+    <div class="atx-bp atx-bp--green" aria-hidden="true">
+      <span class="atx-bp__badge atx-bp__badge--green">Compact / Medium / Margins off (600-1135)</span>
+      <div class="atx-bp__cols atx-bp__cols--green"></div>
+      <div class="atx-field atx-bp__field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div>
+      <div class="atx-field atx-bp__field"><p class="atx-field__label">Label</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span></span><p class="atx-field__hint">Hint</p></div>
+    </div>
+    <p class="atx-caption">Full width layout</p>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+    <div class="atx-ex-grid" aria-hidden="true">
+      <figure class="atx-ex">
+        <div class="atx-phone atx-phone--inline">
+          <div class="atx-phone__body">
+            <div class="atx-field"><p class="atx-field__label">Card number</p><span class="atx-control atx-control--active"><span class="atx-cc material-symbols-rounded" aria-hidden="true">credit_card</span><span class="atx-control__val">1234 5678 1234 5678</span><span class="atx-ic atx-ic--clear"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></span></div>
+            <div class="atx-twocol"><div class="atx-field"><p class="atx-field__label">Exp. date</p><span class="atx-control"><span class="atx-control__ph">MM/YY</span><span class="atx-dot">?</span></span></div><div class="atx-field"><p class="atx-field__label">CVV</p><span class="atx-control"><span class="atx-control__ph">123</span><span class="atx-dot">?</span></span></div></div>
+            <div class="atx-field"><p class="atx-field__label">Country</p><span class="atx-control"><span class="atx-control__val">Netherlands</span><span class="atx-ic"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span></div>
+            <span class="atx-btn atx-btn--primary">Add card</span>
+          </div>
+          <div class="atx-keypad"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span></span><span>0</span><span><span class="material-symbols-rounded" aria-hidden="true">backspace</span></span></div>
+        </div>
+        <figcaption class="atx-ex__cap">Add card</figcaption>
+      </figure>
+      <figure class="atx-ex">
+        <div class="atx-phone atx-phone--inline">
+          <div class="atx-map atx-map--sm"></div>
+          <div class="atx-phone__body">
+            <p class="atx-card__h atx-card__h--sm">1725 3rd St, San Francisco, CA 94158</p>
+            <div class="atx-field"><p class="atx-field__label">Apt/Suite/Floor</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span></span></div>
+            <div class="atx-field"><p class="atx-field__label">Building name</p><span class="atx-control"><span class="atx-control__ph">Placeholder</span></span></div>
+            <p class="atx-card__label">Delivery options</p>
+            <div class="atx-seg"><span class="atx-seg__on"><span class="material-symbols-rounded" aria-hidden="true">door_front</span> Leave at door</span><span class="atx-seg__off">Meet at door</span></div>
+            <span class="atx-btn atx-btn--primary">Save and continue</span>
+          </div>
+        </div>
+        <figcaption class="atx-ex__cap">Eats Address entry</figcaption>
+      </figure>
+    </div>
+    <div class="atx-ex-grid atx-ex-grid--wide" aria-hidden="true">
+      <figure class="atx-ex">
+        <div class="atx-dash">
+          <div class="atx-dash__top"><span class="atx-dash__brand">Uber Eats Manager</span><span class="atx-avatar atx-avatar--xs"></span></div>
+          <div class="atx-dash__body">
+            <div class="atx-dash__nav"><span></span><span></span><span></span><span></span></div>
+            <div class="atx-dash__main">
+              <p class="atx-card__h atx-card__h--sm">Create auto reply</p>
+              <p class="atx-card__label">Message (required) <span class="atx-count">50/100</span></p>
+              <span class="atx-control atx-control--tall atx-control--active"><span class="atx-control__val">Thanks for supporting our business! We are delighted to hear about your positive experience. At <span class="atx-chip atx-chip--sm">Store name <span class="material-symbols-rounded" aria-hidden="true">close</span></span> we always aim for the best…</span></span>
+              <p class="atx-field__hint atx-field__hint--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Great length!</p>
+            </div>
+          </div>
+        </div>
+        <figcaption class="atx-ex__cap">Uber Eats Manager auto reply</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="atx-related">
+      <a class="atx-related__item" routerLink="/bdl/document/input-control/select">Select</a>
+      <a class="atx-related__item" routerLink="/bdl/document/input-control/pin-code">PIN code</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/switch">&#8592; Switch</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/mask">Mask &#8594;</a>
+  </nav>
+
+</article>

@@ -1,0 +1,39 @@
+// SelectButton — estilos via tokens --bdl-*; cor de marca em --bdl-destaque.
+bdl-select-button {
+  .select-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4375rem 1rem;
+    font: var(--bdl-font-LabelSmall); // 500 14px/16px (~.875rem)
+    color: var(--bdl-content-primary);
+    background: none;
+    border: 1px solid var(--bdl-border-transparent);
+    border-radius: 2rem;
+    cursor: pointer;
+    white-space: nowrap;
+    transition:
+      background var(--bdl-timing-150) var(--bdl-ease-out),
+      border-color var(--bdl-timing-150) var(--bdl-ease-out),
+      color var(--bdl-timing-150) var(--bdl-ease-out);
+
+    &:hover {
+      background: var(--bdl-overlay-hover);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--bdl-destaque);
+      outline-offset: 2px;
+    }
+
+    &--selected {
+      background: var(--bdl-destaque);
+      border-color: var(--bdl-destaque);
+      color: var(--bdl-destaque-text);
+
+      &:hover {
+        background: var(--bdl-destaque);
+      }
+    }
+  }
+}

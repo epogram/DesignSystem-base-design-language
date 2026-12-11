@@ -1,0 +1,161 @@
+<div class="bdl-home">
+  <!-- ── Hero ─────────────────────────────────────────────────────────────── -->
+  <section class="bdl-home__hero">
+    <div class="bdl-home__hero-glow" aria-hidden="true"></div>
+    <div class="bdl-home__hero-wordmark" aria-hidden="true">Move</div>
+
+    <p class="bdl-home__eyebrow">
+      <span class="bdl-home__eyebrow-dot" aria-hidden="true"></span>
+      Design System · Base Web
+    </p>
+
+    <h1 class="bdl-home__title">
+      A fundação para iniciar, evoluir e
+      <span class="bdl-home__title-accent">unificar produtos web.</span>
+    </h1>
+
+    <p class="bdl-home__lead">
+      Um laboratório Angular que reimplementa o Base Web da Uber com signals, OnPush e
+      estilização por design tokens. O Design System faz o trabalho pesado — acessibilidade
+      como cidadã de primeira classe, temas claro e escuro e direção LTR/RTL prontos para uso.
+    </p>
+
+    <div class="bdl-home__cta">
+      <bdl-button kind="primary" size="large" (buttonClick)="go('components')">
+        Explorar componentes
+      </bdl-button>
+      <bdl-button kind="secondary" size="large" (buttonClick)="go('design-system/styles/design-tokens')">
+        Ver design tokens
+      </bdl-button>
+    </div>
+
+    <dl class="bdl-home__meta">
+      <div class="bdl-home__meta-item">
+        <dt>Versão</dt>
+        <dd>v18.1.0</dd>
+      </div>
+      <div class="bdl-home__meta-item">
+        <dt>Stack</dt>
+        <dd>Angular · signals</dd>
+      </div>
+      <div class="bdl-home__meta-item">
+        <dt>Status</dt>
+        <dd>
+          <span class="bdl-home__pill">Eng beta</span>
+        </dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ── Stats ────────────────────────────────────────────────────────────── -->
+  <section class="bdl-home__stats" aria-label="Números do Design System">
+    @for (stat of stats; track stat.label) {
+      <div class="bdl-home__stat">
+        <span class="bdl-home__stat-value">{{ stat.value }}</span>
+        <span class="bdl-home__stat-label">{{ stat.label }}</span>
+      </div>
+    }
+  </section>
+
+  <!-- ── Pillars ──────────────────────────────────────────────────────────── -->
+  <section class="bdl-home__section" aria-labelledby="pillars-heading">
+    <header class="bdl-home__section-head">
+      <h2 id="pillars-heading" class="bdl-home__section-title">Por que este Design System</h2>
+      <p class="bdl-home__section-desc">
+        Decisões de fundamentos que se pagam em escala — menos retrabalho, mais consistência.
+      </p>
+    </header>
+
+    <ul class="bdl-home__pillars">
+      @for (pillar of pillars; track pillar.title) {
+        <li class="bdl-home__pillar">
+          <span class="bdl-home__pillar-icon material-symbols-rounded" aria-hidden="true">
+            {{ pillar.icon }}
+          </span>
+          <h3 class="bdl-home__pillar-title">{{ pillar.title }}</h3>
+          <p class="bdl-home__pillar-text">{{ pillar.text }}</p>
+        </li>
+      }
+    </ul>
+  </section>
+
+  <!-- ── Categories ───────────────────────────────────────────────────────── -->
+  <section class="bdl-home__section" aria-labelledby="categories-heading">
+    <header class="bdl-home__section-head">
+      <h2 id="categories-heading" class="bdl-home__section-title">Explore por categoria</h2>
+      <p class="bdl-home__section-desc">
+        Da fundação visual ao produto inclusivo — tudo documentado e navegável.
+      </p>
+    </header>
+
+    <div class="bdl-home__categories">
+      @for (cat of categories; track cat.link) {
+        <a class="bdl-home__category" [routerLink]="link(cat.link)">
+          <span class="bdl-home__category-icon material-symbols-rounded" aria-hidden="true">
+            {{ cat.icon }}
+          </span>
+          <span class="bdl-home__category-body">
+            <span class="bdl-home__category-title">{{ cat.title }}</span>
+            <span class="bdl-home__category-text">{{ cat.text }}</span>
+          </span>
+          <span class="bdl-home__category-arrow material-symbols-rounded" aria-hidden="true">
+            arrow_forward
+          </span>
+        </a>
+      }
+    </div>
+  </section>
+
+  <!-- ── Palette ──────────────────────────────────────────────────────────── -->
+  <section class="bdl-home__section" aria-labelledby="palette-heading">
+    <header class="bdl-home__section-head">
+      <h2 id="palette-heading" class="bdl-home__section-title">Paleta semântica</h2>
+      <p class="bdl-home__section-desc">
+        Cada cor é um token — trocar o tema é reatribuir variáveis, não reescrever componentes.
+      </p>
+    </header>
+
+    <ul class="bdl-home__palette">
+      @for (sw of palette; track sw.name) {
+        <li
+          class="bdl-home__swatch"
+          [class.bdl-home__swatch--dark-text]="!sw.onColor"
+          [style.--swatch-color]="'var(' + sw.varName + ')'"
+        >
+          <span class="bdl-home__swatch-chip" aria-hidden="true"></span>
+          <span class="bdl-home__swatch-name">{{ sw.name }}</span>
+          <span class="bdl-home__swatch-hex">{{ sw.hex }}</span>
+        </li>
+      }
+    </ul>
+  </section>
+
+  <!-- ── Component groups ─────────────────────────────────────────────────── -->
+  <section class="bdl-home__section" aria-labelledby="groups-heading">
+    <header class="bdl-home__section-head">
+      <h2 id="groups-heading" class="bdl-home__section-title">61 componentes, organizados</h2>
+      <p class="bdl-home__section-desc">
+        Da entrada de dados às superfícies — cobrimos o ciclo completo de uma interface.
+      </p>
+    </header>
+
+    <div class="bdl-home__groups">
+      @for (group of componentGroups; track group.label) {
+        <a class="bdl-home__group" [routerLink]="link('components')">
+          <span class="bdl-home__group-count">{{ group.count }}</span>
+          <span class="bdl-home__group-label">{{ group.label }}</span>
+        </a>
+      }
+    </div>
+  </section>
+
+  <!-- ── Final CTA ────────────────────────────────────────────────────────── -->
+  <section class="bdl-home__cta-band" aria-labelledby="cta-heading">
+    <div class="bdl-home__cta-band-glow" aria-hidden="true"></div>
+    <h2 id="cta-heading" class="bdl-home__cta-band-title">Pronto para começar?</h2>
+    <p class="bdl-home__cta-band-text">
+      Mergulhe na galeria de componentes e veja o Design System em ação.
+    </p>
+    <bdl-button kind="primary" size="large" (buttonClick)="go('components')">Abrir a galeria</bdl-button>
+  </section>
+</div>

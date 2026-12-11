@@ -1,0 +1,471 @@
+<article class="bdt-page atb">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Action</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Timed button</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Timed buttons are used as a variation of our rectangle buttons. The main difference is that, unlike standard ones, timed
+      buttons auto-advance the user after a finite amount of time (usually a few seconds).
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="atb-hero" aria-hidden="true">
+    <div class="atb-hero__pattern"></div>
+    <div class="atb-card atb-hero__card">
+      <p class="atb-card__h">…but has a faster pickup</p>
+      <p class="atb-prose">
+        Learn about our taxis during your ride. By choosing <strong>accept</strong>, or advancing the timer to expire, you
+        consent to ride in a Taxi. <a class="atb-link" href="#">Learn more</a>.
+      </p>
+      <span class="atb-btn atb-btn--primary atb-btn--p60">Confirm <span class="atb-btn__timer">(0:10)</span></span>
+      <span class="atb-btn atb-btn--bare">No thanks</span>
+      <span class="atb-grabber"></span>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Timer button, countdown button, offer button, auto-advance timer</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      The timed button closely follows the anatomy of a standard Base rectangle button. The two main differences are that the
+      timed button includes a second label for the timer and an overlay to indicate timer progress. All of the elements below
+      are required. An optional leading and trailing icon can be added as well.
+    </p>
+
+    <div class="atb-anatomy" aria-hidden="true">
+      <div class="atb-anatomy__labels">
+        <span class="atb-anno atb-anno--accent">Label<br /><em>(Required)</em></span>
+        <span class="atb-anno atb-anno--accent">Timer<br /><em>(Required)</em></span>
+      </div>
+      <div class="atb-anatomy__mid">
+        <span class="atb-anno atb-anno--accent atb-anno--right">Timer<br />progress<br /><em>(Required)</em></span>
+        <span class="atb-btn atb-btn--primary atb-btn--p60 atb-anatomy__btn">Label <span class="atb-btn__timer">(0:00)</span></span>
+      </div>
+      <span class="atb-anno atb-anno--accent atb-anatomy__base">Base container<br /><em>(Required)</em></span>
+    </div>
+  </section>
+
+  <!-- Iconography -->
+  <section class="bdt-section" aria-labelledby="iconography-heading">
+    <h2 id="iconography-heading" class="bdt-section__title">Iconography</h2>
+    <div class="atb-optgrid atb-optgrid--3" aria-hidden="true">
+      <figure class="atb-opt">
+        <div class="atb-iconstage"><span class="atb-btn atb-btn--primary atb-btn--p60"><span class="atb-ic material-symbols-rounded" aria-hidden="true">favorite</span> Label <span class="atb-btn__timer">(0:00)</span></span></div>
+        <figcaption>Leading</figcaption>
+      </figure>
+      <figure class="atb-opt">
+        <div class="atb-iconstage"><span class="atb-btn atb-btn--primary atb-btn--p60 atb-btn--between">Label <span class="atb-btn__timer">(0:00)</span><span class="atb-ic material-symbols-rounded" aria-hidden="true">arrow_forward</span></span></div>
+        <figcaption>Trailing</figcaption>
+      </figure>
+      <figure class="atb-opt">
+        <div class="atb-iconstage"><span class="atb-btn atb-btn--primary atb-btn--p60 atb-btn--between"><span class="atb-ic material-symbols-rounded" aria-hidden="true">favorite</span> Label <span class="atb-btn__timer">(0:00)</span><span class="atb-ic material-symbols-rounded" aria-hidden="true">arrow_forward</span></span></div>
+        <figcaption>Leading and trailing</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Timed buttons should be used sparingly to notify users that the current screen that they are on requires their immediate
+      and timely attention
+    </p>
+
+    <h3 class="bdt-subsection__title">Optional actions</h3>
+    <div class="bdt-callout bdt-callout--warning">
+      If misused, timed buttons can cause more harm than good. Ensure usage of these buttons is tied only to optional flows and
+      actions and not interacting with them will cause no degradation in the overall quality of our products, services, or
+      experiences.
+    </div>
+  </section>
+
+  <!-- Use cases -->
+  <section class="bdt-section" aria-labelledby="use-cases-heading">
+    <h2 id="use-cases-heading" class="bdt-section__title">Use cases</h2>
+
+    <div class="atb-cols">
+      <div class="atb-col">
+        <div class="atb-cols atb-cols--tight" aria-hidden="true">
+          <div class="atb-stage">
+            <div class="atb-card atb-card--inline">
+              <div class="atb-card__art"></div>
+              <p class="atb-card__h atb-card__h--sm">Want to ride in a taxi?</p>
+              <p class="atb-prose">We're partnering with NYC taxis to provide faster trips in your area. A few things you need to know.</p>
+              <span class="atb-btn atb-btn--primary atb-btn--p40">Confirm <span class="atb-btn__timer">(0:10)</span></span>
+            </div>
+          </div>
+          <div class="atb-stage">
+            <div class="atb-card atb-card--inline atb-card--accent">
+              <p class="atb-field"><span><span class="material-symbols-rounded" aria-hidden="true">person</span> Uber</span><span class="atb-accent-text">For you</span></p>
+              <p class="atb-card__display">$12.50 <span class="atb-up material-symbols-rounded" aria-hidden="true">arrow_upward</span></p>
+              <p class="atb-phone__sub"><span class="material-symbols-rounded filled" aria-hidden="true">star</span> 4.95 &nbsp; <span class="material-symbols-rounded" aria-hidden="true">check</span> Verified</p>
+              <p class="atb-phone__sub">Viagem de 17 minutos (4.1 km)</p>
+              <p class="atb-phone__sub">Citrus Ave, Daly City</p>
+              <p class="atb-phone__sub">Cra. 22b, Atahualpa · City Hall, San Francisco</p>
+              <span class="atb-btn atb-btn--primary atb-btn--p25">Accept request <span class="atb-btn__timer">(0:08)</span></span>
+            </div>
+          </div>
+        </div>
+        <h4 class="atb-h4">Timed offers</h4>
+        <p class="bdt-section__desc">Help users make a decision between two products, tradeoff between speed and cost, etc.</p>
+      </div>
+
+      <div class="atb-col">
+        <div class="atb-stage" aria-hidden="true">
+          <div class="atb-card atb-card--inline">
+            <p class="atb-card__h atb-card__h--sm">Placing order</p>
+            <p class="atb-field"><span><span class="material-symbols-rounded" aria-hidden="true">check_circle</span> 1455 Market St.<br />Meet outside</span></p>
+            <p class="atb-field"><span><span class="material-symbols-rounded" aria-hidden="true">check_circle</span> Your order, Alex</span></p>
+            <p class="atb-field"><span><strong>1</strong> Mango chicken<br /><span class="atb-phone__sub">Allergy requests</span></span></p>
+            <p class="atb-field"><span><strong>1</strong> Coconut rice<br /><span class="atb-phone__sub">Allergy requests · Special instructions</span></span></p>
+            <span class="atb-btn atb-btn--primary atb-btn--p60">Undo <span class="atb-btn__timer">(0:12)</span></span>
+          </div>
+        </div>
+        <h4 class="atb-h4">Focus on tasks at hand</h4>
+        <p class="bdt-section__desc">
+          Increase user productivity by enabling quick auto-confirmation on actions that are extremely familiar, have a low
+          learning curve and a low decline/dropoff rate.
+        </p>
+      </div>
+    </div>
+
+    <div class="atb-cols">
+      <div class="atb-col">
+        <div class="atb-stage" aria-hidden="true">
+          <div class="atb-card atb-card--inline atb-card--center">
+            <span class="atb-check-circle material-symbols-rounded" aria-hidden="true">check</span>
+            <p class="atb-card__h atb-card__h--sm">Email sent!</p>
+            <p class="atb-prose atb-prose--center">We sent the vehicle inspection form to steve@gmail.com</p>
+            <span class="atb-btn atb-btn--disabled">Resend email <span class="atb-btn__timer">(0:25)</span></span>
+          </div>
+        </div>
+        <h4 class="atb-h4">Use timeout to limit actions</h4>
+        <p class="bdt-section__desc">Timed buttons can be used to limit the number of times a user can take a certain action.</p>
+      </div>
+      <div class="atb-col">
+        <h4 class="atb-h4">Create a buffer to reverse action</h4>
+        <p class="bdt-section__desc">
+          Allow users, who realize they made a mistake or change their mind, to cancel an action within a certain amount of
+          time after it has been triggered.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Continuous transparency -->
+  <section class="bdt-section" aria-labelledby="transparency-heading">
+    <h2 id="transparency-heading" class="bdt-section__title">Continuous transparency</h2>
+    <p class="bdt-section__desc">
+      Use the provided numerical countdown to reinforce how much time a user has left to take action and ensure all users can
+      comprehend it (incl. screen readers).
+    </p>
+    <div class="bdt-callout bdt-callout--warning">
+      <strong>This is especially important for accessibility.</strong> Users with cognitive disabilities find it even harder
+      to decide when time limits are unclear. Users with visual impairments cannot see the visual affordance, so the remaining
+      explicit time makes this button accessible to them with a screen reader.
+    </div>
+
+    <div class="atb-stage atb-stage--narrow" aria-hidden="true">
+      <div class="atb-card atb-card--inline">
+        <div class="atb-card__art atb-card__art--shop"></div>
+        <p class="atb-card__h atb-card__h--sm">This is a shopping order</p>
+        <p class="atb-prose">You can make purchases using your Plus Card.</p>
+        <span class="atb-btn atb-btn--primary atb-btn--p60">Accept Shop &amp; Pay trip <span class="atb-btn__timer">(0:12)</span></span>
+        <span class="atb-btn atb-btn--bare">Decline</span>
+      </div>
+    </div>
+
+    <div class="atb-dodont">
+      <div class="atb-dodont__item">
+        <div class="atb-stage atb-stage--dont" aria-hidden="true">
+          <span class="atb-btn atb-btn--primary">Resend code</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Solely using visual indicators to communicate time sensitivity will be challenging for users with some cognitive disabilities, as well as users with vision impairments.</p>
+      </div>
+      <div class="atb-dodont__item">
+        <div class="atb-stage atb-stage--dont" aria-hidden="true">
+          <span class="atb-btn atb-btn--primary atb-btn--p60 atb-btn--twoline">Resend code<br /><span class="atb-btn__timer">(0:12)</span></span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Two line layout are strictly reserved for localization &amp; dynamic type and should not be used otherwise.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Asking for more time -->
+  <section class="bdt-section" aria-labelledby="more-time-heading">
+    <h2 id="more-time-heading" class="bdt-section__title">Asking for more time</h2>
+    <p class="bdt-section__desc">
+      We highly encourage thinking about ways to enable users to set their preferences when it comes to time – whether that's
+      asking for extended timers or disabling them completely.
+    </p>
+    <p class="bdt-section__desc">There are a few ways a user should ask for more time:</p>
+
+    <h3 class="bdt-subsection__title">Explicit action</h3>
+    <p class="bdt-section__desc">One way to allow for more time is to present a visible trigger to extend the remaining time.</p>
+    <div class="bdt-callout bdt-callout--warning">
+      Talk to your engineers before implementing this pattern – although easy in Figma, it might be challenging to implement
+      on products where the time is being sent from the backend.
+    </div>
+    <div class="atb-stage atb-stage--narrow" aria-hidden="true">
+      <div class="atb-stack">
+        <span class="atb-btn atb-btn--secondary">Use 3rd party navigation</span>
+        <span class="atb-btn atb-btn--primary atb-btn--p60">Use Uber navigation <span class="atb-btn__timer">(0:15)</span></span>
+        <span class="atb-btn atb-btn--bare">I need more time (+0:15)</span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Setting preferences</h3>
+    <p class="bdt-section__desc">
+      Users should be able to set a preference on a product or system level to define their needs when it comes to time.
+    </p>
+    <div class="atb-cols">
+      <div class="atb-col">
+        <div class="atb-stage" aria-hidden="true">
+          <div class="atb-stack">
+            <p class="atb-field"><span class="atb-ctrl atb-ctrl--on material-symbols-rounded" aria-hidden="true">check</span> Remember my selection</p>
+            <span class="atb-btn atb-btn--secondary">Use 3rd party navigation</span>
+            <span class="atb-btn atb-btn--primary">Use Uber navigation</span>
+          </div>
+        </div>
+        <h4 class="atb-h4">FTUX</h4>
+        <p class="bdt-section__desc">
+          Consider using a regular button the first time you introduce a new experience (that a user will continue to see
+          frequently) and give them the option to save their preference for next time.
+        </p>
+      </div>
+      <div class="atb-col">
+        <div class="atb-stage" aria-hidden="true">
+          <div class="atb-stack">
+            <span class="atb-btn atb-btn--secondary">Use 3rd party navigation</span>
+            <span class="atb-btn atb-btn--primary atb-btn--p60">Use Uber navigation <span class="atb-btn__timer">(0:15)</span></span>
+          </div>
+        </div>
+        <h4 class="atb-h4">Returning user</h4>
+        <p class="bdt-section__desc">
+          During their next session, you can switch out the preferred choice to the saved preference and use a timed button to
+          auto-advance them. Don't forget to create a place for them to change their preference!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Figma component how-to -->
+  <section class="bdt-section" aria-labelledby="figma-heading">
+    <h2 id="figma-heading" class="bdt-section__title">Figma component how-to</h2>
+    <p class="bdt-section__desc">
+      To mimic how far the timer has progressed, you can modify the <code class="atb-code">Inner Shadow</code> property as shown
+      below.
+    </p>
+
+    <div class="atb-figma" aria-hidden="true">
+      <div class="atb-figma__panel">
+        <p class="atb-figma__title">Inner shadow <span><span class="material-symbols-rounded" aria-hidden="true">menu</span> <span class="material-symbols-rounded" aria-hidden="true">close</span></span></p>
+        <div class="atb-figma__grid">
+          <span>X</span><span>-164</span><span>Blur</span><span>0</span>
+          <span>Y</span><span>0</span><span>Spread</span><span>0</span>
+          <span class="atb-figma__hex">FFFFFF</span><span>20%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="atb-progrows" aria-hidden="true">
+      <div class="atb-progrow"><span class="atb-mono-cap">x offset = -288</span><span class="atb-btn atb-btn--primary atb-btn--p10">Label <span class="atb-btn__timer">(0:00)</span></span></div>
+      <div class="atb-progrow"><span class="atb-mono-cap">x offset = -164</span><span class="atb-btn atb-btn--primary atb-btn--p60">Label <span class="atb-btn__timer">(0:00)</span></span></div>
+      <div class="atb-progrow"><span class="atb-mono-cap">x offset = -24</span><span class="atb-btn atb-btn--primary atb-btn--p90">Label <span class="atb-btn__timer">(0:00)</span></span></div>
+    </div>
+    <p class="atb-caption">Example of different timing progression</p>
+  </section>
+
+  <!-- Behavior / States -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <div class="atb-states" aria-hidden="true">
+      <div class="atb-states__row">
+        <span class="atb-btn atb-btn--ghost"></span>
+        <div class="atb-states__copy"><strong>Preloading</strong><p>Preloading states indicate an interim state when the content within the element is being loaded. The loading state for most image and text content uses a placeholder component</p></div>
+      </div>
+      <div class="atb-states__row">
+        <span class="atb-btn atb-btn--primary atb-btn--p60">Label <span class="atb-btn__timer">(0:00)</span></span>
+        <div class="atb-states__copy"><strong>Enabled</strong><p>A timed button is counting down right away in the enabled state before a user interacts with it.</p></div>
+      </div>
+      <div class="atb-states__row">
+        <span class="atb-btn atb-btn--primary atb-btn--p60 atb-st--pressed">Label <span class="atb-btn__timer">(0:00)</span></span>
+        <div class="atb-states__copy"><strong>Pressed / Mousedown</strong><p>Text and icons: <code class="atb-code">contentInversePrimary</code><br />Container: <code class="atb-code">backgroundInversePrimary</code> + 20% white overlay</p></div>
+      </div>
+      <div class="atb-states__row">
+        <span class="atb-btn atb-btn--primary atb-btn--p60 atb-st--focus">Label <span class="atb-btn__timer">(0:00)</span></span>
+        <div class="atb-states__copy"><strong>Focus</strong><p>Text and icons: <code class="atb-code">contentInversePrimary</code><br />Container: <code class="atb-code">backgroundInversePrimary</code><br />Outline: <code class="atb-code">3px borderAccent</code></p></div>
+      </div>
+      <div class="atb-states__row">
+        <span class="atb-btn atb-btn--disabled">Label <span class="atb-btn__timer">(0:00)</span></span>
+        <div class="atb-states__copy"><strong>Disabled</strong><p>Text and icons: <code class="atb-code">contentStateDisabled</code><br />Container: <code class="atb-code">backgroundStateDisabled</code></p></div>
+      </div>
+      <div class="atb-states__row">
+        <span class="atb-btn atb-btn--primary atb-btn--loading"><span class="atb-spinner"></span></span>
+        <div class="atb-states__copy"><strong>Loading</strong><p>Container: <code class="atb-code">backgroundInversePrimary</code><br />Spinner matches icon size for Large Button</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proactive versus timeout -->
+  <section class="bdt-section" aria-labelledby="proactive-heading">
+    <h2 id="proactive-heading" class="bdt-section__title">Moving forward/backward in the flow</h2>
+    <h3 class="bdt-subsection__title">Proactive versus timeout interaction</h3>
+    <p class="bdt-section__desc">
+      Users can tap or click a timed button or do nothing as the timer completes. Both result in the timed button's action
+      being executed
+    </p>
+    <h4 class="atb-h4">Proactive</h4>
+    <p class="bdt-section__desc">
+      If a user wants to proactively choose the auto-advance action before the timer is up, let them. This helps them feel in
+      control and doesn't stop them from moving forward in the flow.
+    </p>
+    <h4 class="atb-h4">Timeout</h4>
+    <p class="bdt-section__desc">Once the timer has reached 0, the action bound to the timed button will be taken on behalf of the user.</p>
+  </section>
+
+  <!-- Motion and timing -->
+  <section class="bdt-section" aria-labelledby="motion-heading">
+    <h2 id="motion-heading" class="bdt-section__title">Motion and timing</h2>
+    <p class="bdt-section__desc">
+      When using timed buttons, ensure that the larger UI presentation layer they are part of is on the screen long enough for
+      all users to decide and acknowledge the change.
+    </p>
+    <div class="bdt-callout bdt-callout--warning">
+      Timing is crucial for users with disabilities, where having a shorter timer can contribute to a negative experience.
+    </div>
+
+    <h3 class="bdt-subsection__title">Use case</h3>
+    <ul class="bdt-list">
+      <li>People with physical disabilities often need more time to react, interact with screens, and complete activities.</li>
+      <li>People with low vision need more time to locate things on the screen and to read them.</li>
+      <li>People who are blind and using a screen reader may often need more time to have things read out loud, orient themselves, understand screen layouts, find information, and operate controls.</li>
+      <li>And then people who are deaf and communicate in sign language may need more time to read the information when it's printed in text because their first language might be sign language.</li>
+      <li>People who have cognitive or language limitations need more time to read and to understand and process.</li>
+    </ul>
+
+    <div class="atb-dodont">
+      <div class="atb-dodont__item">
+        <div class="atb-stage atb-stage--do" aria-hidden="true">
+          <div class="atb-card atb-card--inline">
+            <span class="atb-skel"></span><span class="atb-skel"></span><span class="atb-skel atb-skel--sm"></span>
+            <span class="atb-btn atb-btn--secondary">Secondary</span>
+            <span class="atb-btn atb-btn--primary atb-btn--p60">Primary <span class="atb-btn__timer">(0:20)</span></span>
+            <span class="atb-grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Keep the button and its container for at least 15-20sec to ensure users have enough time to read and process.</p>
+      </div>
+      <div class="atb-dodont__item">
+        <div class="atb-stage atb-stage--caution" aria-hidden="true">
+          <div class="atb-card atb-card--inline">
+            <span class="atb-skel"></span><span class="atb-skel"></span><span class="atb-skel atb-skel--sm"></span>
+            <span class="atb-btn atb-btn--secondary">Secondary</span>
+            <span class="atb-btn atb-btn--primary atb-btn--p90">Primary <span class="atb-btn__timer">(0:05)</span></span>
+            <span class="atb-grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">Do not use a timer of under 10sec - this is way too short and will most likely cause a spike in errors and unhappy users.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Timing presets</h3>
+    <bdl-semantic-table
+      [columns]="presetCols"
+      [data]="presetRows"
+      aria-label="Timing presets"
+    />
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <p class="bdt-section__desc">
+      Sliding buttons should follow the same <a class="atb-link" href="#">Button breakpoints rules</a> defined in our
+      documentation.
+    </p>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <div class="atb-ex-grid" aria-hidden="true">
+      <figure class="atb-ex">
+        <div class="atb-phone atb-phone--inline">
+          <div class="atb-map atb-map--sm"></div>
+          <div class="atb-phone__sheet">
+            <div class="atb-card atb-card--accent atb-card--flush">
+              <p class="atb-field"><span><span class="material-symbols-rounded" aria-hidden="true">person</span> Uber</span><span class="atb-accent-text">For you</span></p>
+              <p class="atb-card__display">$12.50 <span class="atb-up material-symbols-rounded" aria-hidden="true">arrow_upward</span></p>
+              <p class="atb-phone__sub"><span class="material-symbols-rounded filled" aria-hidden="true">star</span> 4.95 &nbsp; <span class="material-symbols-rounded" aria-hidden="true">check</span> Verified</p>
+              <p class="atb-phone__sub">Viagem de 17 minutos (4.1 km)</p>
+              <p class="atb-phone__sub">Citrus Ave, Daly City · Cra. 22b, Atahualpa</p>
+              <span class="atb-btn atb-btn--primary atb-btn--p25">Accept request <span class="atb-btn__timer">(0:06)</span></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="atb-ex__cap">Earner Offer card</figcaption>
+      </figure>
+
+      <figure class="atb-ex">
+        <div class="atb-phone atb-phone--inline atb-phone--dim">
+          <div class="atb-card__art atb-card__art--shop"></div>
+          <div class="atb-phone__body">
+            <p class="atb-card__h atb-card__h--sm">This is a shopping order</p>
+            <p class="atb-prose">You can make purchases using your Plus Card.</p>
+            <span class="atb-btn atb-btn--primary atb-btn--p60">Accept Shop&amp;Pay trip <span class="atb-btn__timer">(0:20)</span></span>
+            <span class="atb-btn atb-btn--bare">Decline</span>
+          </div>
+        </div>
+        <figcaption class="atb-ex__cap">Shop and Pay Training Module</figcaption>
+      </figure>
+
+      <figure class="atb-ex">
+        <div class="atb-phone atb-phone--inline">
+          <div class="atb-phone__body atb-phone__body--center">
+            <p class="atb-toast"><span class="material-symbols-rounded" aria-hidden="true">check_circle</span> Email resent!</p>
+            <span class="atb-check-circle material-symbols-rounded" aria-hidden="true">check</span>
+            <p class="atb-card__h atb-card__h--sm">Email sent!</p>
+            <p class="atb-prose atb-prose--center">We sent the vehicle inspection form to steve@gmail.com</p>
+            <span class="atb-btn atb-btn--disabled">Resend email <span class="atb-btn__timer">(0:25)</span></span>
+            <span class="atb-btn atb-btn--bare">Cancel</span>
+            <span class="atb-grabber"></span>
+          </div>
+        </div>
+        <figcaption class="atb-ex__cap">Resent email timeout</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="atb-related">
+      <a class="atb-related__item" routerLink="/bdl/document/action/button">Button</a>
+      <a class="atb-related__item" routerLink="/bdl/document/action/button-group">Button group</a>
+      <a class="atb-related__item" routerLink="/bdl/document/action/button-dock">Button dock</a>
+      <a class="atb-related__item" routerLink="/bdl/document/action/sliding-button">Sliding button</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/action/tile">&#8592; Tile</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/check">Check &#8594;</a>
+  </nav>
+
+</article>

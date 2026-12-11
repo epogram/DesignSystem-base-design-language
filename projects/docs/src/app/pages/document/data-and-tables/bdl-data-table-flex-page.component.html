@@ -1,0 +1,1009 @@
+<article class="bdt-page tbl">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data and tables</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Table</h1>
+    </div>
+    <p class="bdt-lead">
+      A table is a layout component used to display data in a structured format made up of rows and
+      columns, with each cell containing a piece of data. Tables can present information clearly and
+      organize it, making it easy for users to compare and analyze the data.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="tbl-hero"
+    aria-hidden="true">
+    <div class="tbl-card">
+      <div class="tbl-tabs">
+        <span class="tbl-tab tbl-tab--on">Metrics</span><span class="tbl-tab">Views</span
+        ><span class="tbl-tab">Activity</span>
+      </div>
+      <div class="tbl-toolbar">
+        <span class="tbl-search"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >search</span
+          >
+          Search for metric by name, tag, etc.</span
+        ><span class="tbl-pill"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >filter_list</span
+          >
+          Filters</span
+        ><span class="tbl-newbtn">+ New Metric</span>
+      </div>
+      <table class="tbl-table">
+        <thead>
+          <tr>
+            <th>Metric name</th>
+            <th>Tier</th>
+            <th>Usage</th>
+            <th>Tools</th>
+            <th>Owner</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="tbl-mono">total_requested_trips</td>
+            <td>Tier 4</td>
+            <td>10,000</td>
+            <td>Personas, ML Experimentation</td>
+            <td class="tbl-muted">i.&amp;p.uberinternal…</td>
+            <td>
+              <span class="tbl-statustag">Active</span>
+              <span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              >
+            </td>
+          </tr>
+          <tr>
+            <td class="tbl-mono">total_rider_cancelled_trips</td>
+            <td>Tier 1</td>
+            <td>10,000</td>
+            <td>Experimentation</td>
+            <td class="tbl-muted">i.&amp;p.uberinternal…</td>
+            <td>
+              <span class="tbl-statustag">Active</span>
+              <span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              >
+            </td>
+          </tr>
+          <tr>
+            <td class="tbl-mono">total_driver_cancelled_trips</td>
+            <td>Tier 4</td>
+            <td>10,000</td>
+            <td>Experimentation</td>
+            <td class="tbl-muted">i.&amp;p.uberinternal…</td>
+            <td>
+              <span class="tbl-statustag">Active</span>
+              <span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              >
+            </td>
+          </tr>
+          <tr>
+            <td class="tbl-mono">total_completed_trips</td>
+            <td>Tier 1</td>
+            <td>10,000</td>
+            <td>Personas, ML Experimentation</td>
+            <td class="tbl-muted">i.&amp;p.uberinternal…</td>
+            <td>
+              <span class="tbl-statustag">Active</span>
+              <span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              >
+            </td>
+          </tr>
+          <tr>
+            <td class="tbl-mono">user_number_days_active</td>
+            <td>Tier 4</td>
+            <td>10,000</td>
+            <td>Experimentation</td>
+            <td class="tbl-muted">i.&amp;p.uberinternal…</td>
+            <td>
+              <span class="tbl-statustag">Active</span>
+              <span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              >
+            </td>
+          </tr>
+          <tr>
+            <td class="tbl-mono">user_gt_1_trip</td>
+            <td>Tier 1</td>
+            <td>10,000</td>
+            <td>Personas, ML Experimentation</td>
+            <td class="tbl-muted">i.&amp;p.uberinternal…</td>
+            <td>
+              <span class="tbl-statustag">Active</span>
+              <span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              >
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Data array, data grid, information table</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="tbl-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <h3 class="bdt-subsection__title">Header row</h3>
+    <p class="bdt-section__desc">
+      This contains the column headers and labels that describe the data in each column, this
+      element is optional.
+    </p>
+    <div class="tbl-figure">
+      <table class="tbl-table tbl-table--hl-head">
+        <thead>
+          <tr>
+            <th>Header</th>
+            <th>Header</th>
+            <th>Header</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+          </tr>
+          <tr>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="bdt-subsection__title">Rows</h3>
+    <p class="bdt-section__desc">The horizontal divisions of the table that contain data.</p>
+    <div class="tbl-figure">
+      <table class="tbl-table tbl-table--hl-rows">
+        <thead>
+          <tr>
+            <th>Header</th>
+            <th>Header</th>
+            <th>Header</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+          </tr>
+          <tr>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="bdt-subsection__title">Columns</h3>
+    <p class="bdt-section__desc">The vertical divisions of the table that contain data.</p>
+    <div class="tbl-figure">
+      <table class="tbl-table tbl-table--hl-cols">
+        <thead>
+          <tr>
+            <th>Header</th>
+            <th>Header</th>
+            <th>Header</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+          </tr>
+          <tr>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="bdt-subsection__title">Cells</h3>
+    <p class="bdt-section__desc">The individual boxes where the data is displayed.</p>
+    <div class="tbl-figure">
+      <table class="tbl-table tbl-table--hl-cell">
+        <thead>
+          <tr>
+            <th>Header</th>
+            <th>Header</th>
+            <th>Header</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+          </tr>
+          <tr>
+            <td>Paragraph</td>
+            <td class="is-hl">Paragraph</td>
+            <td>Paragraph</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="bdt-subsection__title">Dividers</h3>
+    <p class="bdt-section__desc">The lines that divides the content.</p>
+    <div class="tbl-figure">
+      <table class="tbl-table tbl-table--hl-div">
+        <thead>
+          <tr>
+            <th>Header</th>
+            <th>Header</th>
+            <th>Header</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+          </tr>
+          <tr>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+            <td>Paragraph</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── Usage ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use a table component when displaying a smaller number of rows or results that have
+      pagination. It includes sorting and row selection features as well as accessibility. Column
+      spans will dynamically size column widths based on content.
+    </p>
+    <p class="bdt-section__desc">
+      The easiest way to use Tables in Base is to use the Base Figma Plugin. This allows you to
+      easily add, modify, and change the following properties with a click of a button:
+    </p>
+
+    <h3 class="bdt-subsection__title">Header</h3>
+    <p class="bdt-section__desc">Tables can be displayed with or without a header row.</p>
+    <div class="tbl-grid2">
+      <figure class="tbl-tile">
+        <table class="tbl-table">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Header: On</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--nohead">
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Header: Off</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Size</h3>
+    <p class="bdt-section__desc">This changes the size of the Cell's content.</p>
+    <div class="tbl-grid3">
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--xs">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Size: X Small</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--sm">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Size: Small</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--md">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Size: Medium</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Cell density</h3>
+    <p class="bdt-section__desc">
+      Change the vertical spacing of the cell to allow for more or less cells in a certain table
+      height.
+    </p>
+    <div class="tbl-grid3">
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--compact">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Cell density: Compact</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Cell density: Default</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--spacious">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Cell density: Spacious</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Dividers</h3>
+    <p class="bdt-section__desc">
+      You can change the divider lines to be displayed on rows, columns, both, or none.
+    </p>
+    <div class="tbl-grid4">
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--hl-rows tbl-table--dv-row">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Dividers: Row</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--dv-col">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Dividers: Column</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--dv-full">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Dividers: Full</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--dv-none">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Dividers: None</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Vertical alignment</h3>
+    <p class="bdt-section__desc">This adjusts the vertical alignment of the cell's content.</p>
+    <div class="tbl-grid3">
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--va-bottom">
+          <tbody>
+            <tr>
+              <td><span class="tbl-chk"></span></td>
+              <td>Paragraph<br />Paragraph</td>
+              <td>Paragraph<br />Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Vertical alignment: Bottom</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--va-middle">
+          <tbody>
+            <tr>
+              <td><span class="tbl-chk"></span></td>
+              <td>Paragraph<br />Paragraph</td>
+              <td>Paragraph<br />Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Vertical alignment: Middle</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--va-top">
+          <tbody>
+            <tr>
+              <td><span class="tbl-chk"></span></td>
+              <td>Paragraph<br />Paragraph</td>
+              <td>Paragraph<br />Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Vertical alignment: Top</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Horizontal alignment</h3>
+    <p class="bdt-section__desc">You can also align the content horizontally.</p>
+    <div class="tbl-grid3">
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-ha-center">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Horizontal alignment: Center</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-ha-left">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Horizontal alignment: Left</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-ha-right">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Horizontal alignment: Right</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Zebra stripes</h3>
+    <p class="bdt-section__desc">
+      You can add zebra stripes to your table to alternate the row's background colors, making
+      scanning wider tables easier for your users.
+    </p>
+    <div class="tbl-grid2">
+      <figure class="tbl-tile">
+        <table class="tbl-table">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Zebra stripes: Off</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--zebra">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Zebra stripes: On</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Flushed margins</h3>
+    <p class="bdt-section__desc">
+      Sometimes you want to have the table content align with content outside of the table. For
+      this, you can turn the margins on or off.
+    </p>
+    <div class="tbl-grid2">
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--flush">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Flushed margins: On</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table">
+          <thead>
+            <tr>
+              <th>Header</th>
+              <th>Header</th>
+              <th>Header</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+              <td>Paragraph</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Flushed margins: Off</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Table cell presets</h3>
+    <p class="bdt-section__desc">
+      The Base Table comes with a set of cell presets. These are the most common table cell types
+      that should cover many scenarios. You can change these by selecting the cells and selecting a
+      preset from the Figma component property panel:
+    </p>
+    <p class="bdt-section__desc">The following presets are available:</p>
+    <div class="tbl-presets">
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >chevron_right</span
+          >
+          Accordion</span
+        >
+        <figcaption>Accordion cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"><span class="tbl-av"></span></span>
+        <figcaption>Avatar</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"><span class="tbl-badge">Label</span></span>
+        <figcaption>Badge cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"><span class="tbl-btn">Button</span></span>
+        <figcaption>Button cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"><span class="tbl-chk"></span></span>
+        <figcaption>Checkbox cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"><strong>Header</strong></span>
+        <figcaption>Header cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >favorite</span
+          ></span
+        >
+        <figcaption>Icon cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"><span class="tbl-input">Input</span></span>
+        <figcaption>Input cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell tbl-pcell--list"
+          ><strong>Label</strong><span class="tbl-muted">Paragraph</span></span
+        >
+        <figcaption>List cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell tbl-mono">$00,000.00</span>
+        <figcaption>Number cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"><span class="tbl-radio"></span></span>
+        <figcaption>Radio cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"><span class="tbl-tag">Label</span></span>
+        <figcaption>Tag cell</figcaption>
+      </figure>
+      <figure class="tbl-preset">
+        <span class="tbl-pcell"><strong>Label</strong></span>
+        <figcaption>Text cell</figcaption>
+      </figure>
+    </div>
+    <p class="bdt-section__desc">
+      Every preset contains the standard Base components, so you can customize it further like
+      you're used to.
+    </p>
+
+    <h3 class="bdt-subsection__title">Screencast</h3>
+    <p class="bdt-section__desc">
+      Here's a short video that goes more in-depth into the creation of tables using the Base
+      plugin.
+    </p>
+    <div
+      class="tbl-figure tbl-video"
+      aria-hidden="true">
+      <span class="tbl-play"
+        ><span
+          class="material-symbols-rounded"
+          aria-hidden="true"
+          >play_arrow</span
+        ></span
+      ><span class="tbl-video__title">Tables — Base design system</span>
+    </div>
+  </section>
+
+  <!-- ── Behavior ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <h3 class="bdt-subsection__title">Wrapping and truncation</h3>
+    <p class="bdt-section__desc">
+      The table contents can wrap or truncate depending on what is appropriate for your use case.
+    </p>
+    <div class="tbl-grid2">
+      <figure class="tbl-tile">
+        <table class="tbl-table tbl-table--trunc">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Address</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tyler Johnes</td>
+              <td>1234 Market St, Sa…</td>
+              <td>tyler@email.com</td>
+            </tr>
+            <tr>
+              <td>Samantha Jackson</td>
+              <td>5678 Mission St,…</td>
+              <td>samantha@office.…</td>
+            </tr>
+            <tr>
+              <td>Andy Brown…</td>
+              <td>9101 Polk St, San…</td>
+              <td>andy@andy.com</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Truncated</figcaption>
+      </figure>
+      <figure class="tbl-tile">
+        <table class="tbl-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Address</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tyler Johnes</td>
+              <td>1234 Market St, San Francisco, CA 94103</td>
+              <td>tyler@email.com</td>
+            </tr>
+            <tr>
+              <td>Samantha Jackson</td>
+              <td>5678 Mission St, San Francisco, CA 94110</td>
+              <td>samantha@office.…</td>
+            </tr>
+            <tr>
+              <td>Andy Brown…</td>
+              <td>9101 Polk St, San Francisco, CA 94109</td>
+              <td>andy@andy.com</td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption>Wrapped</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Breakpoints</h3>
+    <p class="bdt-section__desc">
+      In most cases, the table will take the width of the rest of the content.
+    </p>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="tbl-related">
+      <a
+        class="tbl-related__item"
+        routerLink="/bdl/document/data-and-tables/data-table"
+        >Data table</a
+      >
+      <span class="tbl-related__item tbl-related__item--inert">Flex table</span>
+      <span class="tbl-related__item tbl-related__item--inert">Grid table</span>
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-and-tables/data-table"
+      >&#8592; Data table</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl"
+      >Home &#8594;</a
+    >
+  </nav>
+</article>

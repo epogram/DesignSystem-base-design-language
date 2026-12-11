@@ -1,0 +1,65 @@
+// ChipScroll / ChipScrollText — estilos via tokens --bdl-*.
+:is(bdl-chip-scroll, bdl-chip-scroll-text) {
+  .chip-scroll-bar {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--bdl-border-transparent);
+    position: sticky;
+    top: 0;
+    background: var(--bdl-background-primary);
+    z-index: 10;
+    overflow: hidden;
+  }
+
+  .chip-scroll-track {
+    display: flex;
+    gap: 8px;
+    padding: 0 16px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    cursor: grab;
+    user-select: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  // Só reagrupa os chips para poderem ser nomeados junto — mesmo `gap` do track, e
+  // `flex: none` para o grupo não ser espremido pelo conteúdo projetado ao lado.
+  .chip-scroll-group {
+    display: flex;
+    flex: none;
+    gap: 8px;
+  }
+
+  .chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: var(--bdl-tag-border-radius); // 24px
+    border: none;
+    background: var(--bdl-background-secondary);
+    color: var(--bdl-content-primary);
+    font: var(--bdl-font-LabelSmall); // 14px
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all var(--bdl-timing-150) var(--bdl-ease-out);
+    flex-shrink: 0;
+
+    .material-symbols-rounded {
+      font-size: 1.1rem;
+    }
+
+    &:hover {
+      background: var(--bdl-overlay-hover);
+    }
+
+    &.active {
+      background: var(--bdl-content-primary);
+      color: var(--bdl-background-primary);
+    }
+  }
+}

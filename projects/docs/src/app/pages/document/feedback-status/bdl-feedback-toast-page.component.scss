@@ -1,0 +1,253 @@
+// ═══════════════════════════════════════════════════════════════════════════
+// Feedback & status › Toast — documentation page styles
+// 100% --bdl-* tokens. The core `.tst` primitive (web/tablet nonmodal notification
+// card: title + body + optional action + close, negative/positive variants that
+// stack top-right) plus the POS tablet hero from 43-Feedback-status-Toast.png.
+// ViewEncapsulation.None → self-contains the shared bdt-* base.
+// ═══════════════════════════════════════════════════════════════════════════
+
+// ── bdt-* shared doc base ──────────────────────────────────────────────────
+.bdt-page {
+  max-width: 820px;
+  margin-inline: auto;
+  padding: var(--bdl-sizing-scale900) var(--bdl-sizing-scale800);
+}
+.bdt-breadcrumb {
+  font: var(--bdl-font-LabelSmall);
+  color: var(--bdl-content-tertiary);
+  margin: 0 0 var(--bdl-sizing-scale300);
+}
+.bdt-title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale500);
+  margin-bottom: var(--bdl-sizing-scale600);
+}
+.bdt-title {
+  font: var(--bdl-font-HeadingXLarge);
+  color: var(--bdl-content-primary);
+  margin: 0;
+}
+.bdt-lead {
+  font: var(--bdl-font-ParagraphLarge);
+  color: var(--bdl-content-secondary);
+  margin: 0 0 var(--bdl-sizing-scale800);
+  max-width: 64ch;
+}
+.bdt-section {
+  margin-bottom: var(--bdl-sizing-scale1200);
+  border-top: 1px solid var(--bdl-border-transparent);
+  padding-top: var(--bdl-sizing-scale900);
+}
+.bdt-section__title {
+  font: var(--bdl-font-HeadingSmall);
+  color: var(--bdl-content-primary);
+  margin: 0 0 var(--bdl-sizing-scale600);
+}
+.bdt-section__desc {
+  font: var(--bdl-font-ParagraphMedium);
+  color: var(--bdl-content-secondary);
+  margin: 0 0 var(--bdl-sizing-scale600);
+  max-width: 68ch;
+  strong,
+  b {
+    color: var(--bdl-content-primary);
+  }
+  em {
+    font-style: italic;
+  }
+}
+.bdt-subsection__title {
+  font: var(--bdl-font-LabelLarge);
+  color: var(--bdl-content-primary);
+  margin: var(--bdl-sizing-scale800) 0 var(--bdl-sizing-scale400);
+}
+.bdt-pagination {
+  display: flex;
+  justify-content: space-between;
+  padding-top: var(--bdl-sizing-scale800);
+  border-top: 1px solid var(--bdl-border-transparent);
+  margin-top: var(--bdl-sizing-scale1200);
+}
+.bdt-pagination__prev,
+.bdt-pagination__next {
+  font: var(--bdl-font-LabelMedium);
+  color: var(--bdl-content-accent);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// tst — the Toast primitive
+// ═══════════════════════════════════════════════════════════════════════════
+.tst {
+  --t-bg: var(--bdl-background-inverse-primary);
+  --t-fg: var(--bdl-content-inverse-primary);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--bdl-sizing-scale400);
+  width: 100%;
+  max-width: 300px;
+  background: var(--t-bg);
+  color: var(--t-fg);
+  border-radius: var(--bdl-radius-300);
+  box-shadow: var(--bdl-shadow-500);
+  padding: var(--bdl-sizing-scale500) var(--bdl-sizing-scale600);
+  &--negative {
+    --t-bg: var(--bdl-negative);
+    --t-fg: var(--bdl-content-on-color);
+  }
+  &--positive {
+    --t-bg: var(--bdl-positive);
+    --t-fg: var(--bdl-content-on-color);
+  }
+}
+.tst__body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--bdl-sizing-scale200);
+}
+.tst__h {
+  font: var(--bdl-font-LabelMedium);
+  color: var(--t-fg);
+}
+.tst__p {
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--t-fg);
+  opacity: 0.92;
+}
+.tst__btn {
+  align-self: flex-start;
+  margin-top: var(--bdl-sizing-scale300);
+  font: var(--bdl-font-LabelSmall);
+  color: var(--t-fg);
+  background: var(--bdl-overlay-inverse-hover, transparent);
+  box-shadow: inset 0 0 0 1px var(--t-fg);
+  border-radius: var(--bdl-button-border-radius);
+  padding: var(--bdl-sizing-scale300) var(--bdl-sizing-scale500);
+}
+.tst__close {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--bdl-sizing-scale800);
+  height: var(--bdl-sizing-scale800);
+  color: var(--t-fg);
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// tsp-* — Toast page specifics
+// ═══════════════════════════════════════════════════════════════════════════
+.tsp-link {
+  color: var(--bdl-content-accent);
+  text-decoration: underline;
+}
+.tsp-muted {
+  font: var(--bdl-font-ParagraphXSmall);
+  color: var(--bdl-content-tertiary);
+}
+.tsp-grow {
+  flex: 1;
+  min-width: 0;
+}
+
+// ── Hero (POS tablet) ────────────────────────────────────────────────────────
+.tsp-hero {
+  display: flex;
+  justify-content: center;
+  border-radius: var(--bdl-radius-300);
+  background: var(--bdl-background-inverse-primary);
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent 0 22px,
+    var(--bdl-border-inverse-transparent) 22px 23px
+  );
+  padding: var(--bdl-sizing-scale1200);
+  margin: 0 0 var(--bdl-sizing-scale600);
+}
+.tsp-tablet {
+  position: relative;
+  display: flex;
+  width: 100%;
+  max-width: 560px;
+  background: var(--bdl-background-primary);
+  border-radius: var(--bdl-radius-400);
+  box-shadow: var(--bdl-shadow-600);
+  overflow: hidden;
+  min-height: var(--bdl-sizing-scale6400, 240px);
+}
+.tsp-tablet__rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--bdl-sizing-scale600);
+  padding: var(--bdl-sizing-scale700) var(--bdl-sizing-scale500);
+  color: var(--bdl-content-primary);
+  border-right: 1px solid var(--bdl-border-transparent);
+}
+.tsp-tablet__list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.tsp-li {
+  display: flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale400);
+  padding: var(--bdl-sizing-scale500) var(--bdl-sizing-scale600);
+  border-bottom: 1px solid var(--bdl-border-transparent);
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-secondary);
+  strong {
+    font: var(--bdl-font-LabelMedium);
+    color: var(--bdl-content-primary);
+  }
+}
+.tsp-tablet__toasts {
+  position: absolute;
+  top: var(--bdl-sizing-scale500);
+  right: var(--bdl-sizing-scale500);
+  display: flex;
+  flex-direction: column;
+  gap: var(--bdl-sizing-scale400);
+  width: 56%;
+  max-width: 280px;
+  z-index: 1;
+}
+
+// ── Related ──────────────────────────────────────────────────────────────────
+.tsp-related {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 200px));
+  gap: var(--bdl-sizing-scale500);
+  margin-top: var(--bdl-sizing-scale600);
+}
+.tsp-related__item {
+  font: var(--bdl-font-LabelMedium);
+  color: var(--bdl-content-primary);
+  text-decoration: none;
+  background: var(--bdl-background-primary);
+  border: 1px solid var(--bdl-border-transparent);
+  box-shadow: var(--bdl-shadow-400);
+  border-radius: var(--bdl-radius-300);
+  padding: var(--bdl-sizing-scale700) var(--bdl-sizing-scale600);
+}
+
+// ── Responsive ───────────────────────────────────────────────────────────────
+@media (max-width: 640px) {
+  .bdt-page {
+    padding: var(--bdl-sizing-scale600) var(--bdl-sizing-scale400);
+  }
+  .tsp-related {
+    grid-template-columns: 1fr;
+  }
+  .tsp-tablet__toasts {
+    position: static;
+    width: 100%;
+    max-width: none;
+    padding: var(--bdl-sizing-scale500);
+  }
+}

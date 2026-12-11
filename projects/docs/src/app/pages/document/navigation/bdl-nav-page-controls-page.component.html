@@ -1,0 +1,357 @@
+<article class="bdt-page pgc">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Navigation</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Page controls</h1>
+      <span class="bdt-badge">Partially stable</span>
+    </div>
+    <p class="bdt-lead">
+      A page control displays a row of indicators, each of which represents a card, banner, page, or
+      screen in a list.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="pgc-hero"
+    aria-hidden="true">
+    <div class="pgc-card">
+      <span class="pgc-thumb pgc-thumb--photo"></span>
+      <strong>Schedule a ride in advance</strong>
+      <span class="pgc-muted">Reserve a ride</span>
+      <span class="pgc-dots"><i></i><i class="is-on"></i><i></i><i></i></span>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Pagination dots, carousel dots, page control, dots, gallery, slide show
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="pgc-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      Page controls are a series of small indicator dots representing the available pages, screens,
+      or elements.
+    </p>
+    <p class="bdt-section__desc">
+      Visually, these dots are all equidistant and are clipped if too many appear on the screen.
+      When there are more than 5 pages, the indicator size will shrink on both sides to suggest more
+      pages are available.
+    </p>
+    <div class="pgc-figure">
+      <span
+        class="pgc-dots pgc-dots--anatomy"
+        aria-hidden="true">
+        <i
+          class="pgc-dot--xs pgc-anno pgc-anno--start"
+          data-anno="Overflow dot (Optional)"></i>
+        <i class="pgc-dot--sm"></i>
+        <i></i
+        ><i
+          class="is-on pgc-anno pgc-anno--active"
+          data-anno="Active Page (Required)"></i
+        ><i></i>
+        <i class="pgc-dot--sm"></i>
+        <i class="pgc-dot--xs pgc-anno pgc-anno--end"></i>
+      </span>
+    </div>
+  </section>
+
+  <!-- ── Usage ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use page controls to represent movement between an ordered list of pages, screens, or
+      elements. Page controls indicate that multiple elements, screens, or pages are in a list, and
+      the active page is highlighted.
+    </p>
+    <p class="bdt-section__desc">
+      We recommend displaying a maximum of 5 indicator dots since it easy to count at a glance. If
+      your element needs to display more than 10 pages, we recommend using a different arrangement
+      that enables the user to move non-sequentially since users start to lose interest after
+      viewing 3-4 pages in the carousel. Prioritize items so the ones of most interest are shown
+      first.
+    </p>
+
+    <div class="pgc-dodont">
+      <div class="pgc-dodont__item">
+        <p class="pgc-dodont__tag pgc-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <div
+          class="pgc-phone"
+          aria-hidden="true">
+          <div class="pgc-card pgc-card--full">
+            <span class="pgc-thumb"></span><strong>Welcome to SFO</strong
+            ><span class="pgc-muted">Head to parking gate 1 to find your driver</span>
+          </div>
+          <span class="pgc-dots"><i class="is-on"></i><i></i><i></i></span>
+        </div>
+        <p class="bdt-section__desc">Do use page controls when there are no peeking elements.</p>
+      </div>
+      <div class="pgc-dodont__item">
+        <p class="pgc-dodont__tag pgc-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</p>
+        <div
+          class="pgc-phone"
+          aria-hidden="true">
+          <div class="pgc-card pgc-card--peek">
+            <span class="pgc-thumb"></span><strong>Welcome to SFO</strong
+            ><span class="pgc-muted">Head to parking gate 1</span>
+          </div>
+          <span class="pgc-dots"><i class="is-on"></i><i></i><i></i></span>
+        </div>
+        <p class="bdt-section__desc">
+          Don't use page controls when there are peeking elements. The peeking element already
+          signifies to the user that the list is scrollable.
+        </p>
+      </div>
+    </div>
+
+    <div class="pgc-dodont">
+      <div class="pgc-dodont__item">
+        <p class="pgc-dodont__tag pgc-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <div
+          class="pgc-phone"
+          aria-hidden="true">
+          <div class="pgc-card pgc-card--full pgc-card--tint">
+            <strong>Explore your city</strong><span class="pgc-muted">See events near you</span>
+          </div>
+          <span class="pgc-dots"><i class="is-on"></i><i></i></span>
+        </div>
+        <p class="bdt-section__desc">
+          Do position page controls at the bottom of the element to ensure users always know where
+          to find the page controls.
+        </p>
+      </div>
+      <div class="pgc-dodont__item">
+        <p class="pgc-dodont__tag pgc-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</p>
+        <div
+          class="pgc-phone"
+          aria-hidden="true">
+          <span class="pgc-dots"><i class="is-on"></i><i></i></span>
+          <div class="pgc-card pgc-card--full pgc-card--tint">
+            <strong>Explore your city</strong><span class="pgc-muted">See events near you</span>
+          </div>
+        </div>
+        <p class="bdt-section__desc">Don't position page controls at the top of the element.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Behavior ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      Users interact with page controls by tapping on the indicators or swiping left or right. The
+      control highlights the indicator of the current page so that users can estimate the pages
+      position relative to the list.
+    </p>
+
+    <h3 class="bdt-subsection__title">Navigate</h3>
+    <p class="bdt-section__desc">Tapping on the indicators will navigate to the relative page.</p>
+    <p class="bdt-section__desc">
+      For page controls with 6+ pages, the middle indicator stays highlighted starting with page 3
+      until n-2, where n is the total number of pages.
+    </p>
+
+    <h3 class="bdt-subsection__title">Inside the card</h3>
+    <p class="bdt-section__desc">
+      When page controls are inside the message card, the content inside the card scrolls within,
+      but the card itself will not slide over.
+    </p>
+    <div
+      class="pgc-figure pgc-figure--dark"
+      aria-hidden="true">
+      <div class="pgc-card pgc-card--bg">
+        <span class="pgc-card__bgtitle">Easy Korean noodles recipe</span
+        ><span class="pgc-card__bgmeta">7 ingredients &#183; 30 min</span
+        ><span class="pgc-dots pgc-dots--on-photo"><i class="is-on"></i><i></i><i></i><i></i></span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Outside the card</h3>
+    <p class="bdt-section__desc">
+      When page controls are outside the message card, the card container scrolls.
+    </p>
+    <p class="bdt-section__desc">
+      If your element takes up the entire screen width, we recommend placing the page controls
+      outside the element, as it allows for clearer visibility.
+    </p>
+    <div
+      class="pgc-figure pgc-figure--dark"
+      aria-hidden="true">
+      <div class="pgc-card pgc-card--center">
+        <span class="pgc-thumb pgc-thumb--photo"></span><strong>Doja Cat Planet Her Tour</strong
+        ><span class="pgc-muted"
+          >Fri, July 2, 8:30 – 11:30 PM &#183; 525 W. Santa Clara St. 95113 San Jose</span
+        ><span class="pgc-btn">Reserve tickets</span>
+      </div>
+      <span class="pgc-dots pgc-dots--on-dark"
+        ><i class="is-on"></i><i></i><i></i><i></i><i></i
+      ></span>
+    </div>
+  </section>
+
+  <!-- ── States ──────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="states-heading">
+    <h2
+      id="states-heading"
+      class="bdt-section__title">
+      States
+    </h2>
+    <dl class="pgc-states">
+      <div class="pgc-states__row">
+        <span
+          class="pgc-swatch"
+          aria-hidden="true"
+          ><span class="pgc-dots"><i></i><i></i><i></i><i></i><i class="is-on"></i></span
+        ></span>
+        <div>
+          <dt>Enabled</dt>
+          <dd>
+            Selected indicator: <code>contentPrimary</code><br />Unselected indicators:
+            <code>backgroundTertiary</code><br />Background protection (optional):
+            <code>backgroundPrimary</code>
+          </dd>
+        </div>
+      </div>
+      <div class="pgc-states__row">
+        <span
+          class="pgc-swatch"
+          aria-hidden="true"
+          ><span class="pgc-dots"
+            ><i class="is-on"></i><i></i><i></i><i></i><i class="pgc-press"></i></span
+        ></span>
+        <div>
+          <dt>Pressed</dt>
+          <dd>
+            Selected indicator: <code>contentPrimary</code><br />Unselected indicators:
+            <code>backgroundTertiary</code><br />Background protection container: 8%
+            <code>blackOverlay</code>
+          </dd>
+        </div>
+      </div>
+      <div class="pgc-states__row">
+        <span
+          class="pgc-swatch"
+          aria-hidden="true"
+          ><span class="pgc-dots pgc-dots--disabled"><i class="is-on"></i><i></i><i></i></span
+        ></span>
+        <div>
+          <dt>Disabled</dt>
+          <dd>
+            Active indicator: <code>contentStateDisabled</code><br />Other indicators:
+            <code>backgroundStateDisabled</code><br />Background protection (optional):
+            <code>backgroundPrimary</code>
+          </dd>
+        </div>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ── Examples ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <p class="bdt-section__desc">
+      Page controls in product — Schedule, Rides, and the Uber Eats product page.
+    </p>
+    <div
+      class="pgc-examples"
+      aria-hidden="true">
+      <div class="pgc-phone">
+        <div class="pgc-card pgc-card--full">
+          <strong>Schedule a ride in advance</strong><span class="pgc-muted">Reserve a ride</span
+          ><span class="pgc-thumb"></span>
+        </div>
+        <span class="pgc-dots"><i></i><i class="is-on"></i><i></i><i></i></span
+        ><strong class="pgc-muted">Popular delivery spots near you</strong>
+        <figcaption>Schedule</figcaption>
+      </div>
+      <div class="pgc-phone">
+        <div class="pgc-card pgc-card--full">
+          <strong>Cool off with local faves</strong
+          ><span class="pgc-muted">Cool down with something delicious for pickup or delivery</span
+          ><span class="pgc-thumb pgc-thumb--photo"></span>
+        </div>
+        <span class="pgc-dots"><i class="is-on"></i><i></i><i></i></span>
+        <figcaption>Rides</figcaption>
+      </div>
+      <div class="pgc-phone">
+        <span class="pgc-thumb pgc-thumb--photo"></span
+        ><span class="pgc-dots"><i></i><i class="is-on"></i><i></i></span
+        ><strong>Ravishing Rocky Road Chocolate, 2.8 oz</strong
+        ><span class="pgc-muted">Chuao Chocolatier &#183; $5.29</span>
+        <figcaption>Uber Eats</figcaption>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="pgc-related">
+      <a
+        class="pgc-related__item"
+        routerLink="/bdl/document/navigation/pagination"
+        >Pagination</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/navigation/navigation-header"
+      >&#8592; Navigation header</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/navigation/pagination"
+      >Pagination &#8594;</a
+    >
+  </nav>
+</article>

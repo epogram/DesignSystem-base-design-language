@@ -1,0 +1,330 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Content design</p>
+    <h1 class="bdt-title">Messages</h1>
+    <nav class="msg-tabs" aria-label="Message types">
+      <span class="msg-tab msg-tab--active" aria-current="page">Error messages</span>
+      <a class="msg-tab" routerLink="/bdl/design-system/content-design/text-messages">Text messages</a>
+      <a class="msg-tab" routerLink="/bdl/design-system/content-design/push-notifications">Push notifications</a>
+      <a class="msg-tab" routerLink="/bdl/design-system/content-design/ring-messages">Ring messages</a>
+    </nav>
+  </header>
+
+  <!-- Error messages intro -->
+  <section class="bdt-section bdt-section--flush" aria-labelledby="error-heading">
+    <h2 id="error-heading" class="bdt-section__title">Error messages</h2>
+    <p class="bdt-section__desc">
+      Error messages provide immediate feedback when something goes wrong — a user-triggered error, an unexpected event,
+      or a technical problem — that blocks use of our apps. The goal of an error message is to give the user info and
+      control at a time when they may feel frustrated. Specifically, an error message should:
+    </p>
+    <ul class="bdt-list">
+      <li>Say what's happening or indicate what's wrong</li>
+      <li>Explain why it's happening</li>
+      <li>Tell the user what they can do to fix the problem or move forward</li>
+    </ul>
+  </section>
+
+  <!-- TL;DR -->
+  <section class="bdt-section" aria-labelledby="tldr-heading">
+    <h2 id="tldr-heading" class="bdt-section__title">TL;DR</h2>
+    <div class="dt-tldr">
+      <ul class="bdt-list">
+        <li>Good error messages include a concise statement of what went wrong, a recommendation to fix the error, and a clear affordance to take action</li>
+        <li>Avoid sounding overly negative, since users are already frustrated. Go for optimism instead.</li>
+        <li>Never blame the user, even if an error is their fault</li>
+        <li>Don't use <strong>Something went wrong</strong>; be more specific and therefore reassuring</li>
+        <li>Always provide a way forward, even if it's just to say <strong>Try again</strong></li>
+        <li>Avoid apologizing unless Uber is at fault for the issue</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Content principles -->
+  <section class="bdt-section" aria-labelledby="principles-heading">
+    <h2 id="principles-heading" class="bdt-section__title">Content principles</h2>
+    <p class="bdt-section__desc">
+      A good framework for writing error messages grounds them in a bit of empathy. We always want to be on the user's
+      side.
+    </p>
+
+    <h3 class="bdt-subsection__title">Optimistic</h3>
+    <p class="bdt-section__desc">
+      Error messages should be optimistic, but not casual and breezy, to give users confidence that they can resolve the
+      issue with our help, or that we're addressing the issue (if it's technical).
+    </p>
+
+    <h3 class="bdt-subsection__title">Realistic</h3>
+    <p class="bdt-section__desc">
+      Don't downplay issues or overstate them, and avoid sugarcoating the error message with flowery language or promises
+      we can't keep. Reinforce trust with text that's short and jargon-free.
+    </p>
+
+    <h3 class="bdt-subsection__title">Supportive</h3>
+    <p class="bdt-section__desc">
+      Never blame the user for the error, even if it's their fault. And avoid overuse of <strong>sorry</strong>. Rather,
+      keep the content positive and focused on helping the user move forward.
+    </p>
+  </section>
+
+  <!-- Types of errors -->
+  <section class="bdt-section" aria-labelledby="types-heading">
+    <h2 id="types-heading" class="bdt-section__title">Types of errors</h2>
+    <p class="bdt-section__desc">
+      Errors can be categorized into 3 categories. For all of these and depending on context, the corresponding error
+      message can appear inline (presented directly in the UI or below a text field), or in a dialog or other dedicated
+      surface.
+    </p>
+
+    <h3 class="bdt-subsection__title">User-triggered error</h3>
+    <p class="bdt-section__desc">
+      These errors happen when the user enters something wrong or invalid in a traditional form field or any other input
+      field, or fails to enter content in a required field or to make a required choice.
+    </p>
+    <div class="msg-stage">
+      <div class="msg-card">
+        <h4 class="msg-card__title">Wrong ID</h4>
+        <p class="msg-card__body">Try entering it again. You can find the ID on the scooter handlebar.</p>
+        <span class="msg-btn">OK</span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">An unexpected event</h3>
+    <p class="bdt-section__desc">
+      This is when an external factor intervenes to interrupt the happy path, like heavy traffic or a cancellation
+      (driver, rider, restaurant).
+    </p>
+    <div class="msg-stage msg-stage--plain">
+      <div class="msg-card">
+        <h4 class="msg-card__title">The restaurant is closed</h4>
+        <p class="msg-card__body">It looks like the restaurant is no longer in business. Sorry for the confusion, Tom. We have other places nearby you might want to try.</p>
+        <span class="msg-btn">OK</span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Technical problem</h3>
+    <p class="bdt-section__desc">Technical issues often include server outages, connection issues, platform issues, and so on.</p>
+    <div class="msg-stage">
+      <div class="msg-card">
+        <h4 class="msg-card__title">We couldn't connect with the bank</h4>
+        <p class="msg-card__body">It's a temporary technical issue. Please try again later.</p>
+        <span class="msg-btn">OK</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Writing guidelines -->
+  <section class="bdt-section" aria-labelledby="writing-heading">
+    <h2 id="writing-heading" class="bdt-section__title">Writing guidelines</h2>
+
+    <h3 class="bdt-subsection__title">Getting the tone right</h3>
+    <table class="dd dd--terms">
+      <thead><tr><th>Term</th><th>Guidance</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Can't</th><td>OK</td>
+          <td>Use <strong>can't</strong> when a user isn't allowed to do something in the app (such as change their destination during a trip because they don't have enough Uber Cash to cover the new price). <strong>Can't</strong> suggests it's not possible. Note: For inclusivity, don't use terms like <strong>able</strong> and <strong>unable</strong>.</td>
+        </tr>
+        <tr>
+          <th scope="row">Couldn't</th><td>OK</td>
+          <td>Use <strong>couldn't</strong> rather than <strong>failed</strong> when an action didn't work, possibly for an unknown reason (for instance, <strong>Couldn't save your place</strong>). This suggests it didn't work this time; trying again might work.</td>
+        </tr>
+        <tr>
+          <th scope="row">Do X</th><td>Avoid</td>
+          <td>Try not to be directive. It could sound bossy.<span class="eg"><strong>Don't:</strong> Do X<br><strong>Do:</strong> Try doing X</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Error</th><td>Avoid</td>
+          <td>Don't use, especially in messages that are user-triggered. Try <strong>issue</strong> instead.</td>
+        </tr>
+        <tr>
+          <th scope="row">Failed</th><td>Avoid</td>
+          <td>This sounds overly negative.<span class="eg"><strong>Don't:</strong> Your credit card failed<br><strong>Do:</strong> Couldn't process your payment<br><strong>Don't:</strong> GPS failed<br><strong>Do:</strong> No GPS; GPS not available</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Incorrect</th><td>Avoid</td>
+          <td>This is long and sounds formal. Use <strong>wrong</strong>, or find other softer wording.</td>
+        </tr>
+        <tr>
+          <th scope="row">Invalid</th><td>Avoid</td>
+          <td>There's usually something more specific and useful to say than to declare something invalid. Better to say why it's invalid.<span class="eg"><strong>Don't:</strong> Invalid password<br><strong>Do:</strong> Your password must have 8 characters</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Issue</th><td>OK</td>
+          <td>This is a better, more neutral word to use than <strong>error</strong>.</td>
+        </tr>
+        <tr>
+          <th scope="row">Oops</th><td>Never use</td>
+          <td>It sets the wrong tone and trivializes issues that matter to the user.</td>
+        </tr>
+        <tr>
+          <th scope="row">Please</th><td>OK</td>
+          <td>Use when you want to soften the tone of an instruction; don't overuse. Refer to <span class="bdt-link">Product tone</span> for more guidance.</td>
+        </tr>
+        <tr>
+          <th scope="row">Something went wrong</th><td>Avoid</td>
+          <td>Find another way to be noncommittal but less vague.<span class="eg"><strong>Don't:</strong> Something went wrong<br><strong>Do:</strong> There was a technical issue</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Sorry</th><td>OK</td>
+          <td>Apologize when we have something to be sorry for, like a technical issue that's our fault. It's sometimes OK to soften the tone of a message that might be particularly frustrating. Refer to <span class="bdt-link">Product tone</span> for more guidance.<span class="eg"><strong>Don't:</strong> I'm sorry<br><strong>Do:</strong> Sorry for the inconvenience</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Wrong</th><td>OK</td>
+          <td>This is a better word choice than <em>incorrect</em>, which sounds formal. But try to find a better way to word the message.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Inline error messages</h3>
+    <p class="bdt-section__desc">
+      Inline error messages include things like form validation errors and issues with payment methods. They're presented
+      in situ, rather than appearing in a dialog or other surface.
+    </p>
+    <p class="bdt-section__desc"><strong>Use body text only:</strong> Text should be a short phrase or sentence that simply labels the issue or provides a brief instruction. Don't use end punctuation:</p>
+    <ul class="bdt-list">
+      <li>Card expired</li>
+      <li>Enter a 9-digit SSN</li>
+      <li>The passwords don't match</li>
+      <li>A password must contain at least one special character</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Dialog error messages</h3>
+    <p class="bdt-section__desc">Dialog error messages require a header, body text, and a CTA.</p>
+
+    <p class="msg-label">Header</p>
+    <ul class="bdt-list">
+      <li>Use a concise, one-line statement of what went wrong or what's already happening to address the issue</li>
+      <li>Usually a short phrase; rarely a sentence</li>
+    </ul>
+
+    <p class="msg-label">Body text</p>
+    <ul class="bdt-list">
+      <li>Brief information (1 or 2 short sentences) with more context or detail about the error — but only if it might not be immediately obvious</li>
+      <li>Say what the user can do to recover, or simply tell them to try again</li>
+      <li>Don't repeat the header</li>
+      <li>For technical issues, include expectations about impact and duration, if possible</li>
+    </ul>
+
+    <p class="msg-label">CTA</p>
+    <p class="bdt-section__desc">Provide a clear affordance for the user to take action, if possible, or to simply acknowledge the message.</p>
+    <ul class="bdt-list">
+      <li>Stick to <strong>OK</strong> as a simple acknowledgment that closes the dialog</li>
+      <li>Don't use <strong>Got it</strong> because it's tonally off in a situation where the user is likely frustrated.</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Example: User-triggered error</h3>
+    <table class="dd dd--matrix">
+      <thead><tr><th></th><th>Do</th><th>Don't</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Header</th>
+          <td>Wrong ID</td>
+          <td><ul class="ex-list"><li>You entered the wrong ID</li><li>Invalid ID</li></ul></td>
+          <td><ul class="ex-list"><li>Use the simplest words. <strong>Wrong</strong> is better than <strong>incorrect</strong></li><li>Avoid using <strong>invalid</strong> for info that has been entered incorrectly</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">Body</th>
+          <td>Try entering it again. You can find the ID on the scooter handlebar.</td>
+          <td><ul class="ex-list"><li>Looks like you entered the ID wrong. Try again.</li><li>We can't find that ID. Try again.</li></ul></td>
+          <td>Try to include details that help the user recover.</td>
+        </tr>
+        <tr>
+          <th scope="row">CTA</th>
+          <td>OK</td>
+          <td>Got it</td>
+          <td><strong>Got it</strong> is a bit too glib when you're asking the user to acknowledge an error they made.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Example: Unexpected event</h3>
+    <table class="dd dd--matrix">
+      <thead><tr><th></th><th>Do</th><th>Don't</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Header</th>
+          <td>Finding you another ride</td>
+          <td><ul class="ex-list"><li>Driver canceled</li><li>Couldn't find your ride</li></ul></td>
+          <td><ul class="ex-list"><li>Lead with the good news, if possible</li><li>Avoid sounding too negative</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">Body</th>
+          <td>Your driver canceled, but you'll be connected with another one shortly.</td>
+          <td><ul class="ex-list"><li>Unfortunately, your driver canceled, but another is on the way.</li><li>Please try again.</li></ul></td>
+          <td><ul class="ex-list"><li>Avoid using <strong>unfortunately</strong>, an emotional word that preps the user for bad news</li><li>Don't repeat the header</li><li>Provide helpful detail about the resolution, or provide a way to resolve the issue</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">CTA</th>
+          <td>OK</td>
+          <td>Sounds good</td>
+          <td><strong>Sounds good</strong> inadvertently makes the user express a sentiment they may not have.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="dd dd--matrix">
+      <thead><tr><th></th><th>Do</th><th>Don't</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Header</th>
+          <td>The restaurant is closed</td>
+          <td><ul class="ex-list"><li>Looks like it's closed</li><li>Can't contact the restaurant</li></ul></td>
+          <td><ul class="ex-list"><li>Be definitive about the issue</li><li>Avoid making it sound like we don't know what's going on</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">Body</th>
+          <td>It looks like the restaurant is no longer in business. Sorry for the confusion, Tom. We have other places nearby you might want to try.</td>
+          <td>Check out these other great places near you!</td>
+          <td>Avoid sounding enthusiastic in the face of a user's frustration.</td>
+        </tr>
+        <tr>
+          <th scope="row">CTA</th>
+          <td>OK</td>
+          <td>Close</td>
+          <td>Use a CTA that assumes a level of user acknowledgment.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Example: Technical issue</h3>
+    <table class="dd dd--matrix">
+      <thead><tr><th></th><th>Do</th><th>Don't</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Header</th>
+          <td>We couldn't connect with the bank</td>
+          <td><ul class="ex-list"><li>Something went wrong</li><li>Oops, there was an issue with your bank</li></ul></td>
+          <td><ul class="ex-list"><li>Be definitive about the issue</li><li>Avoid making it sound like we don't know what's going on</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">Body</th>
+          <td>It's a temporary technical issue. Please try again later.</td>
+          <td><ul class="ex-list"><li>Your bank is offline.</li><li>The server is down. Try again later.</li></ul></td>
+          <td><ul class="ex-list"><li>Don't be alarming</li><li>Avoid using technical terms</li><li>Do ask the user to try again</li></ul></td>
+        </tr>
+        <tr>
+          <th scope="row">CTA</th>
+          <td>OK</td>
+          <td>Done</td>
+          <td><strong>Done</strong> suggests that an action has been completed, so don't use it when we're just looking for acknowledgment.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Related resources -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related resources</h2>
+    <div class="msg-related">
+      <span class="msg-related__card">Product tone</span>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/content-design/map-annotations">&#8592; Map annotations</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/content-design/text-messages">Text messages &#8594;</a>
+  </nav>
+
+</article>

@@ -1,0 +1,930 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Building a11y first</p>
+    <h1 class="bdt-title">A11y first process</h1>
+    <p class="bdt-lead">
+      This guide walks you through building accessible experiences right from the start by mirroring
+      a typical process you might see at Uber. By using Base components and integrating
+      accessibility throughout the development process, teams can ensure their apps work for
+      everyone.
+    </p>
+  </header>
+
+  <!-- ── Overview cards ──────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="overview-heading">
+    <div class="pi-card-grid">
+      <div class="pi-card">
+        <strong>Get started</strong>
+        <span>Start with accessible Base components.</span>
+      </div>
+      <div class="pi-card">
+        <strong>Research</strong>
+        <span>Include people with disabilities in your research.</span>
+      </div>
+      <div class="pi-card">
+        <strong>Content</strong>
+        <span>Structure your content and add text alternatives.</span>
+      </div>
+      <div class="pi-card">
+        <strong>Visual design</strong>
+        <span>Think about text sizes, color, contrast, dark mode and more.</span>
+      </div>
+      <div class="pi-card">
+        <strong>Interaction and motion</strong>
+        <span
+          >Give people control over how their experiences move and how they interact with
+          them.</span
+        >
+      </div>
+      <div class="pi-card">
+        <strong>Build</strong>
+        <span>Build robustly for different assistive technologies.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Get started ─────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="get-started-heading">
+    <h2
+      id="get-started-heading"
+      class="bdt-section__title">
+      Get started
+    </h2>
+
+    <h3 class="bdt-subsection__title">Start with Base</h3>
+    <p class="bdt-paragraph">
+      It starts with using an accessible design system. When you use Base components, you'll get the
+      accessibility features that the Systems team works on and updates thereafter.
+    </p>
+    <blockquote class="bdt-blockquote">
+      <p>
+        Making experiences accessible means, in-part, building apps that appear and operate in
+        predictable ways.
+      </p>
+    </blockquote>
+    <p class="bdt-paragraph">
+      Using the same components across the Uber ecosystem ensures that our experiences appear and
+      operate in predictable ways. This is a key guideline in the world of accessibility.
+    </p>
+    <div class="pi-wcag-card">
+      <strong>Predictable</strong>
+      <span>WCAG Guideline 3.2</span>
+    </div>
+  </section>
+
+  <!-- ── Build for accessibility as you go ───────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="build-as-you-go-heading">
+    <h2
+      id="build-as-you-go-heading"
+      class="bdt-section__title">
+      Build for accessibility as you go
+    </h2>
+    <p class="bdt-paragraph">
+      And next is to address accessibility as you go. Many of the guidelines here won't be new.
+      They're likely practices you already do, but we will look at them differently. The general
+      usability problems we're solving daily are much more amplified for someone with disabilities.
+    </p>
+
+    <!-- Concentric circles diagram -->
+    <div class="pi-concentric">
+      <div class="pi-concentric-ring pi-concentric-ring--outer">Usability</div>
+      <div class="pi-concentric-ring pi-concentric-ring--middle">Inclusive design</div>
+      <div class="pi-concentric-ring pi-concentric-ring--inner">Accessibility</div>
+    </div>
+
+    <p class="bdt-paragraph">
+      <strong>Accessibility is part of inclusion and inclusion is part of usability</strong>
+    </p>
+    <p class="bdt-paragraph">
+      Accessibility, inclusive design, and usability design are all closely related. Their goals,
+      approaches, and guidelines overlap, so it's more efficient and <strong>cost-effective</strong>
+      to address them all together during the product development process and not after the fact.
+    </p>
+    <blockquote class="bdt-blockquote">
+      <p>
+        <strong
+          >It costs 3–4x times more to fix accessibility after the fact than it does to address them
+          as you go.</strong
+        >
+      </p>
+    </blockquote>
+    <p class="bdt-paragraph">
+      When we don't build for accessibility as we go, there are real consequences. For example, we
+      released a safety feature called Pin Code, which allows you to enter a pin code to ensure you
+      get into the correct car. And if you think about this feature, it's absolutely critical for
+      people who are blind or have low vision and can't see the license plate in front of them.
+      Unfortunately, when we launched this feature, we launched it without any screen reader
+      support. So, this is a moment when not doing this work as we go has real-world implications
+      for the safety of our users.
+    </p>
+    <p class="bdt-paragraph">
+      We're going to look at a standard product development process and look at the key moments in
+      which we might be thinking about accessibility:
+    </p>
+    <ul class="bdt-list">
+      <li>Research</li>
+      <li>Content</li>
+      <li>Visual design</li>
+      <li>Interaction and motion</li>
+      <li>Deliver and build</li>
+    </ul>
+  </section>
+
+  <!-- ── Research ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="research-heading">
+    <h2
+      id="research-heading"
+      class="bdt-section__title">
+      Research
+    </h2>
+    <p class="bdt-paragraph">
+      And it starts with research, as many great products do. Work with your team and your research
+      folks to include people with disabilities in your research from the beginning. Be aware that
+      sourcing may take a little bit longer, so add a few extra weeks to your planning.
+    </p>
+    <p class="bdt-paragraph">
+      How do you conduct research with people who have disabilities? The answer is to
+      <em>do what you normally do</em>. You can ask the same exact questions that you normally
+      would. The only difference is that you might ask a few additional questions about the assisted
+      technologies that they're using.
+    </p>
+    <ul class="bdt-list">
+      <li>So some examples might be.</li>
+      <li>How do you use the assistive tech?</li>
+      <li>How does your disability impact your interactions?</li>
+      <li>What workarounds do you use to get what you need?</li>
+    </ul>
+    <p class="bdt-paragraph">
+      And then, if you're interviewing users who are blind, you can write out a script of the UI and
+      read it to them, and that can give you really good feedback even if you're just in the initial
+      phases of conception.
+    </p>
+  </section>
+
+  <!-- ── Content ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="content-heading">
+    <h2
+      id="content-heading"
+      class="bdt-section__title">
+      Content
+    </h2>
+    <blockquote class="bdt-blockquote">
+      <p>53. It's really about what the type says. <cite>-77 Things</cite></p>
+    </blockquote>
+    <p class="bdt-paragraph">
+      Because, at the end of the day, a product really is what the type says. Words are the original
+      UI. It's so critical for accessibility to be designing content as we lay out our screens.
+    </p>
+    <p class="bdt-paragraph">
+      There are a few simple things that you can do to create the proper hierarchy and structure for
+      your content to make it more accessible.
+    </p>
+    <ul class="bdt-list">
+      <li>Page titles</li>
+      <li>Headings</li>
+      <li>Clear and concise content</li>
+      <li>Linear order top to bottom</li>
+      <li>Text alternatives</li>
+    </ul>
+
+    <!-- Page titles -->
+    <h3 class="bdt-subsection__title">Page titles</h3>
+    <p class="bdt-paragraph">
+      Make sure all your screens, sheets, or dialogs have page titles. When you do this, it helps
+      users find what they need and orient themselves much better. This was a finding that we came
+      across with interviewing blind and visually impaired riders and eaters. Often, they can't see
+      the transitions happening on screen, so a title to set the context can be helpful.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do include a title on all screens and sheets.</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>Don't leave off the title.</p>
+      </div>
+    </div>
+    <div class="pi-wcag-card">
+      <strong>Page titled</strong>
+      <span>WCAG Success Criterion 2.4.2</span>
+    </div>
+
+    <!-- Headings -->
+    <h3 class="bdt-subsection__title">Headings</h3>
+    <p class="bdt-paragraph">
+      Once you get the title of your page, you can start building the structure. Organizing content
+      into sections with descriptive headings allows users to find what they want and better
+      understand the relationship between different parts of the content.
+    </p>
+    <p class="bdt-paragraph">
+      This is especially helpful for people who have disabilities that make reading slow or for
+      people who have limited short-term memory. This might include people who have cognitive
+      disabilities like dyslexia, ADHD, dementia, or even people learning a new language. For people
+      using assistive technology like a screen reader, it also helps them get through a page much
+      faster. And if you've ever watched someone use a screen reader, you will know that it's very,
+      very time-intensive. So they often jump through headings on a page much as we do visually with
+      our eyes to browse and understand the basic gist of the content.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do use short headings to organize content and clearly describe the sections.</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>Don't leave off headings</p>
+      </div>
+    </div>
+    <p class="bdt-paragraph">
+      Here's an example of someone navigating by headings on DoorDash with the rotor.
+    </p>
+    <p class="bdt-paragraph">
+      You can see we've done work to make heading work for people who can see, but not those who are
+      blind or have low vision. This can be remedied by using a
+      <a
+        class="bdt-link"
+        href="#"
+        >section heading component</a
+      >
+      that has the VoiceOver trait of heading built-in.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Headings and labels</strong>
+        <span>WCAG success criterion 2.4.6</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Section headings</strong>
+        <span>WCAG success criterion 2.4.10</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Info and relationships</strong>
+        <span>WCAG success criterion 1.3.1</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Section heading</strong>
+        <span>Base component</span>
+      </div>
+    </div>
+
+    <!-- Clear, concise content -->
+    <h3 class="bdt-subsection__title">Clear, concise content</h3>
+    <p class="bdt-paragraph">
+      The next step is writing very clear and concise content. Content should be written as clearly
+      and simply as possible. Aim for sixth to eighth-grade reading level and avoid complex jargon,
+      spell out acronyms the first time you use them.
+    </p>
+    <p class="bdt-paragraph">
+      This can be helpful for people who have cognitive disabilities, learning disabilities, and
+      those using a screen reader. As I mentioned, it takes much more time to get through content
+      with a screen reader, so concise content can help.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Reading level</strong>
+        <span>WCAG Success criterion 3.1.5</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Unusual words</strong>
+        <span>WCAG Success criterion 3.1.3</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Abbreviations</strong>
+        <span>WCAG Success criterion 3.1.4</span>
+      </div>
+    </div>
+
+    <!-- Linear order top to bottom -->
+    <h3 class="bdt-subsection__title">Linear order top to bottom</h3>
+    <p class="bdt-paragraph">
+      The next step is linear content from top to bottom. And when you organize content in this way,
+      this ensures that the content will have the same meaning that it does when it's spoken out
+      loud using a screen reader. This is especially critical when content is dynamically updated on
+      a page.
+    </p>
+    <p class="bdt-paragraph"><strong>Checkout example</strong></p>
+    <p class="bdt-paragraph">
+      In this example, we have a checkout page with an order total that gets updated based on the
+      add-ons you select near the bottom of the screen. On the left-hand side, we have the order
+      total at the bottom. And then on the right-hand side, we have the order total at the top.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>
+          Do place content from top to bottom. In this example, placing the final order total at the
+          bottom ensures that content gets read with the natural focus order that people use when
+          navigating with a screen reader.
+        </p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't place dynamic content at the top. For example, if someone is navigating the screen
+          with the screen reader and they get to the add-on section and they add hot sauce, for
+          example, they're not going to be able to visually see that the order total at the top has
+          changed.
+        </p>
+      </div>
+    </div>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Meaningful sequence</strong>
+        <span>WCAG Success criterion 1.3.2</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Focus order</strong>
+        <span>WCAG Success criterion 2.4.3</span>
+      </div>
+    </div>
+
+    <!-- Text alternatives -->
+    <h3 class="bdt-subsection__title">Text alternatives</h3>
+    <p class="bdt-paragraph">
+      Text alternatives are a really big concept in the world of accessibility. The idea is that by
+      providing text alternatives for all non-text elements on a screen, you can ensure that your
+      experiences are robust enough to be rendered by a variety of different assistive tech.
+    </p>
+    <p class="bdt-paragraph"><strong>VoiceOver example</strong></p>
+    <p class="bdt-paragraph">
+      For example, here we have an icon button on the screen and by providing a text alternative, a
+      person who can't see can have it read out loud with technology like VoiceOver or displayed in
+      braille.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do provide a label, especially for icon buttons.</p>
+        <p class="bdt-caption">Voiced preview: "Schedule a ride in advance. Button."</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>Don't leave off the label</p>
+        <p class="bdt-caption">Voiced preview: "CarClockFilled. Button possibly"</p>
+      </div>
+    </div>
+
+    <p class="bdt-paragraph"><strong>VoiceControl example</strong></p>
+    <p class="bdt-paragraph">
+      Additionally, a person who can't move can use text alternatives to speak labels on the screen
+      and tap items using VoiceControl.
+    </p>
+    <p class="bdt-paragraph">
+      One thing you'll notice is that I was easily able to speak words on the screen and tap items
+      that I needed. But when I got to the end there, and I tried to tap on that map, I got stuck.
+      This is because one of the items was missing a text alternative, so I had to stop and show the
+      labels on the screen to know what to speak.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do include a label</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>Don't leave off the label</p>
+      </div>
+    </div>
+
+    <p class="bdt-paragraph"><strong>Maps</strong></p>
+    <p class="bdt-paragraph">
+      Text alternatives go way beyond things like icons and buttons. It covers all concepts,
+      especially maps.
+    </p>
+    <p class="bdt-paragraph">
+      If you think about a map and all the different concepts and spatial relationships that are
+      communicated there. Maps also need text alternatives for the value that they bring.
+    </p>
+    <p class="bdt-paragraph">
+      And we found this to be true from interviewing Riders and Eaters who are blind or have low
+      vision: they wish maps could work better for them. Maps convey what side of the street your
+      driver is on, where you will be picked up, etc. If you think about pickups, they're already
+      challenging for people who can see. Think about how much harder they are for someone who can't
+      see. What are the key concepts not voiced on Uber maps?
+    </p>
+    <p class="bdt-paragraph"><strong>Related</strong></p>
+    <ul class="bdt-list">
+      <li>Accessible maps for blindness or visual impairment on iOS</li>
+      <li>Voice guidance in Maps, built for people with impaired vision (Google Maps)</li>
+      <li>Maps you can hear and touch (Citylab)</li>
+      <li>VoiceOver efficiency with custom rotors – WWDC 2020 – Videos (Apple)</li>
+    </ul>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Text alternatives</strong>
+        <span>WCAG Guideline 1.1</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Non-text content</strong>
+        <span>WCAG Success criterion 1.1.1</span>
+      </div>
+    </div>
+
+    <!-- Annotations -->
+    <h3 class="bdt-subsection__title">Annotations</h3>
+    <p class="bdt-paragraph">
+      One of the easiest ways to ensure that you have proper text alternatives is by providing an
+      annotation blue line spec. This works for various assistive tech, like VoiceOver, Talkback,
+      VoiceControl, and more.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Mobile screenreaders</strong>
+        <span>Learn best practice for mobile screenreaders</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Annotations</strong>
+        <span>Writing an annotation spec for mobile screen readers</span>
+      </div>
+    </div>
+
+    <p class="bdt-paragraph"><strong>Basify a11y annotation</strong></p>
+    <p class="bdt-paragraph">
+      We created a tool built into the Figma plugin Basify, which is pre-installed with your Figma.
+      And it can help you create bluelines quickly.
+    </p>
+  </section>
+
+  <!-- ── Visual design ───────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="visual-design-heading">
+    <h2
+      id="visual-design-heading"
+      class="bdt-section__title">
+      Visual design
+    </h2>
+    <p class="bdt-paragraph">
+      And there's a number of different things you can consider when designing to ensure that your
+      visual design works for everyone.
+    </p>
+    <ul class="bdt-list">
+      <li>Text size</li>
+      <li>Text resizing</li>
+      <li>Color and contrast</li>
+      <li>Dark mode</li>
+      <li>Touch targets</li>
+    </ul>
+
+    <!-- Text size -->
+    <h3 class="bdt-subsection__title">Text size</h3>
+    <blockquote class="bdt-blockquote">
+      <p>52. The text is too small. <cite>-77 Things</cite></p>
+    </blockquote>
+    <p class="bdt-paragraph">
+      And it starts with the text size. Often the text is too small. A common misconception is that
+      if there's a text style in Base, it's appropriate for all content, but that's not true.
+    </p>
+    <p class="bdt-paragraph">
+      You want to ensure that you have a <strong>16 default text size</strong> for most of your
+      content, and then 14 can be used for secondary text. And then anything below that you should
+      be avoiding (X small). An exception may be for something like disclaimer text.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do use larger fonts like size 16 and 14 on mobile</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>Avoid small fonts (X small). An exception may be for something like disclaimer text.</p>
+      </div>
+    </div>
+
+    <!-- Basify -->
+    <h3 class="bdt-subsection__title">Basify</h3>
+    <p class="bdt-paragraph">
+      And the
+      <a
+        class="bdt-link"
+        href="#"
+        >Basify</a
+      >
+      plugin is here to help you remember these guidelines. You can scan your designs to catch text
+      layers that don't pass the standards.
+    </p>
+
+    <!-- Text resizing -->
+    <h3 class="bdt-subsection__title">Text resizing</h3>
+    <p class="bdt-paragraph">
+      So you've got the right size default text on the screen. Next, ensure that your type responds
+      to accessibility features like dynamic type. Dynamic Type on iOS and Text resizing on Android
+      is a feature that allows users to customize the size of text on their devices. Some users will
+      make the type smaller to fit more content on the screen, while others will make it bigger
+      because they had trouble seeing up close.
+    </p>
+    <p class="bdt-paragraph">
+      And I know what you're thinking. Wow. The texts get really big. Does it really need to be that
+      big? And the answer is, yes. This goes beyond preferences for people that have a low vision
+      condition that makes it impossible for them to read the text at a smaller size.
+    </p>
+    <p class="bdt-paragraph"><strong>Low vision</strong></p>
+    <p class="bdt-paragraph">
+      Make sure your experiences are hooked up to the dynamic type code that is available in Base.
+      And then also, as a designer, you can also check to see that your visual design works properly
+      when the text gets resized on your screen.
+    </p>
+    <p class="bdt-paragraph"><strong>Basify a11y text-resizer</strong></p>
+    <p class="bdt-paragraph">
+      There's a plugin that helps you do this quickly that's built into
+      <a
+        class="bdt-link"
+        href="#"
+        >Basify</a
+      >.
+    </p>
+    <p class="bdt-paragraph">
+      Select the screen that you want to test, right-click, go to plugins, and open Basify. Click on
+      the little person icon at the top, and this opens Text resizer. Drag on the slider to test
+      your screen at a specific setting on the device or choose to generate screens for all sizes.
+      Goals for this:
+    </p>
+    <ul class="bdt-list">
+      <li>Ensure none of the text is clipped or overlapping</li>
+      <li>Verify text is fully readable</li>
+      <li>Wrap text to the next line instead of truncating</li>
+      <li>Don't use auto resize</li>
+      <li>Resize icons that are important.</li>
+    </ul>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Resize text</strong>
+        <span>WCAG Success criterion 1.4.4</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Typography</strong>
+        <span>iOS Human Interface Guidelines</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Building Apps with...</strong>
+        <span>iOS WWDC 2017 videos</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Writing</strong>
+        <span>Material Design guidelines</span>
+      </div>
+    </div>
+
+    <!-- Color -->
+    <h3 class="bdt-subsection__title">Color</h3>
+    <p class="bdt-paragraph"><strong>Color tokens</strong></p>
+    <div class="pi-wcag-card">
+      <strong>Related</strong>
+      <span>Base colors and color tokens</span>
+    </div>
+
+    <h4 class="bdt-subsection__title">Don't rely on color alone</h4>
+    <p class="bdt-paragraph">
+      Be mindful of when you're designing with color to not rely on color alone to distinguish
+      concepts because it's very possible that people who are color blind won't be able to receive
+      the information.
+    </p>
+    <p class="bdt-paragraph">
+      One of the most common examples of colorblindness is protanopia. And that's when people have
+      trouble distinguishing between reds and greens. So form inputs are often communicated with
+      error states by the color red.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>
+          Do add an extra cue in addition to colors, like text or an icon, so you're not relying on
+          color alone. This helps reinforce if there's an error state for people who have color
+          blindness or low vision.
+        </p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't rely on color alone to distinguish concepts. Above is how someone with protanopia
+          might see a input with an error. It blends in with the rest of the fields.
+        </p>
+      </div>
+    </div>
+
+    <p class="bdt-paragraph"><strong>Basify a11y color blindness</strong></p>
+    <p class="bdt-paragraph">
+      You can also use Basify's A11y: color blindness feature to generate screens to simulate what
+      your users might see for some of the most common types of color blindness.
+    </p>
+    <div class="pi-wcag-card">
+      <strong>Use of color</strong>
+      <span>WCAG Success criterion 1.4.1</span>
+    </div>
+
+    <!-- Dark mode -->
+    <h4 class="bdt-subsection__title">Dark mode</h4>
+    <p class="bdt-paragraph">
+      Using color tokens, you'll get dark mode and themes. And many people don't realize this, but
+      dark mode is an accessibility feature that helps with eyestrain. When you lay light text on
+      top of a darker backdrop, it makes apps much easier to read for people who have low vision or
+      are in low-light conditions like driving at night.
+    </p>
+    <p class="bdt-paragraph">
+      Dark mode has become a very popular topic in the design and engineering world these days. But
+      dark mode is actually a safety feature. If you think about driving at night, looking at a dark
+      road, and then looking back at a bright phone, there's a moment when your eyes need to adjust
+      to the light. Anything you can do to decrease the time your eyes need to adjust makes it safer
+      for you to be on the road.
+    </p>
+    <p class="bdt-paragraph">
+      Dark mode is a safety feature while driving and an accessibility feature that helps with
+      eyestrain. It's also a feature most users expect from their products now as most apps provide
+      it.
+    </p>
+    <div class="pi-wcag-card">
+      <strong>Quick Win – Support...</strong>
+      <span>Dark mode is a valuable accessibility feature</span>
+    </div>
+
+    <p class="bdt-paragraph"><strong>Basify</strong></p>
+    <p class="bdt-paragraph">
+      If you're using the proper color tokens in your design, you can quickly convert them to dark
+      mode with the tap of a button using
+      <a
+        class="bdt-link"
+        href="#"
+        >Basify</a
+      >
+      Figma plugin. We expect all designers to run these plugins before handing off designs to
+      engineers, so everything is ready to be built.
+    </p>
+
+    <!-- Contrast -->
+    <h4 class="bdt-subsection__title">Contrast</h4>
+    <p class="bdt-paragraph">
+      Thresholds for accessibility contrast change slightly, depending on the text size and the
+      color's luminosity.
+    </p>
+    <p class="bdt-paragraph"><strong>Text color contrast</strong></p>
+    <p class="bdt-paragraph">
+      For text on top of a given background, we're aiming for AA as defined by WCAG text color
+      contrast guidelines.
+    </p>
+    <ul class="bdt-list">
+      <li>Text size 18 and below requires a contrast ratio of at least 4.5</li>
+      <li>Text size 19 and above requires a contrast ratio of at least 3.1</li>
+    </ul>
+    <div class="pi-wcag-card">
+      <strong>Text color contrast</strong>
+      <span>WCAG Success criterion 1.4.3</span>
+    </div>
+
+    <p class="bdt-paragraph"><strong>Basify color contrast</strong></p>
+    <p class="bdt-paragraph">
+      It's not always easy to remember these combined rules or what color tokens you need to look
+      out for at a given size. Run the
+      <a
+        class="bdt-link"
+        href="#"
+        >Basify</a
+      >
+      plugin to catch failing color contrast. It will flag any text layers using color tokens that
+      fail color contrast standards on its background.
+    </p>
+
+    <p class="bdt-paragraph"><strong>Non-text color contrast</strong></p>
+    <p class="bdt-paragraph">
+      WCAG 2.1 requires a contrast ratio of at least 3:1 for graphics like icons, the boundaries of
+      user interface components such as inputs and controls, and selected or focused states.
+    </p>
+    <p class="bdt-paragraph"><strong>Background protection</strong></p>
+    <p class="bdt-paragraph">
+      When placing icons on complex backgrounds, such as maps or photos, it is essential to ensure
+      they have adequate contrast. This is especially important for people with low vision, color
+      blindness, or those outside in bright sunlight or wearing sunglasses.
+    </p>
+    <p class="bdt-paragraph">
+      You can add a background color behind the icons (background protection) to make sure they are
+      visible. To get an idea of how this works, take a look at our
+      <a
+        class="bdt-link"
+        href="#"
+        >navigation header</a
+      >
+      component and its floating variant.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>
+          Do place a background behind the icon to make sure it's visible on complex backgrounds and
+          photos.
+        </p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't place an icon on top of a complex background like a map or photo without background
+          protection behind it because it won't be visible.
+        </p>
+      </div>
+    </div>
+    <div class="pi-wcag-card">
+      <strong>Non-text contrast</strong>
+      <span>WCAG Success criterion 1.4.11</span>
+    </div>
+  </section>
+
+  <!-- ── Interaction & motion ────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="interaction-heading">
+    <h2
+      id="interaction-heading"
+      class="bdt-section__title">
+      Interaction &amp; motion
+    </h2>
+
+    <h3 class="bdt-subsection__title">Touch targets</h3>
+    <p class="bdt-paragraph">
+      Be mindful of meeting the minimum requirements for touch targets or target size. Even if
+      you're designing something with a smaller visual appearance, you still want to ensure the
+      minimum target area around it is 48.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>
+          Do build actions with a target size of 48 or larger. It's better to build all of these
+          examples with buttons. That way, you'll get the minimum target size, the different states,
+          and the accessibility that comes built-in.
+        </p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't create actions that have a target size smaller than 48. Teams often build links by
+          taking a string of text and then wrapping it in a hyperlink. And then the actual target
+          size ends up being the font's height, like 16, which is way too small to be accessible.
+        </p>
+      </div>
+    </div>
+    <p class="bdt-paragraph">
+      Building this way can benefit everyone, whether you're using a touchscreen, have bigger
+      fingers, or have a disability that affects your mobility, like hand tremors. You could be
+      using your device with one hand or just part of your finger, like a knuckle. Plus, it can be
+      especially useful when using your phone in a shaky environment, like in a car or on public
+      transportation, which many Uber users are.
+    </p>
+    <div class="pi-wcag-card">
+      <strong>Target size</strong>
+      <span>WCAG Success criterion 2.2.5</span>
+    </div>
+
+    <!-- Enough time -->
+    <h3 class="bdt-subsection__title">Enough time</h3>
+    <p class="bdt-paragraph">
+      So it's important to be mindful that people often require more time to get through content or
+      more time to complete tasks, and when experiences are time-dependent, this may render the
+      product completely inaccessible to them.
+    </p>
+    <p class="bdt-paragraph">
+      For example, people with physical disabilities often need more time to react, interact with
+      screens, and complete activities. When using Uber, that might mean getting to a pickup spot,
+      getting to the right side of the street, getting to the car, dropping off a bike, et cetera.
+    </p>
+    <p class="bdt-paragraph">
+      People with low vision need more time to locate things on the screen and to read them. People
+      who are blind and using a screen reader may often need more time to orient themselves,
+      understand screen layouts, find information, and operate controls.
+    </p>
+    <p class="bdt-paragraph">
+      And then people who are deaf and communicate in sign language may need more time to read the
+      information when printed in text because their first language might be sign language, as we
+      mentioned earlier.
+    </p>
+    <p class="bdt-paragraph">
+      People with cognitive or language limitations need more time to read, understand, and process.
+    </p>
+    <p class="bdt-paragraph">
+      So the recommendation is to minimize experiences that require a timed interaction. And if time
+      limits can be removed, remove them. If not, allow users to turn off or adjust or extend their
+      time at least 10 times longer than the default so that we can ensure we accommodate various
+      abilities.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Enough time</strong>
+        <span>WCAG Guideline 2.2</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>No timing</strong>
+        <span>WCAG Success criterion 2.2.3</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Timing adjustable</strong>
+        <span>WCAG Success criterion 2.2.1</span>
+      </div>
+    </div>
+
+    <!-- Pause, stop, and hide -->
+    <h3 class="bdt-subsection__title">Pause, stop, and hide</h3>
+    <p class="bdt-paragraph">
+      Next up, we have the guideline of pause, stop or hide. And this guideline talks about
+      minimizing things that move or blink or auto-scroll. And it's really about giving people
+      control of their experience. So this means you should allow people to pause, stop, or advance
+      through an experience at their own pace. This is super critical for people with disabilities
+      that need more time to get through an experience like we touched on just a moment ago but also
+      ends up benefiting people who read faster. For example, in an onboarding flow, if you give
+      people control to advance to the screen when they're ready, this ensures that people who read
+      more slowly have enough time, and then people who read more quickly can get through it faster.
+    </p>
+    <p class="bdt-paragraph">
+      Although this is an effective technique for all users with vision, it can be a problem for
+      some users if it persists. For certain groups, including people with low literacy, reading,
+      and cognitive disabilities and people with attention deficit disorders, content that blinks
+      may make it difficult or even impossible to interact with.
+    </p>
+  </section>
+
+  <!-- ── Build ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="build-heading">
+    <h2
+      id="build-heading"
+      class="bdt-section__title">
+      Build
+    </h2>
+    <p class="bdt-paragraph">
+      At this phase of the process, the goal is to ensure anything we build is robust enough to work
+      with various assistive technology.
+    </p>
+    <p class="bdt-paragraph">
+      And there's also a Mobile QA checklist that you can sit down with your team and review. Ensure
+      that the things you've built pass the standards we've been discussing today. This one is very
+      detailed, and it goes deep into the acceptance criteria provided by the W3C, and it goes
+      through all the things you may need to check to ensure things are working in the code.
+    </p>
+    <p class="bdt-paragraph">
+      <a
+        class="bdt-link"
+        href="#"
+        >Mobile Accessibility Checklist →</a
+      >
+    </p>
+  </section>
+
+  <!-- ── Additional Resources ────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="resources-heading">
+    <h2
+      id="resources-heading"
+      class="bdt-section__title">
+      Additional Resources
+    </h2>
+
+    <h3 class="bdt-subsection__title">Inclusive design</h3>
+    <ul class="bdt-list">
+      <li>99U Designing for Inclusivity by Liz Jackson</li>
+      <li>AIGADesignConf: Honoring the Friction of Disability by Liz Jackson</li>
+      <li>An accessible process for inclusive design (Google I/O '18)</li>
+      <li>Kat Holmes: Rethink What Inclusive Design Means</li>
+      <li>Liz Jackson: Designing for Inclusivity</li>
+      <li>Microsoft Design</li>
+      <li>Design For Everyone – WWDC 2017 – Videos</li>
+      <li>
+        Kill Your Personas. How persona spectrums champion real... | by Margaret P | Microsoft
+        Design
+      </li>
+      <li>Microsoft Design: Inclusive Design</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Accessibility</h3>
+    <ul class="bdt-list">
+      <li>Accessibility Principles | Web Accessibility Initiative (WAI) | W3C</li>
+      <li>Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile</li>
+      <li>Stark Library: Accessibility resources, guides, communities, and more</li>
+      <li>Accessibility for Teams Digital.gov</li>
+    </ul>
+  </section>
+
+  <!-- ── Pagination ──────────────────────────────────────────────────────── -->
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/product-inclusion/understanding-disability"
+      >&#8592; Understanding disability</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/product-inclusion/mobile-screen-readers"
+      >Mobile screen readers &#8594;</a
+    >
+  </nav>
+</article>

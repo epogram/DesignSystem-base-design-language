@@ -1,0 +1,651 @@
+<article class="bdt-page pst">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Progress steps</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      A progress steps component is a series of milestones that provides an overview of a complex
+      process or multistep flow, like a transportation itinerary or account creation flow. Progress
+      steps help guide and encourage users as they use our apps.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="pst-hero"
+    aria-hidden="true">
+    <div class="pst-card pst-hero__card">
+      <p class="pst-h">Become a merchant on Uber Eats</p>
+      <div class="pst-hsteps">
+        <span class="pst-hstep pst-hstep--done"
+          ><span class="pst-hstep__dot">&#10003;</span
+          ><span class="pst-hstep__label">Choose a plan</span></span
+        >
+        <span class="pst-hstep pst-hstep--active"
+          ><span class="pst-hstep__dot">2</span
+          ><span class="pst-hstep__label">Set up store</span></span
+        >
+        <span class="pst-hstep"
+          ><span class="pst-hstep__dot">3</span><span class="pst-hstep__label">Payment</span></span
+        >
+      </div>
+      <p class="pst-h pst-h--sm">Enter your business information</p>
+      <div class="pst-field"><span class="pst-field__label">Legal entity address</span></div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Steps left, tracker, steps to complete, horizontal steps, vertical steps, multi-step wizard,
+    itinerary, path, timeline, meter
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="pst-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      At least 3 steps are required to create a progress steps component.
+    </p>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use a progress steps component to help users to understand how far they have progressed in a
+      multi-step process and how many steps remain before completion.
+    </p>
+    <p class="bdt-section__desc">
+      This is especially helpful when users complete tasks in a complex flow with multiple phases,
+      such as signup, checkout, or an onboarding experience.
+    </p>
+
+    <h3 class="bdt-subsection__title">Figma component how-to</h3>
+    <p class="bdt-section__desc"><em>(Vertical)</em></p>
+    <p class="bdt-section__desc">
+      Typically progress steps are custom-built with the progress steps element- vertical. You can
+      also detach the default component as a template and rearrange or add more progress items.
+    </p>
+    <p class="bdt-section__desc">
+      First, to use the progress steps component, familiarize yourself with its list item elements
+      and their hidden variants.
+    </p>
+
+    <div
+      class="pst-stage"
+      aria-hidden="true">
+      <div class="pst-vsteps pst-vsteps--anatomy">
+        <span class="pst-pin pst-pin--element">Progress element<br /><span>- List item</span></span>
+        <span class="pst-pin pst-pin--artwork">Artwork</span>
+        <span class="pst-pin pst-pin--path">Path line</span>
+        <div class="pst-vstep pst-vstep--done">
+          <span class="pst-vstep__art"></span
+          ><span class="pst-vstep__body"><strong>Create account</strong></span>
+        </div>
+        <div class="pst-vstep pst-vstep--done">
+          <span class="pst-vstep__art"></span
+          ><span class="pst-vstep__body"><strong>Verify payment</strong></span>
+        </div>
+        <div class="pst-vstep pst-vstep--active">
+          <span class="pst-vstep__art"></span
+          ><span class="pst-vstep__body"
+            ><strong>Schedule appointment</strong>
+            <p class="pst-muted">
+              Praesent condimentum ante ac ipsum aliquam, ac scelerisque velit sagittis.
+            </p>
+            <span class="pst-btn-row"
+              ><span class="pst-btn pst-btn--ghost">Previous</span
+              ><span class="pst-btn pst-btn--ghost">Next</span></span
+            ></span
+          >
+        </div>
+        <div class="pst-vstep pst-vstep--last">
+          <span class="pst-vstep__art pst-vstep__art--dim"></span
+          ><span class="pst-vstep__body"><strong>Add employees</strong></span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Progress steps</h3>
+    <p class="bdt-section__desc">
+      Progress steps are made with the Progress element - List items. The leading artwork has path
+      lines running from top to bottom, so when the list items stack together, they mimic one
+      connecting path line.
+    </p>
+    <p class="bdt-section__desc">
+      Artwork sizes come in X Small, Small, Medium, and Large. The X Small sizes are used for bullet
+      lists or stops in an itinerary and are not recommended to be customized into any other icons.
+      The Small, Medium, and Large artworks follow the same rules as
+      <a
+        class="pst-link"
+        href="#"
+        >List item leading content</a
+      >.
+    </p>
+
+    <div
+      class="pst-stage"
+      aria-hidden="true">
+      <div class="pst-listitem">
+        <span class="pst-pin pst-pin--pathv">Path variants</span>
+        <span class="pst-vstep__art"></span>
+        <span class="pst-listitem__body"
+          ><strong>Label</strong>
+          <p class="pst-muted">Paragraph</p></span
+        >
+        <span class="pst-ic">&#8250;</span>
+        <span class="pst-pin pst-pin--trailing">Trailing content</span>
+      </div>
+      <div class="pst-panel">
+        <div class="pst-panel__head">
+          <span class="pst-panel__title">&#9671; Artwork x small</span
+          ><span class="pst-ic">&#8943;</span>
+        </div>
+        <div class="pst-prop">
+          <span class="pst-prop__k">Top line:</span><span class="pst-toggle pst-toggle--on"></span>
+        </div>
+        <div class="pst-prop">
+          <span class="pst-prop__k">Bottom line:</span
+          ><span class="pst-toggle pst-toggle--on"></span>
+        </div>
+        <div class="pst-prop">
+          <span class="pst-prop__k">Shape:</span><span class="pst-prop__v">Circle &#8964;</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Progress element - List item</h3>
+    <p class="bdt-section__desc">
+      In a Progress steps list item, both top and bottom path lines are visible by default. If a
+      Progress list item is the first or last in a list you can select the hidden Path component and
+      toggle the top or bottom path off from the variant panel on the right.
+    </p>
+
+    <div
+      class="pst-stage"
+      aria-hidden="true">
+      <div class="pst-listitem">
+        <span class="pst-pin pst-pin--pathlines">Path line variants</span>
+        <span class="pst-pin pst-pin--icon">Icon</span>
+        <span class="pst-vstep__art pst-vstep__art--avatar"></span>
+        <span class="pst-pin pst-pin--avatar">Avatar component</span>
+      </div>
+      <div class="pst-panel">
+        <div class="pst-panel__head">
+          <span class="pst-panel__title">&#9671; _Path line</span
+          ><span class="pst-ic">&#8943;</span>
+        </div>
+        <div class="pst-prop">
+          <span class="pst-prop__k">Type:</span><span class="pst-prop__v">Solid &#8964;</span>
+        </div>
+        <div class="pst-prop">
+          <span class="pst-prop__k">State:</span><span class="pst-prop__v">Enabled &#8964;</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Hidden Path variants</h3>
+    <p class="bdt-section__desc">
+      Going deeper into the hidden Path variants, you can also pick different style path lines. To
+      make the path lines work with auto layout and expand with the list content, we've made the
+      lines in frames so a toggled-off path line is an invisible frame so the artwork can still stay
+      in its intended position.
+    </p>
+    <p class="bdt-section__desc">
+      These path lines are available in a solid style, with both enabled and disabled states. If
+      needed, you can recolor the solid lines to match specific transit line colors.
+    </p>
+
+    <h3 class="bdt-subsection__title">Change leading content</h3>
+    <div class="pst-dodont">
+      <div class="pst-dodont__item">
+        <div class="pst-stage pst-stage--do">
+          <div class="pst-listitem pst-listitem--card">
+            <span class="pst-vstep__art"></span
+            ><span class="pst-listitem__body"
+              ><strong>Label</strong>
+              <p class="pst-muted">Paragraph</p></span
+            ><span class="pst-ic">&#8250;</span>
+          </div>
+          <div class="pst-panel pst-panel--float">
+            <div class="pst-panel__head">
+              <span class="pst-panel__title">&#9671; Progress element ...</span
+              ><span class="pst-ic">&#8943;</span>
+            </div>
+            <p class="pst-panel__hint">itinerary, progress, list item</p>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Size:</span
+              ><span class="pst-prop__v">Standard &#8964;</span>
+            </div>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Artwork:</span
+              ><span class="pst-prop__v">Artwork x small &#8964;</span>
+            </div>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Layout:</span
+              ><span class="pst-prop__v">Chevron &#8964;</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          You can change artwork size by selecting different variants in the progress steps
+          component.
+        </p>
+      </div>
+      <div class="pst-dodont__item">
+        <div class="pst-stage pst-stage--dont">
+          <div class="pst-listitem pst-listitem--card">
+            <span class="pst-vstep__art"></span
+            ><span class="pst-listitem__body"
+              ><strong>Label</strong>
+              <p class="pst-muted">Paragraph</p></span
+            ><span class="pst-ic">&#8250;</span>
+          </div>
+          <div class="pst-panel pst-panel--float">
+            <div class="pst-panel__head">
+              <span class="pst-panel__title">&#9671; Artwork x small</span
+              ><span class="pst-ic">&#8943;</span>
+            </div>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Top line:</span
+              ><span class="pst-toggle pst-toggle--on"></span>
+            </div>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Bottom line:</span
+              ><span class="pst-toggle pst-toggle--on"></span>
+            </div>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Shape:</span><span class="pst-prop__v">Circle &#8964;</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't try to change the instance of the leading content. The component is hidden, so you
+          won't find it.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Artwork none</h3>
+    <div class="pst-dodont">
+      <div class="pst-dodont__item">
+        <div class="pst-stage pst-stage--do">
+          <div class="pst-listitem pst-listitem--card">
+            <span class="pst-vstep__art pst-vstep__art--none"></span
+            ><span class="pst-listitem__body"
+              ><strong>Label</strong>
+              <p class="pst-muted">Paragraph</p></span
+            ><span class="pst-ic">&#8250;</span>
+          </div>
+          <div class="pst-panel pst-panel--float">
+            <div class="pst-panel__head">
+              <span class="pst-panel__title">&#9671; Progress element ...</span
+              ><span class="pst-ic">&#8943;</span>
+            </div>
+            <p class="pst-panel__hint">itinerary, progress, list item</p>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Size:</span
+              ><span class="pst-prop__v">Standard &#8964;</span>
+            </div>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Artwork:</span
+              ><span class="pst-prop__v">Artwork none &#8964;</span>
+            </div>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Layout:</span
+              ><span class="pst-prop__v">Chevron &#8964;</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          If you want a path straight through, pick Artwork none in the Artwork properties.
+        </p>
+      </div>
+      <div class="pst-dodont__item">
+        <div class="pst-stage pst-stage--dont">
+          <div class="pst-listitem pst-listitem--card">
+            <span class="pst-vstep__art pst-vstep__art--none"></span
+            ><span class="pst-listitem__body"
+              ><strong>Label</strong>
+              <p class="pst-muted">Paragraph</p></span
+            ><span class="pst-ic">&#8250;</span>
+          </div>
+          <div class="pst-panel pst-panel--layers">
+            <div class="pst-layer">&#9671; _Path / Artwork x small</div>
+            <div class="pst-layer pst-layer--in">&#9671; _Path line</div>
+            <div class="pst-layer pst-layer--in pst-layer--mut"># Icon spacing</div>
+            <div class="pst-layer pst-layer--in">&#9671; Top line</div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Try not to hide the artwork to connect the lines. Yes, you'll achieve the same effect, but
+          if you need to change the color of the line, you'll have to do it for the top and the
+          bottom line now.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Artwork X Small</h3>
+    <div class="pst-dodont">
+      <div class="pst-dodont__item">
+        <div class="pst-stage pst-stage--do">
+          <div class="pst-listitem pst-listitem--card">
+            <span class="pst-vstep__art pst-vstep__art--square"></span
+            ><span class="pst-listitem__body"
+              ><strong>Label</strong>
+              <p class="pst-muted">Paragraph</p></span
+            ><span class="pst-ic">&#8250;</span>
+          </div>
+          <div class="pst-panel pst-panel--float">
+            <div class="pst-panel__head">
+              <span class="pst-panel__title">&#9671; Artwork x small</span
+              ><span class="pst-ic">&#8943;</span>
+            </div>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Top line:</span
+              ><span class="pst-toggle pst-toggle--on"></span>
+            </div>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Bottom line:</span><span class="pst-toggle"></span>
+            </div>
+            <div class="pst-prop">
+              <span class="pst-prop__k">Shape:</span><span class="pst-prop__v">Square &#8964;</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          The X small artwork variant is only used for stops, and it can be a circle or a square by
+          changing the Shape property.
+        </p>
+      </div>
+      <div class="pst-dodont__item">
+        <div class="pst-stage pst-stage--dont">
+          <div class="pst-listitem pst-listitem--card">
+            <span class="pst-vstep__art pst-vstep__art--train">&#128646;</span
+            ><span class="pst-listitem__body"
+              ><strong>Label</strong>
+              <p class="pst-muted">Paragraph</p></span
+            ><span class="pst-ic">&#8250;</span>
+          </div>
+          <div class="pst-panel pst-panel--layers">
+            <div class="pst-layer">&#9671; _Path / Artwork x small</div>
+            <div class="pst-layer pst-layer--in pst-layer--mut">&#9671; Bottom line</div>
+            <div class="pst-layer pst-layer--in pst-layer--mut"># Icon spacing</div>
+            <div class="pst-layer pst-layer--in pst-layer--sel">&#9671; train</div>
+            <div class="pst-layer pst-layer--in pst-layer--mut">&#9671; Top line</div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          We don't recommend any other icons because the icon size is still 16X16 with a frame
+          clipping so the lines can connect. If it changes into any other icons, the lines will
+          pierce.
+        </p>
+      </div>
+    </div>
+
+    <div
+      class="pst-callout"
+      aria-hidden="true">
+      <p class="pst-callout__title">How to build a Progress steps component:</p>
+      <ol class="pst-ol">
+        <li>
+          Pick a <strong>Progress element - List item</strong> with the desired artwork size and
+          trailing content.
+        </li>
+        <li>
+          Customize the artwork and visibility of path lines with hidden
+          <strong>Path</strong> variants.
+        </li>
+        <li>Customize the style of path lines with hidden <strong>Path line</strong> variants.</li>
+      </ol>
+    </div>
+
+    <h3 class="bdt-subsection__title">Video tutorial</h3>
+    <div
+      class="pst-video"
+      aria-hidden="true">
+      <span class="pst-video__brand">&#9671; Uber Design System</span>
+      <span class="pst-video__play">&#9658;</span>
+      <span class="pst-video__title">Progress steps component</span>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <div
+      class="pst-ex-grid"
+      aria-hidden="true">
+      <figure class="pst-ex">
+        <div class="pst-phone">
+          <div class="pst-phone__status">
+            <span>12:30</span><span class="pst-grow"></span><span>100%</span>
+          </div>
+          <div class="pst-phone__body">
+            <p class="pst-h pst-h--sm">Progress</p>
+            <div class="pst-vsteps">
+              <div class="pst-vstep pst-vstep--done">
+                <span class="pst-vstep__art pst-vstep__art--red">A</span
+                ><span class="pst-vstep__body"><strong>Create account</strong></span>
+              </div>
+              <div class="pst-vstep pst-vstep--active">
+                <span class="pst-vstep__art pst-vstep__art--num">2</span
+                ><span class="pst-vstep__body"
+                  ><strong>Schedule appointment</strong>
+                  <p class="pst-muted">The summary of the step 2.</p>
+                  <span class="pst-btn-row"
+                    ><span class="pst-btn pst-btn--ghost">OK</span
+                    ><span class="pst-btn pst-btn--ghost">Cancel</span></span
+                  ></span
+                >
+              </div>
+              <div class="pst-vstep pst-vstep--last">
+                <span class="pst-vstep__art pst-vstep__art--num pst-vstep__art--dim">3</span
+                ><span class="pst-vstep__body"
+                  ><strong class="pst-muted">Schedule appointment</strong></span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="pst-phone__nav">
+            <span>&#9665;</span><span>&#9711;</span><span>&#9633;</span>
+          </div>
+        </div>
+        <figcaption class="pst-ex__cap">Alert example</figcaption>
+      </figure>
+
+      <figure class="pst-ex">
+        <div class="pst-phone">
+          <div class="pst-map pst-map--sm"></div>
+          <div class="pst-phone__body">
+            <div class="pst-vsteps">
+              <div class="pst-vstep pst-vstep--blue">
+                <span class="pst-vstep__art pst-vstep__art--walk">&#128694;</span
+                ><span class="pst-vstep__body"
+                  ><strong>To Williamsburg Bridge</strong>
+                  <p class="pst-muted">Arrive by 1:50pm</p></span
+                >
+              </div>
+              <div class="pst-vstep pst-vstep--blue">
+                <span class="pst-vstep__art pst-vstep__art--walk">&#128694;</span
+                ><span class="pst-vstep__body"
+                  ><strong>Walk to Williamsburg Bridge</strong>
+                  <p class="pst-muted">0.3 mi · 5 min</p></span
+                >
+              </div>
+              <div class="pst-vstep pst-vstep--green">
+                <span class="pst-vstep__art pst-vstep__art--train">6</span
+                ><span class="pst-vstep__body"
+                  ><strong>Board on the 6 train</strong>
+                  <p class="pst-muted">Brooklyn Bridge - City Hall</p>
+                  <p class="pst-sub">&#128337; Departs in 7 min, 12 min, 21 min</p>
+                  <p class="pst-sub">&#9678; 3 stops · 5 min</p></span
+                >
+              </div>
+              <div class="pst-vstep pst-vstep--green pst-vstep--stop">
+                <span class="pst-vstep__art pst-vstep__art--square pst-vstep__art--green"></span
+                ><span class="pst-vstep__body"
+                  ><strong>Exit at Bleeker St</strong>
+                  <p class="pst-muted">After Astor Pl</p></span
+                >
+              </div>
+              <div class="pst-vstep pst-vstep--blue">
+                <span class="pst-vstep__art pst-vstep__art--walk">&#128694;</span
+                ><span class="pst-vstep__body"
+                  ><strong>Walk to Broadway St</strong>
+                  <p class="pst-muted">0.3 mi · 5 min</p></span
+                >
+              </div>
+              <div class="pst-vstep pst-vstep--purple pst-vstep--last">
+                <span class="pst-vstep__art pst-vstep__art--train pst-vstep__art--purple">M</span
+                ><span class="pst-vstep__body"
+                  ><strong>Board the M train</strong>
+                  <p class="pst-muted">Middle Village - Metropolitan Av</p>
+                  <p class="pst-sub">&#128337; Departs in 8 min, 13 min, 22 min</p>
+                  <p class="pst-sub">&#9678; 1 stop · 5 min</p>
+                  <p class="pst-sub">&#10138; Other options</p></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="pst-ex__cap">Transport route</figcaption>
+      </figure>
+    </div>
+
+    <div
+      class="pst-ex-grid pst-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="pst-ex">
+        <div class="pst-dash">
+          <div class="pst-dash__top">
+            <span class="pst-dash__brand">Uber for Business</span><span class="pst-grow"></span
+            ><span class="pst-muted">Questions? Call 877-123-1234</span
+            ><span class="pst-avatar"></span>
+          </div>
+          <div class="pst-dash__body">
+            <div class="pst-dash__main">
+              <p class="pst-h">Set up billing type</p>
+              <p class="pst-muted">Only pay when your people ride. Cancel anytime.</p>
+              <p class="pst-h pst-h--sm">Lorem ipsum dolar</p>
+              <p class="pst-muted">
+                Lorem ipsum dolor sit amet, consectur adipiscing elit. Sed massa nibh, varius eu
+                libero vel, commodo blandit ligula. Morbi tincidunt.
+              </p>
+              <ul class="pst-checks">
+                <li>Lorem ipsum dolor sit amet</li>
+                <li>Consectetur adipiscing elit</li>
+                <li>Sed massa nibh</li>
+                <li>Varius eu libero vel</li>
+                <li>Eveta domea tonato</li>
+                <li>Malito jaunti omasa</li>
+              </ul>
+              <div class="pst-row pst-row--end">
+                <span class="pst-btn pst-btn--ghost">Back</span
+                ><span class="pst-btn pst-btn--dark">Continue &#8594;</span>
+              </div>
+            </div>
+            <div class="pst-dash__side">
+              <div class="pst-vsteps">
+                <div class="pst-vstep pst-vstep--done">
+                  <span class="pst-vstep__art pst-vstep__art--num">&#10003;</span
+                  ><span class="pst-vstep__body"><strong>Activate account</strong></span>
+                </div>
+                <div class="pst-vstep pst-vstep--active">
+                  <span class="pst-vstep__art pst-vstep__art--num">2</span
+                  ><span class="pst-vstep__body"><strong>Choose billing method</strong></span>
+                </div>
+                <div class="pst-vstep pst-vstep--last">
+                  <span class="pst-vstep__art pst-vstep__art--num pst-vstep__art--dim">3</span
+                  ><span class="pst-vstep__body"
+                    ><strong class="pst-muted">Add payment</strong></span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="pst-ex__cap">Onboarding</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="pst-related">
+      <a
+        class="pst-related__item"
+        routerLink="/bdl/document/data-display/placeholder"
+        >Placeholder</a
+      >
+      <a
+        class="pst-related__item"
+        routerLink="/bdl/document/data-display/progress-bar"
+        >Progress bar</a
+      >
+      <a
+        class="pst-related__item"
+        routerLink="/bdl/document/data-display/progress-circle"
+        >Progress circle</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/progress-circle"
+      >&#8592; Progress circle</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/section-heading"
+      >Section heading &#8594;</a
+    >
+  </nav>
+</article>

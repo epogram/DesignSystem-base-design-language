@@ -1,0 +1,365 @@
+<article class="bdt-page arb">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Radio</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">A radio is a round control that allows users to choose one option from a set.</p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="arb-hero" aria-hidden="true">
+    <div class="arb-hero__pattern"></div>
+    <div class="arb-card arb-hero__card">
+      <p class="arb-card__brand">Uber One <span class="arb-card__mark">&#10162;</span></p>
+      <label class="arb-tile arb-tile--on"><span class="arb-tile__text"><strong>Monthly</strong><span class="arb-promo">1 month free</span> then $9.99/mo</span><span class="arb-radio arb-radio--on"></span></label>
+      <label class="arb-tile"><span class="arb-tile__text"><strong>Annual</strong><span class="arb-promo">1 month free</span> then $99.99/yr</span><span class="arb-radio"></span></label>
+      <p class="arb-fine">By enrolling in Uber One, you authorize Uber to charge [$X.XX] within one day of [Month DD]† (your Billing Day) and once…</p>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Radio button, radio group, option button</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">A radio is made up of a circular container and a filled circle.</p>
+    <div class="arb-anatomy" aria-hidden="true">
+      <div class="arb-anatomy__item">
+        <span class="arb-anno arb-anno--accent arb-anno--top">Filled<br />Circle<br /><em>(Optional)</em></span>
+        <span class="arb-radio arb-radio--lg arb-radio--on"></span>
+        <span class="arb-anno arb-anno--accent">Circular<br />Container<br /><em>(Required)</em></span>
+      </div>
+      <div class="arb-anatomy__item">
+        <span class="arb-radio arb-radio--lg"></span>
+        <span class="arb-anno arb-anno--accent">Circular<br />Container<br /><em>(Required)</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Use a radio button when a user needs to choose exactly one option from a list of 2 or more. Radio buttons should be
+      presented in a structured, logical order and always have exactly one pre-selected option.
+    </p>
+    <p class="bdt-section__desc">Radio buttons can be used in tiles, list items, dialogs, and forms.</p>
+
+    <h3 class="bdt-subsection__title">One selection only</h3>
+    <div class="arb-dodont">
+      <div class="arb-dodont__item">
+        <div class="arb-stage arb-stage--do">
+          <div class="arb-card arb-card--inline">
+            <p class="arb-card__h arb-card__h--center">Change plan</p>
+            <p class="arb-sub arb-sub--center">Estimates based on your average daily earnings. Each plan offers 0% APR.</p>
+            <label class="arb-tile"><span class="arb-ic material-symbols-rounded" aria-hidden="true">schedule</span><span class="arb-tile__text"><strong>Fast</strong><span>15-week loan term</span></span><span class="arb-radio"></span></label>
+            <label class="arb-tile"><span class="arb-ic material-symbols-rounded" aria-hidden="true">schedule</span><span class="arb-tile__text"><strong>Normal</strong><span>12-week loan term</span></span><span class="arb-radio"></span></label>
+            <label class="arb-tile arb-tile--on"><span class="arb-ic material-symbols-rounded" aria-hidden="true">local_shipping</span><span class="arb-tile__text"><strong>Slow</strong><span>10-week loan term</span></span><span class="arb-radio arb-radio--on"></span></label>
+            <span class="arb-btn arb-btn--primary">Update</span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use a radio when only one item can be selected from a list.</p>
+      </div>
+      <div class="arb-dodont__item">
+        <div class="arb-stage arb-stage--dont">
+          <div class="arb-card arb-card--inline">
+            <p class="arb-card__h arb-card__h--center">Change plan</p>
+            <p class="arb-sub arb-sub--center">Estimates based on your average daily earnings. Each plan offers 0% APR.</p>
+            <label class="arb-tile"><span class="arb-ic material-symbols-rounded" aria-hidden="true">schedule</span><span class="arb-tile__text"><strong>Fast</strong><span>15-week loan term</span></span><span class="arb-check"></span></label>
+            <label class="arb-tile"><span class="arb-ic material-symbols-rounded" aria-hidden="true">schedule</span><span class="arb-tile__text"><strong>Normal</strong><span>12-week loan term</span></span><span class="arb-check"></span></label>
+            <label class="arb-tile arb-tile--on"><span class="arb-ic material-symbols-rounded" aria-hidden="true">local_shipping</span><span class="arb-tile__text"><strong>Slow</strong><span>10-week loan term</span></span><span class="arb-check arb-check--on"><span class="material-symbols-rounded" aria-hidden="true">check</span></span></label>
+            <span class="arb-btn arb-btn--primary">Update</span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use a radio when more than one item can be selected from a list. Use checkboxes instead.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Not too many options</h3>
+    <div class="arb-dodont">
+      <div class="arb-dodont__item">
+        <div class="arb-stage arb-stage--do">
+          <div class="arb-card arb-card--inline">
+            <p class="arb-card__h arb-card__h--sm">Snooze contact</p>
+            <p class="arb-card__label">Reason</p>
+            <span class="arb-input arb-input--select">Customer: asked to follow up <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+            <p class="arb-card__label">Duration</p>
+            <label class="arb-row"><span class="arb-radio"></span> 5 minutes</label>
+            <label class="arb-row"><span class="arb-radio"></span> 1 hour</label>
+            <label class="arb-row"><span class="arb-radio arb-radio--on"></span> 24 hours</label>
+            <label class="arb-row"><span class="arb-radio"></span> Custom</label>
+            <p class="arb-fine">Snoozed until December 25, 2026 · 12:30 pm (UTC-5)</p>
+            <p class="arb-actions"><span class="arb-btn arb-btn--bare">Cancel</span><span class="arb-btn arb-btn--primary arb-btn--sm">Done</span></p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use a radio button when the user has 5 or less options.</p>
+      </div>
+      <div class="arb-dodont__item">
+        <div class="arb-stage arb-stage--dont">
+          <div class="arb-card arb-card--inline">
+            <p class="arb-card__h arb-card__h--sm">Snooze contact</p>
+            <p class="arb-card__label">Reason</p>
+            <span class="arb-input arb-input--select">Customer: asked to follow up <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+            <p class="arb-card__label">Duration</p>
+            <div class="arb-grid2">
+              <label class="arb-row"><span class="arb-radio"></span> 5 minutes</label><label class="arb-row"><span class="arb-radio"></span> 10 minutes</label>
+              <label class="arb-row"><span class="arb-radio"></span> 1 hour</label><label class="arb-row"><span class="arb-radio"></span> 12 hours</label>
+              <label class="arb-row"><span class="arb-radio arb-radio--on"></span> 24 hours</label><label class="arb-row"><span class="arb-radio"></span> Custom</label>
+            </div>
+            <p class="arb-actions"><span class="arb-btn arb-btn--bare">Cancel</span><span class="arb-btn arb-btn--primary arb-btn--sm">Done</span></p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use a radio button if the user has more than 5 options. This may overwhelm the user and take up a lot of space on the interface. Instead consider using input select.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Layout</h3>
+    <div class="arb-dodont">
+      <div class="arb-dodont__item">
+        <div class="arb-stage arb-stage--do">
+          <div class="arb-card arb-card--inline">
+            <label class="arb-row"><span class="arb-radio"></span> One</label>
+            <label class="arb-row"><span class="arb-radio arb-radio--on"></span> Two</label>
+            <label class="arb-row"><span class="arb-radio"></span> Three</label>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do lay out radio buttons vertically. This is very easy for the user to see which label corresponds to which option.</p>
+      </div>
+      <div class="arb-dodont__item">
+        <div class="arb-stage arb-stage--dont">
+          <div class="arb-card arb-card--inline arb-card--rowwrap">
+            <label class="arb-row"><span class="arb-radio"></span> One</label>
+            <label class="arb-row"><span class="arb-radio arb-radio--on"></span> Two</label>
+            <label class="arb-row"><span class="arb-radio"></span> Three</label>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't lay out radio buttons horizontally, because users find it hard to tell if the label corresponds to the radio button before or after. By laying radio buttons vertically, it makes it absolutely clear which radio button goes with which label.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">
+      Users can tap or click a radio to toggle between filled and unfilled. Selecting a radio will automatically deselect the
+      previously chosen item since only one can be active at a time.
+    </p>
+    <p class="bdt-section__desc">Tapping or clicking the label next to the radio should activate the control.</p>
+    <p class="bdt-section__desc"><strong>Selecting a radio should never navigate users somewhere new.</strong></p>
+
+    <div class="arb-flow" aria-hidden="true">
+      <div class="arb-card arb-card--inline">
+        <label class="arb-row"><span class="arb-radio arb-radio--tap"></span> One</label>
+        <label class="arb-row"><span class="arb-radio arb-radio--on"></span> Two</label>
+        <label class="arb-row"><span class="arb-radio"></span> Three</label>
+      </div>
+      <p class="arb-flow__arrow material-symbols-rounded" aria-hidden="true">arrow_downward</p>
+      <p class="arb-flow__cap">Tapping on the label selects the new option</p>
+      <div class="arb-card arb-card--inline">
+        <label class="arb-row"><span class="arb-radio arb-radio--on"></span> One</label>
+        <label class="arb-row"><span class="arb-radio"></span> Two</label>
+        <label class="arb-row"><span class="arb-radio"></span> Three</label>
+      </div>
+    </div>
+  </section>
+
+  <!-- States -->
+  <section class="bdt-section" aria-labelledby="states-heading">
+    <h2 id="states-heading" class="bdt-section__title">States</h2>
+    <div class="arb-states">
+      <div class="arb-states__row">
+        <div class="arb-states__demo" aria-hidden="true"><label class="arb-row"><span class="arb-radio arb-radio--on"></span> Label</label><label class="arb-row"><span class="arb-radio"></span> Label</label></div>
+        <div class="arb-states__copy"><strong>Enabled</strong><p><strong>Selected</strong> Color: <code class="arb-code">contentPrimary</code></p><p><strong>Unselected</strong> Text color: <code class="arb-code">contentPrimary</code>, Icon color: <code class="arb-code">contentTertiary</code></p></div>
+      </div>
+      <div class="arb-states__row">
+        <div class="arb-states__demo" aria-hidden="true"><label class="arb-row arb-st--hover"><span class="arb-radio arb-radio--on"></span> Label</label><label class="arb-row arb-st--hover"><span class="arb-radio"></span> Label</label></div>
+        <div class="arb-states__copy"><strong>Hover</strong><p><strong>Selected</strong> Color: <code class="arb-code">contentPrimary</code> + 10% white overlay</p><p><strong>Unselected</strong> Color: <code class="arb-code">contentTertiary</code> + 4% black overlay</p></div>
+      </div>
+      <div class="arb-states__row">
+        <div class="arb-states__demo" aria-hidden="true"><label class="arb-row arb-st--pressed"><span class="arb-radio arb-radio--on"></span> Label</label><label class="arb-row arb-st--pressed"><span class="arb-radio"></span> Label</label></div>
+        <div class="arb-states__copy"><strong>Pressed</strong><p><strong>Selected</strong> Container: <code class="arb-code">contentPrimary</code> + 20% white overlay</p><p><strong>Unselected</strong> Color: <code class="arb-code">contentTertiary</code> + 8% black overlay</p></div>
+      </div>
+      <div class="arb-states__row">
+        <div class="arb-states__demo" aria-hidden="true"><label class="arb-row arb-st--focus"><span class="arb-radio arb-radio--on"></span> Label</label><label class="arb-row arb-st--focus"><span class="arb-radio"></span> Label</label></div>
+        <div class="arb-states__copy"><strong>Focus</strong><p>Outline: <code class="arb-code">3px borderSelected</code></p></div>
+      </div>
+      <div class="arb-states__row">
+        <div class="arb-states__demo" aria-hidden="true"><label class="arb-row arb-st--disabled"><span class="arb-radio arb-radio--on"></span> Label</label><label class="arb-row arb-st--disabled"><span class="arb-radio"></span> Label</label></div>
+        <div class="arb-states__copy"><strong>Disabled</strong><p><strong>Selected</strong> Color: <code class="arb-code">contentStateDisabled</code></p><p><strong>Unselected</strong> Color: <code class="arb-code">contentStateDisabled</code></p></div>
+      </div>
+      <div class="arb-states__row">
+        <div class="arb-states__demo" aria-hidden="true"><label class="arb-row arb-st--err"><span class="arb-radio arb-radio--err arb-radio--on"></span> Label</label><label class="arb-row arb-st--err"><span class="arb-radio arb-radio--err"></span> Label</label></div>
+        <div class="arb-states__copy"><strong>Error</strong><p><strong>Selected</strong> Color: <code class="arb-code">contentNegative</code></p><p><strong>Unselected</strong> Color: <code class="arb-code">contentNegative</code></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Touch target -->
+  <section class="bdt-section" aria-labelledby="touch-heading">
+    <h2 id="touch-heading" class="bdt-section__title">Touch target</h2>
+    <div class="arb-dodont">
+      <div class="arb-dodont__item">
+        <div class="arb-stage arb-stage--do">
+          <label class="arb-cell arb-cell--target"><span class="arb-radio arb-radio--on"></span><span>24 hours</span></label>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do increase the target area of radio buttons to include the label. Small touch targets are difficult to tap accurately and are more likely to cause errors and frustration.</p>
+      </div>
+      <div class="arb-dodont__item">
+        <div class="arb-stage arb-stage--dont">
+          <span class="arb-cell"><span class="arb-radio arb-radio--on arb-radio--target-bad"></span><span>24 hours</span></span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use only the radio button as the tap target, as it's very small and can be frustrating to tap or click.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <p class="bdt-section__desc">We recommend that the labels for radio buttons are less than three words.</p>
+    <p class="bdt-section__desc">
+      Wrap long labels to the second line. The text should wrap beneath the radio button so the control and the first line of
+      the label are top aligned.
+    </p>
+    <div class="arb-stage arb-stage--narrow" aria-hidden="true">
+      <label class="arb-row arb-row--wrap"><span class="arb-radio arb-radio--on"></span><span class="arb-row__wraptext">We ignite opportunity by setting the world in motion. 0123456789</span></label>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div class="arb-ex-grid" aria-hidden="true">
+      <figure class="arb-ex">
+        <div class="arb-phone arb-phone--inline">
+          <div class="arb-map arb-map--sm"></div>
+          <div class="arb-phone__sheet">
+            <p class="arb-card__h arb-card__h--center">Choose a delivery type</p>
+            <label class="arb-tile"><span class="arb-ic material-symbols-rounded" aria-hidden="true">storefront</span><span class="arb-tile__text"><strong>Pick up in store</strong><span>at 3748 Mission St</span></span><span class="arb-radio arb-radio--on"></span></label>
+            <label class="arb-tile"><span class="arb-ic material-symbols-rounded" aria-hidden="true">shopping_bag</span><span class="arb-tile__text"><strong>Deliver</strong><span>to your door</span></span><span class="arb-radio"></span></label>
+            <span class="arb-btn arb-btn--primary">Continue</span>
+          </div>
+        </div>
+        <figcaption class="arb-ex__cap">Delivery type</figcaption>
+      </figure>
+      <figure class="arb-ex">
+        <div class="arb-phone arb-phone--inline">
+          <div class="arb-phone__bar"><span class="arb-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="arb-phone__body">
+            <p class="arb-card__h">Schedule delivery</p>
+            <p class="arb-sub">Costco Wholesale opens at 10:00 AM</p>
+            <div class="arb-daytiles"><span class="arb-daytile arb-daytile--on">Today<br />Jan 12</span><span class="arb-daytile">Tomorrow<br />Jan 13</span><span class="arb-daytile">Wed<br />Jan 14</span></div>
+            <label class="arb-row arb-row--list"><span>11:00 AM - 12:00 PM</span><span class="arb-radio arb-radio--on"></span></label>
+            <label class="arb-row arb-row--list"><span>12:00 PM - 1:00 PM</span><span class="arb-radio"></span></label>
+            <label class="arb-row arb-row--list"><span>1:00 PM - 2:00 PM</span><span class="arb-radio"></span></label>
+            <label class="arb-row arb-row--list"><span>2:00 PM - 3:00 PM</span><span class="arb-radio"></span></label>
+            <span class="arb-btn arb-btn--primary">Next</span>
+          </div>
+        </div>
+        <figcaption class="arb-ex__cap">Schedule delivery</figcaption>
+      </figure>
+    </div>
+    <div class="arb-ex-grid" aria-hidden="true">
+      <figure class="arb-ex">
+        <div class="arb-phone arb-phone--inline">
+          <div class="arb-phone__sheet">
+            <p class="arb-card__h arb-card__h--center">Appearance</p>
+            <label class="arb-row arb-row--list"><span>Light mode</span><span class="arb-radio"></span></label>
+            <label class="arb-row arb-row--list"><span>Dark mode</span><span class="arb-radio arb-radio--on"></span></label>
+            <label class="arb-row arb-row--list"><span><strong>Use device setting</strong><br />We'll follow your device display theme</span><span class="arb-radio"></span></label>
+            <span class="arb-btn arb-btn--primary">Save</span>
+            <span class="arb-btn arb-btn--bare">Cancel</span>
+          </div>
+        </div>
+        <figcaption class="arb-ex__cap">Eats delivery</figcaption>
+      </figure>
+      <figure class="arb-ex">
+        <div class="arb-phone arb-phone--inline">
+          <div class="arb-phone__bar"><span class="arb-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="arb-phone__body">
+            <p class="arb-card__h">Communication</p>
+            <p class="arb-card__label">Contact preferences</p>
+            <p class="arb-sub">Choose how you want drivers to reach you</p>
+            <label class="arb-tile"><span class="arb-ic material-symbols-rounded" aria-hidden="true">call</span><span class="arb-tile__text"><strong>Call or chat</strong><span>Recommended</span></span><span class="arb-radio arb-radio--on"></span></label>
+            <label class="arb-tile"><span class="arb-ic material-symbols-rounded" aria-hidden="true">call</span><span class="arb-tile__text"><strong>Call</strong></span><span class="arb-radio"></span></label>
+            <label class="arb-tile"><span class="arb-ic material-symbols-rounded" aria-hidden="true">chat_bubble</span><span class="arb-tile__text"><strong>Chat</strong></span><span class="arb-radio"></span></label>
+            <p class="arb-fine">Changes may not apply for active trips</p>
+            <span class="arb-btn arb-btn--primary">Done</span>
+          </div>
+        </div>
+        <figcaption class="arb-ex__cap">Communication</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div class="arb-ex-grid arb-ex-grid--wide" aria-hidden="true">
+      <figure class="arb-ex">
+        <div class="arb-dash">
+          <div class="arb-dash__top"><span class="arb-dash__brand">Global metric settings</span></div>
+          <div class="arb-dash__body">
+            <p class="arb-card__label">Metric aggregation time range type *</p>
+            <div class="arb-grid3">
+              <div class="arb-mtile"><strong>Relative</strong><span>Relative date from 1st treatment</span><span class="arb-btn arb-btn--secondary arb-btn--sm">Select</span></div>
+              <div class="arb-mtile"><strong>Absolute</strong><span>Absolute start and end dates</span><span class="arb-btn arb-btn--secondary arb-btn--sm">Select</span></div>
+              <div class="arb-mtile arb-mtile--on"><strong>Advanced</strong><span>Any combination of start and end</span><span class="arb-btn arb-btn--primary arb-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">check</span> Select</span></div>
+            </div>
+            <p class="arb-card__label">Start</p>
+            <label class="arb-row"><span class="arb-radio arb-radio--on"></span> Relative date</label>
+            <label class="arb-row"><span class="arb-radio"></span> Absolute date</label>
+            <p class="arb-card__label">End</p>
+            <label class="arb-row"><span class="arb-radio arb-radio--on"></span> Relative date</label>
+            <label class="arb-row"><span class="arb-radio"></span> Absolute date</label>
+          </div>
+        </div>
+        <figcaption class="arb-ex__cap">Global metric settings</figcaption>
+      </figure>
+      <figure class="arb-ex">
+        <div class="arb-dash">
+          <div class="arb-dash__top"><span class="arb-dash__brand">Michelangelo Studio</span><span class="arb-dash__topright">Create new project</span></div>
+          <div class="arb-dash__body">
+            <p class="arb-card__label">1. General</p>
+            <p class="arb-card__h arb-card__h--sm">Project Tier *</p>
+            <div class="arb-grid4">
+              <div class="arb-mtile arb-mtile--on"><span class="arb-radio arb-radio--on"></span><strong>Tier 1</strong><span>Model outputs impact external user experiences.</span></div>
+              <div class="arb-mtile"><span class="arb-radio"></span><strong>Tier 2</strong><span>Model outputs may have a substantial impact.</span></div>
+              <div class="arb-mtile"><span class="arb-radio"></span><strong>Tier 3</strong><span>Models that have little to no impact.</span></div>
+              <div class="arb-mtile"><span class="arb-radio"></span><strong>Tier 4</strong><span>Models that have little to no business impact.</span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="arb-ex__cap">Michelangelo Studio</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="arb-related">
+      <a class="arb-related__item" routerLink="/bdl/document/input-control/check">Check</a>
+      <a class="arb-related__item" routerLink="/bdl/document/input-control/switch">Switch</a>
+      <a class="arb-related__item" routerLink="/bdl/document/action/button-group">Button group</a>
+      <a class="arb-related__item" routerLink="/bdl/document/action/tile">Tile</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/pin-code">&#8592; PIN code</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/segmented-control">Segmented control &#8594;</a>
+  </nav>
+
+</article>

@@ -1,0 +1,415 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Product inclusion</p>
+    <h1 class="bdt-title">Text resizing</h1>
+    <p class="bdt-meta">
+      <strong>Questions, comments, feedback?</strong> Leave a comment in Figma or reach out to us on
+      Slack:
+      <a
+        class="bdt-link"
+        href="#"
+        >#base-design-support</a
+      >
+    </p>
+  </header>
+
+  <!-- ── What is text-resizing? ──────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="what-heading">
+    <h2
+      id="what-heading"
+      class="bdt-section__title">
+      What is text-resizing?
+    </h2>
+    <p class="bdt-paragraph">
+      Dynamic Type on iOS and Text resizing on Android allows users to customize the text size on
+      their phones. For example, some users may prefer a smaller text size to fit more screen
+      content. Others may prefer a larger text size because it's more comfortable to read.
+    </p>
+  </section>
+
+  <!-- ── Turn on text resizing ───────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="turn-on-heading">
+    <h2
+      id="turn-on-heading"
+      class="bdt-section__title">
+      Turn on text resizing
+    </h2>
+
+    <h3 class="bdt-subsection__title">Dynamic Type on iOS</h3>
+    <p class="bdt-paragraph">
+      Go to Settings &#8594; General &#8594; Accessibility &#8594; Larger Text &#8594; change the
+      font size
+    </p>
+
+    <h3 class="bdt-subsection__title">Text resizing on Android</h3>
+    <p class="bdt-paragraph">
+      Go to Settings &#8594; Accessibility &#8594; Font size &#8594; Change the font size
+    </p>
+  </section>
+
+  <!-- ── Why is it important? ────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="why-heading">
+    <h2
+      id="why-heading"
+      class="bdt-section__title">
+      Why is it important?
+    </h2>
+    <p class="bdt-paragraph">
+      Based on
+      <a
+        class="bdt-link"
+        href="#"
+        >WCAG Success criterion 1.4.4</a
+      >
+      text is required to resize without assistive technology up to 200 percent without loss of
+      content or functionality.
+    </p>
+    <p class="bdt-paragraph">
+      Some users may experience eye strain when viewing text at the default size for long periods of
+      time. Others may have less acute vision due to aging. And yet others may have a low vision
+      condition, making it impossible for them to read the text at the default size.
+    </p>
+    <p class="bdt-paragraph">
+      These screens simulate what users see with low vision. Notice how the screen on the left at
+      the standard text size is pretty much illegible, but the screen on the right, where the text
+      has been enlarged, can be read.
+    </p>
+    <p class="bdt-paragraph">
+      About 14% of our riders on iOS alone use larger than default sizes of fonts on their phones.
+      By accommodating their needs in our designs, we can enable our app to reach and work for more
+      people.
+    </p>
+
+    <!-- Low vision simulation -->
+    <div class="pi-low-vision">
+      <div class="pi-low-vision__screens">
+        <div class="pi-phone-mockup pi-phone-mockup--small">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+            <div class="pi-phone-item">
+              <span class="pi-phone-icon-small">&#9632;</span>
+              <span>Driver's license</span>
+              <span class="pi-phone-status pi-phone-status--warning">Needs attention</span>
+            </div>
+            <div class="pi-phone-item">
+              <span class="pi-phone-icon-small">&#9632;</span>
+              <span>Vehicle registration</span>
+              <span class="pi-phone-status pi-phone-status--pending">Pending</span>
+            </div>
+            <div class="pi-phone-item">
+              <span class="pi-phone-icon-small">&#9632;</span>
+              <span>Vehicle inspection</span>
+              <span class="pi-phone-status pi-phone-status--confirmed">Confirmed</span>
+            </div>
+          </div>
+        </div>
+        <div class="pi-low-vision__arrow">&#8594;</div>
+        <div class="pi-phone-mockup pi-phone-mockup--large">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name pi-phone-name--large">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle pi-phone-subtitle--large">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title pi-phone-section-title--large">Driver Documents</p>
+            <p class="pi-phone-section-subtitle pi-phone-section-subtitle--large">
+              1/5 documents complete
+            </p>
+            <div class="pi-phone-item pi-phone-item--large">
+              <span class="pi-phone-icon-small">&#9632;</span>
+              <span>Driver's license</span>
+              <span class="pi-phone-status pi-phone-status--warning">Needs attention</span>
+            </div>
+            <div class="pi-phone-item pi-phone-item--large">
+              <span class="pi-phone-icon-small">&#9632;</span>
+              <span>Vehicle registration</span>
+              <span class="pi-phone-status pi-phone-status--pending">Pending</span>
+            </div>
+            <div class="pi-phone-item pi-phone-item--large">
+              <span class="pi-phone-icon-small">&#9632;</span>
+              <span>Vehicle inspection</span>
+              <span class="pi-phone-status pi-phone-status--confirmed">Confirmed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="bdt-caption"><strong>Low vision</strong></p>
+      <p class="bdt-paragraph">
+        These are two screens that simulate what someone might see with low vision. And notice how
+        the screen on the left-hand side is pretty much illegible at the default size. But the
+        screen on the right-hand side, where the text is much bigger, you can pretty much read
+        everything now.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Base text resizing ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="base-heading">
+    <h2
+      id="base-heading"
+      class="bdt-section__title">
+      Base text resizing
+    </h2>
+    <p class="bdt-paragraph">
+      <a
+        class="bdt-link"
+        href="#"
+        >uber.com/base-type</a
+      >
+    </p>
+  </section>
+
+  <!-- ── Creating a text resize type spec ────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="creating-heading">
+    <h2
+      id="creating-heading"
+      class="bdt-section__title">
+      Creating a text resize type spec
+    </h2>
+    <p class="bdt-paragraph">
+      Make sure your experiences are hooked up to the dynamic type code that is available in Base.
+      And then also, as a designer, you can check to see that your visual design works appropriately
+      when the text gets resized on your screen.
+    </p>
+
+    <h3 class="bdt-subsection__title">Basify text-resizer</h3>
+    <p class="bdt-paragraph">
+      There's a plugin that helps you do this really quickly that's built into
+      <a
+        class="bdt-link"
+        href="#"
+        >Basify</a
+      >.
+    </p>
+    <p class="bdt-paragraph">
+      Select the screen that you want to test, right-click, go to plugins, and open Basify. Click on
+      the little person icon at the top, which opens the Text resizer. Drag on the slider to test
+      your screen at a specific setting on the device, or choose to generate screens for all sizes.
+      Goals for this:
+    </p>
+    <ul class="bdt-list">
+      <li>Ensure none of the text is clipped or overlapping</li>
+      <li>Verify text is entirely readable</li>
+      <li>Wrap text instead of truncate</li>
+      <li>Don't use auto resize</li>
+      <li>Resize important icons</li>
+      <li>Note: this only works if your frames are converted to auto layout</li>
+    </ul>
+
+    <!-- Text size examples grid -->
+    <div class="pi-text-size-grid">
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">X Small</span>
+        <div class="pi-phone-mockup pi-phone-mockup--xs">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">Small</span>
+        <div class="pi-phone-mockup pi-phone-mockup--sm">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">Medium</span>
+        <div class="pi-phone-mockup pi-phone-mockup--md">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">Large</span>
+        <div class="pi-phone-mockup pi-phone-mockup--lg">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">X Large</span>
+        <div class="pi-phone-mockup pi-phone-mockup--xl">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">XX Large</span>
+        <div class="pi-phone-mockup pi-phone-mockup--xxl">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">XXX Large</span>
+        <div class="pi-phone-mockup pi-phone-mockup--xxxl">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">AX1</span>
+        <div class="pi-phone-mockup pi-phone-mockup--ax1">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">AX2</span>
+        <div class="pi-phone-mockup pi-phone-mockup--ax2">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">AX3</span>
+        <div class="pi-phone-mockup pi-phone-mockup--ax3">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">AX4</span>
+        <div class="pi-phone-mockup pi-phone-mockup--ax4">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title">Driver Documents</p>
+            <p class="pi-phone-section-subtitle">1/5 documents complete</p>
+          </div>
+        </div>
+      </div>
+      <div class="pi-text-size-item">
+        <span class="pi-text-size-label">AX5</span>
+        <div class="pi-phone-mockup pi-phone-mockup--ax5">
+          <div class="pi-phone-header">
+            <span class="pi-phone-name pi-phone-name--ax5">Vikasa Soudha</span>
+            <span class="pi-phone-subtitle pi-phone-subtitle--ax5">Driver | Not active</span>
+          </div>
+          <div class="pi-phone-content">
+            <p class="pi-phone-section-title pi-phone-section-title--ax5">Driver Documents</p>
+            <p class="pi-phone-section-subtitle pi-phone-section-subtitle--ax5">
+              1/5 documents complete
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Additional resources ────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="resources-heading">
+    <h2
+      id="resources-heading"
+      class="bdt-section__title">
+      Additional resources
+    </h2>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Resize text</strong>
+        <span>WCAG Success criterion 1.4.4</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Typography</strong>
+        <span>iOS Human Interface Guidelines</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Building Apps with...</strong>
+        <span>iOS WWDC 2017 videos</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Writing</strong>
+        <span>Material Design guidelines</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Pagination ─────────────────────────────────────────────────────── -->
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/product-inclusion/annotations"
+      >&#8592; Annotations</a
+    >
+  </nav>
+</article>

@@ -1,0 +1,460 @@
+<article class="bdt-page asc">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Segmented control</h1>
+      <span class="bdt-badge bdt-badge--partial">Partially stable</span>
+    </div>
+    <p class="bdt-lead">
+      A segmented control is a linear set of two or more options with one segment selected at a time. A segmented control
+      allows users to input, filter, change the presentation, or browse content in a view.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="asc-hero" aria-hidden="true">
+    <div class="asc-hero__pattern"></div>
+    <div class="asc-phone asc-hero__phone">
+      <div class="asc-phone__body">
+        <p class="asc-phone__h2">Now &#8594; 321 Langton <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></p>
+        <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on"><span class="material-symbols-rounded" aria-hidden="true">delivery_dining</span> Delivery</span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">shopping_bag</span> Pickup</span></div>
+        <div class="asc-grid2"><span class="asc-cat">Restaurants</span><span class="asc-cat">Grocery</span></div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common Alternative names</h3>
+  <p class="bdt-section__desc">Segments, button group, toggle buttons, radio bar, content switch</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      A segmented control is made of at least 2 segments and an active tile inside a track. The active tile slides behind the
+      segment that is selected. Segments can contain a leading icon, a label, and a paragraph below. The component can support
+      up to 5 segments.
+    </p>
+    <div class="asc-anatomy" aria-hidden="true">
+      <div class="asc-anatomy__labels">
+        <span class="asc-anno asc-anno--accent">Leading icon<br /><em>(Optional)</em></span>
+        <span class="asc-anno asc-anno--accent">Label<br /><em>(Recommended)</em></span>
+        <span class="asc-anno asc-anno--accent">Track<br /><em>(Required)</em></span>
+      </div>
+      <div class="asc-seg asc-seg--para asc-anatomy__seg">
+        <span class="asc-seg__item asc-seg__item--on"><strong><span class="material-symbols-rounded" aria-hidden="true">delivery_dining</span> Delivery</strong><span>Paragraph 1</span></span>
+        <span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">shopping_bag</span> Pickup</strong><span>Paragraph 2</span></span>
+        <span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">restaurant</span> Dine in <span class="asc-badge">2</span></strong><span>Paragraph 3</span></span>
+      </div>
+      <div class="asc-anatomy__labels asc-anatomy__labels--bottom">
+        <span class="asc-anno asc-anno--accent">Active segment<br /><em>(Required)</em></span>
+        <span class="asc-anno asc-anno--accent">Inactive segments<br /><em>(Required)</em></span>
+        <span class="asc-anno asc-anno--accent">Badge <em>(Optional)</em> · Paragraph <em>(Optional)</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- When to use -->
+  <section class="bdt-section" aria-labelledby="when-heading">
+    <h2 id="when-heading" class="bdt-section__title">When to use</h2>
+    <p class="bdt-section__desc">
+      Use a segmented control to allow users to make a single choice from up to 5 options. Segmented controls provide closely
+      related options that allow users to input, filter, change the presentation, or browse content within a view.
+    </p>
+    <bdl-semantic-table
+      [columns]="useCaseCols"
+      [data]="useCaseRows"
+      aria-label="Use cases"
+    />
+  </section>
+
+  <!-- Use cases -->
+  <section class="bdt-section" aria-labelledby="use-cases-heading">
+    <h2 id="use-cases-heading" class="bdt-section__title">Use cases</h2>
+
+    <h3 class="bdt-subsection__title">Switch the presentation of a view</h3>
+    <p class="bdt-section__desc">
+      Use a segmented control to toggle between different formats of the same content when it's helpful for different types of
+      browsing.
+    </p>
+    <p class="bdt-section__desc">
+      For example, a segmented control can switch between a list of shop names and a map view of those shop locations. If a
+      user is scanning for a specific name, they can toggle to the list view. If they're looking for nearby locations, it's
+      helpful to toggle to the map view.
+    </p>
+    <div class="asc-ex-grid" aria-hidden="true">
+      <figure class="asc-ex">
+        <div class="asc-phone asc-phone--inline">
+          <div class="asc-phone__body">
+            <p class="asc-phone__h">Shops</p>
+            <span class="asc-input"><span class="material-symbols-rounded" aria-hidden="true">search</span> Search shops</span>
+            <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on"><span class="material-symbols-rounded" aria-hidden="true">view_list</span> List</span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">map</span> Map</span></div>
+            <p class="asc-field"><span class="asc-ic material-symbols-rounded" aria-hidden="true">storefront</span><span><strong>Target</strong><br />In store prices · Accepts EBT · 1mi away</span></p>
+          </div>
+        </div>
+        <figcaption class="asc-ex__cap">List versus a map view</figcaption>
+      </figure>
+      <figure class="asc-ex">
+        <div class="asc-phone asc-phone--inline">
+          <div class="asc-phone__bar"><span class="asc-ic material-symbols-rounded" aria-hidden="true">menu</span><span class="asc-phone__title">Target</span></div>
+          <div class="asc-phone__body">
+            <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on"><span class="material-symbols-rounded" aria-hidden="true">grid_view</span> Grid</span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">view_list</span> List</span></div>
+            <div class="asc-grid2"><span class="asc-prod"></span><span class="asc-prod"></span></div>
+          </div>
+        </div>
+        <figcaption class="asc-ex__cap">Grid versus list view</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Filter a view</h3>
+    <p class="bdt-section__desc">
+      Use a segmented control to filter a large set of content into smaller segments. When users toggle, it helps them narrow
+      or broaden the content within the view to find what they're looking for.
+    </p>
+    <div class="asc-ex-grid" aria-hidden="true">
+      <figure class="asc-ex">
+        <div class="asc-phone asc-phone--inline">
+          <div class="asc-phone__bar"><span class="asc-ic"><span class="material-symbols-rounded" aria-hidden="true">close</span></span><span class="asc-phone__title">Share your ride</span></div>
+          <div class="asc-phone__body">
+            <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on">Trusted contacts</span><span class="asc-seg__item">All contacts</span></div>
+            <p class="asc-field"><span class="asc-avatar"></span><span><strong>Alexis Galveston</strong><br />+1 (123) 456-7890</span><span class="asc-check asc-check--on"><span class="material-symbols-rounded" aria-hidden="true">check</span></span></p>
+            <p class="asc-field"><span class="asc-avatar"></span><span><strong>Alfredo Silva</strong><br />+1 (123) 456-7890</span><span class="asc-check"></span></p>
+          </div>
+        </div>
+        <figcaption class="asc-ex__cap">Trusted contacts versus all contacts</figcaption>
+      </figure>
+      <figure class="asc-ex">
+        <div class="asc-card asc-card--inline">
+          <p class="asc-card__h asc-card__h--sm">Estimated earnings SF Bay Area</p>
+          <p class="asc-gauge">$24<span>/hr</span></p>
+          <p class="asc-sub">Earnings vary between $14-$33/hr depending where you drive</p>
+          <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on"><span class="material-symbols-rounded" aria-hidden="true">schedule</span> Now</span><span class="asc-seg__item">Hourly</span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">calendar_today</span> 7 day</span></div>
+        </div>
+        <figcaption class="asc-ex__cap">Filter earnings by time segments</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Browse within a view</h3>
+    <p class="bdt-section__desc">
+      Use a segmented control to toggle between categories within a view, especially when the content can exist in multiple
+      segments.
+    </p>
+    <div class="asc-ex-grid" aria-hidden="true">
+      <figure class="asc-ex">
+        <div class="asc-phone asc-phone--inline">
+          <div class="asc-phone__body">
+            <p class="asc-phone__h">Which airline?</p>
+            <div class="asc-seg"><span class="asc-seg__item">Domestic</span><span class="asc-seg__item asc-seg__item--on">International</span></div>
+            <p class="asc-field"><span class="asc-avatar asc-avatar--sq"></span><span><strong>American Airlines</strong><br />Terminal B, Terminal E</span><span class="asc-ic"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></p>
+            <p class="asc-field"><span class="asc-avatar asc-avatar--sq"></span><span><strong>Alaska Airlines</strong><br />Terminal F</span></p>
+          </div>
+        </div>
+        <figcaption class="asc-ex__cap">Airline terminals</figcaption>
+      </figure>
+      <figure class="asc-ex">
+        <div class="asc-phone asc-phone--inline">
+          <div class="asc-phone__body">
+            <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on"><span class="material-symbols-rounded" aria-hidden="true">person</span> Personal</span><span class="asc-seg__item">Business</span></div>
+            <p class="asc-card__label">Payment methods</p>
+            <p class="asc-field"><span class="asc-ic material-symbols-rounded" aria-hidden="true">credit_card</span><span>PayPal - sam@mail.com</span><span class="asc-radio asc-radio--on"></span></p>
+            <p class="asc-field"><span class="asc-ic material-symbols-rounded" aria-hidden="true">payments</span><span>Apple Pay</span><span class="asc-radio"></span></p>
+          </div>
+        </div>
+        <figcaption class="asc-ex__cap">Payment types</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Make a single selection</h3>
+    <p class="bdt-section__desc">
+      Use a segmented control to allow users to make a single selection in place of a radio button or dropdown component.
+    </p>
+    <div class="asc-ex-grid" aria-hidden="true">
+      <figure class="asc-ex">
+        <div class="asc-card asc-card--inline">
+          <p class="asc-field"><span>Subtotal</span><strong>$14.95</strong></p>
+          <p class="asc-field"><span>Delivery fee</span><strong>$6.99</strong></p>
+          <p class="asc-field"><span>Fees &amp; estimated tax</span><strong>$3.46</strong></p>
+          <p class="asc-card__label">Tip your courier <strong>$4.51</strong></p>
+          <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on">15%</span><span class="asc-seg__item">20%</span><span class="asc-seg__item">30%</span></div>
+          <p class="asc-fine">100% of the tip goes to your courier</p>
+        </div>
+        <figcaption class="asc-ex__cap">Select a tip</figcaption>
+      </figure>
+      <figure class="asc-ex">
+        <div class="asc-card asc-card--inline">
+          <p class="asc-card__h asc-card__h--sm">Choose a start date</p>
+          <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on">Today</span><span class="asc-seg__item">Choose a date</span></div>
+          <p class="asc-card__label">December 2020</p>
+          <div class="asc-cal"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span class="asc-cal--on">8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span></div>
+        </div>
+        <figcaption class="asc-ex__cap">Select a date</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Best practices -->
+  <section class="bdt-section" aria-labelledby="best-practices-heading">
+    <h2 id="best-practices-heading" class="bdt-section__title">Best practices</h2>
+
+    <h3 class="bdt-subsection__title">Not for yes or no options</h3>
+    <p class="bdt-section__desc">
+      Don't use a segmented control for binary options like yes or no and true or false. Consider using a switch instead.
+    </p>
+    <div class="asc-dodont">
+      <div class="asc-dodont__item">
+        <div class="asc-stage asc-stage--do">
+          <div class="asc-card asc-card--inline"><p class="asc-field"><span><strong>Offers</strong><br />Discounts, offers, and promotions for inviting friends.</span><span class="asc-switch asc-switch--on"></span></p></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use a switch, not a segmented control, when the options are yes and no.</p>
+      </div>
+      <div class="asc-dodont__item">
+        <div class="asc-stage asc-stage--dont">
+          <div class="asc-card asc-card--inline"><p class="asc-field"><span><strong>Offers</strong><br />Discounts, offers, and promotions for inviting friends.</span><span class="asc-seg asc-seg--sm"><span class="asc-seg__item asc-seg__item--on">Yes</span><span class="asc-seg__item">No</span></span></p></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use a segmented control for yes or no binary options. A switch is more familiar to users.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Pair icons with text</h3>
+    <p class="bdt-section__desc">
+      Segments can also be only icons if your icons are universally recognized across all cultures. That's a lofty goal. So
+      most of the time, it's recommended that icons be paired with labels whenever possible. If a user fails to recognize an
+      icon, the label helps explain.
+    </p>
+    <div class="asc-dodont">
+      <div class="asc-dodont__item">
+        <div class="asc-stage asc-stage--caution">
+          <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on"><span class="material-symbols-rounded" aria-hidden="true">directions_car</span></span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">directions_bus</span></span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">directions_bike</span></span></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+      </div>
+      <div class="asc-dodont__item">
+        <div class="asc-stage asc-stage--do">
+          <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on"><span class="material-symbols-rounded" aria-hidden="true">directions_car</span> Ride</span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">directions_bus</span> Transit</span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">directions_bike</span> Bike</span></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- vs button group -->
+  <section class="bdt-section" aria-labelledby="vs-bg-heading">
+    <h2 id="vs-bg-heading" class="bdt-section__title">Segmented control versus button group?</h2>
+    <p class="bdt-section__desc">
+      There are many overlapping use cases and behaviors for a segmented control and a Button group, so they are often
+      interchangeable.
+    </p>
+    <p class="bdt-section__desc">
+      A segmented control has a connected background making it feel like only one choice is possible. With a button group,
+      each button has a separate background, which may cause users to think they can make multiple selections.
+    </p>
+    <p class="bdt-section__desc">
+      However, a segmented control can be significantly limiting regarding the number of options (5), character count,
+      localization, and supporting accessibility features like text resizing. Sometimes, a scrolling or clustered
+      single-select Button group can be better when there are more than 5 options and longer text.
+    </p>
+  </section>
+
+  <!-- vs tabs -->
+  <section class="bdt-section" aria-labelledby="vs-tabs-heading">
+    <h2 id="vs-tabs-heading" class="bdt-section__title">Segmented control versus tabs?</h2>
+    <p class="bdt-section__desc">
+      Tapping a tab slides in a new view from the left or right to reveal new content. Usually, content within one tab doesn't
+      live inside another.
+    </p>
+    <p class="bdt-section__desc">
+      Tapping a segmented control will filter a smaller content segment in the current view or change its presentation.
+      Content in one segment is likely to exist in another.
+    </p>
+    <bdl-semantic-table
+      [columns]="comparisonCols"
+      [data]="comparisonRows"
+      aria-label="Component comparison"
+    />
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">
+      Toggling an inactive segment selects it from the set and deselects the previously chosen option. The tile behind the
+      active segment slides along the track to sit behind the new selection.
+    </p>
+    <p class="bdt-section__desc">
+      If the segmented control changes the presentation or content below in a view, the content fades in and out as the newly
+      selected segment moves to its new spot.
+    </p>
+
+    <h3 class="bdt-subsection__title">Prototype</h3>
+    <div class="asc-figma-embed" aria-hidden="true">
+      <div class="asc-seg asc-seg--para"><span class="asc-seg__item asc-seg__item--on"><strong>Delivery</strong><span>25-35 min · $9.49</span></span><span class="asc-seg__item"><strong>Pickup</strong><span>15-25 min · 2.1 mi</span></span><span class="asc-seg__item"><strong>Dine-in</strong><span>4 min wait</span></span></div>
+    </div>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <div class="asc-states">
+      <div class="asc-states__row">
+        <div class="asc-states__demo" aria-hidden="true"><span class="asc-skel-track"></span></div>
+        <div class="asc-states__copy"><strong>Preloading</strong><p>Placeholder component in place for the track</p></div>
+      </div>
+      <div class="asc-states__row">
+        <div class="asc-states__demo" aria-hidden="true"><div class="asc-seg asc-seg--para"><span class="asc-seg__item asc-seg__item--on"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 1</strong><span>Paragraph 1</span></span><span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 2</strong><span>Paragraph 2</span></span><span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 3</strong><span>Paragraph 3</span></span></div></div>
+        <div class="asc-states__copy"><strong>Enabled</strong><p><strong>Active segment</strong> Background of <code class="asc-code">backgroundPrimary</code> · Outlined in 2 border <code class="asc-code">borderOpaque</code></p><p><strong>Inactive segment</strong> Background of <code class="asc-code">backgroundTertiary</code></p></div>
+      </div>
+      <div class="asc-states__row">
+        <div class="asc-states__demo" aria-hidden="true"><div class="asc-seg asc-seg--para"><span class="asc-seg__item asc-seg__item--on asc-st--hover"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 1</strong><span>Paragraph 1</span></span><span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 2</strong><span>Paragraph 2</span></span><span class="asc-seg__item asc-st--hover"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 3</strong><span>Paragraph 3</span></span></div></div>
+        <div class="asc-states__copy"><strong>Hover</strong><p><strong>Active segment</strong> Background of <code class="asc-code">backgroundPrimary</code> with a 4% black overlay</p><p><strong>Inactive segment</strong> Background of <code class="asc-code">backgroundTertiary</code> with a 4% black overlay</p></div>
+      </div>
+      <div class="asc-states__row">
+        <div class="asc-states__demo" aria-hidden="true"><div class="asc-seg asc-seg--para asc-st--focus"><span class="asc-seg__item asc-seg__item--on"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 1</strong><span>Paragraph 1</span></span><span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 2</strong><span>Paragraph 2</span></span><span class="asc-seg__item asc-seg__item--focus"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 3</strong><span>Paragraph 3</span></span></div></div>
+        <div class="asc-states__copy"><strong>Focus</strong><p>Active and inactive segment — Outlined in 3 border <code class="asc-code">borderAccent</code></p></div>
+      </div>
+      <div class="asc-states__row">
+        <div class="asc-states__demo" aria-hidden="true"><div class="asc-seg asc-seg--para"><span class="asc-seg__item asc-seg__item--on asc-st--pressed"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 1</strong><span>Paragraph 1</span></span><span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 2</strong><span>Paragraph 2</span></span><span class="asc-seg__item asc-st--pressed"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 3</strong><span>Paragraph 3</span></span></div></div>
+        <div class="asc-states__copy"><strong>Pressed / Mouse down</strong><p><strong>Active segment</strong> Background of <code class="asc-code">backgroundPrimary</code> with an 8% black overlay · Outlined in 2 border <code class="asc-code">borderSelected</code></p><p><strong>Inactive segment</strong> Background of <code class="asc-code">backgroundTertiary</code> with an 8% black overlay</p></div>
+      </div>
+      <div class="asc-states__row">
+        <div class="asc-states__demo" aria-hidden="true"><div class="asc-seg"><span class="asc-seg__item asc-seg__item--on asc-st--disabled"><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Disabled<br />Active</span><span class="asc-seg__item asc-st--disabled"><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Enabled<br />Inactive</span><span class="asc-seg__item asc-st--disabled"><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Disabled<br />Inactive</span></div></div>
+        <div class="asc-states__copy"><strong>Disabled</strong><p><strong>Active segment</strong> Background of <code class="asc-code">backgroundPrimary</code> · Text and icons use <code class="asc-code">contentStateDisabled</code></p><p><strong>Inactive segment</strong> Background of <code class="asc-code">backgroundTertiary</code> · Text and icons use <code class="asc-code">contentStateDisabled</code></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Width -->
+  <section class="bdt-section" aria-labelledby="width-heading">
+    <h2 id="width-heading" class="bdt-section__title">Width</h2>
+    <h3 class="bdt-subsection__title">Fixed width</h3>
+    <p class="bdt-section__desc">
+      A segmented control can have a fixed-width track, with each segment occupying an equal amount of space inside. Segment
+      widths are defined by the width of the track (minus padding) divided by the number of segments.
+    </p>
+    <div class="asc-width" aria-hidden="true">
+      <div class="asc-dim asc-dim--accent"><span class="asc-dim__line"></span><span class="asc-dim__label">track width</span><span class="asc-dim__line"></span></div>
+      <div class="asc-seg asc-seg--fixed"><span class="asc-seg__item asc-seg__item--on"><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 1</span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 2</span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 3</span></div>
+      <div class="asc-width__pcts"><span>33.3%</span><span>33.3%</span><span>33.3%</span></div>
+      <p class="asc-mono-cap">segment width = track length / # of segments</p>
+    </div>
+
+    <h3 class="bdt-subsection__title">Intrinsic width (hug contents)</h3>
+    <p class="bdt-section__desc">
+      Segmented controls can also contain intrinsic width segments, where the track length grows with the content in the
+      segments. The width of the segment equals the length of the label plus padding on either side.
+    </p>
+    <div class="asc-width" aria-hidden="true">
+      <div class="asc-card asc-card--inline">
+        <p class="asc-field"><span>Monday, Jan 1<br /><strong class="asc-big">10:00</strong></span><span class="asc-seg asc-seg--hug"><span class="asc-seg__item asc-seg__item--on">AM</span><span class="asc-seg__item">PM</span></span></p>
+      </div>
+      <p class="asc-mono-cap">segment width = length of label + padding</p>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <div class="asc-twocol">
+      <div class="asc-opt" aria-hidden="true">
+        <div class="asc-seg asc-seg--fixed asc-seg--para"><span class="asc-seg__item asc-seg__item--on"><strong class="asc-trunc">Longer label…</strong><span class="asc-trunc">A paragraph th…</span></span><span class="asc-seg__item"><strong class="asc-trunc">Longer label 2</strong><span class="asc-trunc">A paragraph th…</span></span><span class="asc-seg__item"><strong class="asc-trunc">Longer label 3</strong><span class="asc-trunc">A paragraph th…</span></span></div>
+      </div>
+      <div><h4 class="asc-h4">Fixed width - Truncate</h4><p class="bdt-section__desc">The labels must fit on one line for segmented controls set to a fixed width. The content inside a segment will keep growing with the length of the label until it reaches the edge of its segment. Beyond that, the labels will start to truncate.</p></div>
+    </div>
+    <div class="asc-twocol">
+      <div class="asc-opt" aria-hidden="true">
+        <div class="asc-seg asc-seg--hug"><span class="asc-seg__item asc-seg__item--on">Label</span><span class="asc-seg__item">A much…</span></div>
+      </div>
+      <div><h4 class="asc-h4">Intrinsic</h4><p class="bdt-section__desc">For segments set to intrinsic width, the segments will keep growing with the length of the content.</p><p class="bdt-section__desc">Labels inside segments are not configured to wrap to the following line inside their container, so keeping them limited to a few words is essential.</p></div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <p class="bdt-section__desc">
+      For both narrow and wide viewports, the width of the segmented control is usually the same width as the main content but
+      can be resized smaller to fit within the content.
+    </p>
+    <div class="asc-bp asc-bp--magenta" aria-hidden="true">
+      <div class="asc-seg asc-seg--para asc-bp__seg"><span class="asc-seg__item asc-seg__item--on"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 1</strong></span><span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 2</strong></span><span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 3</strong></span></div>
+      <div class="asc-bp__cols asc-bp__cols--magenta"></div>
+      <span class="asc-bp__badge asc-bp__badge--magenta">Small / margins on</span>
+      <div class="asc-dim asc-dim--accent asc-bp__width"><span class="asc-dim__line"></span><span class="asc-dim__label">Content width</span><span class="asc-dim__line"></span></div>
+    </div>
+    <p class="asc-caption">Narrow</p>
+    <div class="asc-bp asc-bp--green" aria-hidden="true">
+      <div class="asc-bp__dash">
+        <span class="asc-skel asc-skel--sm"></span>
+        <div class="asc-seg asc-seg--para asc-bp__seg"><span class="asc-seg__item asc-seg__item--on"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 1</strong></span><span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 2</strong></span><span class="asc-seg__item"><strong><span class="material-symbols-rounded" aria-hidden="true">favorite</span> Label 3</strong></span></div>
+      </div>
+      <span class="asc-bp__badge asc-bp__badge--green">Medium / margins on</span>
+      <div class="asc-dim asc-dim--green asc-bp__width"><span class="asc-dim__line"></span><span class="asc-dim__label">Content width</span><span class="asc-dim__line"></span></div>
+    </div>
+    <p class="asc-caption">Wide</p>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div class="asc-ex-grid" aria-hidden="true">
+      <figure class="asc-ex">
+        <div class="asc-phone asc-phone--inline">
+          <div class="asc-phone__bar"><span class="asc-ic"><span class="material-symbols-rounded" aria-hidden="true">close</span></span><span class="asc-phone__title">Sort and filter</span><span class="asc-phone__help">Clear</span></div>
+          <div class="asc-phone__body">
+            <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on"><span class="material-symbols-rounded" aria-hidden="true">delivery_dining</span> Delivery</span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">shopping_bag</span> Pickup</span><span class="asc-seg__item"><span class="material-symbols-rounded" aria-hidden="true">restaurant</span> Dine-in</span></div>
+            <p class="asc-card__label">Sort</p>
+            <p class="asc-field"><span class="asc-ic material-symbols-rounded" aria-hidden="true">check_circle</span><span>Recommended</span><span class="asc-radio asc-radio--on"></span></p>
+            <p class="asc-field"><span class="asc-ic material-symbols-rounded" aria-hidden="true">schedule</span><span>Delivery time</span><span class="asc-radio"></span></p>
+            <span class="asc-btn asc-btn--primary">Apply</span>
+          </div>
+        </div>
+        <figcaption class="asc-ex__cap">Sort and filter</figcaption>
+      </figure>
+      <figure class="asc-ex">
+        <div class="asc-phone asc-phone--inline">
+          <div class="asc-phone__body">
+            <p class="asc-phone__h">Choose a ride</p>
+            <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on">Recommended</span><span class="asc-seg__item">All rides</span></div>
+            <p class="asc-field"><span class="asc-ic"><span class="material-symbols-rounded" aria-hidden="true">directions_car</span></span><span><strong>UberX</strong><br />8:15pm · 3 min away</span><strong>$8.57</strong></p>
+            <p class="asc-field"><span class="asc-ic"><span class="material-symbols-rounded" aria-hidden="true">directions_car</span></span><span><strong>UberXL</strong><br />8:18pm</span><strong>$11.48</strong></p>
+            <span class="asc-btn asc-btn--primary">Next</span>
+          </div>
+        </div>
+        <figcaption class="asc-ex__cap">Choose a ride</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div class="asc-ex-grid asc-ex-grid--wide" aria-hidden="true">
+      <figure class="asc-ex">
+        <div class="asc-dash">
+          <div class="asc-dash__top"><span class="asc-dash__brand">Orders</span><span class="asc-dash__topright"><span class="material-symbols-rounded" aria-hidden="true">search</span> · Open <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div>
+          <div class="asc-dash__body">
+            <div class="asc-seg"><span class="asc-seg__item asc-seg__item--on">Ready <span class="asc-badge">2</span></span><span class="asc-seg__item">Preparing <span class="asc-badge">2</span></span></div>
+            <p class="asc-field"><span><strong>Sharon Y</strong><br />00001 · 1 item</span><span><strong>Ready in 4 min</strong></span><span class="asc-tag">Ready</span></p>
+            <p class="asc-field"><span><strong>Chris L</strong><br />00002 · 8 items</span><span><strong>Ready in 5 min</strong></span><span class="asc-tag">Ready</span></p>
+            <p class="asc-field"><span><strong>Constance C</strong><br />00003 · 1 item</span><span><strong>Ready in 12 min</strong></span><span class="asc-tag">Ready</span></p>
+          </div>
+        </div>
+        <figcaption class="asc-ex__cap">Orders tablet</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="asc-related">
+      <a class="asc-related__item" routerLink="/bdl/document/action/button-group">Button group</a>
+      <a class="asc-related__item" routerLink="/bdl/document/navigation/tabs">Tabs</a>
+      <a class="asc-related__item" routerLink="/bdl/document/input-control/check">Check</a>
+      <a class="asc-related__item" routerLink="/bdl/document/input-control/radio">Radio</a>
+      <a class="asc-related__item" routerLink="/bdl/document/action/tile">Tile</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/radio">&#8592; Radio</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/select">Select &#8594;</a>
+  </nav>
+
+</article>

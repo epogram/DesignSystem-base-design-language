@@ -1,0 +1,249 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Styles</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Design tokens</h1>
+      <span class="bdt-badge">Design beta</span>
+    </div>
+    <p class="bdt-lead">
+      Tokens are a set of <strong>foundational design</strong> decisions stored as reusable <strong>data</strong>.
+      They are shared across all platforms — iOS, Android, and Web — and define the visual style of our entire design system.
+    </p>
+  </header>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      Each design token has a unique name and a corresponding value. This name/value pairing works like a
+      dictionary in engineering: a key maps to a value, and that pair is used to store and retrieve data.
+    </p>
+
+    <div class="bdt-anatomy" role="img" aria-label="Design token anatomy diagram">
+      <div class="bdt-anatomy__row">
+        <span class="bdt-anatomy__required">Required</span>
+        <span class="bdt-anatomy__dash" aria-hidden="true">——</span>
+        <span class="bdt-anatomy__field">Name</span>
+        <span class="bdt-anatomy__example">"--bdl-blue-600"</span>
+      </div>
+      <div class="bdt-anatomy__row">
+        <span class="bdt-anatomy__optional">Optional</span>
+        <span class="bdt-anatomy__dash" aria-hidden="true">——</span>
+        <span class="bdt-anatomy__field">Type</span>
+        <span class="bdt-anatomy__example">$color</span>
+      </div>
+      <div class="bdt-anatomy__row">
+        <span class="bdt-anatomy__required">Required</span>
+        <span class="bdt-anatomy__dash" aria-hidden="true">——</span>
+        <span class="bdt-anatomy__field">Value</span>
+        <span class="bdt-anatomy__example">
+          <span class="bdt-swatch" style="background:var(--bdl-blue-600)" aria-hidden="true"></span>
+          #276ef1
+        </span>
+      </div>
+      <div class="bdt-anatomy__row">
+        <span class="bdt-anatomy__optional">Optional</span>
+        <span class="bdt-anatomy__dash" aria-hidden="true">——</span>
+        <span class="bdt-anatomy__field">Description</span>
+        <span class="bdt-anatomy__example">"Primitive, use sparingly"</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Name -->
+  <section class="bdt-section" aria-labelledby="name-heading">
+    <h2 id="name-heading" class="bdt-section__title">Name <span class="bdt-required">(required)</span></h2>
+    <p class="bdt-section__desc">
+      A token's name is its most important part: it is how the token is identified and referenced across all platforms.
+    </p>
+
+    <div class="bdt-callout">
+      Naming is complex — each token type follows its own naming convention.
+    </div>
+
+    <p class="bdt-section__desc">
+      A token's name is built from two main properties: its <strong>Tier</strong> and its <strong>Type</strong>.
+    </p>
+
+    <h3 class="bdt-subsection__title">Type</h3>
+    <p class="bdt-section__desc">
+      We follow established naming formats and best practices for each token type (color, typography,
+      sizing, and so on), so names stay clear and usable for both designers and developers.
+    </p>
+
+    <h3 class="bdt-subsection__title">Tier</h3>
+    <p class="bdt-section__desc">
+      A token's name depends on how specific its context is. For the most foundational tier, a name is usually
+      the token type followed by a numeric or ordinal scale. The narrower a token's intended use, the more
+      precise its name.
+    </p>
+  </section>
+
+  <!-- Type -->
+  <section class="bdt-section" aria-labelledby="type-heading">
+    <h2 id="type-heading" class="bdt-section__title">Type <span class="bdt-optional">(optional)</span></h2>
+    <p class="bdt-section__desc">
+      Although a design token can represent any design decision, a few established token types summarize a
+      token's purpose and are often used by our tooling.
+    </p>
+
+    <bdl-semantic-table
+      [columns]="tokenTypeCols"
+      [data]="tokenTypeRows"
+      aria-label="Token types"
+    />
+  </section>
+
+  <!-- Value -->
+  <section class="bdt-section" aria-labelledby="value-heading">
+    <h2 id="value-heading" class="bdt-section__title">Value <span class="bdt-required">(required)</span></h2>
+    <p class="bdt-section__desc">
+      A design token's value is the specific data that defines a design property and is associated with a particular
+      token name. Depending on the token and its complexity, there are several types of data supported.
+    </p>
+
+    <h3 class="bdt-subsection__title">Data types</h3>
+    <bdl-semantic-table
+      [columns]="dataTypeCols"
+      [data]="dataTypeRows"
+      aria-label="Data types"
+    />
+  </section>
+
+  <!-- Composite tokens -->
+  <section class="bdt-section" aria-labelledby="composite-heading">
+    <h2 id="composite-heading" class="bdt-section__title">Composite tokens</h2>
+    <p class="bdt-section__desc">
+      A composite is the last supported tier: a token that builds its value from one or more child tokens. You
+      create one with a calculation or formula that takes other tokens as inputs and produces a new value.
+    </p>
+    <p class="bdt-section__desc">
+      Composite tokens have two main uses: calculation-based values (such as dynamic component sizing) and more
+      complex component-tier tokens (card, tile, and so on).
+    </p>
+
+    <h3 class="bdt-subsection__title">Composite types</h3>
+    <p class="bdt-section__desc">There are six composite token types.</p>
+
+    <bdl-semantic-table
+      [columns]="compositeTypeCols"
+      [data]="compositeTypeRows"
+      aria-label="Composite types"
+    />
+
+    <h3 class="bdt-subsection__title">Group vs composite tokens</h3>
+    <p class="bdt-section__desc">
+      Don't confuse composite tokens with group tokens. A group token has no value of its own; it only acts as a
+      container for related tokens. Use group tokens to organize tokens by category or context — for example,
+      color tokens for a brand or typography tokens for a component.
+    </p>
+  </section>
+
+  <!-- Description -->
+  <section class="bdt-section" aria-labelledby="description-heading">
+    <h2 id="description-heading" class="bdt-section__title">Description <span class="bdt-optional">(optional)</span></h2>
+    <p class="bdt-section__desc">
+      Beyond name and value, a token can have a description that gives users extra information. It is most often
+      used to:
+    </p>
+    <ul class="bdt-list">
+      <li>Explain purpose and context</li>
+      <li>Give usage guidance</li>
+      <li>Note relevant design considerations</li>
+      <li>List caveats and limitations</li>
+    </ul>
+  </section>
+
+  <!-- Principles -->
+  <section class="bdt-section" aria-labelledby="principles-heading">
+    <h2 id="principles-heading" class="bdt-section__title">Principles</h2>
+
+    <h3 class="bdt-subsection__title">Shared language</h3>
+    <p class="bdt-section__desc">Design tokens provide a common language between designers and developers.</p>
+
+    <h3 class="bdt-subsection__title">Consistency</h3>
+    <p class="bdt-section__desc">
+      A consistent "feel" takes a long time to build with users and very little to break. Design tokens keep our
+      design system consistent by connecting each element to a predefined style, and therefore to a token.
+    </p>
+
+    <h3 class="bdt-subsection__title">Reusability</h3>
+    <p class="bdt-section__desc">
+      Design tokens offer a predefined set of options you can apply to many use cases across the system,
+      encouraging reuse down to the subcomponent level.
+    </p>
+    <p class="bdt-section__desc">
+      Using raw values directly in code makes maintenance and future changes harder, especially because we support
+      themes and accessibility features like Dark Mode. Tokens let themes work consistently across iOS, Android,
+      and Web.
+    </p>
+    <p class="bdt-section__desc">
+      These styles are defined as a system: deviating from them breaks that system. Following them helps maintain
+      a consistent look &amp; feel based on our brand guidelines.
+    </p>
+
+    <div class="bdt-callout bdt-callout--highlight">
+      Reinforce a single, consistent voice in every detail of your work.
+    </div>
+  </section>
+
+  <!-- Tiers -->
+  <section class="bdt-section" aria-labelledby="tiers-heading">
+    <h2 id="tiers-heading" class="bdt-section__title">Tiers</h2>
+    <p class="bdt-section__desc">
+      Design tokens follow a three-tier model, based on whether a token stores an option or a decision. Each tier
+      references the one above it — a pattern called aliasing.
+    </p>
+
+    <div class="bdt-tiers-diagram" role="img" aria-label="3-tier token model: --bdl-black → --bdl-content-primary/--bdl-border-selected → component tokens">
+      <div class="bdt-tier-col bdt-tier-col--primitive">
+        <div class="bdt-tier-node bdt-tier-node--primitive">
+          <span class="bdt-swatch bdt-swatch--black" aria-hidden="true"></span>
+          --bdl-black
+        </div>
+      </div>
+      <div class="bdt-tier-col bdt-tier-col--semantic">
+        <div class="bdt-tier-node">--bdl-content-primary</div>
+        <div class="bdt-tier-node">--bdl-border-selected</div>
+      </div>
+      <div class="bdt-tier-col bdt-tier-col--component">
+        <div class="bdt-tier-node">--bdl-button-secondary-text</div>
+        <div class="bdt-tier-node">--bdl-tick-fill-selected</div>
+        <div class="bdt-tier-node">--bdl-button-outer-border</div>
+      </div>
+      <div class="bdt-tier-labels" aria-hidden="true">
+        <span>theme layer</span>
+        <span class="bdt-tier-labels__component">component layer</span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Primitive tokens</h3>
+    <p class="bdt-section__desc">
+      Primitive tokens store the raw data in a way that is independent of platform and usage. They are usually not
+      meant to be used on their own; they form the foundational layer of abstraction.
+    </p>
+
+    <h3 class="bdt-subsection__title">Semantic tokens</h3>
+    <p class="bdt-section__desc">
+      A semantic token, also called an alias token, is an abstraction layer that describes how a value is used in
+      the UI rather than the literal value.
+    </p>
+
+    <h3 class="bdt-subsection__title">Component-specific tokens</h3>
+    <p class="bdt-section__desc">
+      Component-specific tokens live mainly in our codebases rather than in Figma. Their role is to represent the
+      properties of a single component.
+    </p>
+    <p class="bdt-section__desc">
+      Unlike the previous two tiers, these tokens are self-contained: changing a token's value affects only the
+      component it belongs to.
+    </p>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl">← Home</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/styles/typography-overview">Typography →</a>
+  </nav>
+
+</article>

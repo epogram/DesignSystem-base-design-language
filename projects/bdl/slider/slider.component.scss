@@ -1,0 +1,178 @@
+// Slider Root
+
+.bdl-slider__root {
+  position: relative;
+  width: 100%;
+}
+
+// Track
+
+.bdl-slider__track {
+  padding: var(--bdl-sizing-scale600);
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  background-color: transparent;
+
+  &--disabled {
+    cursor: not-allowed;
+  }
+}
+
+// Inner Track (the visible bar + gradient fill)
+
+.bdl-slider__inner-track {
+  position: relative;
+  height: 2px;
+  width: 100%;
+  align-self: center;
+  border-radius: var(--bdl-borders-radius100, 2px);
+}
+
+// Marks
+
+.bdl-slider__mark {
+  position: absolute;
+  top: 0;
+  width: 4px;
+  height: 2px;
+  background-color: var(--bdl-background-primary);
+  transform: translateX(-50%);
+}
+
+// Thumb value (label above thumb)
+
+.bdl-slider__thumb-value {
+  position: absolute;
+  top: calc(-1 * var(--bdl-sizing-scale1400, 56px));
+  font: var(--bdl-font-ParagraphXSmall);
+  background-color: var(--bdl-content-primary);
+  color: var(--bdl-content-inverse-primary);
+  padding: var(--bdl-sizing-scale500) var(--bdl-sizing-scale600);
+  border-radius: 48px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 10;
+}
+
+// Visual thumb (circle, decorative — interactive via native input)
+
+.bdl-slider__thumb {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 24px;
+  height: 24px;
+  border-radius: 24px;
+  background-color: var(--bdl-content-primary);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+  pointer-events: none;
+  z-index: 6;
+  transition: box-shadow 0.1s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &--focused {
+    box-shadow: 0 0 0 3px var(--bdl-border-accent);
+  }
+
+  &--disabled {
+    background-color: var(--bdl-background-state-disabled);
+  }
+}
+
+.bdl-slider__inner-thumb {
+  position: absolute;
+  top: -16px;
+  width: 4px;
+  height: 20px;
+  background-color: var(--bdl-content-primary);
+  pointer-events: none;
+}
+
+.bdl-slider__thumb--disabled .bdl-slider__inner-thumb {
+  background-color: var(--bdl-background-state-disabled);
+}
+
+// Native range inputs (positioned on top for interaction, visually hidden)
+
+.bdl-slider__native-input {
+  position: absolute;
+  top: 0;
+  left: var(--bdl-sizing-scale600);
+  right: var(--bdl-sizing-scale600);
+  width: calc(100% - 2 * var(--bdl-sizing-scale600));
+  height: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+  z-index: 4;
+  pointer-events: all;
+
+  &:focus {
+    outline: none;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+
+  // Hide native thumb — our visual thumb is the .bdl-slider__thumb div
+  &::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    z-index: 5;
+  }
+
+  &::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+  // Hide native track
+  &::-webkit-slider-runnable-track {
+    background: transparent;
+    height: 2px;
+  }
+
+  &::-moz-range-track {
+    background: transparent;
+    height: 2px;
+  }
+}
+
+// Thumb value disabled state — matches baseweb: sliderHandleFillDisabled bg + contentInversePrimary text
+.bdl-slider__thumb-value--disabled {
+  background-color: var(--bdl-background-state-disabled);
+  color: var(--bdl-content-inverse-primary);
+}
+
+// Tick bar
+
+.bdl-slider__tick-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: var(--bdl-sizing-scale600);
+  padding-right: var(--bdl-sizing-scale600);
+  padding-bottom: var(--bdl-sizing-scale400);
+}
+
+.bdl-slider__tick {
+  font: var(--bdl-font-ParagraphXSmall);
+  color: var(--bdl-content-primary);
+}

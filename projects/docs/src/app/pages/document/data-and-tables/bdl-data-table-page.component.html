@@ -1,0 +1,751 @@
+<article class="bdt-page dtb">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data and tables</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Data table</h1>
+    </div>
+    <p class="bdt-lead">
+      A data table is a display type optimized for large volumes of data, allowing users to analyze
+      the data as a whole.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="dtb-hero"
+    aria-hidden="true">
+    <div class="dtb-card">
+      <div class="dtb-toolbar">
+        <span class="dtb-search"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >search</span
+          >
+          Search</span
+        ><span class="dtb-pill">Add filter</span>
+      </div>
+      <table class="dtb-table">
+        <thead>
+          <tr>
+            <th>Data Label</th>
+            <th class="dtb-num">Numerical</th>
+            <th>Date Time</th>
+            <th>Boolean</th>
+            <th>Category</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Label Name 1</td>
+            <td class="dtb-num">4,003,000.56</td>
+            <td class="dtb-mono">01-01-2019</td>
+            <td class="dtb-c">T</td>
+            <td>Sheer Perfection</td>
+          </tr>
+          <tr>
+            <td>Unique Descriptor</td>
+            <td class="dtb-num">50,000,459.40</td>
+            <td class="dtb-mono">03-02-2019</td>
+            <td class="dtb-c">F</td>
+            <td>Mediocre</td>
+          </tr>
+          <tr>
+            <td>Cool Label</td>
+            <td class="dtb-num">650,548,498,004.02</td>
+            <td class="dtb-mono">05-03-2019</td>
+            <td class="dtb-c">T</td>
+            <td>Substandard</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Data array, data grid, information table</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="dtb-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      A data table usually contains a header row, zebra-striped rows, columns, and cells.
+    </p>
+    <div class="dtb-figure">
+      <p class="dtb-anno-top">Column</p>
+      <div class="dtb-anno-row">
+        <span class="dtb-anno-left"
+          ><span class="dtb-anno-left__h">Header row</span
+          ><span class="dtb-anno-left__r">Row</span></span
+        >
+        <table class="dtb-table dtb-table--anno">
+          <thead>
+            <tr>
+              <th>Data Label</th>
+              <th class="dtb-num dtb-col-hl">Numerical</th>
+              <th>Date Time</th>
+              <th>Boolean</th>
+              <th>Category</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Label Name 1</td>
+              <td class="dtb-num dtb-col-hl">4,003,000.56</td>
+              <td class="dtb-mono">01-01-2019</td>
+              <td class="dtb-c">T</td>
+              <td>Sheer Perfection</td>
+            </tr>
+            <tr>
+              <td>Unique Descriptor</td>
+              <td class="dtb-num dtb-col-hl">50,000,459.40</td>
+              <td class="dtb-mono">03-02-2019</td>
+              <td class="dtb-c">F</td>
+              <td>Mediocre</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="dtb-anno-cell">Cell</p>
+    </div>
+
+    <h3 class="bdt-subsection__title">Header row</h3>
+    <p class="bdt-section__desc">
+      The header row has the same font size featured in the rest of the table but at a bolder
+      weight. It also remains fixed. When a user scrolls down, the header row will continue to be
+      visible, which provides the user with valuable contextual info about the data they're looking
+      for.
+    </p>
+
+    <h3 class="bdt-subsection__title">Rows</h3>
+    <p class="bdt-section__desc">
+      This table distinguishes between rows using zebra stripes. The first row after the header has
+      a gray background, and the following row has a white background, and so on.
+    </p>
+    <p class="bdt-section__desc">
+      On hover, the background for the entire row of cells gets one shade darker. The header remains
+      fixed when scrolling. If the table has a header column and a header row, then the header
+      column remains fixed for horizontal scroll only.
+    </p>
+
+    <h3 class="bdt-subsection__title">Columns</h3>
+    <p class="bdt-section__desc">
+      If a user hovers on a column header, the column goes into a hover state, where each cell's
+      background becomes a shade darker. A sort icon is also visible on the column header that's
+      being hovered over.
+    </p>
+
+    <h3 class="bdt-subsection__title">Cell</h3>
+    <div class="dtb-cells">
+      <div class="dtb-cellrow">
+        <span class="dtb-celllbl">Zebra Dark</span
+        ><span class="dtb-cell dtb-cell--dark"
+          ><span class="dtb-cell__cursor">&#128070;</span><span class="dtb-c">T</span></span
+        >
+      </div>
+      <div class="dtb-cellrow">
+        <span class="dtb-celllbl">Zebra Light</span
+        ><span class="dtb-cell"
+          ><span class="dtb-cell__cursor">&#128070;</span><span class="dtb-c">T</span></span
+        >
+      </div>
+      <div class="dtb-cellrow">
+        <span class="dtb-celllbl">Header</span><span class="dtb-cell dtb-cell--hl">Label</span>
+      </div>
+      <div class="dtb-cellrow">
+        <span class="dtb-celllbl">Row</span><span class="dtb-cell dtb-cell--hl">Data</span>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      <strong>Parts of a table – Table Cell – Hover.</strong> Background color changes. If it's part
+      of a header cell, then a sort icon appears on hover, covering a small amount of text if the
+      text is at full width.
+    </p>
+    <p class="bdt-section__desc"><strong>Style notes</strong></p>
+    <ul class="bdt-list">
+      <li>Height: 36 px</li>
+      <li>Padding: 12 px</li>
+      <li>Font Size: 12 pts</li>
+      <li>Font: determined by data type</li>
+      <li>Alignment: determined by data type</li>
+      <li>Background: determined by the order in which that row appears</li>
+    </ul>
+  </section>
+
+  <!-- ── When to Use ─────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="when-heading">
+    <h2
+      id="when-heading"
+      class="bdt-section__title">
+      When to Use
+    </h2>
+    <p class="bdt-section__desc">
+      Use a data table when you need to analyze many rows of data. Features like infinite scrolling,
+      filtering, sorting, and searching make analyzing large volumes of data easier.
+    </p>
+    <h3 class="bdt-subsection__title">Use for:</h3>
+    <p class="bdt-section__desc">
+      Large data sets requiring intensive analysis, often involving sorting, filtering, and batch
+      actions.
+    </p>
+    <h3 class="bdt-subsection__title">Don't use for:</h3>
+    <p class="bdt-section__desc">
+      Small data sets, typically displayed as list items, which significantly benefit from extensive
+      custom styling.
+    </p>
+    <div class="bdt-callout">
+      Note: This component has stricter requirements than other Base Web components. It doesn't
+      support style overrides and requires data to adhere to strict column schemas. Unlike other
+      tables, it doesn't support cell/column spans or dynamic row heights. Consider this more
+      similar to Excel than a standard table.
+    </div>
+
+    <h3 class="bdt-subsection__title">Data types</h3>
+    <div class="dtb-types">
+      <article class="dtb-type">
+        <span class="dtb-sample"
+          ><b>Accounting</b><span class="dtb-num">$4,003,000.56</span
+          ><span class="dtb-num dtb-neg">($50,000,459.40)</span
+          ><span class="dtb-num">$1,548,498,004.02</span></span
+        >
+        <div>
+          <h4 class="dtb-h4">Accounting</h4>
+          <p class="bdt-section__desc">
+            Currency data formatted to current accounting standards. Parents are used instead of a
+            "-" sign to indicate negative values. Negative values are also colored "dark-negative"
+            for easier parsing.
+          </p>
+          <p class="dtb-meta">
+            <strong>Filtering mechanism:</strong> Numerical filter<br /><strong
+              >Style notes:</strong
+            >
+            Alignment: Right · Font: Uber Move Mono · Size: 12 pt
+          </p>
+        </div>
+      </article>
+      <article class="dtb-type">
+        <span class="dtb-sample"
+          ><b>Boolean</b><span class="dtb-c">T</span><span class="dtb-c dtb-l">F</span
+          ><span class="dtb-c">T</span></span
+        >
+        <div>
+          <h4 class="dtb-h4">Boolean</h4>
+          <p class="bdt-section__desc">
+            True vs False, 0 vs 1, Yes vs No -- a data field with only two possible values.
+          </p>
+          <p class="dtb-meta">
+            <strong>Filtering mechanism:</strong> Categorical filter<br /><strong
+              >Style notes:</strong
+            >
+            Alignment: One value is right-aligned, and the other value is left aligned · Font: Uber
+            Move Text · Size: 12 pt
+          </p>
+        </div>
+      </article>
+      <article class="dtb-type">
+        <span class="dtb-sample dtb-sample--l"
+          ><b>Category</b><span>Sheer Perfection</span><span>Mediocre</span
+          ><span>Substandard</span></span
+        >
+        <div>
+          <h4 class="dtb-h4">Categorical</h4>
+          <p class="bdt-section__desc">
+            Data is divided into groups or categories. These categories are based on qualitative
+            characteristics such as gender and colors or something else that doesn't have a number
+            associated with it.
+          </p>
+          <p class="dtb-meta">
+            <strong>Filtering mechanism:</strong> Categorical filter<br /><strong
+              >Style notes:</strong
+            >
+            Alignment: Left · Font: Uber Move Text · Size: 12 pt
+          </p>
+        </div>
+      </article>
+      <article class="dtb-type">
+        <span class="dtb-sample"
+          ><b>Numerical</b><span class="dtb-num">4,003,000.56</span><span class="dtb-num">102</span
+          ><span class="dtb-num">10,902</span></span
+        >
+        <div>
+          <h4 class="dtb-h4">Numerical</h4>
+          <p class="bdt-section__desc">
+            Measurable data, such as height, weight, amount, etc. Can be a percentage and can have
+            decimals.
+          </p>
+          <p class="dtb-meta">
+            <strong>Filtering mechanism:</strong> Numerical filter<br /><strong
+              >Style notes:</strong
+            >
+            Alignment: Right · Font: Uber Move Mono (eventually, the component is currently using SF
+            Mono) · Size: 12 pt
+          </p>
+        </div>
+      </article>
+      <article class="dtb-type">
+        <span class="dtb-sample dtb-sample--l"
+          ><b>Small Cat</b><span>A</span><span>B</span><span>C</span></span
+        >
+        <div>
+          <h4 class="dtb-h4">Ordinal</h4>
+          <p class="bdt-section__desc">
+            Categorical data is ordered. Levels, grades, etc are ordinal data types. Sorting will
+            take into account ordinality.
+          </p>
+          <p class="dtb-meta">
+            <strong>Filtering mechanism:</strong> Categorical filter<br /><strong
+              >Style notes:</strong
+            >
+            Alignment: Left · Font: Uber Move Text · Size: 12 pt
+          </p>
+        </div>
+      </article>
+      <article class="dtb-type">
+        <span class="dtb-sample dtb-sample--l"
+          ><b>Data Label</b><span>Label Name 1</span><span>Unique Descriptor</span
+          ><span>Cool Label</span></span
+        >
+        <div>
+          <h4 class="dtb-h4">String</h4>
+          <p class="bdt-section__desc">
+            Refers to descriptive text fields in which there's very little repetition.
+          </p>
+          <p class="dtb-meta">
+            <strong>Filtering mechanism:</strong> The only way to filter a table by string values is
+            to use the search bar -- the standard filtering component will not apply.<br /><strong
+              >Style notes:</strong
+            >
+            Alignment: Left · Font: Uber Move Text · Size: 12 pt
+          </p>
+        </div>
+      </article>
+      <article class="dtb-type">
+        <span class="dtb-sample"
+          ><b>Date Time</b><span class="dtb-mono">01-01-2019 11:59</span
+          ><span class="dtb-mono">03-02-2019 11:59</span
+          ><span class="dtb-mono">05-03-2019 11:59</span></span
+        >
+        <div>
+          <h4 class="dtb-h4">Time</h4>
+          <p class="bdt-section__desc">A date, time, day of week, month, quarter, or year.</p>
+          <p class="dtb-meta">
+            <strong>Filtering mechanism:</strong> Time filter--please note that it's possible to
+            treat day-of-week, month, and year as a 'categorical' or 'ordinal' data type, BUT using
+            the time component will ensure that the correct filtering UI is triggered.<br /><strong
+              >Style notes:</strong
+            >
+            Alignment: Right · Font: Uber Move Mono · Size: 12 pt
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── Behavior ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+
+    <h3 class="bdt-subsection__title">Filters</h3>
+    <p class="bdt-section__desc">
+      For applicable data types, when a user hovers on a column header, the column goes into a hover
+      state. Each cell's background becomes a shade darker, and a sort icon becomes visible on the
+      right-hand side of the column header.
+    </p>
+    <div class="dtb-sorts">
+      <span class="dtb-sortchip"
+        ><span>Numerical</span
+        ><i class="dtb-chev dtb-chev--gray"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >expand_more</span
+          ></i
+        >
+        Hover · gray</span
+      >
+      <span class="dtb-sortchip"
+        ><span>Numerical</span
+        ><i class="dtb-chev"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >expand_more</span
+          ></i
+        >
+        1st click · descending</span
+      >
+      <span class="dtb-sortchip"
+        ><span>Numerical</span
+        ><i class="dtb-chev dtb-chev--up"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >expand_more</span
+          ></i
+        >
+        2nd click · ascending</span
+      >
+      <span class="dtb-sortchip"
+        ><span>Numerical</span
+        ><i class="dtb-chev dtb-chev--gray"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >expand_more</span
+          ></i
+        >
+        3rd click · removed</span
+      >
+    </div>
+    <p class="bdt-section__desc">
+      <strong>Sort 1</strong> — There may be cases in which the column header text takes up the full
+      width of the header cell. In those cases, the text will appear truncated, and the chevron sort
+      icon will overlap, covering a small amount of text.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Sort 2</strong> — First click sorts descending; the icon changes from gray to black
+      and remains even after the user hovers away to indicate a sort rule applied to that column.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Sort 3</strong> — Second click sorts ascending; the chevron icon points up, is black,
+      and remains even after the user hovers away.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Sort 4</strong> — Third click, sort is removed; the chevron points down, goes back to
+      gray and disappears when the user hovers away.
+    </p>
+
+    <h3 class="bdt-subsection__title">Search</h3>
+    <p class="bdt-section__desc">
+      Search is a great way to filter a table by any arbitrary string of characters. All
+      non-numerical columns will be searchable. The search bar (small, enabled, label, and hint
+      hidden) can be placed to the top left of the table.
+    </p>
+    <div class="dtb-figure">
+      <span class="dtb-search dtb-search--full"
+        ><span
+          class="material-symbols-rounded"
+          aria-hidden="true"
+          >search</span
+        >
+        Search here…</span
+      >
+    </div>
+    <p class="bdt-section__desc">
+      The search bar itself will function as per Base UI specs. When a search is triggered, the
+      searched-for string is highlighted in the result using bold font.
+    </p>
+
+    <h3 class="bdt-subsection__title">Batch actions</h3>
+    <p class="bdt-section__desc">
+      If your use case involves multiple rows in a table and choosing between multiple actions, then
+      batch actions may be a feature worth offering. Examples of batch actions: download, upload,
+      save, and share. A table with batch actions enabled will have checkboxes for all rows in the
+      first column.
+    </p>
+    <p class="bdt-section__desc">
+      Mousing over a single row in a table with batch actions enabled triggers batch action buttons
+      to the far right of the row on hover. They may cover up some of the content of the table. Feel
+      free to disable this feature if it doesn't work with your table.
+    </p>
+    <p class="bdt-section__desc">
+      Clicking on the checkbox on the header cell allows the user to quickly select or deselect all
+      visible rows. Checking a single row triggers the batch action header — a collection of either
+      icon or text buttons that replaces the search and filtering UI.
+    </p>
+    <div class="dtb-figure">
+      <table class="dtb-table dtb-table--batch">
+        <thead>
+          <tr>
+            <th class="dtb-chk"><span class="dtb-checkbox dtb-checkbox--on"></span></th>
+            <th>Data Label</th>
+            <th class="dtb-num">Numerical</th>
+            <th>Category</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="dtb-chk"><span class="dtb-checkbox dtb-checkbox--on"></span></td>
+            <td>Label Name 1</td>
+            <td class="dtb-num">4,003,000.56</td>
+            <td>Sheer Perfection</td>
+            <td class="dtb-batch">
+              <span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >star</span
+              >
+              <span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >download</span
+              >
+              <span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >upload</span
+              >
+            </td>
+          </tr>
+          <tr>
+            <td class="dtb-chk"><span class="dtb-checkbox"></span></td>
+            <td>Unique Descriptor</td>
+            <td class="dtb-num">50,000,459.40</td>
+            <td>Mediocre</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="bdt-subsection__title">Filters</h3>
+    <p class="bdt-section__desc">
+      A small pill-button placed on either the top left of the table or to the immediate right of
+      the search bar can trigger advanced filtering. You don't have to use this particular mechanism
+      to use the filtering component; if a better design solution exists, feel free to deviate from
+      this. This particular placement is merely a suggestion.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Filters 1</strong> — Selecting the "add filter" button triggers a popover showing you
+      a list of columns you can filter by. A small icon to the left of each item indicates the data
+      type of that column.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Filters 2</strong> — Selecting a column triggers the appropriate filtering component
+      (for example, a "date/time" filter).
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Filters 3</strong> — Once the user selects filter criteria and clicks "apply," a
+      filter summary tag item appears to the right side of the add filter button.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Filters 4</strong> — Users can add as many filters as they like. Filter summary tags
+      will stack. Users can delete filters by clicking on the "x." This summary tag supports
+      click/tap to edit the filter as well.
+    </p>
+    <div class="dtb-figure dtb-filterbar">
+      <span class="dtb-pill">Add filter</span>
+      <span class="dtb-tag"
+        >boolean = T
+        <span
+          class="material-symbols-rounded"
+          aria-hidden="true"
+          >close</span
+        ></span
+      >
+      <span class="dtb-tag"
+        >Numerical &gt;1000
+        <span
+          class="material-symbols-rounded"
+          aria-hidden="true"
+          >close</span
+        ></span
+      >
+      <span class="dtb-tag"
+        >date_time 01-01-2019 – 03-03-2019
+        <span
+          class="material-symbols-rounded"
+          aria-hidden="true"
+          >close</span
+        ></span
+      >
+    </div>
+
+    <h3 class="bdt-subsection__title">Filtering components by data type</h3>
+    <h4 class="dtb-h4">Categorical, Boolean</h4>
+    <div class="dtb-figure dtb-popgrid">
+      <div class="dtb-pop">
+        <span class="dtb-search dtb-search--full"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >search</span
+          >
+          Search…</span
+        >
+        <span class="dtb-poplinks">Select All&nbsp;&nbsp;|&nbsp;&nbsp;Clear</span>
+        <label class="dtb-opt"><span class="dtb-checkbox dtb-checkbox--on"></span> Bike</label>
+        <label class="dtb-opt"><span class="dtb-checkbox dtb-checkbox--on"></span> Scooter</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> Truck</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> AIR Taxi</label>
+        <label class="dtb-opt"><span class="dtb-checkbox dtb-checkbox--on"></span> UberX</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> Uber Select</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> Uber Pool</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> Uber Black</label>
+        <div class="dtb-popfoot">
+          <span class="dtb-toggle"></span> Exclude <span class="dtb-apply">Apply</span>
+        </div>
+      </div>
+      <div class="dtb-pop">
+        <span class="dtb-search dtb-search--full">E</span>
+        <label class="dtb-opt"><span class="dtb-checkbox dtb-checkbox--on"></span> Bike</label>
+        <label class="dtb-opt"><span class="dtb-checkbox dtb-checkbox--on"></span> Scooter</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> Trucke</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> AIR Teaxi</label>
+        <label class="dtb-opt"><span class="dtb-checkbox dtb-checkbox--on"></span> UberX</label>
+        <span class="dtb-muted">…and 103 more</span>
+        <div class="dtb-popfoot">
+          <span class="dtb-toggle"></span> Exclude <span class="dtb-apply">Apply</span>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="dtb-h4">Date Time</h4>
+    <div class="dtb-figure dtb-popgrid">
+      <div class="dtb-pop">
+        <div class="dtb-segtab">
+          <span class="dtb-segtab__on">Range</span><span>Categorical</span>
+        </div>
+        <span class="dtb-hist"
+          ><i style="height: 40%"></i><i style="height: 55%"></i><i style="height: 35%"></i
+          ><i style="height: 70%"></i
+          ><i
+            class="on"
+            style="height: 95%"></i
+          ><i
+            class="on"
+            style="height: 60%"></i
+          ><i
+            class="on"
+            style="height: 80%"></i
+          ><i
+            class="on"
+            style="height: 50%"></i
+        ></span>
+        <span class="dtb-histaxis"><span>Jan 2018</span><span>July 2019</span></span>
+        <span class="dtb-field">Start · XX-XX-XXXX 00:00:00:00</span>
+        <span class="dtb-field">End · XX-XX-XXXX 00:00:00:00</span>
+        <div class="dtb-popfoot">
+          <span class="dtb-toggle"></span> Exclude <span class="dtb-apply">Apply</span>
+        </div>
+      </div>
+      <div class="dtb-pop">
+        <div class="dtb-segtab">
+          <span>Range</span><span class="dtb-segtab__on">Categorical</span>
+        </div>
+        <span class="dtb-muted"
+          >Weekday
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >expand_more</span
+          ></span
+        >
+        <label class="dtb-opt"><span class="dtb-checkbox dtb-checkbox--on"></span> Monday</label>
+        <label class="dtb-opt"><span class="dtb-checkbox dtb-checkbox--on"></span> Tuesday</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> Wednesday</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> Thursday</label>
+        <label class="dtb-opt"><span class="dtb-checkbox dtb-checkbox--on"></span> Friday</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> Saturday</label>
+        <label class="dtb-opt"><span class="dtb-checkbox"></span> Sunday</label>
+        <div class="dtb-popfoot">
+          <span class="dtb-toggle"></span> Exclude <span class="dtb-apply">Apply</span>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="dtb-h4">Numerical</h4>
+    <div class="dtb-figure dtb-popgrid">
+      <div class="dtb-pop">
+        <div class="dtb-segtab">
+          <span class="dtb-segtab__on">Range</span><span>Single Value</span>
+        </div>
+        <span class="dtb-hist"
+          ><i style="height: 30%"></i><i style="height: 55%"></i><i style="height: 45%"></i
+          ><i style="height: 75%"></i><i style="height: 60%"></i><i style="height: 40%"></i
+          ><i style="height: 25%"></i
+        ></span>
+        <span class="dtb-slider"></span>
+        <span class="dtb-histaxis"><span>XXX</span><span>XX,XXX</span></span>
+        <span class="dtb-field">XXX</span>
+        <div class="dtb-popfoot">
+          <span class="dtb-toggle"></span> Exclude <span class="dtb-apply">Apply</span>
+        </div>
+      </div>
+      <div class="dtb-pop">
+        <div class="dtb-ops">
+          <span>&gt;</span><span class="dtb-ops__on">&lt;</span><span>&#8805;</span
+          ><span>&#8804;</span><span>=</span>
+        </div>
+        <span class="dtb-hist"
+          ><i style="height: 30%"></i><i style="height: 55%"></i><i style="height: 45%"></i
+          ><i
+            class="on"
+            style="height: 95%"></i
+          ><i
+            class="on"
+            style="height: 70%"></i
+          ><i
+            class="on"
+            style="height: 50%"></i
+          ><i
+            class="on"
+            style="height: 35%"></i
+        ></span>
+        <span class="dtb-histaxis"><span>XXX</span><span>XX,XXX</span></span>
+        <span class="dtb-field dtb-field--right">XXX</span>
+        <div class="dtb-popfoot">
+          <span class="dtb-toggle"></span> Exclude <span class="dtb-apply">Apply</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="dtb-related">
+      <a
+        class="dtb-related__item"
+        routerLink="/bdl/document/data-and-tables/table"
+        >Table</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-and-tables/charts"
+      >&#8592; Charts</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-and-tables/table"
+      >Table &#8594;</a
+    >
+  </nav>
+</article>

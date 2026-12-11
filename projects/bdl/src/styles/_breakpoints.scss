@@ -1,0 +1,19 @@
+// Breakpoints do Base Web (shared/breakpoints.ts) — small 320 / medium 600 / large 1136.
+// Custom properties não funcionam em media queries → variáveis SCSS + mixin.
+// Uso: @use '@epogram/bdl/styles/breakpoints' as bp; @include bp.media('medium') { … }
+@use 'sass:map';
+
+$bdl-breakpoints: (
+  'small': 320px,
+  'medium': 600px,
+  'large': 1136px,
+);
+
+@mixin media($key) {
+  @if not map.has-key($bdl-breakpoints, $key) {
+    @error "breakpoint '#{$key}' inexistente (small|medium|large).";
+  }
+  @media (min-width: map.get($bdl-breakpoints, $key)) {
+    @content;
+  }
+}

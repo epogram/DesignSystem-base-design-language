@@ -1,0 +1,59 @@
+/* Tabs — clone de baseui/tabs styled-components (orientação horizontal). */
+.bdl-tabs {
+  display: flex;
+  flex-direction: column;
+}
+
+.bdl-tabs__bar {
+  display: flex;
+  flex-direction: row;
+  padding-left: var(--bdl-sizing-scale400); /* 10px */
+  padding-right: var(--bdl-sizing-scale400);
+  background-color: var(--bdl-background-primary); /* tabBarFill */
+}
+
+.bdl-tabs__tab {
+  font: var(--bdl-font-ParagraphSmall); /* font200 = 14/20 */
+  box-sizing: border-box;
+  color: var(--bdl-content-tertiary); /* tabColor */
+  cursor: pointer;
+  padding-top: var(--bdl-sizing-scale600); /* 16 */
+  padding-bottom: var(--bdl-sizing-scale600);
+  padding-left: var(--bdl-sizing-scale300); /* 8 */
+  padding-right: var(--bdl-sizing-scale300);
+  margin-left: var(--bdl-sizing-scale200); /* 6 */
+  margin-right: var(--bdl-sizing-scale200);
+  outline: none;
+  outline-offset: -3px;
+  border-bottom: 2px solid transparent;
+  display: inline-block;
+}
+.bdl-tabs__tab--active {
+  color: var(--bdl-content-primary);
+  border-bottom-color: var(--bdl-border-selected);
+}
+.bdl-tabs__tab--disabled {
+  cursor: not-allowed;
+}
+/* hover/focus (não ativo, não disabled) → contentPrimary */
+.bdl-tabs__tab:not(.bdl-tabs__tab--active):not(.bdl-tabs__tab--disabled):hover,
+.bdl-tabs__tab:not(.bdl-tabs__tab--active):not(.bdl-tabs__tab--disabled):focus {
+  color: var(--bdl-content-primary);
+}
+/* foco visível → outline (e sem a borda inferior do ativo) */
+.bdl-tabs__tab:focus-visible {
+  outline: 3px solid var(--bdl-border-accent);
+  border-bottom-color: transparent;
+}
+
+.bdl-tabs__content {
+  font: var(--bdl-font-ParagraphMedium); /* font300 = 16/24 */
+  display: none;
+  padding-left: var(--bdl-sizing-scale800); /* 24 */
+  padding-right: var(--bdl-sizing-scale800);
+  padding-top: var(--bdl-sizing-scale500); /* 12 */
+  padding-bottom: var(--bdl-sizing-scale500);
+}
+.bdl-tabs__content--active {
+  display: block;
+}

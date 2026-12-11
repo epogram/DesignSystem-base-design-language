@@ -1,0 +1,60 @@
+// Tons categóricos — sete pares fundo/letra para dar identidade a quem não tem foto
+// (iniciais do `bdl-avatar` com `tone="auto"`), ao nome de quem escreve num grupo e ao
+// ícone de um assunto da comunidade. A mesma pessoa tem sempre o mesmo tom: ele sai do
+// nome (`toneOf`, em `@shared/utils/tone`).
+//
+// Não é uma escala: os sete são equivalentes, e nenhum quer dizer estado (sucesso,
+// erro). A letra passa de 4,5:1 sobre o fundo nos dois temas.
+//
+// Mesmo escopo e mesmo seletor de escuro do `bdl-tokens.scss`.
+
+@mixin light {
+  --bdl-tone-0-bg: #dbe7fb;
+  --bdl-tone-0-fg: #1e4fa3;
+  --bdl-tone-1-bg: #d8f1e2;
+  --bdl-tone-1-fg: #17663a;
+  --bdl-tone-2-bg: #fbecc9;
+  --bdl-tone-2-fg: #85480b;
+  --bdl-tone-3-bg: #fbdde3;
+  --bdl-tone-3-fg: #9d1c3c;
+  --bdl-tone-4-bg: #e7e1fb;
+  --bdl-tone-4-fg: #5530a8;
+  --bdl-tone-5-bg: #d2f0ec;
+  --bdl-tone-5-fg: #12625b;
+  --bdl-tone-6-bg: #e3e7ee;
+  --bdl-tone-6-fg: #364152;
+}
+
+@mixin dark {
+  --bdl-tone-0-bg: #1c2c4a;
+  --bdl-tone-0-fg: #a9c5ff;
+  --bdl-tone-1-bg: #16352a;
+  --bdl-tone-1-fg: #8fe0b0;
+  --bdl-tone-2-bg: #3a2d12;
+  --bdl-tone-2-fg: #f3c77a;
+  --bdl-tone-3-bg: #3d1b26;
+  --bdl-tone-3-fg: #ffacc0;
+  --bdl-tone-4-bg: #2a2148;
+  --bdl-tone-4-fg: #c9b8ff;
+  --bdl-tone-5-bg: #123532;
+  --bdl-tone-5-fg: #84e0d4;
+  --bdl-tone-6-bg: #262b33;
+  --bdl-tone-6-fg: #c3cad6;
+}
+
+.bdl-root {
+  @include light;
+}
+
+.bdl-root[data-bdl-theme='dark'],
+html.dark .bdl-root:not([data-bdl-theme='light']) {
+  @include dark;
+}
+
+// Uma classe por tom, para quem pinta com eles (`--tone-bg` / `--tone-fg`).
+@for $i from 0 through 6 {
+  .bdl-tone-#{$i} {
+    --tone-bg: var(--bdl-tone-#{$i}-bg);
+    --tone-fg: var(--bdl-tone-#{$i}-fg);
+  }
+}

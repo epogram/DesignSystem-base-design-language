@@ -1,0 +1,735 @@
+<div
+  #root
+  class="bdl-html-editor"
+  [class.is-fullscreen]="isFullscreen()"
+  [class.is-source]="sourceMode()"
+  [style.height]="height()"
+>
+  <!-- O que fica atrás de uma janela aberta sai do alcance do Tab e do leitor de tela. -->
+  <div class="bdl-he-chrome" [attr.inert]="dialog() ? '' : null">
+    <!-- 1ª linha: menus | desfazer, refazer, visualizar, código-fonte, salvar -->
+    <div class="bdl-he-topbar">
+      <div
+        class="bdl-he-menubar"
+        role="menubar"
+        [attr.aria-label]="'editor.menusEditor' | translate"
+        (keydown)="onBarKeydown($event)"
+        (focusin)="onBarFocusin($event)"
+      >
+        @for (menu of menubar; track menu.id) {
+          <div class="bdl-he-dd">
+            <button
+              type="button"
+              class="bdl-he-menubar__item"
+              role="menuitem"
+              aria-haspopup="menu"
+              data-tb
+              [attr.data-menu]="menu.id"
+              [attr.aria-expanded]="openPopup() === menu.id"
+              (mousedown)="$event.preventDefault()"
+              (click)="togglePopup(menu.id, $any($event.currentTarget))"
+            >
+              {{ menu.label }}
+              <span class="material-symbols-rounded bdl-he-caret" aria-hidden="true">arrow_drop_down</span>
+            </button>
+            @if (openPopup() === menu.id) {
+              <bdl-he-menu
+                class="bdl-he-popup"
+                [items]="menuItems()[menu.id]"
+                [label]="menu.label"
+                (activated)="runMenu($event)"
+                (closed)="onMenuClosed($event)"
+              />
+            }
+          </div>
+        }
+      </div>
+
+      <div class="bdl-he-actions" role="toolbar" [attr.aria-label]="'org.panel.acoes' | translate" (keydown)="onBarKeydown($event)" (focusin)="onBarFocusin($event)">
+        <button
+          type="button"
+          class="bdl-he-btn"
+          data-tb
+          [attr.aria-label]="'editor.desfazerCtrl' | translate"
+          [title]="'editor.desfazerCtrl' | translate"
+          [disabled]="!history.canUndo() || sourceMode()"
+          (mousedown)="$event.preventDefault()"
+          (click)="exec('undo')"
+        >
+          <span class="material-symbols-rounded" aria-hidden="true">undo</span>
+        </button>
+        <button
+          type="button"
+          class="bdl-he-btn"
+          data-tb
+          [attr.aria-label]="'editor.refazerCtrl' | translate"
+          [title]="'editor.refazerCtrl' | translate"
+          [disabled]="!history.canRedo() || sourceMode()"
+          (mousedown)="$event.preventDefault()"
+          (click)="exec('redo')"
+        >
+          <span class="material-symbols-rounded" aria-hidden="true">redo</span>
+        </button>
+        <span class="bdl-he-divider" aria-hidden="true"></span>
+        <button
+          type="button"
+          class="bdl-he-btn bdl-he-btn--text"
+          data-tb
+          [title]="'editor.visualizarDocumento' | translate"
+          (mousedown)="$event.preventDefault()"
+          (click)="exec('preview')"
+        >
+          <span class="material-symbols-rounded" aria-hidden="true">visibility</span>
+          <span class="bdl-he-btn__text">{{ 'create.preview' | translate }}</span>
+        </button>
+        <span class="bdl-he-divider" aria-hidden="true"></span>
+        <button
+          type="button"
+          class="bdl-he-btn"
+          data-tb
+          [attr.aria-label]="'editor.codigoFonteHtml' | translate"
+          [title]="'editor.codigoFonteHtmlEditar' | translate"
+          [attr.aria-pressed]="sourceMode()"
+          (mousedown)="$event.preventDefault()"
+          (click)="exec('source')"
+        >
+          <span class="material-symbols-rounded" aria-hidden="true">code_xml</span>
+        </button>
+        @if (showSave()) {
+          <div class="bdl-he-save bdl-he-dd">
+            <button type="button" class="bdl-he-save__main" data-tb (click)="exec('save')">
+              <span class="material-symbols-rounded" aria-hidden="true">save</span>
+              {{ saveLabel() }}
+            </button>
+            <button
+              type="button"
+              class="bdl-he-save__more"
+              data-tb
+              [attr.aria-label]="'editor.maisOpcoesSalvar' | translate"
+              aria-haspopup="menu"
+              [attr.aria-expanded]="openPopup() === 'save'"
+              (click)="togglePopup('save', $any($event.currentTarget))"
+            >
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_drop_down</span>
+            </button>
+            @if (openPopup() === 'save') {
+              <bdl-he-menu
+                class="bdl-he-popup bdl-he-popup--end"
+                [label]="'pin.save' | translate"
+                [items]="saveItems()"
+                (activated)="runMenu($event)"
+                (closed)="onMenuClosed($event)"
+              />
+            }
+          </div>
+        }
+      </div>
+    </div>
+
+    @if (showToolbar()) {
+      <!-- 2ª linha: formatação -->
+      <div
+        class="bdl-he-toolbar"
+        role="toolbar"
+        [attr.aria-label]="'editor.formatacao' | translate"
+        (keydown)="onBarKeydown($event)"
+        (focusin)="onBarFocusin($event)"
+      >
+        <div class="bdl-he-dd">
+          <button
+            type="button"
+            class="bdl-he-select bdl-he-select--block"
+            data-tb
+            aria-haspopup="menu"
+            [attr.aria-label]="'editor.paragraphStyleAria' | translate: { style: blockLabel() }"
+            [attr.aria-expanded]="openPopup() === 'block'"
+            [disabled]="sourceMode()"
+            (mousedown)="$event.preventDefault()"
+            (click)="togglePopup('block', $any($event.currentTarget))"
+          >
+            <span class="bdl-he-select__value">{{ blockLabel() }}</span>
+            <span class="material-symbols-rounded bdl-he-caret" aria-hidden="true">expand_more</span>
+          </button>
+          @if (openPopup() === 'block') {
+            <bdl-he-menu class="bdl-he-popup" [label]="'editor.estiloParagrafo' | translate" [items]="blockItems()" (activated)="runMenu($event)" (closed)="onMenuClosed($event)" />
+          }
+        </div>
+        <span class="bdl-he-divider" aria-hidden="true"></span>
+
+        @for (button of inlineButtons; track button.command) {
+          <button
+            type="button"
+            class="bdl-he-btn"
+            data-tb
+            [attr.aria-label]="button.label"
+            [title]="button.label"
+            [attr.aria-pressed]="isPressed(button.command)"
+            [disabled]="sourceMode()"
+            (mousedown)="$event.preventDefault()"
+            (click)="exec(button.command)"
+          >
+            <span class="material-symbols-rounded" aria-hidden="true">{{ button.icon }}</span>
+          </button>
+        }
+        <span class="bdl-he-divider" aria-hidden="true"></span>
+
+        <div class="bdl-he-dd">
+          <button
+            type="button"
+            class="bdl-he-select bdl-he-select--font"
+            data-tb
+            aria-haspopup="menu"
+            [attr.aria-label]="'bdl.editor.fontAria' | translate: { font: state().fontLabel }"
+            [attr.aria-expanded]="openPopup() === 'font'"
+            [disabled]="sourceMode()"
+            (mousedown)="$event.preventDefault()"
+            (click)="togglePopup('font', $any($event.currentTarget))"
+          >
+            <span class="bdl-he-select__value">{{ state().fontLabel }}</span>
+            <span class="material-symbols-rounded bdl-he-caret" aria-hidden="true">expand_more</span>
+          </button>
+          @if (openPopup() === 'font') {
+            <bdl-he-menu class="bdl-he-popup" [label]="'editor.fonte' | translate" [items]="fontItems()" (activated)="runMenu($event)" (closed)="onMenuClosed($event)" />
+          }
+        </div>
+        <span class="bdl-he-divider" aria-hidden="true"></span>
+        <div class="bdl-he-dd">
+          <button
+            type="button"
+            class="bdl-he-select bdl-he-select--size"
+            data-tb
+            aria-haspopup="menu"
+            [attr.aria-label]="'editor.fontSizeAria' | translate: { size: state().fontSize }"
+            [attr.aria-expanded]="openPopup() === 'size'"
+            [disabled]="sourceMode()"
+            (mousedown)="$event.preventDefault()"
+            (click)="togglePopup('size', $any($event.currentTarget))"
+          >
+            <span class="bdl-he-select__value">{{ state().fontSize }}</span>
+            <span class="material-symbols-rounded bdl-he-caret" aria-hidden="true">expand_more</span>
+          </button>
+          @if (openPopup() === 'size') {
+            <bdl-he-menu class="bdl-he-popup" [label]="'editor.tamanhoFonte' | translate" [items]="sizeItems()" (activated)="runMenu($event)" (closed)="onMenuClosed($event)" />
+          }
+        </div>
+        <span class="bdl-he-divider" aria-hidden="true"></span>
+
+        <!-- Cor do texto e cor de fundo: o botão aplica a última cor, a seta abre a paleta. -->
+        @for (kind of colorKinds; track kind.id) {
+          <div class="bdl-he-split bdl-he-dd">
+            <button
+              type="button"
+              class="bdl-he-btn bdl-he-split__main"
+              data-tb
+              [attr.aria-label]="'editor.applyColorAria' | translate: { kind: kind.label, color: colorName(kind.id) }"
+              [title]="kind.label"
+              [disabled]="sourceMode()"
+              (mousedown)="$event.preventDefault()"
+              (click)="exec(kind.id + ':' + lastColor(kind.id))"
+            >
+              <span class="bdl-he-color-a" [class.bdl-he-color-a--fill]="kind.id === 'highlight'">
+                A
+                <span class="bdl-he-color-a__bar" [style.background-color]="lastColor(kind.id)"></span>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="bdl-he-btn bdl-he-split__arrow"
+              data-tb
+              aria-haspopup="dialog"
+              [attr.aria-label]="'bdl.editor.chooseColorAria' | translate: { kind: kind.label.toLowerCase() }"
+              [attr.aria-expanded]="openPopup() === kind.id"
+              [disabled]="sourceMode()"
+              (mousedown)="$event.preventDefault()"
+              (click)="togglePopup(kind.id, $any($event.currentTarget))"
+            >
+              <span class="material-symbols-rounded bdl-he-caret" aria-hidden="true">arrow_drop_down</span>
+            </button>
+            @if (openPopup() === kind.id) {
+              <div
+                class="bdl-he-popup bdl-he-palette"
+                role="dialog"
+                [attr.aria-label]="kind.label"
+                (keydown)="onPaletteKeydown($event)"
+              >
+                <div class="bdl-he-palette__grid">
+                  @for (swatch of palette; track swatch.color; let i = $index) {
+                    <button
+                      type="button"
+                      class="bdl-he-palette__swatch"
+                      [class.is-light]="i === 6 || i === 7"
+                      [style.background-color]="swatch.color"
+                      [attr.aria-label]="swatch.name"
+                      [title]="swatch.name"
+                      [attr.data-index]="i"
+                      (mousedown)="$event.preventDefault()"
+                      (click)="pickColor(kind.id, swatch.color)"
+                    ></button>
+                  }
+                </div>
+                <div class="bdl-he-palette__actions">
+                  <button type="button" class="bdl-he-palette__action" (mousedown)="$event.preventDefault()" (click)="pickColor(kind.id, '')">
+                    <span class="material-symbols-rounded" aria-hidden="true">format_color_reset</span>
+                    {{ 'editor.semCor' | translate }}
+                  </button>
+                  <label class="bdl-he-palette__action bdl-he-palette__custom">
+                    <input type="color" [value]="lastColor(kind.id)" (change)="pickColor(kind.id, $any($event.target).value)" />
+                    <span class="material-symbols-rounded" aria-hidden="true">palette</span>
+                    {{ 'editor.personalizada' | translate }}
+                  </label>
+                </div>
+              </div>
+            }
+          </div>
+        }
+        <button
+          type="button"
+          class="bdl-he-btn"
+          data-tb
+          [attr.aria-label]="'editor.copiarFormatacao' | translate"
+          [title]="'editor.copiarFormatacaoSelecioneTexto' | translate"
+          [attr.aria-pressed]="!!painter()"
+          [disabled]="sourceMode()"
+          (mousedown)="$event.preventDefault()"
+          (click)="exec('painter')"
+        >
+          <span class="material-symbols-rounded" aria-hidden="true">format_paint</span>
+        </button>
+        <span class="bdl-he-divider" aria-hidden="true"></span>
+
+        @for (button of alignButtons; track button.command) {
+          <button
+            type="button"
+            class="bdl-he-btn"
+            data-tb
+            [attr.aria-label]="button.label"
+            [title]="button.label"
+            [attr.aria-pressed]="isPressed(button.command)"
+            [disabled]="sourceMode()"
+            (mousedown)="$event.preventDefault()"
+            (click)="exec(button.command)"
+          >
+            <span class="material-symbols-rounded" aria-hidden="true">{{ button.icon }}</span>
+          </button>
+        }
+        <span class="bdl-he-divider" aria-hidden="true"></span>
+
+        <!-- Listas: o botão liga e desliga, a seta escolhe o marcador. -->
+        @for (list of listKinds; track list.id) {
+          <div class="bdl-he-split bdl-he-dd">
+            <button
+              type="button"
+              class="bdl-he-btn bdl-he-split__main"
+              data-tb
+              [attr.aria-label]="list.label"
+              [title]="list.label"
+              [attr.aria-pressed]="list.id === 'ul' ? state().ul : state().ol"
+              [disabled]="sourceMode()"
+              (mousedown)="$event.preventDefault()"
+              (click)="exec(list.id)"
+            >
+              <span class="material-symbols-rounded" aria-hidden="true">{{ list.icon }}</span>
+            </button>
+            <button
+              type="button"
+              class="bdl-he-btn bdl-he-split__arrow"
+              data-tb
+              aria-haspopup="menu"
+              [attr.aria-label]="'editor.listStyleAria' | translate: { list: list.label.toLowerCase() }"
+              [attr.aria-expanded]="openPopup() === list.id"
+              [disabled]="sourceMode()"
+              (mousedown)="$event.preventDefault()"
+              (click)="togglePopup(list.id, $any($event.currentTarget))"
+            >
+              <span class="material-symbols-rounded bdl-he-caret" aria-hidden="true">arrow_drop_down</span>
+            </button>
+            @if (openPopup() === list.id) {
+              <bdl-he-menu
+                class="bdl-he-popup"
+                [label]="'editor.listStyleAria' | translate: { list: list.label.toLowerCase() }"
+                [items]="list.id === 'ul' ? bulletItems() : numberItems()"
+                (activated)="runMenu($event)"
+                (closed)="onMenuClosed($event)"
+              />
+            }
+          </div>
+        }
+        <div class="bdl-he-dd">
+          <button
+            type="button"
+            class="bdl-he-btn bdl-he-btn--caret"
+            data-tb
+            aria-haspopup="menu"
+            [attr.aria-label]="'editor.espacamentoEntreLinhasParagrafos' | translate"
+            [title]="'editor.espacamentoEntreLinhasParagrafos' | translate"
+            [attr.aria-expanded]="openPopup() === 'spacing'"
+            [disabled]="sourceMode()"
+            (mousedown)="$event.preventDefault()"
+            (click)="togglePopup('spacing', $any($event.currentTarget))"
+          >
+            <span class="material-symbols-rounded" aria-hidden="true">format_line_spacing</span>
+            <span class="material-symbols-rounded bdl-he-caret" aria-hidden="true">arrow_drop_down</span>
+          </button>
+          @if (openPopup() === 'spacing') {
+            <bdl-he-menu class="bdl-he-popup" [label]="'editor.espacamento' | translate" [items]="spacingItems()" (activated)="runMenu($event)" (closed)="onMenuClosed($event)" />
+          }
+        </div>
+        <span class="bdl-he-divider" aria-hidden="true"></span>
+        <button
+          type="button"
+          class="bdl-he-btn"
+          data-tb
+          [attr.aria-label]="'editor.diminuirRecuo' | translate"
+          [title]="'editor.diminuirRecuo' | translate"
+          [disabled]="sourceMode()"
+          (mousedown)="$event.preventDefault()"
+          (click)="exec('outdent')"
+        >
+          <span class="material-symbols-rounded" aria-hidden="true">format_indent_decrease</span>
+        </button>
+        <button
+          type="button"
+          class="bdl-he-btn"
+          data-tb
+          [attr.aria-label]="'editor.aumentarRecuo' | translate"
+          [title]="'editor.aumentarRecuo' | translate"
+          [disabled]="sourceMode()"
+          (mousedown)="$event.preventDefault()"
+          (click)="exec('indent')"
+        >
+          <span class="material-symbols-rounded" aria-hidden="true">format_indent_increase</span>
+        </button>
+        <span class="bdl-he-toolbar__spacer"></span>
+        <div class="bdl-he-dd">
+          <button
+            type="button"
+            class="bdl-he-btn"
+            data-tb
+            aria-haspopup="menu"
+            [attr.aria-label]="'editor.maisFormatacao' | translate"
+            [title]="'editor.maisFormatacaoTitulosFormatos' | translate"
+            [attr.aria-expanded]="openPopup() === 'more'"
+            (mousedown)="$event.preventDefault()"
+            (click)="togglePopup('more', $any($event.currentTarget))"
+          >
+            <span class="material-symbols-rounded" aria-hidden="true">more_horiz</span>
+          </button>
+          @if (openPopup() === 'more') {
+            <bdl-he-menu class="bdl-he-popup bdl-he-popup--end" [label]="'editor.maisFormatacao' | translate" [items]="moreItems()" (activated)="runMenu($event)" (closed)="onMenuClosed($event)" />
+          }
+        </div>
+      </div>
+
+      <!-- 3ª linha: inserir e ferramentas -->
+      <div
+        class="bdl-he-toolbar bdl-he-toolbar--insert"
+        role="toolbar"
+        [attr.aria-label]="'editor.inserir' | translate"
+        (keydown)="onBarKeydown($event)"
+        (focusin)="onBarFocusin($event)"
+      >
+        @for (button of insertButtons; track button.command) {
+          @if (button.command === 'table') {
+            <div class="bdl-he-dd">
+              <button
+                type="button"
+                class="bdl-he-btn bdl-he-btn--caret"
+                data-tb
+                aria-haspopup="dialog"
+                [attr.aria-label]="'editor.inserirTabela' | translate"
+                [title]="'editor.inserirTabela' | translate"
+                [attr.aria-expanded]="openPopup() === 'table-grid'"
+                [disabled]="sourceMode()"
+                (mousedown)="$event.preventDefault()"
+                (click)="togglePopup('table-grid', $any($event.currentTarget))"
+              >
+                <span class="material-symbols-rounded" aria-hidden="true">table</span>
+                <span class="material-symbols-rounded bdl-he-caret" aria-hidden="true">arrow_drop_down</span>
+              </button>
+              @if (openPopup() === 'table-grid') {
+                <div class="bdl-he-popup bdl-he-grid-picker" role="dialog" [attr.aria-label]="'editor.inserirTabela' | translate" (keydown.escape)="onPopupEscape($event)">
+                  <div class="bdl-he-grid-picker__grid" role="grid" [attr.aria-label]="'editor.linhasColunas' | translate" (keydown)="onGridKeydown($event)">
+                    @for (r of gridRows; track r) {
+                      <div role="row" class="bdl-he-grid-picker__row">
+                        @for (c of gridCols; track c) {
+                          <button
+                            type="button"
+                            role="gridcell"
+                            class="bdl-he-grid-picker__cell"
+                            [class.is-on]="r <= gridHover().rows && c <= gridHover().cols"
+                            [attr.tabindex]="r === gridHover().rows && c === gridHover().cols ? 0 : -1"
+                            [attr.aria-label]="'bdl.editor.rowsByCols' | translate: { rows: ('bdl.editor.rows' | plural: r), cols: ('bdl.editor.cols' | plural: c) }"
+                            [attr.data-cell]="r + 'x' + c"
+                            (mousedown)="$event.preventDefault()"
+                            (mouseenter)="gridHover.set({ rows: r, cols: c })"
+                            (focus)="gridHover.set({ rows: r, cols: c })"
+                            (click)="insertTable(r, c, false)"
+                          ></button>
+                        }
+                      </div>
+                    }
+                  </div>
+                  <p class="bdl-he-grid-picker__label" aria-hidden="true">{{ gridHover().rows }} × {{ gridHover().cols }}</p>
+                  <button type="button" class="bdl-he-palette__action" (click)="closePopup(false); exec('table-dialog')">
+                    <span class="material-symbols-rounded" aria-hidden="true">tune</span>
+                    {{ 'editor.maisOpcoes' | translate }}
+                  </button>
+                </div>
+              }
+            </div>
+          } @else if (button.command === 'emoji') {
+            <div class="bdl-he-dd">
+              <button
+                type="button"
+                class="bdl-he-btn"
+                data-tb
+                aria-haspopup="dialog"
+                [attr.aria-label]="'common.emoji.trigger' | translate"
+                [title]="'common.emoji.trigger' | translate"
+                [attr.aria-expanded]="openPopup() === 'emoji'"
+                [disabled]="sourceMode()"
+                (mousedown)="$event.preventDefault()"
+                (click)="togglePopup('emoji', $any($event.currentTarget))"
+              >
+                <span class="material-symbols-rounded" aria-hidden="true">sentiment_satisfied</span>
+              </button>
+              @if (openPopup() === 'emoji') {
+                <div class="bdl-he-popup bdl-he-emoji-popup" (keydown.escape)="onPopupEscape($event)">
+                  <bdl-emoji-picker (emojiSelect)="insertEmoji($event)" (closeRequest)="closePopup(true)" />
+                </div>
+              }
+            </div>
+          } @else {
+            @if (button.dividerBefore) {
+              <span class="bdl-he-divider" aria-hidden="true"></span>
+            }
+            <button
+              type="button"
+              class="bdl-he-btn"
+              data-tb
+              [attr.aria-label]="button.label"
+              [title]="button.label"
+              [attr.aria-pressed]="isToggle(button.command) ? isPressed(button.command) : null"
+              [disabled]="sourceMode() && button.command !== 'fullscreen'"
+              (mousedown)="$event.preventDefault()"
+              (click)="exec(button.command)"
+            >
+              @if (button.text) {
+                <span class="bdl-he-btn__glyph" aria-hidden="true">{{ button.text }}</span>
+              } @else {
+                <span class="material-symbols-rounded" aria-hidden="true">{{
+                  button.command === 'fullscreen' && isFullscreen() ? 'fullscreen_exit' : button.icon
+                }}</span>
+              }
+            </button>
+          }
+        }
+      </div>
+    }
+
+    @if (state().inTable && !sourceMode()) {
+      <!-- Ferramentas da tabela: só aparecem com o cursor numa tabela. -->
+      <div
+        class="bdl-he-toolbar bdl-he-toolbar--table"
+        role="toolbar"
+        [attr.aria-label]="'editor.tabela' | translate"
+        (keydown)="onBarKeydown($event)"
+        (focusin)="onBarFocusin($event)"
+      >
+        @for (button of tableButtons; track button.command) {
+          @if (button.dividerBefore) {
+            <span class="bdl-he-divider" aria-hidden="true"></span>
+          }
+          <button
+            type="button"
+            class="bdl-he-btn bdl-he-btn--text"
+            data-tb
+            [title]="button.label"
+            [disabled]="(button.command === 'merge' && !state().canMerge) || (button.command === 'split' && !state().canSplit)"
+            (mousedown)="$event.preventDefault()"
+            (click)="exec(button.command)"
+          >
+            <span class="material-symbols-rounded" aria-hidden="true">{{ button.icon }}</span>
+            <span class="bdl-he-btn__text">{{ button.short }}</span>
+          </button>
+        }
+      </div>
+    }
+
+    @if (findOpen()) {
+      <bdl-he-find-bar [root]="contentElement()!" (closed)="closeFind()" (changed)="record(false)" />
+    }
+  </div>
+
+  <div class="bdl-he-body" [attr.inert]="dialog() ? '' : null">
+    @if (isEmpty() && !sourceMode()) {
+      <p class="bdl-he-placeholder" aria-hidden="true">{{ placeholder() }}</p>
+    }
+    <!-- Nada do Angular dentro desta div: o conteúdo é do usuário (e do contenteditable). -->
+    <div
+      #content
+      class="bdl-he-content"
+      [class.is-show-blocks]="showBlocks()"
+      [class.is-painting]="!!painter()"
+      [hidden]="sourceMode()"
+      contenteditable="true"
+      role="textbox"
+      aria-multiline="true"
+      lang="pt-BR"
+      [attr.aria-label]="ariaLabel()"
+      [attr.aria-describedby]="isEmpty() ? placeholderId : null"
+      [attr.spellcheck]="spellcheck() ? 'true' : 'false'"
+      (input)="onInput($event)"
+      (beforeinput)="onBeforeInput($event)"
+      (keydown)="onContentKeydown($event)"
+      (keyup)="onContentKeyup($event)"
+      (blur)="markTouched()"
+      (mouseup)="onContentPointerUp()"
+      (paste)="onPaste($event)"
+      (drop)="onDrop($event)"
+      (dragstart)="internalDrag = true"
+      (dragend)="internalDrag = false"
+      (click)="onContentClick($event)"
+      (dblclick)="onContentDblClick($event)"
+    ></div>
+    @if (sourceMode()) {
+      <bdl-he-code class="bdl-he-body__code" [value]="source()" [ariaLabel]="'editor.codigoFonteHtml' | translate" (valueChange)="onSourceInput($event)" />
+    }
+    <span class="bdl-he-sr-only" [id]="placeholderId">{{ placeholder() }}</span>
+  </div>
+
+  @if (showStatusbar()) {
+    <div class="bdl-he-statusbar" [attr.inert]="dialog() ? '' : null">
+      <span>{{ 'editor.palavras' | translate: { words: stats().words } }}</span>
+      <span>{{ 'editor.caracteres' | translate: { chars: stats().chars } }}</span>
+      @if (sourceMode()) {
+        <span class="bdl-he-statusbar__mode">{{ 'editor.codigoFonte' | translate }}</span>
+      }
+      @if (painter()) {
+        <span class="bdl-he-statusbar__mode">{{ 'editor.selecioneTextoQueVai' | translate }}</span>
+      }
+      <span class="bdl-he-statusbar__notice" [class.is-error]="notice()?.tone === 'error'" role="status">{{ notice()?.text }}</span>
+    </div>
+  }
+
+  <input #fileInput type="file" hidden (change)="onFilePicked($event)" />
+
+  @let open = dialog();
+  @if (open) {
+    @switch (open.kind) {
+      @case ('link') {
+        <bdl-he-link-dialog
+          [data]="$any(open).data"
+          [editing]="$any(open).editing"
+          (submitted)="onLinkSubmit($event)"
+          (removed)="onLinkRemove()"
+          (cancelled)="closeDialog()"
+        />
+      }
+      @case ('image') {
+        <bdl-he-image-dialog
+          [data]="$any(open).data"
+          [upload]="uploadFile()"
+          [maxInlineSize]="maxInlineFileSize()"
+          (submitted)="onImageSubmit($event)"
+          (cancelled)="closeDialog()"
+        />
+      }
+      @case ('video') {
+        <bdl-he-media-dialog mode="video" [upload]="uploadFile()" [maxInlineSize]="maxInlineFileSize()" (submitted)="onMediaSubmit($event)" (cancelled)="closeDialog()" />
+      }
+      @case ('media') {
+        <bdl-he-media-dialog mode="media" [upload]="uploadFile()" [maxInlineSize]="maxInlineFileSize()" (submitted)="onMediaSubmit($event)" (cancelled)="closeDialog()" />
+      }
+      @case ('table-insert') {
+        <bdl-he-table-dialog mode="insert" (submitted)="onTableInsert($event)" (cancelled)="closeDialog()" />
+      }
+      @case ('table-props') {
+        <bdl-he-table-dialog mode="props" [data]="$any(open).data" (submitted)="onTableProps($event)" (cancelled)="closeDialog()" />
+      }
+      @case ('cell-props') {
+        <bdl-he-cell-dialog [data]="$any(open).data" (submitted)="onCellProps($event)" (cancelled)="closeDialog()" />
+      }
+      @case ('chars') {
+        <bdl-he-chars-dialog (picked)="onCharPicked($event)" (cancelled)="closeDialog()" />
+      }
+      @case ('html') {
+        <bdl-he-element-dialog (submitted)="onElementSubmit($event)" (cancelled)="closeDialog()" />
+      }
+      @case ('emoji') {
+        <bdl-he-dialog [title]="'common.emoji.trigger' | translate" size="narrow" (closeRequest)="closeDialog()">
+          <bdl-emoji-picker (emojiSelect)="onDialogEmoji($event)" (closeRequest)="closeDialog()" />
+        </bdl-he-dialog>
+      }
+      @case ('preview') {
+        <bdl-he-dialog [title]="'editor.visualizarDocumento2' | translate" size="wide" (closeRequest)="closeDialog()">
+          <div class="bdl-he-preview">
+            @if (previewHtml()) {
+              <div class="bdl-he-content bdl-he-content--preview" [bdlHeHtml]="previewHtml()"></div>
+            } @else {
+              <p class="bdl-he-form__hint">{{ 'editor.documentoEstaVazio' | translate }}</p>
+            }
+          </div>
+          <div class="bdl-he-form__footer">
+            <span class="bdl-he-form__spacer"></span>
+            <bdl-button kind="primary" size="compact" (buttonClick)="closeDialog()">{{ 'common.close' | translate }}</bdl-button>
+          </div>
+        </bdl-he-dialog>
+      }
+      @case ('code-view') {
+        <bdl-he-dialog [title]="'editor.codigoFonteSomenteLeitura' | translate" size="wide" (closeRequest)="closeDialog()">
+          <div class="bdl-he-code-view">
+            <bdl-he-code [value]="previewHtml()" [readonly]="true" [autofocus]="true" [ariaLabel]="'editor.codigoFonteHtmlSomente' | translate" />
+          </div>
+          <div class="bdl-he-form__footer">
+            <bdl-button kind="tertiary" size="compact" (buttonClick)="closeDialog(); exec('source')">{{ 'editor.editarCodigo' | translate }}</bdl-button>
+            <span class="bdl-he-form__spacer"></span>
+            <bdl-button kind="secondary" size="compact" (buttonClick)="copyCode()">{{ 'editor.copiarCodigo' | translate }}</bdl-button>
+            <bdl-button kind="primary" size="compact" (buttonClick)="closeDialog()">{{ 'common.close' | translate }}</bdl-button>
+          </div>
+        </bdl-he-dialog>
+      }
+      @case ('word-count') {
+        <bdl-he-dialog [title]="'editor.contagemPalavras' | translate" size="narrow" (closeRequest)="closeDialog()">
+          <dl class="bdl-he-count">
+            <div><dt>{{ 'editor.palavras2' | translate }}</dt><dd>{{ countDetail().words }}</dd></div>
+            <div><dt>{{ 'editor.caracteres2' | translate }}</dt><dd>{{ countDetail().chars }}</dd></div>
+            <div><dt>{{ 'editor.caracteresSemEspacos' | translate }}</dt><dd>{{ countDetail().charsNoSpaces }}</dd></div>
+            <div><dt>{{ 'editor.paragrafos' | translate }}</dt><dd>{{ countDetail().paragraphs }}</dd></div>
+          </dl>
+          <div class="bdl-he-form__footer">
+            <span class="bdl-he-form__spacer"></span>
+            <bdl-button kind="primary" size="compact" (buttonClick)="closeDialog()">{{ 'common.close' | translate }}</bdl-button>
+          </div>
+        </bdl-he-dialog>
+      }
+      @case ('line-height') {
+        <bdl-he-dialog [title]="'editor.espacamentoPersonalizado' | translate" size="narrow" (closeRequest)="closeDialog()">
+          <form class="bdl-he-form" (submit)="$event.preventDefault(); onCustomLineHeight(lineHeightInput.value)">
+            <div class="bdl-he-form__field">
+              <label class="bdl-he-form__label" [for]="lineHeightId">{{ 'editor.entreLinhas' | translate }}</label>
+              <input #lineHeightInput class="bdl-he-form__input" type="text" inputmode="decimal" [id]="lineHeightId" [value]="state().lineHeight || '1.5'" />
+            </div>
+            <div class="bdl-he-form__footer">
+              <span class="bdl-he-form__spacer"></span>
+              <bdl-button kind="tertiary" size="compact" (buttonClick)="closeDialog()">{{ 'common.cancel' | translate }}</bdl-button>
+              <bdl-button kind="primary" size="compact" type="submit">{{ 'editor.aplicar' | translate }}</bdl-button>
+            </div>
+          </form>
+        </bdl-he-dialog>
+      }
+      @case ('discard') {
+        <bdl-he-dialog [title]="'editor.descartarAlteracoes' | translate" size="narrow" role="alertdialog" (closeRequest)="closeDialog()">
+          <p class="bdl-he-confirm">{{ 'editor.textoVoltaSerQue' | translate }}</p>
+          <div class="bdl-he-form__footer">
+            <bdl-button kind="dangerTertiary" size="compact" (buttonClick)="confirmDiscard()">{{ 'editor.descartar' | translate }}</bdl-button>
+            <span class="bdl-he-form__spacer"></span>
+            <bdl-button kind="primary" size="compact" data-autofocus (buttonClick)="closeDialog()">{{ 'resume.discard.keep' | translate }}</bdl-button>
+          </div>
+        </bdl-he-dialog>
+      }
+    }
+  }
+
+  <p class="bdl-he-sr-only" aria-live="polite">{{ announcement() }}</p>
+</div>

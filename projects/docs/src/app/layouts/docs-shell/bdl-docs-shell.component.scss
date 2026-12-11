@@ -1,0 +1,137 @@
+@use 'bdl-tokens';
+
+$sidebar-w: 264px;
+
+// Shell: topbar fixo + sidebar e conteúdo com scroll independente
+.bdl-docs-shell {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--bdl-background-primary);
+}
+
+// ── Topbar ────────────────────────────────────────────────────────────────────
+.bdl-docs-shell__topbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  z-index: 100;
+  background-color: var(--bdl-background-primary);
+
+  bdl-app-nav-bar {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+.bdl-docs-shell__search {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 360px;
+  max-width: 40%;
+  z-index: 1;
+}
+
+// Mobile hamburger — hidden on desktop (AppNavBar provides its own layout)
+.bdl-docs-shell__menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-left: 8px;
+  border: none;
+  border-radius: var(--bdl-radius-200, 4px);
+  background: transparent;
+  color: var(--bdl-content-primary);
+  cursor: pointer;
+  flex-shrink: 0;
+
+  span { font-size: 24px; }
+
+  &:hover { background: var(--bdl-background-secondary); }
+  &:focus-visible { outline: 3px solid var(--bdl-border-accent); outline-offset: -2px; }
+}
+
+// Override bdl-anb__item wrapper for search + theme custom items
+.bdl-anb__item:has(.ds-search-field),
+.bdl-anb__item:has(.ds-theme-btn) {
+  cursor: default;
+  border-bottom: none;
+  &:hover { color: inherit; }
+}
+
+// Dark-mode toggle button rendered inside AppNavBar via mapItemToNode
+.ds-theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: var(--bdl-radius-200, 4px);
+  background: transparent;
+  color: var(--bdl-content-secondary);
+  cursor: pointer;
+
+  span { font-size: 20px; }
+
+  &:hover { background: var(--bdl-background-secondary); color: var(--bdl-content-primary); }
+  &:focus-visible { outline: 3px solid var(--bdl-border-accent); outline-offset: -2px; }
+}
+
+// ── Body (sidebar + content) ──────────────────────────────────────────────────
+.bdl-docs-shell__body {
+  display: grid;
+  grid-template-columns: $sidebar-w minmax(0, 1fr);
+  overflow: hidden;
+}
+
+.bdl-docs-shell__aside {
+  overflow-y: auto;
+  padding: var(--bdl-sizing-scale600, 24px) 0;
+  padding-left: 15px;
+}
+
+.bdl-docs-shell__content {
+  overflow-y: auto;
+}
+
+.bdl-docs-shell__scrim { display: none; }
+
+// ── Responsive: sidebar becomes overlay below 1024px ─────────────────────────
+@media (max-width: 1023px) {
+  .bdl-docs-shell__menu-btn { display: inline-flex; }
+
+  .bdl-docs-shell__body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bdl-docs-shell__aside {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: $sidebar-w;
+    max-width: 86vw;
+    z-index: 2000;
+    background: var(--bdl-background-primary);
+    transform: translateX(-100%);
+    transition: transform var(--bdl-timing-250, 250ms) var(--bdl-ease-out, ease-out);
+  }
+
+  .bdl-docs-shell__body--nav-open {
+    .bdl-docs-shell__aside {
+      transform: translateX(0);
+      box-shadow: var(--bdl-shadow-700);
+    }
+
+    .bdl-docs-shell__scrim {
+      display: block;
+      position: fixed;
+      inset: 0;
+      background: var(--bdl-background-overlay);
+      z-index: 1999;
+    }
+  }
+}

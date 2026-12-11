@@ -1,0 +1,131 @@
+/* Sliding button — clone de baseui/sliding-button styled-components. */
+.bdl-sliding-button {
+  display: block;
+  width: 100%;
+  border-radius: var(--bdl-radius-300); /* 8 */
+  outline: none;
+}
+.bdl-sliding-button:focus-visible {
+  outline: 3px solid var(--bdl-border-accent);
+  outline-offset: 0;
+}
+
+.bdl-sliding-button__track {
+  position: relative;
+  height: var(--bdl-sizing-scale1400); /* 56 */
+  border-radius: var(--bdl-radius-300);
+  background-color: var(--bdl-background-tertiary);
+  overflow: hidden;
+  user-select: none;
+  touch-action: none;
+}
+.bdl-sliding-button__track--disabled {
+  background-color: var(--bdl-background-state-disabled);
+}
+
+/* Label "Slide to confirm" — área à direita do grabber */
+.bdl-sliding-button__label {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--bdl-sizing-scale1400); /* 56 */
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bdl-content-primary);
+  opacity: 1;
+  pointer-events: none;
+  font: var(--bdl-font-LabelLarge);
+  font-weight: 500;
+  transition-property: opacity, color;
+  transition-duration: var(--bdl-timing-200);
+  transition-timing-function: ease-out;
+}
+.bdl-sliding-button__label--muted {
+  color: var(--bdl-content-state-disabled);
+}
+.bdl-sliding-button__label--completed {
+  opacity: 0;
+}
+
+/* Slider — cresce da esquerda; grabber alinhado à direita */
+.bdl-sliding-button__slider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  border-radius: var(--bdl-radius-300);
+  background-color: var(--bdl-background-inverse-primary); /* preto */
+  overflow: hidden;
+  padding-right: 0;
+}
+.bdl-sliding-button__track--disabled .bdl-sliding-button__slider {
+  background-color: var(--bdl-background-state-disabled);
+}
+.bdl-sliding-button__slider--completed {
+  padding-right: var(--bdl-sizing-scale600); /* 16 */
+}
+
+/* Grabber 56×56 com seta branca */
+.bdl-sliding-button__grabber {
+  width: var(--bdl-sizing-scale1400); /* 56 */
+  height: var(--bdl-sizing-scale1400);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bdl-content-inverse-primary); /* branco */
+  cursor: grab;
+  touch-action: none;
+}
+.bdl-sliding-button__track--disabled .bdl-sliding-button__grabber {
+  color: var(--bdl-content-state-disabled);
+  cursor: default;
+}
+
+/* Completed label (texto sobre o slider preto, branco) */
+.bdl-sliding-button__completed-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bdl-content-inverse-primary);
+  pointer-events: none;
+  font: var(--bdl-font-LabelLarge);
+  font-weight: 500;
+}
+
+/* Loading overlay + spinner */
+.bdl-sliding-button__loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--bdl-radius-300);
+  background-color: var(--bdl-background-inverse-primary);
+}
+.bdl-sliding-button__spinner {
+  width: var(--bdl-sizing-scale700); /* 20 */
+  height: var(--bdl-sizing-scale700);
+  border-radius: 50%;
+  border-width: var(--bdl-sizing-scale0); /* 2px */
+  border-style: solid;
+  border-color: var(--bdl-border-inverse-opaque); /* 3 lados */
+  border-top-color: var(--bdl-content-inverse-primary); /* topo branco */
+  box-sizing: border-box;
+  animation: bdl-sliding-spin 0.75s linear infinite;
+}
+@keyframes bdl-sliding-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,174 @@
+// Table (P4.22) — div-based flexbox table, clone fiel do baseui/table
+// Token mapping: baseweb font350 = 16px/500, font250 = 16px/500, font200 = 14px/400
+// border300 = rgba(0,0,0,0.12); shadow400 = 0 1px 4px hsla(0,0%,0%,.16)
+
+/* ── StyledTable ── */
+bdl-styled-table,
+[bdlStyledTable] {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--bdl-table-border, rgba(0, 0, 0, 0.12));
+  border-radius: var(--bdl-radius-200, 4px);
+  background-color: var(--bdl-background-primary, #fff);
+  box-sizing: border-box;
+}
+
+/* ── StyledHead ── */
+bdl-styled-head,
+[bdlStyledHead] {
+  display: flex;
+  flex-grow: 0;
+  background-color: var(--bdl-background-primary, #fff);
+  box-shadow: var(--bdl-shadow-400, 0 1px 4px rgba(0, 0, 0, 0.16));
+}
+
+/* ── StyledHeadCell ── */
+bdl-styled-head-cell,
+[bdlStyledHeadCell],
+.bdl-t__head-cell {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: var(--bdl-sizing-scale500, 12px) var(--bdl-sizing-scale600, 16px);
+  // baseweb font350: 16px/500/line-height:20px
+  font-family: var(--bdl-font-family, inherit);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--bdl-content-primary, #000);
+  border-right: 1px solid var(--bdl-table-border, rgba(0, 0, 0, 0.12));
+
+  &:last-of-type {
+    border-right: none;
+  }
+}
+
+/* ── StyledBody ── */
+bdl-styled-body,
+[bdlStyledBody] {
+  overflow-x: hidden;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* ── StyledRow ── */
+bdl-styled-row,
+[bdlStyledRow] {
+  display: flex;
+  align-items: center;
+}
+
+/* ── StyledCell ── */
+bdl-styled-cell,
+[bdlStyledCell] {
+  display: flex;
+  flex: 1;
+  padding: var(--bdl-sizing-scale300, 8px) var(--bdl-sizing-scale600, 16px);
+  // baseweb font200: 14px/400/line-height:20px
+  font-family: var(--bdl-font-family, inherit);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--bdl-content-primary, #000);
+
+  &:nth-child(even) {
+    background-color: var(--bdl-background-secondary, transparent);
+  }
+}
+
+/* ── SortableHeadCell ── */
+.bdl-t__sortable-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--bdl-content-primary, #000);
+  // baseweb font250: 14px/500 line-height 16px
+  font-family: var(--bdl-font-family, inherit);
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    cursor: pointer;
+  }
+
+  &:disabled {
+    color: var(--bdl-content-state-disabled, #afafaf);
+  }
+}
+
+/* ── StyledAction ── */
+button.bdl-t__action {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0 var(--bdl-sizing-scale100, 4px);
+  color: var(--bdl-content-primary, #000);
+  cursor: pointer;
+
+  &:disabled {
+    cursor: default;
+  }
+}
+
+/* ── Filter button ── */
+.bdl-t__filter-btn {
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--bdl-content-tertiary, #afafaf);
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    color: var(--bdl-content-primary, #000);
+  }
+
+  &--active {
+    color: var(--bdl-content-primary, #000);
+  }
+
+  &:disabled {
+    color: var(--bdl-content-state-disabled, #afafaf);
+    cursor: default;
+  }
+}
+
+/* ── Filter panel ── */
+.bdl-t__filter-panel {
+  background-color: var(--bdl-background-primary, #fff);
+  border: 1px solid var(--bdl-table-border, rgba(0, 0, 0, 0.12));
+  min-width: 216px;
+}
+
+.bdl-t__filter-heading {
+  padding: var(--bdl-sizing-scale500, 12px) var(--bdl-sizing-scale600, 16px);
+  // baseweb font250: 14px/500 line-height 16px
+  font-family: var(--bdl-font-family, inherit);
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--bdl-content-secondary, #545454);
+}
+
+.bdl-t__filter-content {
+  border-top: 1px solid var(--bdl-table-border, rgba(0, 0, 0, 0.12));
+  border-bottom: 1px solid var(--bdl-table-border, rgba(0, 0, 0, 0.12));
+  max-height: 196px;
+  padding: 0 var(--bdl-sizing-scale600, 16px);
+  overflow: auto;
+}
+
+.bdl-t__filter-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--bdl-sizing-scale300, 8px) var(--bdl-sizing-scale100, 4px);
+  background-color: var(--bdl-background-secondary, #f6f6f6);
+}

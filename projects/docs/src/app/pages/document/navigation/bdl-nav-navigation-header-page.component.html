@@ -1,0 +1,927 @@
+<article class="bdt-page nvh">
+  <!-- Monochrome icon sprite (currentColor) -->
+  <svg
+    class="nvh-sprite"
+    aria-hidden="true"
+    focusable="false"
+    width="0"
+    height="0">
+    <symbol
+      id="nvh-back"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M20 12H5M11 6l-6 6 6 6" />
+    </symbol>
+    <symbol
+      id="nvh-fwd"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M4 12h15M13 6l6 6-6 6" />
+    </symbol>
+    <symbol
+      id="nvh-plus"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M12 5v14M5 12h14" />
+    </symbol>
+    <symbol
+      id="nvh-close"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M6 6l12 12M18 6L6 18" />
+    </symbol>
+    <symbol
+      id="nvh-search"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <circle
+        cx="11"
+        cy="11"
+        r="6" />
+      <path d="M20 20l-4.5-4.5" />
+    </symbol>
+    <symbol
+      id="nvh-share"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M12 15V4M8.5 7.5 12 4l3.5 3.5" />
+      <path d="M6 11v8a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-8" />
+    </symbol>
+    <symbol
+      id="nvh-heart"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <path
+        d="M12 20S3.5 15 3.5 9.2C3.5 6.6 5.5 5 7.7 5c1.6 0 3 .9 3.8 2.2H12.5C13.3 5.9 14.7 5 16.3 5c2.2 0 4.2 1.6 4.2 4.2C20.5 15 12 20 12 20z" />
+    </symbol>
+    <symbol
+      id="nvh-info"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <circle
+        cx="12"
+        cy="12"
+        r="8" />
+      <path d="M12 11v5" />
+      <path d="M12 8h.01" />
+    </symbol>
+    <symbol
+      id="nvh-flag"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M6 21V4M6 4h11l-2 4 2 4H6" />
+    </symbol>
+    <symbol
+      id="nvh-home"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M4 11.5 12 4l8 7.5" />
+      <path d="M6 10v10h12V10" />
+    </symbol>
+    <symbol
+      id="nvh-work"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <rect
+        x="4"
+        y="8"
+        width="16"
+        height="11"
+        rx="1.5" />
+      <path d="M9 8V6.5A2 2 0 0 1 11 4.5h2a2 2 0 0 1 2 2V8" />
+    </symbol>
+    <symbol
+      id="nvh-star"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      stroke="none">
+      <path d="M12 4l2.3 4.8 5.2.5-3.9 3.5 1.1 5.1L12 16.9 7.2 18.4l1.1-5.1L4.5 9.8l5.2-.5z" />
+    </symbol>
+    <symbol
+      id="nvh-battery"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.4"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+      <rect
+        x="2"
+        y="8.5"
+        width="16"
+        height="7"
+        rx="1.6" />
+      <path d="M20.5 11v2" />
+    </symbol>
+  </svg>
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Navigation</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Navigation header</h1>
+    </div>
+    <p class="bdt-lead">
+      The navigation header is a top-anchored component that establishes the context of the screen
+      and allows users to easily navigate through different flows.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="nvh-hero"
+    aria-hidden="true">
+    <div class="nvh-phone nvh-phone--hero">
+      <div class="nvh-status">
+        <span>9:41</span
+        ><span class="nvh-status__r"
+          ><svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg
+        ></span>
+      </div>
+      <div class="nvh-bar nvh-bar--expanded">
+        <span class="nvh-ic"
+          ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+        ><span class="nvh-grow"></span
+        ><span class="nvh-ic"
+          ><svg class="nvh-glyph"><use href="#nvh-search"></use></svg></span
+        ><span class="nvh-ic"
+          ><svg class="nvh-glyph"><use href="#nvh-plus"></use></svg
+        ></span>
+      </div>
+      <strong class="nvh-h1">This is a header</strong>
+      <strong class="nvh-h2">Favorites</strong>
+      <div class="nvh-li">
+        <span class="nvh-ic"
+          ><svg class="nvh-glyph"><use href="#nvh-home"></use></svg></span
+        ><span><strong>Home</strong><br /><span class="nvh-muted">321 Market St</span></span>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Navigation controller bar, nav bar, header, top navigation bar, toolbar
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="nvh-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <h3 class="bdt-subsection__title">Fixed</h3>
+    <p class="bdt-section__desc">
+      Fixed navigation header components consist of a title, a leading action, and up to two
+      additional trailing actions that can be icons or text. The leading action and title are
+      recommended, and the trailing actions are optional.
+    </p>
+
+    <div class="nvh-figure nvh-figure--anatomy">
+      <div class="nvh-stage">
+        <span class="nvh-call nvh-call--lead">Leading action<br /><i>(Recommended)</i></span>
+        <span class="nvh-call nvh-call--title">Title<br /><i>(Recommended)</i></span>
+        <span class="nvh-call nvh-call--trail">Trailing actions<br /><i>(Optional)</i></span>
+        <div class="nvh-phone nvh-phone--mini nvh-phone--anatomy">
+          <div class="nvh-status">
+            <span>9:41</span
+            ><span class="nvh-status__r"
+              ><svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg
+            ></span>
+          </div>
+          <div class="nvh-bar nvh-bar--expanded">
+            <span class="nvh-ic nvh-box"
+              ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+            ><span class="nvh-grow"></span
+            ><span class="nvh-ic nvh-box"
+              ><svg class="nvh-glyph"><use href="#nvh-share"></use></svg></span
+            ><span class="nvh-ic nvh-box"
+              ><svg class="nvh-glyph"><use href="#nvh-plus"></use></svg
+            ></span>
+          </div>
+          <strong class="nvh-h1 nvh-box-l">Saved places</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="nvh-figure">
+      <div class="nvh-phone nvh-phone--mini">
+        <div class="nvh-status">
+          <span>9:41</span
+          ><span class="nvh-status__r"
+            ><svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg
+          ></span>
+        </div>
+        <div class="nvh-bar">
+          <span class="nvh-ic nvh-box"
+            ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+          ><span class="nvh-grow nvh-box-l">Saved places</span
+          ><span class="nvh-ic nvh-box"
+            ><svg class="nvh-glyph"><use href="#nvh-share"></use></svg></span
+          ><span class="nvh-ic nvh-box"
+            ><svg class="nvh-glyph"><use href="#nvh-plus"></use></svg
+          ></span>
+        </div>
+        <strong class="nvh-h2">Favorites</strong>
+      </div>
+    </div>
+    <p class="nvh-cap">Expanded iOS</p>
+
+    <div class="nvh-figure">
+      <div class="nvh-phone nvh-phone--mini">
+        <div class="nvh-status nvh-status--android">
+          <span>12:30</span
+          ><span class="nvh-status__r"
+            >100%<svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg
+          ></span>
+        </div>
+        <div class="nvh-bar">
+          <span class="nvh-ic nvh-box"
+            ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+          ><span class="nvh-grow nvh-box-l">Saved places</span
+          ><span class="nvh-txtbtn nvh-box">Edit</span>
+        </div>
+        <strong class="nvh-h2">Favorites</strong>
+      </div>
+    </div>
+    <p class="nvh-cap">Collapsed iOS</p>
+
+    <div class="nvh-figure">
+      <div class="nvh-phone nvh-phone--mini">
+        <div class="nvh-status nvh-status--android">
+          <span>12:30</span
+          ><span class="nvh-status__r"
+            >100%<svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg
+          ></span>
+        </div>
+        <div class="nvh-bar">
+          <span class="nvh-ic nvh-box"
+            ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+          ><span class="nvh-grow nvh-left nvh-box-l">Saved places</span
+          ><span class="nvh-txtbtn nvh-box">Edit</span>
+        </div>
+        <strong class="nvh-h2">Favorites</strong>
+      </div>
+    </div>
+    <p class="nvh-cap">Collapsed Android</p>
+    <p class="bdt-section__desc">On Android, the title is left aligned in the collapsed state.</p>
+
+    <h3 class="bdt-subsection__title">Floating</h3>
+    <p class="bdt-section__desc">
+      A floating navigation header contains a recommended leading action and up to two optional
+      trailing buttons. This variant does not contain a title.
+    </p>
+    <div class="nvh-figure nvh-figure--anatomy">
+      <div class="nvh-stage">
+        <span class="nvh-call nvh-call--flead">Leading action<br /><i>(Recommended)</i></span>
+        <span class="nvh-call nvh-call--ftrail">Trailing actions<br /><i>(Optional)</i></span>
+        <div class="nvh-phone nvh-phone--mini nvh-phone--anatomy">
+          <span class="nvh-thumb nvh-thumb--map"></span>
+          <div class="nvh-floatbar nvh-floatbar--top">
+            <span class="nvh-fbtn nvh-box"
+              ><svg class="nvh-glyph"><use href="#nvh-close"></use></svg></span
+            ><span class="nvh-grow"></span
+            ><span class="nvh-fbtn nvh-box"
+              ><svg class="nvh-glyph"><use href="#nvh-heart"></use></svg></span
+            ><span class="nvh-fbtn nvh-box"
+              ><svg class="nvh-glyph"><use href="#nvh-plus"></use></svg
+            ></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── When to use ─────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="when-heading">
+    <h2
+      id="when-heading"
+      class="bdt-section__title">
+      When to use
+    </h2>
+    <p class="bdt-section__desc">
+      Use a navigation header on all screens in a native mobile experience to allow users to
+      navigate and understand their current context. Since users enter from various entry points, a
+      navigation header provides a consistent way to orient themselves and move about the app.
+    </p>
+    <p class="bdt-section__desc">
+      Navigation headers can also be used in sheets, panels, and drawers to allow users to navigate
+      in a web context.
+    </p>
+    <p class="bdt-section__desc">
+      There are two types of navigation headers, one <strong>fixed</strong> to the top of the screen
+      with an opaque background and one <strong>floating</strong> over maps and images with a
+      transparent background.
+    </p>
+    <div class="nvh-twoup">
+      <figure class="nvh-case">
+        <div class="nvh-phone nvh-phone--mini">
+          <div class="nvh-status">
+            <span>9:41</span
+            ><span class="nvh-status__r"
+              ><svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg
+            ></span>
+          </div>
+          <div class="nvh-bar">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+            ><span class="nvh-grow nvh-left">Trip details</span>
+          </div>
+          <div class="nvh-li">
+            <span
+              ><span class="nvh-muted">Pickup location</span><br /><strong>Uber HQ</strong></span
+            >
+          </div>
+          <span class="nvh-thumb nvh-thumb--map"></span>
+        </div>
+        <figcaption>
+          <strong>Fixed</strong> — Fixed navigation headers are docked to the top of the screen with
+          an opaque background and can be configured with a title.
+        </figcaption>
+      </figure>
+      <figure class="nvh-case">
+        <div class="nvh-phone nvh-phone--mini">
+          <span class="nvh-thumb nvh-thumb--map"></span>
+          <div class="nvh-floatbar nvh-floatbar--top">
+            <span class="nvh-fbtn"
+              ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg
+            ></span>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Floating</strong> — Floating navigation headers have buttons with background
+          protection, and the area between them is accessible to touch feedback, making them
+          excellent for map contexts. This version does not contain a title. They are usually paired
+          with a sheet that contains a title.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── Best practices ──────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="best-heading">
+    <h2
+      id="best-heading"
+      class="bdt-section__title">
+      Best practices
+    </h2>
+    <h3 class="bdt-subsection__title">Use background protection</h3>
+    <p class="bdt-section__desc">
+      Use a floating navigation header on complex backgrounds, like maps or photos. Floating
+      navigation headers have a background color behind the icons (background protection) ensuring
+      they are always visible.
+    </p>
+    <div class="nvh-dodont">
+      <div class="nvh-dodont__item">
+        <p class="nvh-dodont__tag nvh-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <div
+          class="nvh-phone nvh-phone--mini"
+          aria-hidden="true">
+          <span class="nvh-thumb nvh-thumb--photo"></span>
+          <div class="nvh-floatbar nvh-floatbar--top">
+            <span class="nvh-fbtn"
+              ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+            ><span class="nvh-grow"></span
+            ><span class="nvh-fbtn"
+              ><svg class="nvh-glyph"><use href="#nvh-heart"></use></svg
+            ></span>
+          </div>
+        </div>
+        <p class="bdt-section__desc">
+          Do use a floating navigation header with background protection behind the icons to give
+          the icons enough contrast on a complex background.
+        </p>
+      </div>
+      <div class="nvh-dodont__item">
+        <p class="nvh-dodont__tag nvh-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</p>
+        <div
+          class="nvh-phone nvh-phone--mini"
+          aria-hidden="true">
+          <span class="nvh-thumb nvh-thumb--photo"></span>
+          <div class="nvh-floatbar nvh-floatbar--top nvh-floatbar--bare">
+            <span class="nvh-fbtn nvh-fbtn--bare"
+              ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+            ><span class="nvh-grow"></span
+            ><span class="nvh-fbtn nvh-fbtn--bare"
+              ><svg class="nvh-glyph"><use href="#nvh-heart"></use></svg
+            ></span>
+          </div>
+        </div>
+        <p class="bdt-section__desc">
+          Don't place a navigation header on top of a complex background without background
+          protection behind the icons because they won't have enough contrast.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Avoid custom navigation headers</h3>
+    <p class="bdt-section__desc">Avoid building a custom navigation header. Why?</p>
+    <ol class="bdt-list">
+      <li>
+        <strong>Transitions, accessibility, and technical debt</strong> — At first glance, the
+        header might seem like just a title and buttons. However, it's far more complex from a
+        technical perspective. This component controls not only the title but also the expanded and
+        collapsed states, page-to-page transitions and animations, accessibility, and state
+        management. When we create custom headers, we lose these features. As a result, we often see
+        sloppy transitions and accessibility violations and accrue a significant amount of debt when
+        we need to make updates.
+      </li>
+      <li>
+        <strong>Cohesion and alignment with the rest of the system</strong> — Elements in the
+        navigation header, such as the icons and buttons, were designed to align with the other
+        components of Uber's design system. Items like icon labels, buttons, and more. For example,
+        the artwork inside the nav items aligns center with the navigation icon in the header. If
+        items don't align, they'll shift and jump when transforming screens.
+      </li>
+    </ol>
+    <div class="nvh-figure nvh-twoup nvh-twoup--grid">
+      <div class="nvh-phone nvh-phone--mini nvh-phone--grid">
+        <div class="nvh-bar">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+          ><span class="nvh-grow nvh-left">Saved places</span>
+        </div>
+        <strong class="nvh-h2">Favorites</strong>
+        <div class="nvh-li">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-home"></use></svg></span
+          ><span><strong>Home</strong><br /><span class="nvh-muted">321 Fake St</span></span>
+        </div>
+        <div class="nvh-li">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-work"></use></svg></span
+          ><span><strong>Work</strong><br /><span class="nvh-muted">1455 Market St</span></span>
+        </div>
+        <span class="nvh-dp">64 dp</span>
+      </div>
+      <div class="nvh-phone nvh-phone--mini nvh-phone--grid">
+        <div class="nvh-bar">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+          ><span class="nvh-grow nvh-left">Saved places</span>
+        </div>
+        <strong class="nvh-h2">Other saved places</strong>
+        <div class="nvh-li">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-work"></use></svg></span
+          ><span><strong>Work</strong><br /><span class="nvh-muted">1455 Market St</span></span>
+        </div>
+        <span class="nvh-dp">64 dp</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Behavior ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      Navigation headers are docked to the top of the screen and collapse when a user swipes up. As
+      users move through the flow, the text and icons in the header will transition smoothly to the
+      navigation header of the next screen.
+    </p>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <div class="nvh-twoup">
+      <figure class="nvh-case">
+        <div class="nvh-phone nvh-phone--mini">
+          <div class="nvh-status">
+            <span>9:41</span
+            ><span class="nvh-status__r"
+              ><svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg
+            ></span>
+          </div>
+          <div class="nvh-bar nvh-bar--expanded">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg
+            ></span>
+          </div>
+          <strong class="nvh-h1">Saved places</strong><strong class="nvh-h2">Favorites</strong>
+          <div class="nvh-li">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-home"></use></svg></span
+            ><span><strong>Home</strong><br /><span class="nvh-muted">321 Fake St</span></span>
+          </div>
+          <div class="nvh-li">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-work"></use></svg></span
+            ><span><strong>Work</strong><br /><span class="nvh-muted">1455 Market St</span></span>
+          </div>
+        </div>
+        <figcaption>Expanded</figcaption>
+      </figure>
+      <figure class="nvh-case">
+        <div class="nvh-phone nvh-phone--mini">
+          <div class="nvh-status">
+            <span>9:41</span
+            ><span class="nvh-status__r"
+              ><svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg
+            ></span>
+          </div>
+          <div class="nvh-bar">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+            ><span class="nvh-grow">Saved places</span
+            ><span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-plus"></use></svg
+            ></span>
+          </div>
+          <div class="nvh-li">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-home"></use></svg></span
+            ><span><strong>321 Fake St</strong></span>
+          </div>
+          <div class="nvh-li">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-work"></use></svg></span
+            ><span><strong>Work</strong><br /><span class="nvh-muted">1455 Market St</span></span>
+          </div>
+          <strong class="nvh-h2">Other saved places</strong>
+        </div>
+        <figcaption>Collapsed</figcaption>
+      </figure>
+    </div>
+    <h4 class="nvh-h4">Expanded → Collapsed</h4>
+    <p class="bdt-section__desc">
+      An expanded navigation header collapses and docks when you scroll the content up. Scrolling
+      all the way down again will expand the navigation header.
+    </p>
+    <h4 class="nvh-h4">Starting collapsed</h4>
+    <p class="bdt-section__desc">
+      If a navigation header is collapsed when the screen loads, it docks as you scroll.
+    </p>
+    <p class="bdt-section__desc">
+      Use the expanded navigation header whenever possible. You may start with a collapsed
+      navigation header when you need to optimize for real estate on the screen. This might be on
+      screens with a map or the keyboard up.
+    </p>
+
+    <h3 class="bdt-subsection__title">Right-to-left support</h3>
+    <p class="bdt-section__desc">
+      Navigation header support right-to-left languages such as Arabic and more. In this context,
+      directional icons get reversed.
+    </p>
+    <div class="nvh-figure">
+      <div class="nvh-phone nvh-phone--mini nvh-rtl">
+        <div class="nvh-status">
+          <span class="nvh-status__r"
+            ><svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg></span
+          ><span>9:41</span>
+        </div>
+        <div class="nvh-bar">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-heart"></use></svg></span
+          ><span class="nvh-grow nvh-left"
+            >&#1575;&#1604;&#1571;&#1605;&#1575;&#1603;&#1606;
+            &#1575;&#1604;&#1605;&#1581;&#1601;&#1608;&#1592;&#1577;</span
+          ><span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-fwd"></use></svg
+          ></span>
+        </div>
+        <div class="nvh-li">
+          <span
+            ><strong>&#1575;&#1604;&#1605;&#1606;&#1586;&#1604;</strong><br /><span
+              class="nvh-muted"
+              >321 Fake St</span
+            ></span
+          ><span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-home"></use></svg
+          ></span>
+        </div>
+        <div class="nvh-li">
+          <span
+            ><strong>&#1575;&#1604;&#1593;&#1605;&#1604;</strong><br /><span class="nvh-muted"
+              >1455 Market St</span
+            ></span
+          ><span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-work"></use></svg
+          ></span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wrapping and truncation</h3>
+    <p class="bdt-section__desc">The title of a navigation header will truncate after one line.</p>
+    <p class="bdt-section__desc">
+      While we have a workaround solution for multiple lines (provided in the next section), it is
+      highly discouraged and should only be used as a last resort. Ideally, the solution should
+      reduce the content to fit on one line.
+    </p>
+    <div class="nvh-twoup">
+      <figure class="nvh-case">
+        <div class="nvh-phone nvh-phone--mini">
+          <div class="nvh-bar nvh-bar--expanded">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+            ><span class="nvh-grow"></span
+            ><span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-plus"></use></svg
+            ></span>
+          </div>
+          <strong class="nvh-h1 nvh-trunc">Places I love and vi&#8230;</strong
+          ><strong class="nvh-h2">Favorites</strong>
+        </div>
+        <figcaption>
+          <strong>Expanded</strong> — Content that goes beyond the margins will be truncated. It is
+          a known issue that the tracking of the text in iOS will tighten when truncated.
+        </figcaption>
+      </figure>
+      <figure class="nvh-case">
+        <div class="nvh-phone nvh-phone--mini">
+          <div class="nvh-bar">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+            ><span class="nvh-grow nvh-trunc">Places I love and visit all the&#8230;</span
+            ><span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-plus"></use></svg
+            ></span>
+          </div>
+          <strong class="nvh-h2">Favorites</strong>
+        </div>
+        <figcaption>
+          <strong>Collapsed</strong> — Content that goes beyond the left button will be truncated.
+        </figcaption>
+      </figure>
+    </div>
+    <h4 class="nvh-h4">Multi-line workaround</h4>
+    <p class="bdt-section__desc">
+      Use this workaround if you absolutely need more than one line of content in the title. This
+      workaround is highly discouraged and should only be used as a last resort. In this scenario,
+      the header is the succinct and clear, and we recommend you design your content to work with
+      the component.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Manual setup</strong> — Start with a collapsed navigation header without a title and
+      create a text field underneath 8 px units below.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Scrolling behavior</strong> — Remember that the title text will scroll with the
+      content if you use this approach.
+    </p>
+  </section>
+
+  <!-- ── Customizations ──────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="custom-heading">
+    <h2
+      id="custom-heading"
+      class="bdt-section__title">
+      Customizations
+    </h2>
+    <h3 class="bdt-subsection__title">Color</h3>
+    <p class="bdt-section__desc">
+      The navigation header's content and background colors can be customized.
+    </p>
+    <div class="nvh-dodont">
+      <div class="nvh-dodont__item">
+        <p class="nvh-dodont__tag nvh-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <div
+          class="nvh-phone nvh-phone--mini nvh-phone--tint"
+          aria-hidden="true">
+          <div class="nvh-status">
+            <span>9:41</span
+            ><span class="nvh-status__r"
+              ><svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg
+            ></span>
+          </div>
+          <div class="nvh-bar nvh-bar--expanded">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-close"></use></svg></span
+            ><span class="nvh-grow">Uber Debit</span>
+          </div>
+          <strong class="nvh-h1">$15.45</strong
+          ><span class="nvh-muted nvh-muted--pad">Your account is pending closure.</span>
+          <div class="nvh-li">
+            <span><strong>June 13</strong></span>
+          </div>
+          <div class="nvh-li"><span class="nvh-muted">Starbucks</span><b>-$12.67</b></div>
+        </div>
+        <p class="bdt-section__desc">
+          Always extend the color of the header into the content area to give it a stylish presence.
+        </p>
+      </div>
+      <div class="nvh-dodont__item">
+        <p class="nvh-dodont__tag nvh-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</p>
+        <div
+          class="nvh-phone nvh-phone--mini"
+          aria-hidden="true">
+          <div class="nvh-status nvh-status--tint">
+            <span>9:41</span
+            ><span class="nvh-status__r"
+              ><svg class="nvh-glyph nvh-glyph--sm"><use href="#nvh-battery"></use></svg
+            ></span>
+          </div>
+          <div class="nvh-bar nvh-bar--tint">
+            <span class="nvh-ic"
+              ><svg class="nvh-glyph"><use href="#nvh-close"></use></svg></span
+            ><span class="nvh-grow">Uber Debit</span>
+          </div>
+          <div class="nvh-li">
+            <span><strong>June 13</strong></span>
+          </div>
+          <div class="nvh-li"><span class="nvh-muted">Starbucks</span><b>-$12.67</b></div>
+          <div class="nvh-li"><span class="nvh-muted">Uber</span><b>-$22.67</b></div>
+        </div>
+        <p class="bdt-section__desc">
+          Not doing so will result in the color getting cut off abruptly.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Examples ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <p class="bdt-section__desc">
+      Navigation headers in product — Opportunities, Review and pay, Your favorites, Street tacos,
+      receipts, Uber Debit, and the Uber Eats Manager / checkout web layouts.
+    </p>
+    <div
+      class="nvh-examples"
+      aria-hidden="true">
+      <div class="nvh-phone">
+        <div class="nvh-bar nvh-bar--expanded">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+          ><span class="nvh-grow"></span
+          ><span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-info"></use></svg
+          ></span>
+        </div>
+        <strong class="nvh-h1">Opportunities</strong>
+        <div class="nvh-li">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-flag"></use></svg></span
+          ><span
+            ><strong>Select next week's quest</strong><br /><span class="nvh-muted"
+              >By Sunday</span
+            ></span
+          >
+        </div>
+        <div class="nvh-li">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-flag"></use></svg></span
+          ><span
+            ><strong>&#8377;2,000 for driving 50 trips</strong><br /><span class="nvh-muted"
+              >Day 3 of 5</span
+            ></span
+          >
+        </div>
+      </div>
+      <div class="nvh-phone">
+        <div class="nvh-bar">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+          ><span class="nvh-grow nvh-left">Review and pay</span>
+        </div>
+        <div class="nvh-li">
+          <span><strong>Walmart</strong><br /><span class="nvh-muted">17 items</span></span>
+        </div>
+        <div class="nvh-li"><span class="nvh-muted">Subtotal</span><b>$98.33</b></div>
+        <div class="nvh-li"><span class="nvh-muted">Amount due</span><b>$115.17</b></div>
+      </div>
+      <div class="nvh-phone">
+        <div class="nvh-bar">
+          <span class="nvh-ic"
+            ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+          ><span class="nvh-grow">Your favorites</span><span class="nvh-txtbtn">Edit</span>
+        </div>
+        <div class="nvh-li">
+          <span class="nvh-thumb nvh-thumb--sm"></span
+          ><span
+            ><strong>Nacho Macho Taco</strong><br /><span class="nvh-muted"
+              >$ &#183; Mexican &#183; 20-30 min</span
+            ></span
+          >
+        </div>
+        <div class="nvh-li">
+          <span class="nvh-thumb nvh-thumb--sm"></span
+          ><span
+            ><strong>DIGG's Tacos</strong><br /><span class="nvh-muted"
+              >$ &#183; Mexican &#183; 20-30 min</span
+            ></span
+          >
+        </div>
+      </div>
+      <div class="nvh-phone">
+        <span class="nvh-thumb nvh-thumb--photo"></span>
+        <div class="nvh-floatbar nvh-floatbar--top">
+          <span class="nvh-fbtn"
+            ><svg class="nvh-glyph"><use href="#nvh-back"></use></svg></span
+          ><span class="nvh-grow"></span
+          ><span class="nvh-fbtn"
+            ><svg class="nvh-glyph"><use href="#nvh-heart"></use></svg></span
+          ><span class="nvh-fbtn"
+            ><svg class="nvh-glyph"><use href="#nvh-share"></use></svg
+          ></span>
+        </div>
+        <strong class="nvh-h1">Sweetgreen</strong
+        ><span class="nvh-muted nvh-muted--pad">4.8 &#183; (108 ratings) &#183; 1.2 mi</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="nvh-related">
+      <a
+        class="nvh-related__item"
+        routerLink="/bdl/document/surfaces/modal-full-screen"
+        >Modal full screen</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/navigation/breadcrumbs"
+      >&#8592; Breadcrumbs</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/navigation/page-controls"
+      >Page controls &#8594;</a
+    >
+  </nav>
+</article>

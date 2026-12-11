@@ -1,0 +1,153 @@
+// Button — estilos fiéis ao baseui/button (padding/font/radius/kinds/selected/loading).
+.bdl-button-host { display: inline-flex; }
+.bdl-button-host--block { display: flex; width: 100%; }
+.bdl-button-host--block .bdl-button { width: 100%; }
+
+.bdl-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--bdl-sizing-scale300);
+  box-sizing: border-box;
+  border: none;
+  border-radius: var(--bdl-button-border-radius);
+  font: var(--bdl-font-LabelMedium);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--bdl-timing-200) var(--bdl-ease-linear), box-shadow var(--bdl-timing-200) var(--bdl-ease-linear);
+
+  // ── Sizes (getPaddingStyles + getFontStyles) ──
+  &--size-mini { padding: var(--bdl-sizing-scale200) var(--bdl-sizing-scale300); font: var(--bdl-font-LabelXSmall); }
+  &--size-compact { padding: var(--bdl-sizing-scale400) var(--bdl-sizing-scale500); font: var(--bdl-font-LabelSmall); }
+  &--size-default { padding: var(--bdl-sizing-scale550) var(--bdl-sizing-scale600); font: var(--bdl-font-LabelMedium); }
+  &--size-large { padding: var(--bdl-sizing-scale600) var(--bdl-sizing-scale700); font: var(--bdl-font-LabelLarge); }
+
+  // ── Shapes ──
+  &--shape-pill { border-radius: 999px; }
+  &--shape-round, &--shape-circle { border-radius: 50%; }
+  // round/circle/square = iconShape (getPaddingStyles): LR menor = igual ao TB.
+  &--icon.bdl-button--size-mini { padding: var(--bdl-sizing-scale200); }
+  &--icon.bdl-button--size-compact { padding: var(--bdl-sizing-scale400); }
+  &--icon.bdl-button--size-default { padding: var(--bdl-sizing-scale550); }
+  &--icon.bdl-button--size-large { padding: var(--bdl-sizing-scale600); }
+  // circle/square (getShapeStyles): dimensões fixas + padding 0 (sobrescreve).
+  &--shape-circle, &--shape-square {
+    padding: 0;
+    &.bdl-button--size-mini { width: var(--bdl-sizing-scale850); height: var(--bdl-sizing-scale850); }
+    &.bdl-button--size-compact { width: var(--bdl-sizing-scale950); height: var(--bdl-sizing-scale950); }
+    &.bdl-button--size-default { width: var(--bdl-sizing-scale1200); height: var(--bdl-sizing-scale1200); }
+    &.bdl-button--size-large { width: var(--bdl-sizing-scale1400); height: var(--bdl-sizing-scale1400); }
+  }
+
+  // ── Kinds (fill/text) ──
+  &--primary { background-color: var(--bdl-button-primary-fill); color: var(--bdl-button-primary-text); }
+  &--secondary { background-color: var(--bdl-button-secondary-fill); color: var(--bdl-button-secondary-text); }
+  &--tertiary { background-color: var(--bdl-button-tertiary-fill); color: var(--bdl-button-tertiary-text); }
+  &--dangerPrimary { background-color: var(--bdl-button-danger-primary-fill); color: var(--bdl-button-danger-primary-text); }
+  &--dangerSecondary { background-color: var(--bdl-button-danger-secondary-fill); color: var(--bdl-button-danger-secondary-text); }
+  &--dangerTertiary { background-color: var(--bdl-button-danger-tertiary-fill); color: var(--bdl-button-danger-tertiary-text); }
+  &--outline { background-color: var(--bdl-button-outline-fill); color: var(--bdl-button-outline-text); box-shadow: 0 0 0 2px var(--bdl-button-outline-outer-border); }
+  &--accent { background-color: var(--bdl-button-accent-fill); color: var(--bdl-button-accent-text); }
+
+  // ── Hover/Active via overlay (técnica do Base Web) — NÃO se aplica a selected ──
+  &:hover:not(:disabled):not(.bdl-button--selected) { box-shadow: inset 999px 999px 0 var(--bdl-overlay-hover); }
+  &:active:not(:disabled):not(.bdl-button--selected) { box-shadow: inset 999px 999px 0 var(--bdl-overlay-pressed); }
+  &--primary:hover:not(:disabled):not(.bdl-button--selected) { box-shadow: inset 999px 999px 0 var(--bdl-button-primary-hover-overlay); }
+  &--primary:active:not(:disabled):not(.bdl-button--selected) { box-shadow: inset 999px 999px 0 var(--bdl-button-primary-active-overlay); }
+  &--accent:hover:not(:disabled):not(.bdl-button--selected) { box-shadow: inset 999px 999px 0 var(--bdl-button-accent-hover-overlay); }
+  &--accent:active:not(:disabled):not(.bdl-button--selected) { box-shadow: inset 999px 999px 0 var(--bdl-button-accent-active-overlay); }
+
+  // ── Focus (double border accent) ──
+  &:focus-visible {
+    outline: none;
+    box-shadow: inset 0 0 0 2px var(--bdl-button-inner-border), 0 0 0 2px var(--bdl-button-focus-outer-border);
+  }
+
+  // ── Selected (troca fill+text + borda dupla interna/externa) ──
+  &--selected.bdl-button--primary { background-color: var(--bdl-button-primary-selected-fill); color: var(--bdl-button-primary-selected-text); }
+  &--selected.bdl-button--secondary { background-color: var(--bdl-button-secondary-selected-fill); color: var(--bdl-button-secondary-selected-text); }
+  &--selected.bdl-button--tertiary { background-color: var(--bdl-button-tertiary-selected-fill); color: var(--bdl-button-tertiary-selected-text); }
+  &--selected.bdl-button--dangerPrimary { background-color: var(--bdl-button-danger-primary-selected-fill); color: var(--bdl-button-danger-primary-selected-text); }
+  &--selected.bdl-button--dangerSecondary { background-color: var(--bdl-button-danger-secondary-selected-fill); color: var(--bdl-button-danger-secondary-selected-text); }
+  &--selected.bdl-button--dangerTertiary { background-color: var(--bdl-button-danger-tertiary-selected-fill); color: var(--bdl-button-danger-tertiary-selected-text); }
+  &--selected.bdl-button--accent { background-color: var(--bdl-button-accent-selected-fill); color: var(--bdl-button-accent-selected-text); }
+
+  // Borda dupla no Selected SOMENTE em primary, tertiary, dangerPrimary, accent
+  // (secondary e dangerSecondary NÃO têm borda no selected — só no foco — conforme getDoubleBorderStyles).
+  &--selected.bdl-button--primary,
+  &--selected.bdl-button--tertiary,
+  &--selected.bdl-button--dangerPrimary,
+  &--selected.bdl-button--accent {
+    box-shadow: inset 0 0 0 2px var(--bdl-button-inner-border), 0 0 0 2px var(--bdl-button-outer-border);
+  }
+  &--selected.bdl-button--dangerTertiary {
+    box-shadow: inset 0 0 0 2px transparent, 0 0 0 2px var(--bdl-button-danger-tertiary-outer-border);
+  }
+  &--selected.bdl-button--outline { box-shadow: 0 0 0 2px var(--bdl-button-outer-border); }
+
+  // ── Disabled ──
+  &:disabled, &.bdl-button--disabled {
+    background-color: var(--bdl-button-disabled-fill);
+    color: var(--bdl-button-disabled-text);
+    cursor: not-allowed;
+    box-shadow: none;
+    pointer-events: none;
+  }
+
+  // ── Loading (mantém o fill do kind; só esconde o conteúdo + spinner; não-interativo) ──
+  &--loading {
+    cursor: default;
+    pointer-events: none;
+    .bdl-button__label, .bdl-button__start, .bdl-button__end { visibility: hidden; }
+  }
+
+  &__start, &__end { display: inline-flex; align-items: center; &:empty { display: none; } }
+
+  // ── backgroundSafe (sombra sutil sobre fundos coloridos) ──
+  &--bg-safe { box-shadow: var(--bdl-shadow-shallow-below); }
+  // ── minHitArea=tap (getMinHitAreaStyles): área de toque invisível via ::before, 48px. ──
+  &--hit-tap {
+    position: relative;
+    &::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      height: var(--bdl-sizing-scale1200);
+      min-height: var(--bdl-sizing-scale1200);
+      transform: translateY(-50%);
+    }
+  }
+  // ── widthType=fill (getDimensionStyles): width 100% + min-width/height por size. ──
+}
+.bdl-button-host--block .bdl-button {
+  width: 100%;
+  &.bdl-button--size-mini { min-width: 52px; min-height: var(--bdl-sizing-scale850); }
+  &.bdl-button--size-compact { min-width: 60px; min-height: var(--bdl-sizing-scale950); }
+  &.bdl-button--size-default { min-width: 72px; min-height: var(--bdl-sizing-scale1200); }
+  &.bdl-button--size-large { min-width: 80px; min-height: var(--bdl-sizing-scale1400); }
+}
+
+// ── Spinner (anel: borderTopColor = foreground/accent; demais = background) ──
+.bdl-button__spinner {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--bdl-button-spinner-bg);
+  border-top-color: var(--bdl-button-spinner-fg);
+  border-radius: 50%;
+  animation: bdl-button-spin var(--bdl-timing-700) var(--bdl-ease-linear) infinite;
+}
+.bdl-button--size-mini .bdl-button__spinner { width: 12px; height: 12px; }
+.bdl-button--size-compact .bdl-button__spinner { width: 16px; height: 16px; }
+.bdl-button--size-large .bdl-button__spinner { width: 24px; height: 24px; }
+.bdl-button--tertiary .bdl-button__spinner { border-color: var(--bdl-button-spinner-bg-tertiary); border-top-color: var(--bdl-button-spinner-fg); }
+.bdl-button:disabled .bdl-button__spinner, .bdl-button--disabled .bdl-button__spinner {
+  border-color: var(--bdl-button-spinner-bg);
+  border-top-color: var(--bdl-button-disabled-spinner-fg);
+}
+@keyframes bdl-button-spin { to { transform: rotate(360deg); } }

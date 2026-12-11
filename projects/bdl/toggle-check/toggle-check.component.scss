@@ -1,0 +1,46 @@
+// ToggleCheck — estilos via tokens --bdl-*; cor de marca em --bdl-destaque.
+bdl-toggle-check {
+  .toggle-check {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--bdl-sizing-scale900); // 32px (2rem)
+    height: var(--bdl-sizing-scale900);
+    border-radius: 50%;
+    border: 1.5px solid var(--bdl-border-transparent);
+    background: none;
+    color: var(--bdl-content-primary);
+    cursor: pointer;
+    transition:
+      background var(--bdl-timing-150) var(--bdl-ease-out),
+      border-color var(--bdl-timing-150) var(--bdl-ease-out),
+      color var(--bdl-timing-150) var(--bdl-ease-out);
+    padding: 0;
+    flex-shrink: 0;
+
+    .material-symbols-rounded {
+      font-size: 1.125rem;
+      opacity: 0.35;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--bdl-destaque);
+      outline-offset: 2px;
+    }
+
+    &:disabled {
+      opacity: var(--bdl-opacity-disabled);
+      cursor: not-allowed;
+    }
+
+    &--on {
+      background: var(--bdl-destaque);
+      border-color: var(--bdl-destaque);
+
+      .material-symbols-rounded {
+        color: var(--bdl-destaque-text);
+        opacity: 1;
+      }
+    }
+  }
+}

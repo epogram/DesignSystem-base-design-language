@@ -1,0 +1,941 @@
+:root {
+  /* Sizing */
+  --size-xs: 24px;
+  --size-sm: 32px;
+  --size-md: 48px;
+  --size-lg: 64px;
+  --size-xl: 96px;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 24px;
+  --space-3xl: 32px;
+  --space-4xl: 48px;
+  --space-5xl: 64px;
+
+  /* Border Radius */
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-circle: 50%;
+  --radius-pill: 9999px;
+}
+// Google Material Symbols Rounded - variable font settings
+.material-symbols-rounded {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+  font-size: 1.5rem;
+  line-height: 1;
+  display: inline-block;
+  vertical-align: middle;
+  user-select: none;
+
+  &.filled {
+    font-variation-settings:
+      'FILL' 1,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24;
+  }
+
+  &.icon-sm {
+    font-size: 1.25rem;
+  }
+  &.icon-md {
+    font-size: 1.5rem;
+  }
+  &.icon-lg {
+    font-size: 2rem;
+  }
+  &.icon-xl {
+    font-size: 2.5rem;
+  }
+}
+
+// ── Ícone da navegação compacta (topbar + bottom bar de mobile/tablet) ───────
+// Traço fino e grade alta, com a família trocando por estado: inativo em Outlined,
+// ativo em Rounded preenchido. Classe própria — e não um ajuste em
+// `.material-symbols-rounded` — porque aqueles eixos valem para os ~80 componentes
+// do BDL, e wght 100 os deixaria finos demais fora da navegação.
+.nav-icon {
+  font-family: 'Material Symbols Rounded';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 33px;
+  line-height: 1;
+  display: inline-block;
+  // Sem isso o glifo é alinhado pela linha de base do botão e sobe ~2px: ficava fora
+  // do centro do círculo e fora de registro com o avatar da conta, que é uma imagem
+  // (centrada de verdade). Mesmo tratamento que a `.material-symbols-rounded` já usa.
+  // Em contexto flex — os itens do rodapé — a propriedade é ignorada, sem efeito colateral.
+  vertical-align: middle;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  letter-spacing: normal;
+  text-transform: none;
+  user-select: none;
+  // O nome do ícone vira glifo por ligadura — sem isso o texto sai literal.
+  font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 500,
+    'GRAD' 200,
+    'opsz' 0;
+
+  &.nav-icon--active {
+    font-family: 'Material Symbols Rounded';
+    font-variation-settings:
+      'FILL' 1,
+      'wght' 500,
+      'GRAD' 200,
+      'opsz' 0;
+  }
+}
+
+// ── Utility: Display ─────────────────────────────────────────────────────────
+
+.d-flex {
+  display: flex;
+}
+.d-block {
+  display: block;
+}
+.d-none {
+  display: none;
+}
+.d-grid {
+  display: grid;
+}
+
+// ── Utility: Flexbox ─────────────────────────────────────────────────────────
+.flex {
+  display: flex;
+}
+.flex-row {
+  flex-direction: row;
+}
+.flex-row-reverse {
+  flex-direction: row-reverse;
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-col-reverse {
+  flex-direction: column-reverse;
+}
+.justify-content-end {
+  justify-content: flex-end;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-1 {
+  flex: 1;
+}
+.flex-shrink-0 {
+  flex-shrink: 0;
+}
+.flex {
+  display: flex;
+}
+.flex-row {
+  flex-direction: row;
+}
+.flex-row-reverse {
+  flex-direction: row-reverse;
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-col-reverse {
+  flex-direction: column-reverse;
+}
+.justify-content-start {
+  justify-content: flex-start;
+}
+.justify-content-center {
+  justify-content: center;
+}
+.justify-content-end {
+  justify-content: flex-end;
+}
+.justify-content-between {
+  justify-content: space-between;
+}
+.justify-content-around {
+  justify-content: space-around;
+}
+.justify-content-evenly {
+  justify-content: space-evenly;
+}
+.align-items-start {
+  align-items: flex-start;
+}
+.align-items-center {
+  align-items: center;
+}
+.align-items-end {
+  align-items: flex-end;
+}
+.align-items-stretch {
+  align-items: stretch;
+}
+.align-items-baseline {
+  align-items: baseline;
+}
+.align-content-start {
+  align-content: flex-start;
+}
+.align-content-center {
+  align-content: center;
+}
+.align-content-end {
+  align-content: flex-end;
+}
+.align-content-between {
+  align-content: space-between;
+}
+.align-content-around {
+  align-content: space-around;
+}
+.align-content-stretch {
+  align-content: stretch;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-nowrap {
+  flex-wrap: nowrap;
+}
+.flex-wrap-reverse {
+  flex-wrap: wrap-reverse;
+}
+.flex-grow-0 {
+  flex-grow: 0;
+}
+.flex-grow-1 {
+  flex-grow: 1;
+}
+.flex-shrink-0 {
+  flex-shrink: 0;
+}
+.flex-shrink-1 {
+  flex-shrink: 1;
+}
+.align-self-auto {
+  align-self: auto;
+}
+.align-self-start {
+  align-self: flex-start;
+}
+.align-self-center {
+  align-self: center;
+}
+.align-self-end {
+  align-self: flex-end;
+}
+.align-self-stretch {
+  align-self: stretch;
+}
+.align-self-baseline {
+  align-self: baseline;
+}
+.align-center {
+  align-items: center;
+}
+.align-start {
+  align-items: flex-start;
+}
+.align-end {
+  align-items: flex-end;
+}
+.align-stretch {
+  align-items: stretch;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-start {
+  justify-content: flex-start;
+}
+.justify-end {
+  justify-content: flex-end;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-around {
+  justify-content: space-around;
+}
+.radius-0 {
+  border-radius: var(--radius-none);
+}
+.radius-1 {
+  border-radius: var(--radius-xs);
+}
+.radius-2 {
+  border-radius: var(--radius-sm);
+}
+.radius-3 {
+  border-radius: var(--radius-md);
+}
+.radius-4 {
+  border-radius: var(--radius-lg);
+}
+.radius-5 {
+  border-radius: var(--radius-xl);
+}
+.radius-6 {
+  border-radius: var(--radius-2xl);
+}
+.radius-circle {
+  border-radius: var(--radius-circle);
+}
+.radius-pill {
+  border-radius: var(--radius-pill);
+}
+
+// ── Utility: Sizing ──────────────────────────────────────────────────────────
+
+.w-full {
+  width: 100%;
+}
+.h-full {
+  height: 100%;
+}
+
+// ── Utility: Overflow ────────────────────────────────────────────────────────
+
+.overflow-hidden {
+  overflow: hidden;
+}
+.overflow-auto {
+  overflow-y: auto;
+}
+
+// ── Utility: Text ────────────────────────────────────────────────────────────
+
+.text-center {
+  text-align: center;
+}
+.text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-4xl {
+  font: var(--bdl-font-HeadingMedium);
+}
+
+.font-medium {
+  font-weight: var(--bdl-font-weight-medium);
+}
+
+.font-bold {
+  font-weight: var(--bdl-font-weight-bold);
+}
+
+/* Margins */
+.m-1 {
+  margin: var(--space-xs);
+}
+
+.m-2 {
+  margin: var(--space-sm);
+}
+
+.m-3 {
+  margin: var(--space-md);
+}
+
+.m-4 {
+  margin: var(--space-lg);
+}
+
+.m-5 {
+  margin: var(--space-xl);
+}
+
+.m-6 {
+  margin: var(--space-2xl);
+}
+
+.m-7 {
+  margin: var(--space-3xl);
+}
+
+.m-8 {
+  margin: var(--space-4xl);
+}
+
+.m-9 {
+  margin: var(--space-5xl);
+}
+
+/* Margin Top */
+.mt-1 {
+  margin-top: var(--space-xs);
+}
+
+.mt-2 {
+  margin-top: var(--space-sm);
+}
+
+.mt-3 {
+  margin-top: var(--space-md);
+}
+
+.mt-4 {
+  margin-top: var(--space-lg);
+}
+
+.mt-5 {
+  margin-top: var(--space-xl);
+}
+
+.mt-6 {
+  margin-top: var(--space-2xl);
+}
+
+.mt-7 {
+  margin-top: var(--space-3xl);
+}
+
+.mt-8 {
+  margin-top: var(--space-4xl);
+}
+
+.mt-9 {
+  margin-top: var(--space-5xl);
+}
+
+/* Margin Bottom */
+.mb-1 {
+  margin-bottom: var(--space-xs);
+}
+
+.mb-2 {
+  margin-bottom: var(--space-sm);
+}
+
+.mb-3 {
+  margin-bottom: var(--space-md);
+}
+
+.mb-4 {
+  margin-bottom: var(--space-lg);
+}
+
+.mb-5 {
+  margin-bottom: var(--space-xl);
+}
+
+.mb-6 {
+  margin-bottom: var(--space-2xl);
+}
+
+.mb-7 {
+  margin-bottom: var(--space-3xl);
+}
+
+.mb-8 {
+  margin-bottom: var(--space-4xl);
+}
+
+.mb-9 {
+  margin-bottom: var(--space-5xl);
+}
+
+/* Margin Left */
+.ml-1 {
+  margin-left: var(--space-xs);
+}
+
+.ml-2 {
+  margin-left: var(--space-sm);
+}
+
+.ml-3 {
+  margin-left: var(--space-md);
+}
+
+.ml-4 {
+  margin-left: var(--space-lg);
+}
+
+.ml-5 {
+  margin-left: var(--space-xl);
+}
+
+.ml-6 {
+  margin-left: var(--space-2xl);
+}
+
+.ml-7 {
+  margin-left: var(--space-3xl);
+}
+
+.ml-8 {
+  margin-left: var(--space-4xl);
+}
+
+.ml-9 {
+  margin-left: var(--space-5xl);
+}
+
+/* Margin Right */
+.mr-1 {
+  margin-right: var(--space-xs);
+}
+
+.mr-2 {
+  margin-right: var(--space-sm);
+}
+
+.mr-3 {
+  margin-right: var(--space-md);
+}
+
+.mr-4 {
+  margin-right: var(--space-lg);
+}
+
+.mr-5 {
+  margin-right: var(--space-xl);
+}
+
+.mr-6 {
+  margin-right: var(--space-2xl);
+}
+
+.mr-7 {
+  margin-right: var(--space-3xl);
+}
+
+.mr-8 {
+  margin-right: var(--space-4xl);
+}
+
+.mr-9 {
+  margin-right: var(--space-5xl);
+}
+
+/* Margin X (left & right) */
+.mx-1 {
+  margin-left: var(--space-xs);
+  margin-right: var(--space-xs);
+}
+
+.mx-2 {
+  margin-left: var(--space-sm);
+  margin-right: var(--space-sm);
+}
+
+.mx-3 {
+  margin-left: var(--space-md);
+  margin-right: var(--space-md);
+}
+
+.mx-4 {
+  margin-left: var(--space-lg);
+  margin-right: var(--space-lg);
+}
+
+.mx-5 {
+  margin-left: var(--space-xl);
+  margin-right: var(--space-xl);
+}
+
+.mx-6 {
+  margin-left: var(--space-2xl);
+  margin-right: var(--space-2xl);
+}
+
+.mx-7 {
+  margin-left: var(--space-3xl);
+  margin-right: var(--space-3xl);
+}
+
+.mx-8 {
+  margin-left: var(--space-4xl);
+  margin-right: var(--space-4xl);
+}
+
+.mx-9 {
+  margin-left: var(--space-5xl);
+  margin-right: var(--space-5xl);
+}
+
+/* Margin Y (top & bottom) */
+.my-1 {
+  margin-top: var(--space-xs);
+  margin-bottom: var(--space-xs);
+}
+
+.my-2 {
+  margin-top: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.my-3 {
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.my-4 {
+  margin-top: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.my-5 {
+  margin-top: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.my-6 {
+  margin-top: var(--space-2xl);
+  margin-bottom: var(--space-2xl);
+}
+
+.my-7 {
+  margin-top: var(--space-3xl);
+  margin-bottom: var(--space-3xl);
+}
+
+.my-8 {
+  margin-top: var(--space-4xl);
+  margin-bottom: var(--space-4xl);
+}
+
+.my-9 {
+  margin-top: var(--space-5xl);
+  margin-bottom: var(--space-5xl);
+}
+
+/* Paddings */
+.p-1 {
+  padding: var(--space-xs);
+}
+
+.p-2 {
+  padding: var(--space-sm);
+}
+
+.p-3 {
+  padding: var(--space-md);
+}
+
+.p-4 {
+  padding: var(--space-lg);
+}
+
+.p-5 {
+  padding: var(--space-xl);
+}
+
+.p-6 {
+  padding: var(--space-2xl);
+}
+
+.p-7 {
+  padding: var(--space-3xl);
+}
+
+.p-8 {
+  padding: var(--space-4xl);
+}
+
+.p-9 {
+  padding: var(--space-5xl);
+}
+
+/* Padding Top */
+.pt-1 {
+  padding-top: var(--space-xs);
+}
+
+.pt-2 {
+  padding-top: var(--space-sm);
+}
+
+.pt-3 {
+  padding-top: var(--space-md);
+}
+
+.pt-4 {
+  padding-top: var(--space-lg);
+}
+
+.pt-5 {
+  padding-top: var(--space-xl);
+}
+
+.pt-6 {
+  padding-top: var(--space-2xl);
+}
+
+.pt-7 {
+  padding-top: var(--space-3xl);
+}
+
+.pt-8 {
+  padding-top: var(--space-4xl);
+}
+
+.pt-9 {
+  padding-top: var(--space-5xl);
+}
+
+/* Padding Bottom */
+.pb-1 {
+  padding-bottom: var(--space-xs);
+}
+
+.pb-2 {
+  padding-bottom: var(--space-sm);
+}
+
+.pb-3 {
+  padding-bottom: var(--space-md);
+}
+
+.pb-4 {
+  padding-bottom: var(--space-lg);
+}
+
+.pb-5 {
+  padding-bottom: var(--space-xl);
+}
+
+.pb-6 {
+  padding-bottom: var(--space-2xl);
+}
+
+.pb-7 {
+  padding-bottom: var(--space-3xl);
+}
+
+.pb-8 {
+  padding-bottom: var(--space-4xl);
+}
+
+.pb-9 {
+  padding-bottom: var(--space-5xl);
+}
+
+/* Padding Left */
+.pl-1 {
+  padding-left: var(--space-xs);
+}
+
+.pl-2 {
+  padding-left: var(--space-sm);
+}
+
+.pl-3 {
+  padding-left: var(--space-md);
+}
+
+.pl-4 {
+  padding-left: var(--space-lg);
+}
+
+.pl-5 {
+  padding-left: var(--space-xl);
+}
+
+.pl-6 {
+  padding-left: var(--space-2xl);
+}
+
+.pl-7 {
+  padding-left: var(--space-3xl);
+}
+
+.pl-8 {
+  padding-left: var(--space-4xl);
+}
+
+.pl-9 {
+  padding-left: var(--space-5xl);
+}
+
+/* Padding Right */
+.pr-1 {
+  padding-right: var(--space-xs);
+}
+
+.pr-2 {
+  padding-right: var(--space-sm);
+}
+
+.pr-3 {
+  padding-right: var(--space-md);
+}
+
+.pr-4 {
+  padding-right: var(--space-lg);
+}
+
+.pr-5 {
+  padding-right: var(--space-xl);
+}
+
+.pr-6 {
+  padding-right: var(--space-2xl);
+}
+
+.pr-7 {
+  padding-right: var(--space-3xl);
+}
+
+.pr-8 {
+  padding-right: var(--space-4xl);
+}
+
+.pr-9 {
+  padding-right: var(--space-5xl);
+}
+
+/* Padding X (left & right) */
+.px-1 {
+  padding-left: var(--space-xs);
+  padding-right: var(--space-xs);
+}
+
+.px-2 {
+  padding-left: var(--space-sm);
+  padding-right: var(--space-sm);
+}
+
+.px-3 {
+  padding-left: var(--space-md);
+  padding-right: var(--space-md);
+}
+
+.px-4 {
+  padding-left: var(--space-lg);
+  padding-right: var(--space-lg);
+}
+
+.px-5 {
+  padding-left: var(--space-xl);
+  padding-right: var(--space-xl);
+}
+
+.px-6 {
+  padding-left: var(--space-2xl);
+  padding-right: var(--space-2xl);
+}
+
+.px-7 {
+  padding-left: var(--space-3xl);
+  padding-right: var(--space-3xl);
+}
+
+.px-8 {
+  padding-left: var(--space-4xl);
+  padding-right: var(--space-4xl);
+}
+
+.px-9 {
+  padding-left: var(--space-5xl);
+  padding-right: var(--space-5xl);
+}
+
+/* Padding Y (top & bottom) */
+.py-1 {
+  padding-top: var(--space-xs);
+  padding-bottom: var(--space-xs);
+}
+
+.py-2 {
+  padding-top: var(--space-sm);
+  padding-bottom: var(--space-sm);
+}
+
+.py-3 {
+  padding-top: var(--space-md);
+  padding-bottom: var(--space-md);
+}
+
+.py-4 {
+  padding-top: var(--space-lg);
+  padding-bottom: var(--space-lg);
+}
+
+.py-5 {
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-xl);
+}
+
+.py-6 {
+  padding-top: var(--space-2xl);
+  padding-bottom: var(--space-2xl);
+}
+
+.py-7 {
+  padding-top: var(--space-3xl);
+  padding-bottom: var(--space-3xl);
+}
+
+.py-8 {
+  padding-top: var(--space-4xl);
+  padding-bottom: var(--space-4xl);
+}
+
+.py-9 {
+  padding-top: var(--space-5xl);
+  padding-bottom: var(--space-5xl);
+}
+
+/* Gaps (para Flex/Grid) */
+.gap-1 {
+  gap: var(--space-xs);
+}
+
+.gap-2 {
+  gap: var(--space-sm);
+}
+
+.gap-3 {
+  gap: var(--space-md);
+}
+
+.gap-4 {
+  gap: var(--space-lg);
+}
+
+.gap-5 {
+  gap: var(--space-xl);
+}
+
+.gap-6 {
+  gap: var(--space-2xl);
+}
+
+.gap-7 {
+  gap: var(--space-3xl);
+}
+
+.gap-8 {
+  gap: var(--space-4xl);
+}
+
+.gap-9 {
+  gap: var(--space-5xl);
+}

@@ -1,0 +1,202 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Styles</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Corner radius</h1>
+    </div>
+    <p class="bdt-lead">
+      Base allows for rounded corners to a variety of components. For simple reference, the metric values for corner
+      radius are 16, 12, 8, and 4. These radius metrics are dependent on the size of the component that it is applied
+      to.
+    </p>
+  </header>
+
+  <!-- Hero — vector corner illustration -->
+  <figure class="cr-hero" aria-hidden="true">
+    <svg class="cr-hero__svg" viewBox="0 0 560 200" preserveAspectRatio="xMidYMid meet">
+      <path class="cr-hero__path"
+        d="M70 -10 L70 110 Q70 150 110 150 L450 150 Q490 150 490 110 L490 -10" />
+      <rect class="cr-node" x="63" y="103" width="14" height="14" rx="1" />
+      <rect class="cr-node" x="483" y="103" width="14" height="14" rx="1" />
+      <circle class="cr-handle" cx="91" cy="150" r="6" />
+      <circle class="cr-handle" cx="469" cy="150" r="6" />
+      <rect class="cr-node" x="103" y="143" width="14" height="14" rx="1" />
+      <rect class="cr-node" x="443" y="143" width="14" height="14" rx="1" />
+    </svg>
+  </figure>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Border radius, bevel, rounded corners</p>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+
+    <h3 class="bdt-subsection__title">Radius values</h3>
+    <p class="bdt-section__desc">
+      The footprint of a component determines its radius values. Larger components that contain other components can
+      have a greater corner radius. Each Base component comes with the appropriate corner radius already applied. This
+      guide provides insight into how radius values are applied in the Base library.
+    </p>
+    <bdl-semantic-table
+      [columns]="crCols"
+      [data]="crRows"
+      aria-label="Corner radius values"
+    />
+
+    <!-- 16px -->
+    <h3 class="bdt-step__title">16px</h3>
+    <figure class="cr-fig" aria-hidden="true">
+      <span class="cr-anno cr-anno--16">
+        <span class="cr-anno__label">16 corner radius</span>
+        <span class="cr-anno__line"></span>
+      </span>
+      <div class="cr-sheet">
+        <span class="cr-badge cr-badge--tl">16</span>
+        <h4 class="cr-sheet__title">My commute preference</h4>
+        <div class="cr-row">
+          <span class="cr-row__icon material-symbols-rounded" aria-hidden="true">directions_walk</span>
+          <span class="cr-row__label">Walk to pickup</span>
+          <span class="cr-check material-symbols-rounded" aria-hidden="true">check</span>
+        </div>
+        <div class="cr-row">
+          <span class="cr-row__icon material-symbols-rounded" aria-hidden="true">directions_bike</span>
+          <span class="cr-row__label">Bike rack</span>
+          <span class="cr-check material-symbols-rounded" aria-hidden="true">check</span>
+        </div>
+        <button class="cr-btn" type="button">Save</button>
+        <span class="cr-sheet__grabber"></span>
+      </div>
+    </figure>
+    <p class="bdt-section__desc">
+      A 16px corner radius is used on large vessel-like containers, such as sheets and dialogs.
+    </p>
+
+    <!-- 12px -->
+    <h3 class="bdt-step__title">12px</h3>
+    <p class="bdt-section__desc">
+      The number used most of the time for corner radii is 12px. Medium-sized components like cards, message cards,
+      snack bars, and banners default to this value.
+    </p>
+    <figure class="cr-fig" aria-hidden="true">
+      <span class="cr-anno cr-anno--12">
+        <span class="cr-anno__label">12 corner radius</span>
+        <span class="cr-anno__line"></span>
+      </span>
+      <div class="cr-grid12">
+        <div class="cr-card">
+          <span class="cr-badge cr-badge--tl">12</span>
+          <h4 class="cr-card__title">Heading</h4>
+          <p class="cr-card__text">Consilio difficultates superare potest esse, immo</p>
+          <span class="cr-card__media"></span>
+          <span class="cr-tag">Label</span>
+        </div>
+        <div class="cr-stack">
+          <div class="cr-message">
+            <span class="cr-badge cr-badge--tr">12</span>
+            <span class="cr-message__icon material-symbols-rounded" aria-hidden="true">info</span>
+            <span class="cr-message__text">Message that takes 2 lines to explain and goes on</span>
+            <span class="cr-message__close material-symbols-rounded" aria-hidden="true">close</span>
+          </div>
+          <div class="cr-snackbar">
+            <span class="cr-badge cr-badge--tr">12</span>
+            <span>A thing happened</span>
+          </div>
+        </div>
+      </div>
+    </figure>
+
+    <!-- 8px -->
+    <h3 class="bdt-step__title">8px</h3>
+    <p class="bdt-section__desc">An 8px radius is used for elements often nested inside others, like buttons.</p>
+    <figure class="cr-fig" aria-hidden="true">
+      <span class="cr-anno cr-anno--8">
+        <span class="cr-anno__label">8 corner radius</span>
+        <span class="cr-anno__line"></span>
+      </span>
+      <div class="cr-btn cr-btn--demo">
+        <span class="cr-badge cr-badge--tl">8</span>
+        Label
+      </div>
+    </figure>
+
+    <!-- Nested components -->
+    <h3 class="bdt-subsection__title">Nested components</h3>
+    <p class="bdt-section__desc">
+      For components with a default corner radius of 12px, their corner radius can be set to 8px when nested inside
+      another component. This subtly creates balance with the parent component.
+    </p>
+    <div class="cr-nested">
+      <figure class="cr-nested__item">
+        <div class="cr-fig cr-fig--phone">
+          <div class="cr-phone">
+            <div class="cr-phone__status"><span>12:30</span><span>&#9655; &#9650; &#9474; 100%</span></div>
+            <div class="cr-phone__bar"><span class="material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="cr-phone__title">Documents</span><span class="cr-phone__help">?</span></div>
+            <div class="cr-banner">
+              <span class="cr-badge cr-badge--tr">12</span>
+              <span class="cr-banner__icon material-symbols-rounded" aria-hidden="true">warning</span>
+              <span>You have 2 expiring documents</span>
+            </div>
+            <p class="cr-phone__section">Driver</p>
+            <div class="cr-phone__row">
+              <span class="cr-phone__avatar"></span>
+              <span class="cr-phone__rowtext"><strong>Drivers license</strong><em>Expires 8/12/2025</em></span>
+              <span class="cr-phone__action">Update</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="cr-caption">Default 12px corner radius</figcaption>
+        <p class="cr-note"><span class="cr-note__num">12</span> default corner radius</p>
+      </figure>
+
+      <figure class="cr-nested__item">
+        <div class="cr-fig cr-fig--phone">
+          <div class="cr-phone">
+            <div class="cr-phone__status"><span>12:30</span><span>&#9655; &#9650; &#9474; 100%</span></div>
+            <div class="cr-phone__bar"><span class="material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="cr-phone__title">Documents</span><span class="cr-phone__help">?</span></div>
+            <div class="cr-parent">
+              <span class="cr-badge cr-badge--tr">12</span>
+              <h4 class="cr-parent__title">Vehicle Insurance</h4>
+              <p class="cr-parent__sub">Progressive gold plan</p>
+              <div class="cr-banner cr-banner--nested">
+                <span class="cr-badge cr-badge--tr">8</span>
+                <span class="cr-banner__icon material-symbols-rounded" aria-hidden="true">warning</span>
+                <span>Expired. Update your plan to drive</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="cr-caption">Nested 8px corner radius</figcaption>
+        <p class="cr-note"><span class="cr-note__num">12</span> corner radius — parent component</p>
+        <p class="cr-note"><span class="cr-note__num">8</span> corner radius — when nested inside a component with corner radius</p>
+      </figure>
+    </div>
+
+    <!-- 4px -->
+    <h3 class="bdt-step__title">4px</h3>
+    <figure class="cr-fig" aria-hidden="true">
+      <div class="cr-resto">
+        <div class="cr-resto__media">
+          <span class="cr-resto__logo">Uber Eats</span>
+        </div>
+        <h4 class="cr-resto__name">4505 Burgers &amp; BBQ</h4>
+        <p class="cr-resto__meta">$$ &middot; Burger &middot; American &middot; BBQ</p>
+        <div class="cr-resto__badges">
+          <span class="cr-pill">20-25 min</span>
+          <span class="cr-pill">4.4 (104)</span>
+          <span class="cr-pill">$0 Delivery fee</span>
+        </div>
+      </div>
+    </figure>
+    <p class="bdt-section__desc">
+      The radius value of 4 is primarily used on small components like badges.
+    </p>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/styles/layout-grids-building">&#8592; Building layouts</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/styles/corner-radius-token-mapping">Token mapping &#8594;</a>
+  </nav>
+
+</article>

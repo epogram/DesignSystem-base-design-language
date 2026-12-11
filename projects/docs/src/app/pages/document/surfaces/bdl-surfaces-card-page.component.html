@@ -1,0 +1,1314 @@
+<article class="bdt-page crd">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Surfaces</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Card</h1>
+    </div>
+    <p class="bdt-lead">
+      A card is a contained unit of information related to a topic. In the context of messaging,
+      they can communicate a state within a feed of cards.
+    </p>
+    <nav
+      class="bdt-tab-bar"
+      aria-label="Card sections">
+      <span
+        class="bdt-tab bdt-tab--active"
+        aria-current="page"
+        >Usage</span
+      >
+      <span class="bdt-tab">Specs</span>
+      <span class="bdt-tab">Status &amp; resources</span>
+    </nav>
+  </header>
+
+  <!-- Hero — Oren's Shop card on a dark map-pattern surface -->
+  <div
+    class="crd-hero"
+    aria-hidden="true">
+    <div class="crd-hero__panel"></div>
+    <div class="crd-card crd-card--oren">
+      <p class="crd-card__title">Oren's Shop</p>
+      <div class="crd-seg">
+        <span class="crd-seg__opt"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >shopping_cart</span
+          >
+          Delivery</span
+        >
+        <span class="crd-seg__opt"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >directions_run</span
+          >
+          Pickup</span
+        >
+        <span class="crd-seg__opt crd-seg__opt--active"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >redeem</span
+          >
+          Gift</span
+        >
+      </div>
+      <div class="crd-card__art">
+        <span class="crd-card__gift crd-card__gift--back"></span>
+        <span class="crd-card__gift crd-card__gift--red"></span>
+        <span class="crd-card__gift crd-card__gift--white"><i></i><i></i></span>
+        <span class="crd-card__leaf"></span>
+        <span class="crd-card__heart">&#10084;</span>
+      </div>
+      <div class="crd-li">
+        <span class="crd-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >person</span
+          ></span
+        ><span>Maria</span>
+      </div>
+      <div class="crd-li">
+        <span class="crd-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >location_on</span
+          ></span
+        ><span
+          ><strong>Dolorium Arcade</strong><br /><span class="crd-muted"
+            >San Francisco, CA</span
+          ></span
+        >
+      </div>
+      <span class="crd-btn crd-btn--ghost"
+        ><span
+          class="material-symbols-rounded"
+          aria-hidden="true"
+          >edit</span
+        >
+        Edit details</span
+      >
+    </div>
+    <div class="crd-hero__panel"></div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Playing card</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="crd-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+
+    <h3 class="bdt-subsection__title">Layer cake</h3>
+    <p class="bdt-section__desc">
+      A card is made of layers stacked vertically like a layer cake, and these layers are grouped
+      into tiers.
+    </p>
+
+    <div class="crd-figure crd-layercake">
+      <div
+        class="crd-stack"
+        aria-hidden="true">
+        <span class="crd-candles"><i></i><i></i><i></i></span>
+        <span class="crd-stack__l crd-stack__l--1">Fixed tier</span>
+        <span class="crd-stack__l crd-stack__l--2">Artwork tier &#8645;</span>
+        <span class="crd-stack__l crd-stack__l--3">Custom tier</span>
+        <span class="crd-stack__l crd-stack__l--4">Button tier</span>
+      </div>
+      <div
+        class="crd-cakecard"
+        aria-hidden="true">
+        <span class="crd-candles"><i></i><i></i><i></i></span>
+        <div class="crd-stack__card">
+          <span class="crd-stack__row">Eyebrow</span>
+          <span class="crd-stack__row">Heading</span>
+          <span class="crd-stack__row">$ Currency</span>
+          <span class="crd-stack__row">Paragraph</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Order</h3>
+    <p class="bdt-section__desc">
+      The fixed tier comes first, followed by the custom tier and the button tier. The Media tier
+      can be moved above, below, and between the other tiers.
+    </p>
+    <p class="bdt-section__desc">
+      Layers within all tiers can be turned on and off. The layer order in the fixed tier can not be
+      moved around. Inside the custom tier, the layers can change order, and custom code can also be
+      added.
+    </p>
+
+    <div class="crd-figure crd-order">
+      <div class="crd-order__tier">
+        <ol class="crd-order__list">
+          <li>
+            <span class="crd-order__n">1</span><span class="crd-box">Eyebrow + close button</span>
+          </li>
+          <li>
+            <span class="crd-order__n">2</span
+            ><span class="crd-box">Logo <em>Artwork trailing</em></span>
+          </li>
+          <li><span class="crd-order__n">3</span><span class="crd-box">Headline</span></li>
+          <li><span class="crd-order__n">4</span><span class="crd-box">$ Currency</span></li>
+          <li><span class="crd-order__n">5</span><span class="crd-box">Paragraph</span></li>
+        </ol>
+        <div class="crd-order__note">
+          <strong>Fixed tier</strong
+          ><span>Layers in this tier have a fixed order that may not be moved around.</span>
+        </div>
+      </div>
+      <div class="crd-order__tier">
+        <span class="crd-box crd-box--pill">Media &#8645;</span>
+        <div class="crd-order__note">
+          <strong>Media tier</strong
+          ><span>May be slotted above, below and in between other tiers.</span>
+        </div>
+      </div>
+      <div class="crd-order__tier">
+        <div class="crd-box crd-box--col">
+          <span>Progress bar</span><span>List</span><span>Tags</span><span>Custom element</span>
+        </div>
+        <div class="crd-order__note">
+          <strong>Custom tier</strong
+          ><span>Layer order may be moved around. Custom code can be added here.</span>
+        </div>
+      </div>
+      <div class="crd-order__tier">
+        <span class="crd-box">Button</span>
+        <div class="crd-order__note">
+          <strong>Button tier</strong><span>Currently supports 1 button.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="crd-dodont">
+      <div class="crd-dodont__item crd-dodont__item--do">
+        <div
+          class="crd-card crd-card--promo"
+          aria-hidden="true">
+          <span class="crd-eyebrow">Promotions</span>
+          <strong class="crd-card__title">$5.50 extra for a 3-trip series</strong>
+          <span class="crd-muted"
+            >11 AM - 1 PM &#183; Start your first trip in the outlined zone</span
+          >
+          <span class="crd-tags"
+            ><span>Mission</span><span>Castro</span><span>2x</span><span>Promo</span></span
+          >
+          <span class="crd-thumb crd-thumb--map crd-thumb--wide"></span>
+          <span class="crd-btn">Remind me</span>
+        </div>
+        <p class="crd-dodont__tag crd-dodont__tag--do">&#10003; Do</p>
+        <p class="bdt-section__desc">
+          Stack tiers and layers in proper order to ensure cohesive content lockup across cards.
+        </p>
+      </div>
+      <div class="crd-dodont__item crd-dodont__item--dont">
+        <div
+          class="crd-card crd-card--promo crd-card--promo-bad"
+          aria-hidden="true">
+          <span class="crd-eyebrow">Promotions</span>
+          <span class="crd-tags"
+            ><span>Mission</span><span>Castro</span><span>2x</span><span>Promo</span></span
+          >
+          <span class="crd-btn">Remind me</span>
+          <strong class="crd-card__title">$5.50 extra for a 3-trip series</strong>
+          <span class="crd-muted"
+            >11 AM - 1 PM &#183; Start your first trip in the outlined zone</span
+          >
+          <span class="crd-thumb crd-thumb--map crd-thumb--wide"></span>
+        </div>
+        <p class="crd-dodont__tag crd-dodont__tag--dont">&#10005; Don't</p>
+        <p class="bdt-section__desc">
+          Customize the order of items in the fixed tier (Eyebrow, Headline, paragraph&#8230;) to
+          ensure a cohesive content lockup across cards.
+        </p>
+      </div>
+    </div>
+
+    <div class="bdt-callout">
+      There is no minimum requirement, but a card usually needs a heading and a paragraph to feel
+      like a card. The card component is highly flexible and can be customized to meet the needs of
+      the content it presents.
+    </div>
+
+    <h3 class="bdt-subsection__title">Fixed tier</h3>
+    <p class="bdt-section__desc">
+      Layers within the Fixed tier can be turned on and off but their order is Fixed. You can turn
+      on an eyebrow with or without an icon, logo (PNG or SVG), headline, currency, paragraph,
+      trailing artwork, and a close button.
+    </p>
+
+    <div class="crd-figure crd-fixed">
+      <div
+        class="crd-card crd-card--fixed"
+        aria-hidden="true">
+        <div class="crd-fixed__row">
+          <span class="crd-tag-l">Eyebrow</span><span class="crd-x">&#10005;</span>
+        </div>
+        <div class="crd-fixed__row">
+          <span class="crd-tag-l">Logo</span><span class="crd-logo">&#127981;</span>
+        </div>
+        <div class="crd-fixed__row crd-fixed__row--hl">
+          <span class="crd-tag-l">Headline</span><strong>We ignite opportunity</strong>
+        </div>
+        <div class="crd-fixed__row crd-fixed__row--hl">
+          <span class="crd-tag-l">Currency</span><span class="crd-cur">$1234</span>
+        </div>
+        <div class="crd-fixed__row">
+          <span class="crd-tag-l">Paragraph</span
+          ><span class="crd-muted">By setting the world in motion.</span>
+        </div>
+      </div>
+      <ul class="crd-callouts">
+        <li>Close button</li>
+        <li>Artwork trailing</li>
+        <li>icon</li>
+      </ul>
+    </div>
+
+    <h3 class="bdt-subsection__title">Media tier</h3>
+    <p class="bdt-section__desc">
+      Four media types are supported: photo, illustration, video, or carousel. Within each type,
+      there are small and medium variants.
+    </p>
+    <p class="bdt-section__desc">
+      An optional action can be overlayed on top media for all types except the carousel.
+    </p>
+    <p class="bdt-section__desc">
+      Media can span horizontally at full bleed or inset. The media tier may be ordered above, in
+      the middle, or below other tiers.
+    </p>
+
+    <div class="crd-figure crd-media">
+      <figure class="crd-media__item">
+        <span class="crd-thumb crd-thumb--photo"></span>
+        <figcaption>Photo</figcaption>
+      </figure>
+      <figure class="crd-media__item">
+        <span class="crd-thumb crd-thumb--illu"></span>
+        <figcaption>Illustration</figcaption>
+      </figure>
+      <figure class="crd-media__item">
+        <span class="crd-thumb crd-thumb--carousel"></span>
+        <figcaption>Carousel</figcaption>
+      </figure>
+      <figure class="crd-media__item">
+        <span class="crd-thumb crd-thumb--video"
+          ><span class="crd-play"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >play_circle</span
+            ></span
+          ></span
+        >
+        <figcaption>Video</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Custom tier</h3>
+    <p class="bdt-section__desc">
+      You can turn on tags, list items, and a progress bar inside the custom tier. The layer order
+      can change, and custom code can also be added.
+    </p>
+
+    <div class="crd-figure crd-custom">
+      <figure class="crd-custom__item">
+        <span class="crd-tags"
+          ><span>Mission</span><span>Castro</span><span>Haight</span><span>Dogpath</span
+          ><span>Outersunset</span><span>SOMA</span><span>Tenderloin</span></span
+        >
+        <figcaption>Tags</figcaption>
+      </figure>
+      <figure class="crd-custom__item">
+        <div class="crd-box crd-box--list">
+          <span
+            ><span class="crd-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >pedal_bike</span
+              ></span
+            >Trips (19)<b>$156.06</b></span
+          >
+          <span
+            ><span class="crd-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >payments</span
+              ></span
+            >Promotions<b>$80.00</b></span
+          >
+          <span
+            ><span class="crd-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >paid</span
+              ></span
+            >Tips (3)<b>$40.15</b></span
+          >
+          <span class="crd-box--list-total">Total<b>$268.21</b></span>
+        </div>
+        <figcaption>Compact lists</figcaption>
+      </figure>
+      <figure class="crd-custom__item">
+        <div class="crd-box crd-progress">
+          <span class="crd-progress__bar"></span
+          ><span class="crd-muted">8 points away to your next reward</span>
+        </div>
+        <figcaption>Progress</figcaption>
+      </figure>
+      <figure class="crd-custom__item">
+        <div class="crd-box crd-box--empty"></div>
+        <figcaption>Custom code</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Button tier</h3>
+    <p class="bdt-section__desc">
+      The button tier supports one action. A button can be aligned left, center, or span the entire
+      width. Buttons can be pill-shaped or full-width rectangular. You can also, of course, have a
+      card without a button.
+    </p>
+
+    <div class="crd-figure crd-buttons">
+      <figure class="crd-buttons__item">
+        <span class="crd-align crd-align--lead"></span><span class="crd-btn">Pill button</span>
+        <figcaption>Leading</figcaption>
+      </figure>
+      <figure class="crd-buttons__item">
+        <span class="crd-align"></span><span class="crd-btn crd-btn--center">Pill button</span>
+        <figcaption>Center</figcaption>
+      </figure>
+      <figure class="crd-buttons__item">
+        <span class="crd-align"></span><span class="crd-btn crd-btn--full">Rectangular</span>
+        <figcaption>Center full width</figcaption>
+      </figure>
+    </div>
+    <p class="bdt-section__desc">For rectangular buttons only. Avoid full-width pill buttons.</p>
+
+    <h3 class="bdt-subsection__title">Card with backgrounds</h3>
+    <p class="bdt-section__desc">
+      Artwork as the entire background of a card is available for all card configurations. Search
+      for <code>artwork background</code> in the Base Figma library. This card should be used
+      sparingly and with particular attention to ensuring the text is legible. Text and graphics
+      must pass accessibility contrast standards and work in dark mode. Test that your background
+      photo has enough space for text to be legible when localized.
+    </p>
+    <p class="bdt-section__desc">
+      Add a stroke around the card if your background artwork is white; otherwise, leave it off.
+      Shadows should not be added to cards.
+    </p>
+
+    <div class="crd-figure crd-bgfig">
+      <div
+        class="crd-card crd-card--bg"
+        aria-hidden="true">
+        <span class="crd-card__bgtitle">Easy Korean noodles recipe</span>
+        <span class="crd-card__bgmeta">7 ingredients &#183; 30 min</span>
+      </div>
+      <p class="crd-anno">
+        Test that text is legible over artwork when localized and in dark mode.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Usage ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use a card to present related information on a single topic. Cards can serve as a teaser for
+      an experience to follow.
+    </p>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <p class="bdt-section__desc">
+      A card displaying a heatmap of popular spots on a map can lead users to a full map view or a
+      detail page. Alternatively, cards can be used to display a simple message without a
+      destination.
+    </p>
+
+    <h3 class="bdt-subsection__title">Card versus list item</h3>
+    <p class="bdt-section__desc">
+      Cards are an artifact of the skeuomorphic design days modeled after physical playing cards in
+      the real world. As the pattern has become more familiar over the years, cards require fewer
+      visual affordance cues, like containers and drop shadows, to be recognized as a card. This
+      leads to moments where a card and a list have similar qualities, but in general, lists and
+      cards identify in certain understandable ways.
+    </p>
+
+    <h4 class="crd-h4">List items with horizontal cells</h4>
+    <p class="bdt-section__desc">
+      First, list items often have cells of information arranged horizontally by side.
+    </p>
+    <p class="bdt-section__desc">
+      List items are often stacked on top of one another to make it easy for the eye to scan a
+      series of labels or icons and find what they need. They take up less space on the screen than
+      a card, so they are ideal for contexts like search results, settings, and more.
+    </p>
+
+    <div class="crd-figure">
+      <div
+        class="crd-listrow"
+        aria-hidden="true">
+        <span class="crd-listrow__sq"></span><span class="crd-skel crd-skel--40"></span
+        ><span class="crd-skel crd-skel--30"></span>
+      </div>
+      <div class="crd-dim">
+        <span class="crd-dim__line"></span
+        ><span class="crd-dim__label">Cells horizontally arranged</span
+        ><span class="crd-dim__line"></span>
+      </div>
+    </div>
+
+    <p class="crd-anno crd-anno--good">&#9673; Easier to scan quickly</p>
+    <div class="crd-figure">
+      <div
+        class="crd-card crd-card--list"
+        aria-hidden="true">
+        <strong class="crd-card__title">All topics</strong>
+        <div class="crd-li">
+          <span class="crd-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >build</span
+            ></span
+          ><span>Trip issues and adjustments</span>
+        </div>
+        <div class="crd-li">
+          <span class="crd-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >info</span
+            ></span
+          ><span>Using the app</span>
+        </div>
+        <div class="crd-li">
+          <span class="crd-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >edit_note</span
+            ></span
+          ><span>Signing up</span>
+        </div>
+        <div class="crd-li">
+          <span class="crd-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chat</span
+            ></span
+          ><span>Feedback</span>
+        </div>
+        <div class="crd-li">
+          <span class="crd-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >warning</span
+            ></span
+          ><span>Accessability</span>
+        </div>
+        <div class="crd-li">
+          <span class="crd-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >shield</span
+            ></span
+          ><span>Safety and security</span>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="crd-h4">Card with vertical cells</h4>
+    <p class="bdt-section__desc">
+      Cards usually have cells of information stacked vertically like a layer cake, thus resembling
+      an actual playing card in size and shape. They usually have more content and occupy more space
+      on a screen, so fewer of them may fit in a viewport on smaller screens. Lists can also be
+      nested inside cards.
+    </p>
+    <p class="bdt-section__desc">
+      Card layouts allow more dynamic media like videos and tag clouds to be stacked, whereas list
+      items mostly support labels paired with images and simple controls.
+    </p>
+    <p class="bdt-section__desc">
+      The cards' shape allows them to be stacked, scrolled, arranged in a grid, and more.
+    </p>
+
+    <div class="crd-figure">
+      <div
+        class="crd-card crd-card--vcells"
+        aria-hidden="true">
+        <span class="crd-skel crd-skel--40"></span>
+        <span class="crd-skel crd-skel--70"></span>
+        <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span>
+        <span class="crd-btn crd-btn--sm">&nbsp;</span>
+      </div>
+      <span class="crd-dim crd-dim--v"
+        ><span class="crd-dim__line"></span
+        ><span class="crd-dim__label">Cells vertically stacked</span
+        ><span class="crd-dim__line"></span
+      ></span>
+    </div>
+
+    <div
+      class="crd-grid8"
+      aria-hidden="true">
+      @for (n of [1, 2, 3, 4, 5, 6, 7, 8]; track n) {
+        <div class="crd-gridcard">
+          <span class="crd-skel crd-skel--50"></span><span class="crd-thumb crd-thumb--photo"></span
+          ><span class="crd-btn crd-btn--sm">&nbsp;</span>
+        </div>
+      }
+    </div>
+
+    <table
+      class="bdt-table crd-table"
+      aria-label="Card versus list item">
+      <thead>
+        <tr>
+          <th>Cards</th>
+          <th>Lists</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>For browsing dynamic content and more, often in a feed or grid</td>
+          <td>For search results, settings, navigating, and more</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Figma Component Usage</h3>
+    <h4 class="crd-h4">Pre-constructed</h4>
+    <p class="bdt-section__desc">
+      We offer several "grab and go" cards that you pull from the Figma library and use immediately.
+    </p>
+
+    <div
+      class="crd-figure crd-preconstructed"
+      aria-hidden="true">
+      <figure class="crd-preconstructed__item">
+        <div class="crd-card crd-card--pc">
+          <div class="crd-pc__head">
+            <span class="crd-pc__text"
+              ><strong>Heading</strong><span class="crd-muted">Paragraph</span></span
+            ><span class="crd-pc__badge"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >school</span
+              ></span
+            >
+          </div>
+          <span class="crd-btn crd-btn--sm">Button</span>
+        </div>
+        <figcaption>Artwork trailing</figcaption>
+      </figure>
+      <figure class="crd-preconstructed__item">
+        <div class="crd-card crd-card--pc">
+          <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span>
+          <strong>Heading</strong><span class="crd-muted">Paragraph</span>
+          <span class="crd-btn crd-btn--sm">Button</span>
+        </div>
+        <figcaption>Media top</figcaption>
+      </figure>
+      <figure class="crd-preconstructed__item">
+        <div class="crd-card crd-card--pc">
+          <strong>Heading</strong><span class="crd-muted">Paragraph</span>
+          <span class="crd-thumb crd-thumb--photo crd-thumb--wide"
+            ><span class="crd-play"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >play_circle</span
+              ></span
+            ></span
+          >
+          <span class="crd-btn crd-btn--sm">Button</span>
+        </div>
+        <figcaption>Media middle</figcaption>
+      </figure>
+      <figure class="crd-preconstructed__item">
+        <div class="crd-card crd-card--pc">
+          <strong>Heading</strong><span class="crd-muted">Paragraph</span>
+          <span class="crd-btn crd-btn--sm">Button</span>
+          <div class="crd-pc__head crd-pc__head--media">
+            <span class="crd-pc__text"
+              ><strong>Safety</strong><span class="crd-muted">This is the first card</span></span
+            ><span class="crd-pc__badge"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >shield</span
+              ></span
+            >
+          </div>
+        </div>
+        <figcaption>Media bottom</figcaption>
+      </figure>
+      <figure class="crd-preconstructed__item">
+        <div class="crd-card crd-card--bg crd-card--pcbg">
+          <span class="crd-card__bgtitle">Heading</span>
+          <span class="crd-card__bgmeta">Paragraph</span>
+          <span class="crd-btn crd-btn--sm">Button</span>
+        </div>
+        <figcaption>Artwork background</figcaption>
+      </figure>
+    </div>
+
+    <h4 class="crd-h4">Build your own</h4>
+    <div class="crd-twoup crd-twoup--build">
+      <div class="crd-figure">
+        <div
+          class="crd-figma"
+          aria-hidden="true">
+          <div class="crd-figma__bar">
+            <span class="crd-figma__dot"></span>Card element &#183; Lin&#8230;<span
+              class="crd-figma__tools"
+              >&#8645; &#8943;</span
+            >
+          </div>
+          <dl class="crd-figma__props">
+            <div>
+              <dt>Class</dt>
+              <dd>Eyebrow</dd>
+            </div>
+            <div>
+              <dt>Layout</dt>
+              <dd>Icon leading</dd>
+            </div>
+            <div>
+              <dt>State</dt>
+              <dd>Enabled</dd>
+            </div>
+          </dl>
+          <p class="crd-figma__meta">module, card</p>
+        </div>
+      </div>
+      <div>
+        <p class="bdt-section__desc">
+          If pre-constructed cards don't fit your use case, you are welcome to stack individual
+          elements of a card, like a custom layer cake, to make your own custom cards. Be mindful of
+          ordering rules defined in <em>usage</em>.
+        </p>
+        <p class="bdt-section__desc">Search for <code>card element</code> in the library.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Behavior ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      The behavior of a card will depend on its context. Cards can exist alone, in a feed, a grid, a
+      carousel, layered on top of one another in a stack, and more. Usually, a card takes users to a
+      single destination or allows for a single action.
+    </p>
+    <p class="bdt-section__desc">Tapping the dismiss button on a card will remove it from view.</p>
+
+    <h3 class="bdt-subsection__title">Stand-alone versus feed cards</h3>
+    <p class="bdt-section__desc">
+      A card can be <em>isolated</em> as a stand-alone card mixed in with a variety of other
+      components or in a <em>feed</em> with other cards. This context dictates the card's behavior
+      and style.
+    </p>
+
+    <div class="crd-twoup">
+      <div>
+        <div
+          class="crd-phone"
+          aria-hidden="true">
+          <div class="crd-phone__status">9:41</div>
+          <div class="crd-card crd-card--iso">
+            <strong class="crd-card__title">Floral Boutique</strong>
+            <div class="crd-seg">
+              <span class="crd-seg__opt crd-seg__opt--active">&#128722; Delivery</span
+              ><span class="crd-seg__opt">&#127939; Pickup</span>
+            </div>
+            <span class="crd-thumb crd-thumb--map"></span>
+            <span class="crd-muted">Dolores park</span>
+            <strong>Personalize your gift</strong>
+            <span class="crd-muted">Add details and a personal message to your gift</span>
+            <span class="crd-btn crd-btn--full">Get started</span>
+            <div class="crd-li"><span>Spring Bouquet</span><b>$11.45</b></div>
+            <span class="crd-btn crd-btn--full crd-btn--dark">Next &#183; $24.50</span>
+          </div>
+        </div>
+        <p class="crd-cap">
+          <strong>Isolated</strong> — Isolated cards are inset with a corner radius, so they stand
+          out from the rest of the content on the page. If the card background is white, they have a
+          2 border that will allow the artwork to define the card edge.
+        </p>
+      </div>
+      <div>
+        <div
+          class="crd-phone"
+          aria-hidden="true">
+          <div class="crd-phone__status">9:41</div>
+          <strong class="crd-card__title">Explore</strong>
+          <span class="crd-eyebrow">Uber Presents</span>
+          <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span>
+          <div class="crd-feedrow">
+            <strong>Paul Van Dyk</strong
+            ><span class="crd-muted">Fri, Jul 12 &#183; 8:30 PM &#183; SAP Center</span
+            ><span class="crd-btn crd-btn--sm">Reserve tickets</span>
+          </div>
+          <span class="crd-feed-divider"></span>
+          <strong>Trending near you</strong>
+          <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span>
+        </div>
+        <p class="crd-cap">
+          <strong>Feed</strong> — A feed is multiple cards stacked in a long scrolling view. Cards
+          in a feed view are full-width to allow more content and have a <em>module divider</em> to
+          separate individual cards.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Carousel Cards</h3>
+    <p class="bdt-section__desc">
+      A carousel allows either a sneak peek of the next card or use page controls to indicate more
+      cards.
+    </p>
+
+    <h4 class="crd-h4">Carousels with peeking cards</h4>
+    <div
+      class="crd-figure crd-carousel"
+      aria-hidden="true">
+      <div class="crd-dim crd-dim--accent">
+        <span class="crd-dim__line"></span><span class="crd-dim__label">container width</span
+        ><span class="crd-dim__line"></span>
+      </div>
+      <div class="crd-carousel__track">
+        <div class="crd-card crd-card--peek">
+          <span class="crd-eyebrow">Eyebrow</span
+          ><span>Your driver completed over 3,000 5-star trips</span
+          ><span class="crd-btn crd-btn--sm">Button</span>
+        </div>
+        <div class="crd-card crd-card--peek crd-card--peeknext">
+          <span class="crd-eyebrow">Eyebrow</span
+          ><span>Your driver has recieved 68 compliments</span
+          ><span class="crd-btn crd-btn--sm">Button</span>
+        </div>
+      </div>
+      <p class="crd-anno">card peek = 16 &#183; gutter = 16</p>
+    </div>
+
+    <h4 class="crd-h4">Carousels 100% width</h4>
+    <p class="bdt-section__desc">
+      The default width of a carousel card equals the container width minus 32, 16 for space on
+      either side of the card, and 16 for the next card peeking. These metrics can be customized to
+      fit different content.
+    </p>
+    <div
+      class="crd-figure crd-carousel"
+      aria-hidden="true">
+      <div class="crd-carousel__track">
+        <div class="crd-card crd-card--peek">
+          <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span><span>Local spots</span>
+        </div>
+        <div class="crd-card crd-card--peek crd-card--peeknext">
+          <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span><span>Kids parks</span>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="crd-h4">Carousels 50% width</h4>
+    <p class="bdt-section__desc">
+      The width may be customized to fit the content. This is an example of cards set to 50% of the
+      minus the spacing and card peek.
+    </p>
+
+    <h4 class="crd-h4">Carousels with page controls</h4>
+    <div
+      class="crd-figure"
+      aria-hidden="true">
+      <div class="crd-card crd-card--iso crd-card--center">
+        <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span>
+        <strong>Doja Cat Planet Her Tour</strong>
+        <span class="crd-muted"
+          >Fri, July 2, 8:30 &#183; 12:30 PM &#183; 525 W. Santa Clara St. 95113 San Jose</span
+        >
+        <span class="crd-btn crd-btn--full">Reserve tickets</span>
+        <span class="crd-dots"><i></i><i></i><i class="is-on"></i><i></i><i></i></span>
+      </div>
+    </div>
+
+    <h4 class="crd-h4">Can page controls and a sneak peek of the next card coexist?</h4>
+    <p class="bdt-section__desc">
+      Pick one or the other. For peeking cards, there is no need to add pagination. The affordance
+      to see more is the peeking card. It may feel tempting to include both, but too many
+      affordances can create confusion and clutter.
+    </p>
+
+    <div class="crd-dodont">
+      <div class="crd-dodont__item">
+        <p class="crd-dodont__tag crd-dodont__tag--do">&#10003; Do</p>
+        <p class="bdt-section__desc">
+          Do use a sneak peek of the next card to indicate more cards.
+        </p>
+      </div>
+      <div class="crd-dodont__item">
+        <p class="crd-dodont__tag crd-dodont__tag--dont">&#10005; Don't</p>
+        <p class="bdt-section__desc">
+          Don't use a sneak peek of the next card, in addition to page controls, to indicate more
+          cards. Choose one or the other.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="crd-h4">When is pagination placed inside the card and outside of the card?</h4>
+    <p class="bdt-section__desc">
+      The placement of the pagination will dictate the interaction and which part of the experience
+      scrolls.
+    </p>
+    <p class="bdt-section__desc">
+      When page controls are <em>outside the card</em>, the card container scrolls sliding over the
+      next card. When page controls are placed <em>inside the card</em>, the content scrolls within,
+      but the card itself will not slide over.
+    </p>
+    <p class="bdt-section__desc">
+      For a prototype demonstrating the different interactions, see the guidelines for
+      <em>Page controls</em>.
+    </p>
+  </section>
+
+  <!-- ── States ──────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="states-heading">
+    <h2
+      id="states-heading"
+      class="bdt-section__title">
+      States
+    </h2>
+    <dl class="crd-states">
+      <div class="crd-states__row">
+        <span
+          class="crd-card crd-state crd-state--loading"
+          aria-hidden="true"
+          ><span class="crd-skel crd-skel--40"></span><span class="crd-skel crd-skel--70"></span
+        ></span>
+        <div>
+          <dt>Loading</dt>
+          <dd>All elements in the card become a <code>PlaceholderShimmer</code>.</dd>
+        </div>
+      </div>
+      <div class="crd-states__row">
+        <span
+          class="crd-card crd-state"
+          aria-hidden="true"
+          ><strong>Heading</strong><span class="crd-muted">Paragraph</span></span
+        >
+        <div>
+          <dt>Enabled</dt>
+          <dd>
+            The card container is <code>backgroundPrimary</code> with a 2
+            <code>borderOpaque</code> outline.
+          </dd>
+        </div>
+      </div>
+      <div class="crd-states__row">
+        <span
+          class="crd-card crd-state crd-state--hover"
+          aria-hidden="true"
+          ><strong>Heading</strong><span class="crd-muted">Paragraph</span></span
+        >
+        <div>
+          <dt>Hover</dt>
+          <dd>The entire card receives a 4% <code>black overlay</code>.</dd>
+        </div>
+      </div>
+      <div class="crd-states__row">
+        <span
+          class="crd-card crd-state crd-state--pressed"
+          aria-hidden="true"
+          ><strong>Heading</strong><span class="crd-muted">Paragraph</span></span
+        >
+        <div>
+          <dt>Pressed</dt>
+          <dd>The entire card receives a 8% <code>black overlay</code>.</dd>
+        </div>
+      </div>
+      <div class="crd-states__row">
+        <span
+          class="crd-card crd-state crd-state--focus"
+          aria-hidden="true"
+          ><strong>Heading</strong><span class="crd-muted">Paragraph</span></span
+        >
+        <div>
+          <dt>Focus</dt>
+          <dd>
+            The card container is <code>backgroundPrimary</code> with a 3
+            <code>borderAccent</code> outline.
+          </dd>
+        </div>
+      </div>
+      <div class="crd-states__row">
+        <span
+          class="crd-card crd-state crd-state--selected"
+          aria-hidden="true"
+          ><strong>Heading</strong><span class="crd-muted">Paragraph</span></span
+        >
+        <div>
+          <dt>Selected</dt>
+          <dd>
+            The card container is <code>backgroundPrimary</code> with a 3
+            <code>borderSelected</code> outline.
+          </dd>
+        </div>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ── Tap targets ─────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="tap-heading">
+    <h2
+      id="tap-heading"
+      class="bdt-section__title">
+      Tap targets
+    </h2>
+    <p class="bdt-section__desc">
+      Keep the card simple and focused on a single topic with a single destination when possible.
+    </p>
+    <div class="bdt-callout">
+      Avoid placing too many tap targets within a card to different destinations.
+    </div>
+
+    <div class="crd-twoup">
+      <figure class="crd-tapfig">
+        <div
+          class="crd-card crd-card--tap"
+          aria-hidden="true">
+          <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span
+          ><strong>Painted Ladies</strong
+          ><span class="crd-muted">&#9733;&#9733;&#9733;&#9733;&#9734; (314) on Yelp</span>
+        </div>
+        <figcaption>Whole card</figcaption>
+      </figure>
+      <figure class="crd-tapfig">
+        <div
+          class="crd-card crd-card--iso"
+          aria-hidden="true">
+          <strong>Personalize your gift</strong
+          ><span class="crd-muted">Add details and a personal message to your gift</span
+          ><span class="crd-btn crd-btn--tap">Get started</span>
+        </div>
+        <figcaption>Explicit tap target</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── Wrapping and truncation ─────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      By default, content starts to truncate after a certain number of lines as follows:
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Default truncation per layer">
+      <thead>
+        <tr>
+          <th>Eyebrow</th>
+          <th>Heading</th>
+          <th>Paragraph</th>
+          <th>Currency</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1 line</td>
+          <td>4 lines</td>
+          <td>Multiple lines</td>
+          <td>1 line</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="bdt-section__desc">
+      But the number of lines can be set to 0 if no truncation is desired. It's recommended that
+      cards fit vertically within 80% of the viewport. If you have more content, it's recommended to
+      live on a detailed page. Don't add vertical scrolling within a card if the content is too
+      long.
+    </p>
+  </section>
+
+  <!-- ── Breakpoints ─────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="bp-heading">
+    <h2
+      id="bp-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <p class="bdt-section__desc">
+      Cards work with any of our layout grids but are most commonly placed in our Compact layouts
+      with 16px space between them. Below is an example of how the cards might be laid out for the
+      small, medium, and large breakpoint grids.
+    </p>
+
+    <h3 class="bdt-subsection__title">Feed Cards</h3>
+    <h4 class="crd-h4">Narrow</h4>
+    <p class="bdt-section__desc">
+      For narrow viewports smaller than 600, Feed cards stretch to 100% of the viewport because of
+      their divider. In this example, the image and content inside are inset to span 4 columns of
+      the grid.
+    </p>
+    <figure class="crd-bp crd-bp--magenta">
+      <div class="crd-bp__grid">
+        @for (n of [1, 2, 3, 4]; track n) {
+          <div class="crd-bp__card crd-bp__card--feed">
+            <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span
+            ><strong>Feed card {{ n }}</strong
+            ><span class="crd-muted">Paragraph</span>
+          </div>
+        }
+      </div>
+      <figcaption>Compact Small (320 to 599)</figcaption>
+    </figure>
+
+    <h4 class="crd-h4">Wide</h4>
+    <p class="bdt-section__desc">
+      For viewports 600 and larger, feed cards are laid out in a grid, insets on the images and text
+      are removed, and the dividers are dropped.
+    </p>
+    <p class="bdt-section__desc">
+      Content in this medium example is set to span 4 columns in the grid, but they can span a
+      different number of columns depending on the amount of content in the card.
+    </p>
+    <figure class="crd-bp crd-bp--green">
+      <div class="crd-bp__grid crd-bp__grid--2">
+        @for (n of [1, 2, 3, 4]; track n) {
+          <div class="crd-bp__card">
+            <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span
+            ><strong>Feed card {{ n }}</strong
+            ><span class="crd-muted">Paragraph</span>
+          </div>
+        }
+      </div>
+      <figcaption>Compact Medium Margins off (600-1135)</figcaption>
+    </figure>
+
+    <p class="bdt-section__desc">
+      Content in this large grid example spans 3 columns, so cards fit on one line; feed cards can
+      be gridded to span a different number of columns depending on the card's content.
+    </p>
+    <figure class="crd-bp crd-bp--blue">
+      <div class="crd-bp__grid crd-bp__grid--4">
+        @for (n of [1, 2, 3, 4]; track n) {
+          <div class="crd-bp__card">
+            <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span
+            ><strong>Feed card</strong><span class="crd-muted">Paragraph</span>
+          </div>
+        }
+      </div>
+      <figcaption>Compact Large Margins off (1136-…)</figcaption>
+    </figure>
+
+    <h3 class="bdt-subsection__title">Isolated</h3>
+    <h4 class="crd-h4">Narrow</h4>
+    <p class="bdt-section__desc">
+      The width of isolated cards typically spans all 4 four columns with 16 spacing on either side.
+      They can span fewer columns depending on the amount of content on the card.
+    </p>
+    <figure class="crd-bp crd-bp--magenta">
+      <div class="crd-bp__grid">
+        @for (n of [1, 2, 3, 4]; track n) {
+          <div class="crd-bp__card crd-bp__card--iso">
+            <strong>Isolated card {{ n }}</strong
+            ><span class="crd-muted">Paragraph</span>
+          </div>
+        }
+      </div>
+      <figcaption>Compact Small (320 to 599)</figcaption>
+    </figure>
+
+    <h4 class="crd-h4">Wide</h4>
+    <p class="bdt-section__desc">
+      For larger viewports, 600 and above, isolated cards can be laid out on a grid since there is
+      more real estate.
+    </p>
+    <p class="bdt-section__desc">
+      Content in this medium grid example is set to span 4 columns but can be gridded to span a
+      different number of columns depending on the amount of content in the card.
+    </p>
+    <figure class="crd-bp crd-bp--green">
+      <div class="crd-bp__grid crd-bp__grid--2">
+        @for (n of [1, 2, 3, 4]; track n) {
+          <div class="crd-bp__card crd-bp__card--iso">
+            <strong>Isolated card {{ n }}</strong
+            ><span class="crd-muted">Paragraph</span>
+          </div>
+        }
+      </div>
+      <figcaption>Compact Medium Margins off (600-1135)</figcaption>
+    </figure>
+    <p class="bdt-section__desc">
+      Content in this large grid example spans 3 columns, so cards fit on one line. Isolated cards
+      can be gridded to span a different number of columns depending on the card's content.
+    </p>
+    <figure class="crd-bp crd-bp--blue">
+      <div class="crd-bp__grid crd-bp__grid--4">
+        @for (n of [1, 2, 3, 4]; track n) {
+          <div class="crd-bp__card crd-bp__card--iso">
+            <strong>Isolated card</strong><span class="crd-muted">Paragraph</span>
+          </div>
+        }
+      </div>
+      <figcaption>Compact Large Margins off (1136-…)</figcaption>
+    </figure>
+
+    <h3 class="bdt-subsection__title">Customizations</h3>
+    <h4 class="crd-h4">Color</h4>
+    <p class="bdt-section__desc">
+      Custom background colors are supported. Be sure your type works on top of your chosen
+      background and dark mode works. Cards can also support a background image. See also
+      <em>card with backgrounds</em>.
+    </p>
+    <p class="bdt-section__desc">
+      Button color changes are supported but do so sparingly. See <em>buttons on colors</em> for the
+      full-color specs of the buttons and their various states.
+    </p>
+    <h4 class="crd-h4">Spacing</h4>
+    <p class="bdt-section__desc">
+      The default spacing is provided but can be customized for the content displayed.
+    </p>
+    <h4 class="crd-h4">Text styles</h4>
+    <p class="bdt-section__desc">
+      If you are using a standard white card, content colors should remain the same except for
+      purposeful emphasis (for example, <code>contentAccent</code> / <code>contentPositive</code>.)
+      You may flip the content colors if your card has a different background.
+    </p>
+  </section>
+
+  <!-- ── Examples ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <p class="bdt-section__desc">
+      Cards in product — Uber Explore, Uber Wallet, Eats, and Sustainability — demonstrate isolated
+      and feed cards across narrow and wide layouts.
+    </p>
+    <div
+      class="crd-examples"
+      aria-hidden="true">
+      <div class="crd-phone crd-phone--ex">
+        <div class="crd-phone__status">9:41</div>
+        <strong class="crd-card__title">Discover</strong>
+        <span class="crd-thumb crd-thumb--photo crd-thumb--wide"></span>
+        <div class="crd-card crd-card--iso">
+          <span class="crd-thumb crd-thumb--map"></span><strong>Today's earnings</strong
+          ><span class="crd-cur">$296.21</span>
+        </div>
+        <div class="crd-card crd-card--iso crd-card--alert">
+          <strong>Your card expired</strong
+          ><span class="crd-muted"
+            >Update your card before Friday to prevent errors and missed payments.</span
+          ><span class="crd-btn crd-btn--sm">Update card</span>
+        </div>
+      </div>
+      <div class="crd-phone crd-phone--ex">
+        <div class="crd-phone__status">9:41</div>
+        <strong class="crd-card__title">Activity</strong>
+        <div class="crd-feedrow">
+          <strong>Upcoming</strong><span class="crd-muted">Experience &#183; Dec 02, 7:30 pm</span>
+        </div>
+        <span class="crd-feed-divider"></span>
+        <div class="crd-feedrow">
+          <strong>Past trips</strong><span class="crd-muted">UberX &#183; 1455 Market Street</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="crd-related">
+      <a
+        class="crd-related__item"
+        routerLink="/bdl/document/data-display/message-card"
+        >Message card</a
+      >
+      <a
+        class="crd-related__item"
+        routerLink="/bdl/document/data-display/list-item"
+        >List item</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/feedback-status/toast"
+      >&#8592; Toast</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/surfaces/modal-full-screen"
+      >Modal full screen &#8594;</a
+    >
+  </nav>
+</article>

@@ -1,0 +1,87 @@
+/* min-width: 0 — dentro de uma grade (`1fr`) ou de um flex, o campo não pode alargar a coluna só porque o rótulo escolhido é longo. */
+.bdl-select-host { position: relative; display: block; box-sizing: border-box; width: 100%; min-width: 0; }
+
+.bdl-select__control {
+  display: flex; align-items: center; gap: 0; width: 100%; min-height: 48px;
+  padding: 0; border-width: 2px; border-style: solid; border-radius: var(--bdl-input-border-radius);
+  border-color: var(--bdl-border-opaque); background: var(--bdl-background-secondary); color: var(--bdl-content-primary);
+  font: var(--bdl-font-ParagraphMedium); text-align: left; cursor: pointer;
+  transition: border-color var(--bdl-timing-200) var(--bdl-ease-out), background-color var(--bdl-timing-200) var(--bdl-ease-out);
+  box-sizing: border-box; overflow: hidden;
+}
+.bdl-select__control:hover:not(:disabled) { background: var(--bdl-background-tertiary); border-color: var(--bdl-border-opaque); }
+.bdl-select__control[data-open] { background: var(--bdl-background-primary); border-color: var(--bdl-border-selected); }
+.bdl-select__control:disabled,
+.bdl-select--disabled .bdl-select__control { background: var(--bdl-background-state-disabled); border-color: var(--bdl-background-state-disabled); cursor: not-allowed; }
+
+.bdl-select__value { flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--bdl-sizing-scale100); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: var(--bdl-sizing-scale400) 0 var(--bdl-sizing-scale400) var(--bdl-sizing-scale400); box-sizing: border-box; }
+.bdl-select__value--ph { color: var(--bdl-content-tertiary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bdl-select__single { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.bdl-select__icons { display: flex; flex: none; align-items: center; align-self: stretch; gap: var(--bdl-sizing-scale200); padding-right: var(--bdl-sizing-scale500); box-sizing: border-box; }
+.bdl-select__arrow { width: 20px; height: 20px; flex: none; fill: currentColor; color: var(--bdl-content-primary); cursor: pointer; }
+.bdl-select--disabled .bdl-select__arrow { color: var(--bdl-content-state-disabled); cursor: not-allowed; }
+
+/* ── busca (input digitável + ícone) ── */
+.bdl-select--search .bdl-select__control { cursor: text; }
+.bdl-select__search-icon { display: inline-flex; flex: none; align-items: center; color: var(--bdl-content-primary); }
+.bdl-select__input {
+  flex: 1 1 60px; min-width: 40px; border: none; outline: none; background: transparent;
+  color: var(--bdl-content-primary); font: inherit; padding: 0; margin: 0; box-sizing: content-box;
+}
+.bdl-select__input::placeholder { color: var(--bdl-content-tertiary); }
+.bdl-select__input:disabled { cursor: not-allowed; }
+
+/* ── multi (tags) ── */
+.bdl-select--multi .bdl-select__value { flex-wrap: wrap; gap: var(--bdl-sizing-scale100); padding: var(--bdl-sizing-scale100) 0 var(--bdl-sizing-scale100) var(--bdl-sizing-scale400); }
+.bdl-select__tag { margin: 2px; }
+
+/* ── clear / spinner ── */
+.bdl-select__clear { display: inline-flex; flex: none; align-items: center; color: var(--bdl-content-primary); cursor: pointer; }
+.bdl-select__spinner {
+  width: 16px; height: 16px; flex: none; box-sizing: content-box; border-radius: 50%;
+  border: 2px solid var(--bdl-border-opaque); border-top-color: var(--bdl-content-accent);
+  animation: bdl-spinner-spin var(--bdl-timing-1000, 0.8s) linear infinite;
+}
+
+/* ── dropdown (estilo bdl-menu) ──
+   Mora num overlay do CDK: quem o posiciona (embaixo do campo, ou em cima quando falta espaço) é o overlay, e a altura
+   que couber limita a lista (`max-height`, e `overflow: auto` rola o resto). */
+.bdl-select__menu {
+  /* `align-self`: o overlay tem altura mínima (48 px: o CDK só aceita encolher a lista se houver uma); a lista não estica até ela.
+     A mínima TEM de ficar abaixo da menor lista (a dica de uma linha tem ~54 px): o painel é medido com ela, e uma mínima maior
+     faria a dica "não caber" embaixo do campo e subir para cima dele. */
+  box-sizing: border-box; width: 100%; align-self: flex-start;
+  list-style: none; margin: 0; padding: var(--bdl-sizing-scale300) 0; max-height: 280px; overflow: auto;
+  /* No dark o fundo do dropdown é igual ao da página; a borda clara o separa. */
+  border: 1px solid var(--bdl-mono-500);
+  border-radius: var(--bdl-popover-border-radius); background: var(--bdl-background-primary); box-shadow: var(--bdl-shadow-600);
+}
+.bdl-select__opt { padding: var(--bdl-sizing-scale300) var(--bdl-sizing-scale600); font: var(--bdl-font-ParagraphSmall); color: var(--bdl-content-primary); cursor: pointer; }
+.bdl-select__opt:hover,
+.bdl-select__opt--hl { background: var(--bdl-background-secondary); }
+.bdl-select__opt--sel { font-weight: bold; color: var(--bdl-content-primary); }
+.bdl-select__opt--disabled { color: var(--bdl-content-state-disabled); cursor: not-allowed; }
+.bdl-select__opt--disabled:hover { background: transparent; }
+.bdl-select__opt--create strong { font-weight: 700; }
+.bdl-select__group {
+  padding: var(--bdl-sizing-scale300) var(--bdl-sizing-scale600) var(--bdl-sizing-scale100);
+  font: var(--bdl-font-LabelXSmall); color: var(--bdl-content-tertiary); text-transform: none;
+}
+.bdl-select__empty { padding: var(--bdl-sizing-scale300) var(--bdl-sizing-scale600); font: var(--bdl-font-ParagraphSmall); color: var(--bdl-content-tertiary); }
+
+/* ── sizes (min-height + font), espelha o Input ── */
+.bdl-select--mini .bdl-select__control { min-height: 32px; font: var(--bdl-font-ParagraphXSmall); }
+.bdl-select--mini .bdl-select__value { padding-top: var(--bdl-sizing-scale100); padding-bottom: var(--bdl-sizing-scale100); }
+.bdl-select--compact .bdl-select__control { min-height: 36px; font: var(--bdl-font-ParagraphSmall); }
+.bdl-select--compact .bdl-select__value { padding-top: var(--bdl-sizing-scale200); padding-bottom: var(--bdl-sizing-scale200); }
+.bdl-select--large .bdl-select__control { min-height: 60px; font: var(--bdl-font-ParagraphLarge); }
+.bdl-select--large .bdl-select__value { padding-top: var(--bdl-sizing-scale550); padding-bottom: var(--bdl-sizing-scale550); }
+
+/* ── states (error/positive): borda colorida + bg primary ── */
+.bdl-select--error .bdl-select__control { background: var(--bdl-background-primary); border-color: var(--bdl-border-negative); }
+.bdl-select--positive .bdl-select__control { background: var(--bdl-background-primary); border-color: var(--bdl-border-positive); }
+.bdl-select--focused .bdl-select__control { background: var(--bdl-background-primary); border-color: var(--bdl-border-selected); }
+
+/* ── rtl ── */
+.bdl-select-host[dir='rtl'] .bdl-select__control { text-align: right; }

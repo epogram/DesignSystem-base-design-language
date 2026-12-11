@@ -1,0 +1,45 @@
+/* HeaderNavigation — clone de baseui/header-navigation styled-components. */
+.bdl-header-nav {
+  display: flex;
+  font: var(--bdl-font-ParagraphMedium); /* font300 */
+  padding-top: var(--bdl-sizing-scale500); /* 12 */
+  padding-bottom: var(--bdl-sizing-scale500);
+  border-bottom: 1px solid var(--bdl-border-opaque);
+  background-color: var(--bdl-background-primary);
+}
+
+.bdl-header-nav__list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding-left: var(--bdl-sizing-scale800); /* 24 */
+  padding-right: var(--bdl-sizing-scale800);
+}
+.bdl-header-nav__list:first-child {
+  padding: 0;
+}
+.bdl-header-nav__list:last-child {
+  padding: 0;
+}
+/* center: cresce; left/right: tamanho natural */
+.bdl-header-nav__list--left,
+.bdl-header-nav__list--right {
+  flex: 0 0 auto;
+}
+.bdl-header-nav__list--center {
+  flex: 1 1 0%;
+}
+.bdl-header-nav__list--left {
+  justify-content: flex-start;
+}
+.bdl-header-nav__list--center {
+  justify-content: center;
+}
+.bdl-header-nav__list--right {
+  justify-content: flex-end;
+}
+
+.bdl-header-nav__item {
+  align-self: center;
+  padding-left: var(--bdl-sizing-scale800); /* 24 */
+}

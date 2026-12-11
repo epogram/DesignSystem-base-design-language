@@ -1,0 +1,177 @@
+/* ProgressBar (linear) — clone de baseui/progress-bar styled-components. */
+.bdl-pb {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--bdl-sizing-scale300); /* 8px */
+}
+
+.bdl-pb__container {
+  display: flex;
+  position: relative;
+}
+
+.bdl-pb__bar {
+  border-radius: var(--bdl-sizing-scale0); /* 2px (useRoundedCorners) */
+  background-color: var(--bdl-background-tertiary);
+  flex: 1;
+  overflow: hidden;
+}
+/* steps>1: barras seguintes ganham margin-left (primeira fica sem). */
+.bdl-pb__bar + .bdl-pb__bar {
+  margin-left: var(--bdl-sizing-scale300);
+}
+
+.bdl-pb--small .bdl-pb__bar,
+.bdl-pb--small .bdl-pb__infinite {
+  height: 2px;
+}
+.bdl-pb--medium .bdl-pb__bar,
+.bdl-pb--medium .bdl-pb__infinite {
+  height: 4px;
+}
+.bdl-pb--large .bdl-pb__bar,
+.bdl-pb--large .bdl-pb__infinite {
+  height: 8px;
+}
+
+.bdl-pb__progress {
+  border-radius: var(--bdl-sizing-scale0);
+  background-color: var(--bdl-pb-progress, var(--bdl-pb-intent));
+  height: 100%;
+  width: 100%;
+  transform: translateX(-102%);
+  transition: transform 0.5s;
+}
+.bdl-pb__progress--inprogress {
+  animation: bdl-pb-step 2.1s var(--bdl-ease-linear) infinite;
+}
+@keyframes bdl-pb-step {
+  0% {
+    transform: translateX(-102%);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(0%);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(0%);
+    opacity: 0;
+  }
+}
+
+/* Barras infinitas (indeterminado): gradiente que varre via background-position. */
+.bdl-pb__infinite {
+  display: inline-block;
+  flex: 1;
+  margin-left: auto;
+  margin-right: auto;
+  transition-property: background-position;
+  animation-duration: 1.5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: var(--bdl-ease-linear);
+  background-size: 300% auto;
+  background-repeat: no-repeat;
+}
+.bdl-pb__infinite--left {
+  border-top-left-radius: var(--bdl-sizing-scale0);
+  border-bottom-left-radius: var(--bdl-sizing-scale0);
+  background-position-x: -50%;
+  background-image: linear-gradient(90deg, transparent 0%, var(--bdl-pb-intent) 25%, var(--bdl-pb-intent) 75%, transparent 100%);
+  animation-name: bdl-pb-inf-left;
+}
+.bdl-pb__infinite--right {
+  border-top-right-radius: var(--bdl-sizing-scale0);
+  border-bottom-right-radius: var(--bdl-sizing-scale0);
+  background-position-x: 150%;
+  background-image: linear-gradient(270deg, transparent 0%, var(--bdl-pb-intent) 25%, var(--bdl-pb-intent) 75%, transparent 100%);
+  animation-name: bdl-pb-inf-right;
+}
+@keyframes bdl-pb-inf-left {
+  0% {
+    background-position-x: -50%;
+  }
+  33% {
+    background-position-x: 50%;
+  }
+  66% {
+    background-position-x: 50%;
+  }
+  100% {
+    background-position-x: 150%;
+  }
+}
+@keyframes bdl-pb-inf-right {
+  0% {
+    background-position-x: 150%;
+  }
+  33% {
+    background-position-x: 50%;
+  }
+  66% {
+    background-position-x: 50%;
+  }
+  100% {
+    background-position-x: -50%;
+  }
+}
+
+.bdl-pb__label {
+  text-align: center;
+  padding-left: var(--bdl-sizing-scale600); /* 16px */
+  padding-right: var(--bdl-sizing-scale600);
+  color: var(--bdl-content-primary);
+}
+.bdl-pb--small .bdl-pb__label {
+  font: var(--bdl-font-LabelSmall);
+}
+.bdl-pb--medium .bdl-pb__label {
+  font: var(--bdl-font-LabelMedium);
+}
+.bdl-pb--large .bdl-pb__label {
+  font: var(--bdl-font-LabelLarge);
+}
+
+/* ProgressBarRounded — anel "pílula" em SVG. Medidas via CSS vars (sobrescrevíveis). */
+/* w/h vêm do binding (`*-def`); a story de overrides seta `--bdl-pbr-w/h` (precede). */
+.bdl-pbr {
+  width: var(--bdl-pbr-w, var(--bdl-pbr-w-def));
+  height: var(--bdl-pbr-h, var(--bdl-pbr-h-def));
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bdl-pbr--inline {
+  display: inline-flex;
+}
+.bdl-pbr__svg {
+  width: var(--bdl-pbr-w, var(--bdl-pbr-w-def));
+  height: var(--bdl-pbr-h, var(--bdl-pbr-h-def));
+  position: absolute;
+  fill: none;
+}
+.bdl-pbr__track {
+  stroke: var(--bdl-pbr-track, var(--bdl-background-tertiary));
+}
+.bdl-pbr__fg {
+  stroke: var(--bdl-pbr-fg, var(--bdl-border-accent));
+}
+.bdl-pbr__text {
+  color: var(--bdl-pbr-text-color, var(--bdl-content-primary));
+}
+/* font shorthand define família/peso/line-height; font-size logo após permite o override
+   `--bdl-pbr-text-size` (story rounded-overrides) com fallback ao tamanho do token. */
+.bdl-pbr--small .bdl-pbr__text {
+  font: var(--bdl-font-LabelSmall);
+  font-size: var(--bdl-pbr-text-size, 14px);
+}
+.bdl-pbr--medium .bdl-pbr__text {
+  font: var(--bdl-font-LabelMedium);
+  font-size: var(--bdl-pbr-text-size, 16px);
+}
+.bdl-pbr--large .bdl-pbr__text {
+  font: var(--bdl-font-LabelLarge);
+  font-size: var(--bdl-pbr-text-size, 18px);
+}

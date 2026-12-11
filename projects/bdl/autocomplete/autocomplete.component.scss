@@ -1,0 +1,204 @@
+// Autocomplete — mesma casca visual do `bdl-input` (borda 2px, cor por estado),
+// com um popover de sugestões ancorado no campo.
+
+.bdl-autocomplete {
+  position: relative;
+  display: block;
+
+  &__field {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    overflow: hidden;
+    border: 2px solid var(--bdl-border-opaque);
+    border-radius: var(--bdl-input-border-radius, 8px);
+    background-color: var(--bdl-background-secondary);
+    transition: border var(--bdl-timing-200) var(--bdl-ease-out);
+
+    &:focus-within {
+      border-color: var(--bdl-border-selected);
+      background-color: var(--bdl-background-primary);
+    }
+
+    &--error {
+      border-color: var(--bdl-border-negative);
+    }
+
+    &--positive {
+      border-color: var(--bdl-border-positive);
+    }
+
+    &--disabled {
+      background-color: var(--bdl-background-state-disabled);
+      border-color: transparent;
+    }
+  }
+
+  &__input {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: var(--bdl-content-primary);
+    caret-color: var(--bdl-content-primary);
+    cursor: text;
+    font: var(--bdl-font-ParagraphMedium);
+    padding: var(--bdl-sizing-scale400) var(--bdl-sizing-scale550);
+
+    &::placeholder {
+      color: var(--bdl-content-tertiary);
+    }
+
+    &:disabled {
+      color: var(--bdl-content-state-disabled);
+      -webkit-text-fill-color: var(--bdl-content-state-disabled);
+      cursor: not-allowed;
+    }
+  }
+
+  &__spinner {
+    flex-shrink: 0;
+    margin-right: var(--bdl-sizing-scale550);
+  }
+
+  &__clear {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    margin-right: 4px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--bdl-content-tertiary);
+    cursor: pointer;
+
+    span {
+      font-size: 16px;
+    }
+
+    &:hover {
+      background: var(--bdl-background-state-disabled);
+      color: var(--bdl-content-primary);
+    }
+
+    &:focus-visible {
+      outline: 3px solid var(--bdl-border-accent);
+      outline-offset: -2px;
+    }
+  }
+
+  // ── Popover ────────────────────────────────────────────────────────────────
+
+  // Mora no painel do overlay (CDK), que já fica ao lado do campo e com a largura dele. O
+  // painel é flex e tem a altura que couber: a lista encolhe até ela e rola por dentro.
+  &__popover {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-height: 100%;
+    align-self: flex-start;
+    background-color: var(--bdl-background-primary);
+    border-radius: var(--bdl-borders-radius400, 8px);
+    box-shadow: var(--bdl-lighting-shadow600, 0 16px 48px rgba(0, 0, 0, 0.22));
+    overflow: hidden;
+  }
+
+  &__listbox {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-height: 264px;
+    min-height: 0;
+    overflow-y: auto;
+    outline: none;
+  }
+
+  &__option {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    min-height: 48px;
+    padding: var(--bdl-sizing-scale300) var(--bdl-sizing-scale550);
+    cursor: pointer;
+
+    // Sem `:hover` próprio: o ponteiro move o `activeIndex`, então destaque de
+    // mouse e de teclado são o MESMO estado — nunca dois itens realçados.
+    &--active {
+      background-color: var(--bdl-background-secondary);
+    }
+  }
+
+  &__option-label {
+    font: var(--bdl-font-ParagraphMedium);
+    color: var(--bdl-content-primary);
+  }
+
+  &__option-description {
+    font: var(--bdl-font-ParagraphSmall);
+    color: var(--bdl-content-secondary);
+    overflow-wrap: anywhere;
+  }
+
+  &__status {
+    margin: 0;
+    padding: var(--bdl-sizing-scale550);
+    font: var(--bdl-font-ParagraphSmall);
+    color: var(--bdl-content-secondary);
+  }
+
+  // ── Tamanhos ───────────────────────────────────────────────────────────────
+
+  &--mini &__input {
+    font: var(--bdl-font-ParagraphXSmall);
+    padding: var(--bdl-sizing-scale100) var(--bdl-sizing-scale200);
+  }
+
+  &--mini &__option {
+    min-height: 32px;
+    padding: var(--bdl-sizing-scale100) var(--bdl-sizing-scale200);
+  }
+
+  &--compact &__input {
+    font: var(--bdl-font-ParagraphSmall);
+    padding: var(--bdl-sizing-scale200) var(--bdl-sizing-scale400);
+  }
+
+  &--compact &__option {
+    min-height: 40px;
+    padding: var(--bdl-sizing-scale200) var(--bdl-sizing-scale400);
+  }
+
+  &--large &__input {
+    font: var(--bdl-font-ParagraphLarge);
+    padding: var(--bdl-sizing-scale600) var(--bdl-sizing-scale650);
+  }
+
+  &--large &__option {
+    min-height: 56px;
+    padding: var(--bdl-sizing-scale400) var(--bdl-sizing-scale650);
+  }
+
+  // Anúncio de leitor de tela: fora da vista, dentro da árvore de acessibilidade.
+  &__sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}

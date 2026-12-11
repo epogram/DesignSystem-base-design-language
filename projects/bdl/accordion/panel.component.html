@@ -1,0 +1,29 @@
+<button
+  type="button"
+  class="bdl-panel__header"
+  [id]="headerId"
+  [disabled]="disabled()"
+  [attr.aria-expanded]="isOpen()"
+  [attr.aria-controls]="contentId"
+  (click)="toggle()"
+>
+  <span class="bdl-panel__title">{{ title() }}</span>
+  <span class="bdl-panel__toggle">
+    <ng-content select="[bdlPanelToggle]">
+      <span
+        class="material-symbols-rounded bdl-panel__chevron"
+        [class.bdl-panel__chevron--open]="isOpen()"
+        aria-hidden="true"
+        >expand_more</span
+      >
+    </ng-content>
+  </span>
+</button>
+
+<div class="bdl-panel__contentwrap" [class.bdl-panel__contentwrap--open]="isOpen()">
+  <div class="bdl-panel__contentinner">
+    <div class="bdl-panel__content" [id]="contentId" role="region" [attr.aria-labelledby]="headerId">
+      <ng-content />
+    </div>
+  </div>
+</div>

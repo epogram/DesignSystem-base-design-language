@@ -1,0 +1,23 @@
+// Tooltip trigger wrapper
+
+.bdl-tooltip__trigger {
+  display: inline-block;
+  outline: none;
+}
+
+// Tooltip body
+
+.bdl-tooltip__body {
+  background-color: #FFFFFF;
+  border-radius: var(--bdl-borders-radius300);
+  box-shadow: var(--bdl-lighting-shadow400, 0px 4px 16px rgba(0, 0, 0, 0.12));
+  color: var(--bdl-colors-tooltipText, var(--bdl-colors-backgroundPrimary));
+  font-family: var(--bdl-typography-font150-fontFamily, var(--bdl-typography-LabelXSmall-fontFamily));
+  font-size: var(--bdl-typography-font150-fontSize, var(--bdl-typography-LabelXSmall-fontSize));
+  font-weight: var(--bdl-typography-font150-fontWeight, var(--bdl-typography-LabelXSmall-fontWeight));
+  line-height: var(--bdl-typography-font150-lineHeight, var(--bdl-typography-LabelXSmall-lineHeight));
+  padding: var(--bdl-sizing-scale300) var(--bdl-sizing-scale600);
+  pointer-events: none;
+  max-width: 320px;
+  word-wrap: break-word;
+}

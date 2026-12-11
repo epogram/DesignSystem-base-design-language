@@ -1,0 +1,122 @@
+// Campo de HTML (textarea que abre o editor) e o modal grande do editor.
+
+.bdl-html-editor-field {
+  display: block;
+}
+
+.bdl-hef__textarea {
+  min-height: 96px;
+  font: 400 13px/1.55 var(--bdl-font-family-mono);
+  resize: vertical;
+  cursor: pointer;
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.bdl-hef__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-top: 6px;
+}
+
+.bdl-hef__hint {
+  margin: 0;
+  color: var(--bdl-content-secondary);
+  font: var(--bdl-font-ParagraphXSmall);
+}
+
+.bdl-hef__open {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--bdl-background-secondary);
+  color: var(--bdl-content-primary);
+  font: var(--bdl-font-LabelSmall);
+  cursor: pointer;
+
+  .material-symbols-rounded {
+    font-size: 18px;
+  }
+
+  &:hover:not(:disabled) {
+    background: var(--bdl-background-tertiary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--bdl-border-accent);
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    opacity: var(--bdl-opacity-disabled, 0.48);
+    cursor: not-allowed;
+  }
+}
+
+// O contêiner do portal fica no `.bdl-root` (flex do shell): sem caixa, ele não vira item do flex nem soma `gap`.
+.bdl-hef-portal {
+  display: contents;
+}
+
+// O modal ocupa a tela (margem de 16 px) e o editor preenche o que sobra sob o título.
+.bdl-hef-modal {
+  display: contents;
+
+  .bdl-modal__dialog--size-full {
+    display: flex;
+    flex-direction: column;
+    height: calc(100dvh - 2 * var(--bdl-sizing-scale600, 16px));
+    max-width: 1440px;
+  }
+
+  .bdl-modal-header {
+    flex: none;
+    margin: 18px 64px 12px 24px;
+    font: var(--bdl-font-HeadingXSmall);
+  }
+
+  .bdl-modal__close {
+    top: 12px;
+    right: 12px;
+  }
+}
+
+.bdl-hef-modal__body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  margin: 0 16px 16px;
+
+  > bdl-html-editor {
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .bdl-hef-modal {
+    .bdl-modal__dialog--size-full {
+      margin: 0;
+      height: 100dvh;
+      border-radius: 0;
+    }
+
+    .bdl-modal-header {
+      margin: 14px 56px 10px 16px;
+    }
+  }
+
+  .bdl-hef-modal__body {
+    margin: 0 8px 8px;
+  }
+}

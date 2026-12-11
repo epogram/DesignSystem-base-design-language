@@ -1,0 +1,106 @@
+// Estilos globais do site do BDL. Tokens e tons vêm do pacote (projects/bdl/src/styles).
+@use 'utility';
+@use 'bdl-tokens';
+@use 'bdl-tones';
+
+// Angular CDK Overlay — posicionamento de overlays (Popover/Menu/Select)
+@import '@angular/cdk/overlay-prebuilt.css';
+// ── Reset & Base ─────────────────────────────────────────────────────────────
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: var(--bdl-font-family);
+  font-size: 16px;
+  background-color: var(--bdl-primary-b);
+  color: var(--bdl-primary-a);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+// ── Barra de rolagem ─────────────────────────────────────────────────────────
+// Duas implementações porque o browserslist do projeto abrange as duas eras:
+// `scrollbar-color` é o padrão (Chrome 121+, Firefox, Safari 18.2+) e os
+// pseudo-elementos WebKit cobrem Chrome 109–120 e Safari anterior. Onde o padrão
+// existe, ele vence e os pseudo-elementos são ignorados — não há conflito.
+//
+// Só a COR é aplicada de forma ampla: `scrollbar-color` é herdado, então uma
+// declaração na raiz alcança todo scroller descendente sem tocar em cada um.
+// `scrollbar-width` NÃO é herdado e, se fosse forçado via `*`, empataria em
+// especificidade com os componentes que escondem a própria barra (chip-scroll,
+// button-group, filter-menu) e poderia trazê-las de volta. Por isso ele fica nos
+// dois scrollers reais do app, e não no seletor universal.
+.bdl-root {
+  scrollbar-color: var(--bdl-scrollbar-thumb) var(--bdl-scrollbar-track);
+}
+
+.bdl-root ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.bdl-root ::-webkit-scrollbar-track {
+  background: var(--bdl-scrollbar-track);
+}
+
+.bdl-root ::-webkit-scrollbar-thumb {
+  // A borda transparente + background-clip afina o polegar sem estreitar a área
+  // de arrasto: o alvo do mouse continua com os 10px inteiros.
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: var(--bdl-scrollbar-thumb);
+  background-clip: padding-box;
+}
+
+.bdl-root ::-webkit-scrollbar-thumb:hover {
+  background: var(--bdl-scrollbar-thumb-hover);
+  background-clip: padding-box;
+}
+
+.bdl-root ::-webkit-scrollbar-corner {
+  background: var(--bdl-scrollbar-track);
+}
+
+// ── Tooltip (dark) ───────────────────────────────────────────────────────────
+// O balão do bdl-tooltip é portado para um overlay do CDK no fim do <body>, fora
+// do wrapper `.bdl-root` do shell, então nenhum estilo encapsulado (shell/etc.)
+// o alcança. O SCSS do componente referencia tokens inexistentes
+// (`--bdl-colors-*`), então o fundo resolve para `transparent` — invisível sobre
+// o topbar escuro. No claro isso passa despercebido (canvas claro + sombra), por
+// isso corrigimos só no dark, preservando o visual do modo claro/story.
+// O overlay recebe `.bdl-root` e herda o tema via `html.dark` (ver bdl-tokens.scss).
+html.dark .bdl-tooltip__body {
+  background-color: var(--bdl-white);
+  color: var(--bdl-black);
+}
+
+//popover--popover
+.cdk-overlay-pane{
+  background-color: #00000000;
+}
+

@@ -1,0 +1,686 @@
+<article class="bdt-page atp">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Time picker</h1>
+      <span class="bdt-badge">Partially stable</span>
+    </div>
+    <p class="bdt-lead">
+      The time picker component lets our users pick either a time or duration.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="atp-hero" aria-hidden="true">
+    <div class="atp-hero__pattern"></div>
+    <div class="atp-sheet atp-hero__sheet">
+      <p class="atp-sheet__title">Choose a start time</p>
+      <div class="atp-wheel">
+        <span class="atp-wheel__band"></span>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d2">5</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">6</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">7</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">8</span>
+          <span class="atp-wheel__val atp-wheel__val--d2">9</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d2">30</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">35</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">40</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">45</span>
+          <span class="atp-wheel__val atp-wheel__val--d2">50</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">AM</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">PM</span>
+        </div>
+      </div>
+      <span class="atp-btn atp-btn--primary">Next</span>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Time selector</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+
+    <h3 class="bdt-subsection__title">Mobile</h3>
+    <p class="bdt-section__desc">The mobile time picker comes in two versions: a pinwheel and a stepper.</p>
+
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-wheel atp-wheel--anno">
+        <span class="atp-anno atp-anno--accent atp-pin-hour">Hour</span>
+        <span class="atp-anno atp-anno--accent atp-pin-period">Period</span>
+        <span class="atp-anno atp-anno--accent atp-pin-minute">Minute</span>
+        <span class="atp-wheel__band"></span>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">4</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">5</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">6</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">25</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">30</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">35</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">AM</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">PM</span>
+        </div>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Pinwheel</p>
+
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-stepper atp-stepper--anno">
+        <span class="atp-anno atp-anno--accent atp-pin-dec">Decrease button</span>
+        <span class="atp-anno atp-anno--accent atp-pin-unit">Hour(s) / Minute(s)</span>
+        <span class="atp-anno atp-anno--accent atp-pin-inc">Increase button</span>
+        <span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span>
+        <span class="atp-stepper__val">0 <small>h</small> 00 <small>m</small></span>
+        <span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Stepper</p>
+
+    <h3 class="bdt-subsection__title">Web</h3>
+    <p class="bdt-section__desc">The web time picker has two parts: a select time input and a timezone input.</p>
+
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-selectgroup">
+        <p class="atp-select__label">Time</p>
+        <span class="atp-anno atp-anno--accent atp-pin-left">Time input</span>
+        <span class="atp-select atp-select--active"><span class="atp-select__val">12:00 PM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span>
+        <ul class="atp-menu">
+          <li>12:15 PM <span class="atp-anno atp-anno--accent atp-pin-right">Time intervals</span></li>
+          <li>12:30 PM</li>
+          <li>12:45 PM</li>
+          <li>1:00 PM</li>
+          <li>1:15 PM</li>
+        </ul>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Select time input</p>
+
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-selectgroup">
+        <p class="atp-select__label">Timezone</p>
+        <span class="atp-anno atp-anno--accent atp-pin-left">Timezone input</span>
+        <span class="atp-select atp-select--active"><span class="atp-select__val">PST &#8211; America/Los Angeles (GMT -08:00)</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span>
+        <ul class="atp-menu">
+          <li>GMT &#8211; Africa/Abidjan (GMT +00:00) <span class="atp-anno atp-anno--accent atp-pin-right">Timezone input</span></li>
+          <li>GMT &#8211; Africa/Accra (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Bissau (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Monrovia (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Sao Tome (GMT +00:00)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Timezone input</p>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+
+    <h3 class="bdt-subsection__title">Mobile</h3>
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-phone">
+        <div class="atp-phone__notch"></div>
+        <div class="atp-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+        <div class="atp-phone__body">
+          <span class="atp-back material-symbols-rounded" aria-hidden="true">arrow_back</span>
+          <p class="atp-phone__h">When would you like a driver?</p>
+          <div class="atp-chips"><span class="atp-chip">Today</span><span class="atp-chip">Tomorrow</span><span class="atp-chip atp-chip--on">Choose a date</span></div>
+          <p class="atp-cal__month">December 2020</p>
+          <div class="atp-cal">
+            <span class="atp-cal__dow">Su</span><span class="atp-cal__dow">Mo</span><span class="atp-cal__dow">Tu</span><span class="atp-cal__dow">We</span><span class="atp-cal__dow">Th</span><span class="atp-cal__dow">Fr</span><span class="atp-cal__dow">Sa</span>
+            <span></span><span></span><span class="atp-cal__d">1</span><span class="atp-cal__d">2</span><span class="atp-cal__d">3</span><span class="atp-cal__d">4</span><span class="atp-cal__d">5</span>
+          </div>
+          <div class="atp-sheet atp-sheet--inline">
+            <p class="atp-sheet__title">Choose a start time</p>
+            <div class="atp-wheel atp-wheel--sm">
+              <span class="atp-wheel__band"></span>
+              <div class="atp-wheel__col">
+                <span class="atp-wheel__val atp-wheel__val--d1">4</span>
+                <span class="atp-wheel__val atp-wheel__val--d1">5</span>
+                <span class="atp-wheel__val atp-wheel__val--sel">6</span>
+                <span class="atp-wheel__val atp-wheel__val--d1">7</span>
+                <span class="atp-wheel__val atp-wheel__val--d1">8</span>
+              </div>
+              <div class="atp-wheel__col">
+                <span class="atp-wheel__val atp-wheel__val--d1">30</span>
+                <span class="atp-wheel__val atp-wheel__val--d1">35</span>
+                <span class="atp-wheel__val atp-wheel__val--sel">40</span>
+                <span class="atp-wheel__val atp-wheel__val--d1">45</span>
+                <span class="atp-wheel__val atp-wheel__val--d1">50</span>
+              </div>
+              <div class="atp-wheel__col">
+                <span class="atp-wheel__val atp-wheel__val--d1">AM</span>
+                <span class="atp-wheel__val atp-wheel__val--sel">PM</span>
+              </div>
+            </div>
+            <span class="atp-btn atp-btn--primary">Next</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Pinwheel</p>
+    <p class="bdt-section__desc">Use the pinwheel when you want users to select a specific time or date-time.</p>
+
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-phone">
+        <div class="atp-phone__notch"></div>
+        <div class="atp-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+        <div class="atp-phone__body">
+          <span class="atp-back material-symbols-rounded" aria-hidden="true">arrow_back</span>
+          <p class="atp-phone__h">How much time do you need?</p>
+          <div class="atp-row"><span class="atp-row__label">Friday, Dec 25</span><span class="atp-chip">Change</span></div>
+          <div class="atp-row atp-row--line"><span class="atp-row__label">Start time</span><span class="atp-row__val">8:00am <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div>
+          <div class="atp-dur">
+            <div class="atp-row"><span class="atp-row__label">End time</span><span class="atp-row__val">9:00am</span></div>
+            <div class="atp-stepper">
+              <span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span>
+              <span class="atp-stepper__val atp-stepper__val--lg">1 hour</span>
+              <span class="atp-stepper__btn atp-stepper__btn--accent"><span class="material-symbols-rounded" aria-hidden="true">add</span></span>
+            </div>
+            <div class="atp-slider"><span class="atp-slider__track"></span><span class="atp-slider__thumb"></span></div>
+          </div>
+          <div class="atp-row atp-row--line"><span class="atp-row__label">Starting at</span><span class="atp-row__val">$30.00</span></div>
+          <span class="atp-btn atp-btn--primary">Next</span>
+        </div>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Stepper</p>
+    <p class="bdt-section__desc">
+      Use the stepper when you want users to specify a duration. The unit in which the value increases or decreases can be
+      customized and combined with other controls or inputs, like the slider.
+    </p>
+
+    <h3 class="bdt-subsection__title">Web</h3>
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-selectgroup">
+        <p class="atp-select__label">Time</p>
+        <span class="atp-select atp-select--active"><span class="atp-select__val">12:00 PM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span>
+        <ul class="atp-menu">
+          <li>12:15 PM</li><li>12:30 PM</li><li>12:45 PM</li><li>1:00 PM</li><li>1:15 PM</li>
+        </ul>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Select time input</p>
+    <p class="bdt-section__desc">
+      The time input for web consists of a combination of both keyboard input as well as select input. This allows users to
+      either manually key in the time or select it from a pre-defined list of times.
+    </p>
+
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-selectgroup">
+        <p class="atp-select__label">Timezone</p>
+        <span class="atp-select atp-select--active"><span class="atp-select__val">PST &#8211; America/Los Angeles (GMT -08:00)</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span>
+        <ul class="atp-menu">
+          <li>GMT &#8211; Africa/Abidjan (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Accra (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Bissau (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Monrovia (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Sao Tome (GMT +00:00)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Timezone</p>
+    <p class="bdt-section__desc">
+      The time input for web consists of a combination of both keyboard input as well as select input. This allows users to
+      either manually key in the time or select it from a pre-defined list of times.
+    </p>
+  </section>
+
+  <!-- Figma component how-to -->
+  <section class="bdt-section" aria-labelledby="figma-heading">
+    <h2 id="figma-heading" class="bdt-section__title">Figma component how-to</h2>
+    <h3 class="bdt-subsection__title">Adjusting the pinwheel</h3>
+
+    <h4 class="atp-h4">How to adjust each column</h4>
+    <p class="bdt-section__desc">
+      If you click into, for example, the hour column of the pinwheel and set the top and bottom paddings to "0", you will
+      realize that the component will look something like what we have below, where the hour, minute, and period do not
+      exactly align with the vertical center of the component. This is the component's original state. We manually adjusted
+      the top and bottom paddings in each column so that you will have something to work with from the get-go.
+    </p>
+    <div class="atp-twocol" aria-hidden="true">
+      <div class="atp-wheel atp-wheel--flat">
+        <span class="atp-wheel__band"></span>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">5</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">6</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">7</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">25</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">30</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">35</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">AM</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">PM</span>
+        </div>
+      </div>
+      <div class="atp-wheel atp-wheel--flat">
+        <span class="atp-wheel__band"></span>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">6</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">7</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">8</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">25</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">30</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">35</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">AM</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">PM</span>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="atp-h4">How to adjust each column</h4>
+    <p class="bdt-section__desc">
+      So, by changing either the top or bottom paddings, you can get the columns to move either up or down. But, how do I
+      know which padding to adjust? Let's use the hour column as an example. We have numbers 6 &#8211; 7. If you want to
+      select an hour on the pinwheel that is 6 and below, you will need to adjust the top padding. Similarly, if you want to
+      select an hour that is 7 and above, you must adjust the bottom padding.
+    </p>
+
+    <h4 class="atp-h4">The preset</h4>
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-wheel atp-wheel--flat">
+        <span class="atp-wheel__band"></span>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">4</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">5</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">6</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">25</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">30</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">35</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">AM</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">PM</span>
+        </div>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      Our component comes preset at 5:30 PM. But, did you know you can actually change this selection without breaking the
+      component?
+    </p>
+    <p class="bdt-section__desc">
+      Each number on the column requires a different value. Because this is a little esoteric, we have included a table below
+      showing you the exact configuration required to get your desired selection.
+    </p>
+    <bdl-semantic-table
+      [columns]="padCols"
+      [data]="padRows"
+      aria-label="Pinwheel padding configuration"
+    />
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+
+    <h3 class="bdt-subsection__title">Mobile</h3>
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-wheel atp-wheel--flat">
+        <span class="atp-wheel__band"></span>
+        <span class="atp-gesture"></span>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d2">7</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">8</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">9</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">10</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d2">30</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">35</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">40</span>
+          <span class="atp-wheel__val atp-wheel__val--d1">45</span>
+          <span class="atp-wheel__val atp-wheel__val--d2">50</span>
+        </div>
+        <div class="atp-wheel__col">
+          <span class="atp-wheel__val atp-wheel__val--d1">AM</span>
+          <span class="atp-wheel__val atp-wheel__val--sel">PM</span>
+        </div>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Pinwheel</p>
+    <p class="bdt-section__desc">
+      Like the iOS pinwheel, swiping up or down on each column lets you scroll through all available options.
+    </p>
+
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-stepper">
+        <span class="atp-stepper__btn atp-stepper__btn--press"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span>
+        <span class="atp-stepper__val">0 <small>h</small> 00 <small>m</small></span>
+        <span class="atp-stepper__btn atp-stepper__btn--press"><span class="material-symbols-rounded" aria-hidden="true">add</span></span>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Stepper</p>
+    <p class="bdt-section__desc">Tapping but +/- buttons will increase or decrease the values accordingly.</p>
+
+    <h3 class="bdt-subsection__title">Web</h3>
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-selectgroup">
+        <p class="atp-select__label">Time</p>
+        <span class="atp-select atp-select--active"><span class="atp-select__val">12:00 PM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span>
+        <ul class="atp-menu">
+          <li>12:15 PM</li><li>12:30 PM</li><li>12:45 PM</li><li>1:00 PM</li><li>1:15 PM</li>
+        </ul>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Select time input</p>
+    <p class="bdt-section__desc">
+      The time input for the web consists of a combination of both keyboard input and select input. This allows users to
+      either manually key in the time or select it from a prepopulated list of time intervals.
+    </p>
+
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-selectgroup">
+        <p class="atp-select__label">Timezone</p>
+        <span class="atp-select atp-select--active"><span class="atp-select__val">PST &#8211; America/Los Angeles (GMT -08:00)</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span>
+        <ul class="atp-menu">
+          <li>GMT &#8211; Africa/Abidjan (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Accra (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Bissau (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Monrovia (GMT +00:00)</li>
+          <li>GMT &#8211; Africa/Sao Tome (GMT +00:00)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Select timezone input</p>
+    <p class="bdt-section__desc">
+      The time input for the web consists of a combination of both keyboard input and select input. This allows users to
+      either manually key in the time or select it from a prepopulated list of time intervals.
+    </p>
+
+    <!-- States -->
+    <h3 class="bdt-subsection__title">States</h3>
+
+    <h4 class="atp-h4">Pinwheel</h4>
+    <div class="atp-states">
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true">
+          <div class="atp-wheel atp-wheel--flat atp-wheel--xs">
+            <span class="atp-wheel__band"></span>
+            <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">4</span><span class="atp-wheel__val atp-wheel__val--sel">5</span><span class="atp-wheel__val atp-wheel__val--d1">6</span></div>
+            <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">25</span><span class="atp-wheel__val atp-wheel__val--sel">30</span><span class="atp-wheel__val atp-wheel__val--d1">35</span></div>
+            <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">AM</span><span class="atp-wheel__val atp-wheel__val--sel">PM</span></div>
+          </div>
+        </div>
+        <div class="atp-states__copy"><strong>Enabled</strong><p><b>Text</b> <code class="atp-code">contentPrimary</code><br /><b>Background</b> <code class="atp-code">backgroundPrimary</code></p></div>
+      </div>
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true">
+          <div class="atp-wheel atp-wheel--flat atp-wheel--xs atp-wheel--focus">
+            <span class="atp-wheel__band"></span>
+            <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">4</span><span class="atp-wheel__val atp-wheel__val--sel">5</span><span class="atp-wheel__val atp-wheel__val--d1">6</span></div>
+            <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">25</span><span class="atp-wheel__val atp-wheel__val--sel">30</span><span class="atp-wheel__val atp-wheel__val--d1">35</span></div>
+            <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">AM</span><span class="atp-wheel__val atp-wheel__val--sel">PM</span></div>
+          </div>
+        </div>
+        <div class="atp-states__copy"><strong>Focus</strong><p><b>Text</b> <code class="atp-code">contentPrimary</code><br /><b>Background</b> <code class="atp-code">backgroundPrimary</code><br /><b>Outlined</b> 3px border <code class="atp-code">borderAccent</code></p></div>
+      </div>
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true">
+          <div class="atp-wheel atp-wheel--flat atp-wheel--xs atp-wheel--disabled">
+            <span class="atp-wheel__band"></span>
+            <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">4</span><span class="atp-wheel__val atp-wheel__val--sel">5</span><span class="atp-wheel__val atp-wheel__val--d1">6</span></div>
+            <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">25</span><span class="atp-wheel__val atp-wheel__val--sel">30</span><span class="atp-wheel__val atp-wheel__val--d1">35</span></div>
+            <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">AM</span><span class="atp-wheel__val atp-wheel__val--sel">PM</span></div>
+          </div>
+        </div>
+        <div class="atp-states__copy"><strong>Disabled</strong><p><b>Text</b> <code class="atp-code">contentStateDisabled</code><br /><b>Background</b> <code class="atp-code">backgroundPrimary</code></p></div>
+      </div>
+    </div>
+
+    <h4 class="atp-h4">Stepper</h4>
+    <p class="bdt-section__desc">
+      The time picker stepper has two buttons to adjust the value. They have the same states as the button component.
+      However, the entire component is adjustable using gestures when using a screen reader. This means the focus state is
+      not around the two buttons but around the whole component.
+    </p>
+    <div class="atp-states">
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true"><div class="atp-stepper atp-stepper--sm"><span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="atp-stepper__val">0 <small>h</small> 00 <small>m</small></span><span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></div></div>
+        <div class="atp-states__copy"><strong>Enabled</strong><p><b>Text</b> <code class="atp-code">contentPrimary</code><br /><b>Background</b> <code class="atp-code">backgroundPrimary</code></p></div>
+      </div>
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true"><div class="atp-stepper atp-stepper--sm atp-stepper--focus"><span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="atp-stepper__val">0 <small>h</small> 00 <small>m</small></span><span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></div></div>
+        <div class="atp-states__copy"><strong>Focus</strong><p><b>Text</b> <code class="atp-code">contentPrimary</code><br /><b>Background</b> <code class="atp-code">backgroundPrimary</code><br /><b>Outlined</b> 3px border <code class="atp-code">borderAccent</code></p></div>
+      </div>
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true"><div class="atp-stepper atp-stepper--sm atp-stepper--disabled"><span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="atp-stepper__val">0 <small>h</small> 00 <small>m</small></span><span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></div></div>
+        <div class="atp-states__copy"><strong>Disabled</strong><p><b>Text</b> <code class="atp-code">contentStateDisabled</code><br /><b>Background</b> <code class="atp-code">backgroundPrimary</code></p></div>
+      </div>
+    </div>
+
+    <h4 class="atp-h4">Select</h4>
+    <div class="atp-states">
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true"><div class="atp-selectgroup atp-selectgroup--sm"><p class="atp-select__label">Time</p><span class="atp-select"><span class="atp-select__ph">00:00 AM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span><p class="atp-select__hint">Hint</p></div></div>
+        <div class="atp-states__copy"><strong>Enabled</strong><p><b>Input background</b> <code class="atp-code">backgroundTertiary</code><br /><b>Input text and icon</b> <code class="atp-code">contentTertiary</code></p></div>
+      </div>
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true"><div class="atp-selectgroup atp-selectgroup--sm"><p class="atp-select__label">Time</p><span class="atp-select atp-select--hover"><span class="atp-select__ph">00:00 AM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span><p class="atp-select__hint">Hint</p></div></div>
+        <div class="atp-states__copy"><strong>Hover</strong><p><b>Input background</b> <code class="atp-code">backgroundTertiary</code> with 4% black overlay<br /><b>Input text and icon</b> <code class="atp-code">contentTertiary</code></p></div>
+      </div>
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true"><div class="atp-selectgroup atp-selectgroup--sm"><p class="atp-select__label">Time</p><span class="atp-select atp-select--press"><span class="atp-select__ph">00:00 AM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span><p class="atp-select__hint">Hint</p></div></div>
+        <div class="atp-states__copy"><strong>On click</strong><p><b>Input background</b> <code class="atp-code">backgroundTertiary</code> with 8% black overlay<br /><b>Input text and icon</b> <code class="atp-code">contentTertiary</code></p></div>
+      </div>
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true"><div class="atp-selectgroup atp-selectgroup--sm"><p class="atp-select__label">Time</p><span class="atp-select atp-select--active"><span class="atp-select__val atp-select__val--hl">00:00 AM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span><ul class="atp-menu atp-menu--sm"><li>00:00 AM</li><li>00:00 AM</li><li>00:00 AM</li><li>00:00 AM</li><li>00:00 AM</li></ul></div></div>
+        <div class="atp-states__copy"><strong>Active</strong><p><b>Input background</b> <code class="atp-code">backgroundTertiary</code><br /><b>Input stroke</b> 2px <code class="atp-code">borderSelected</code><br /><b>Input text and icon</b> <code class="atp-code">contentPrimary</code><br /><b>Active input text</b> <code class="atp-code">contentInversePrimary</code> text with <code class="atp-code">backgroundInversePrimary</code> background<br /><b>Menu item enabled</b><br /><b>Menu item active</b> <code class="atp-code">contentPrimary</code> text with <code class="atp-code">backgroundTertiary</code> background</p></div>
+      </div>
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true"><div class="atp-selectgroup atp-selectgroup--sm"><p class="atp-select__label">Time</p><span class="atp-select"><span class="atp-select__val">00:00 AM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span><p class="atp-select__hint">Hint</p></div></div>
+        <div class="atp-states__copy"><strong>Complete</strong><p><b>Input background</b> <code class="atp-code">backgroundTertiary</code><br /><b>Input text</b> <code class="atp-code">contentPrimary</code><br /><b>Enhancer icon</b> <code class="atp-code">contentTertiary</code></p></div>
+      </div>
+      <div class="atp-states__row">
+        <div class="atp-states__demo" aria-hidden="true"><div class="atp-selectgroup atp-selectgroup--sm atp-selectgroup--disabled"><p class="atp-select__label">Time</p><span class="atp-select"><span class="atp-select__ph">00:00 AM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span><p class="atp-select__hint">Hint</p></div></div>
+        <div class="atp-states__copy"><strong>Disabled</strong><p><b>Input background</b> <code class="atp-code">backgroundTertiary</code><br /><b>Input text and icon</b> <code class="atp-code">contentStateDisabled</code></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <h3 class="bdt-subsection__title">Time stepper</h3>
+    <p class="bdt-section__desc">
+      Since time is at a 24-hour rotation, wrapping and truncation should not happen in most pickers.
+    </p>
+    <p class="bdt-section__desc">
+      The time stepper time value will truncate if the component is already at the full width of the device.
+    </p>
+    <div class="atp-stage" aria-hidden="true">
+      <div class="atp-stepper atp-stepper--full">
+        <span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span>
+        <span class="atp-stepper__val atp-trunc">10000 hou&#8230;</span>
+        <span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <h3 class="bdt-subsection__title">Pinwheel</h3>
+
+    <div class="atp-bp atp-bp--magenta" aria-hidden="true">
+      <div class="atp-bp__phone">
+        <div class="atp-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+        <div class="atp-bp__cols atp-bp__cols--magenta"></div>
+        <div class="atp-wheel atp-wheel--flat atp-wheel--sm">
+          <span class="atp-wheel__band"></span>
+          <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d2">3</span><span class="atp-wheel__val atp-wheel__val--d1">4</span><span class="atp-wheel__val atp-wheel__val--sel">5</span><span class="atp-wheel__val atp-wheel__val--d1">6</span><span class="atp-wheel__val atp-wheel__val--d2">7</span></div>
+          <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d2">15</span><span class="atp-wheel__val atp-wheel__val--d1">20</span><span class="atp-wheel__val atp-wheel__val--sel">30</span><span class="atp-wheel__val atp-wheel__val--d1">35</span><span class="atp-wheel__val atp-wheel__val--d2">40</span></div>
+          <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">AM</span><span class="atp-wheel__val atp-wheel__val--sel">PM</span></div>
+        </div>
+        <span class="atp-bp__badge atp-bp__badge--magenta">Small / margins on</span>
+        <span class="atp-bp__width">content width</span>
+      </div>
+    </div>
+    <p class="atp-cap-strong">Narrow (phone in portrait orientation, native mobile, mobile web)</p>
+    <p class="bdt-section__desc">The component fills the entire width of the viewport.</p>
+
+    <div class="atp-bp atp-bp--green" aria-hidden="true">
+      <div class="atp-bp__cols atp-bp__cols--green"></div>
+      <div class="atp-bp__rows">
+        <span class="atp-bp__row"></span><span class="atp-bp__row"></span><span class="atp-bp__row"></span><span class="atp-bp__row"></span>
+      </div>
+      <div class="atp-sheet atp-sheet--popover">
+        <p class="atp-sheet__title">Time</p>
+        <div class="atp-wheel atp-wheel--flat atp-wheel--sm">
+          <span class="atp-wheel__band"></span>
+          <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">4</span><span class="atp-wheel__val atp-wheel__val--sel">5</span><span class="atp-wheel__val atp-wheel__val--d1">6</span></div>
+          <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">25</span><span class="atp-wheel__val atp-wheel__val--sel">30</span><span class="atp-wheel__val atp-wheel__val--d1">35</span></div>
+          <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d1">AM</span><span class="atp-wheel__val atp-wheel__val--sel">PM</span></div>
+        </div>
+        <div class="atp-sheet__actions"><span class="atp-btn atp-btn--ghost">Cancel</span><span class="atp-btn atp-btn--primary atp-btn--sm">Save</span></div>
+      </div>
+      <span class="atp-bp__badge atp-bp__badge--green">Medium / margins on</span>
+      <span class="atp-bp__width">content width</span>
+    </div>
+    <p class="atp-cap-strong">Pinwheel wide (phone in landscape orientation, tablet, desktop web)</p>
+    <p class="bdt-section__desc">The component is contained in a popover container pointing to the entry point.</p>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div class="atp-ex-grid" aria-hidden="true">
+      <figure class="atp-ex">
+        <div class="atp-phone atp-phone--ex">
+          <div class="atp-phone__status"><span>11:11</span><span>&#9201; &#9926; &#9737;</span></div>
+          <div class="atp-phone__body">
+            <span class="atp-back material-symbols-rounded" aria-hidden="true">arrow_back</span>
+            <p class="atp-phone__h atp-phone__h--sm">Review delivery</p>
+            <div class="atp-seg"><span class="atp-seg__on">I'm sending</span><span class="atp-seg__off">I'm receiving</span></div>
+            <p class="atp-phone__h atp-phone__h--sm">Pickup</p>
+            <p class="atp-muted">1234 Austin Avenue</p>
+            <div class="atp-row atp-row--line"><span class="atp-row__label"><span class="material-symbols-rounded" aria-hidden="true">call</span> Matt Reynolds</span><span class="atp-row__val">555-867-5309</span></div>
+            <div class="atp-row atp-row--line"><span class="atp-row__label"><span class="material-symbols-rounded" aria-hidden="true">shopping_cart</span> Meet at curb</span><span class="atp-row__val"><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div>
+            <div class="atp-sheet atp-sheet--inline">
+              <p class="atp-sheet__title">Add insurance</p>
+              <p class="atp-card__label">Package value</p>
+              <span class="atp-select"><span class="atp-select__ph">$ Placeholder</span></span>
+              <p class="atp-card__label">Insured value</p>
+              <p class="atp-muted">The value to which your package will be insured. Our insurance partner insures in increments of $100 USD.</p>
+              <div class="atp-stepper atp-stepper--sm"><span class="atp-stepper__btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="atp-stepper__val">$0</span><span class="atp-stepper__btn atp-stepper__btn--accent"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></div>
+              <div class="atp-slider"><span class="atp-slider__track"></span><span class="atp-slider__thumb atp-slider__thumb--dark"></span></div>
+              <span class="atp-btn atp-btn--primary">Save</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="atp-ex__cap">Uber Connect - Your order</figcaption>
+      </figure>
+      <figure class="atp-ex">
+        <div class="atp-phone atp-phone--ex">
+          <div class="atp-phone__status"><span>7:45</span><span>&#9201; &#9926; &#9737;</span></div>
+          <div class="atp-phone__body">
+            <span class="atp-back material-symbols-rounded" aria-hidden="true">arrow_back</span>
+            <p class="atp-phone__h atp-phone__h--sm atp-center">Schedule a ride</p>
+            <p class="atp-center atp-muted">5:30 PM<br />Thu, Jan 1</p>
+            <div class="atp-wheel atp-wheel--flat atp-wheel--sm">
+              <span class="atp-wheel__band"></span>
+              <div class="atp-wheel__col atp-wheel__col--date">
+                <span class="atp-wheel__val atp-wheel__val--d2">Tue Dec 29</span>
+                <span class="atp-wheel__val atp-wheel__val--d1">Wed Dec 31</span>
+                <span class="atp-wheel__val atp-wheel__val--sel">Thu Jan 1</span>
+                <span class="atp-wheel__val atp-wheel__val--d1">Fri Jan 2</span>
+                <span class="atp-wheel__val atp-wheel__val--d2">Sat Jan 3</span>
+              </div>
+              <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d2">3</span><span class="atp-wheel__val atp-wheel__val--d1">4</span><span class="atp-wheel__val atp-wheel__val--sel">5</span><span class="atp-wheel__val atp-wheel__val--d1">6</span><span class="atp-wheel__val atp-wheel__val--d2">7</span></div>
+              <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--d2">20</span><span class="atp-wheel__val atp-wheel__val--d1">25</span><span class="atp-wheel__val atp-wheel__val--sel">30</span><span class="atp-wheel__val atp-wheel__val--d1">35</span><span class="atp-wheel__val atp-wheel__val--d2">40</span></div>
+              <div class="atp-wheel__col"><span class="atp-wheel__val atp-wheel__val--sel">AM</span></div>
+            </div>
+            <ul class="atp-feature">
+              <li><span class="atp-feature__ic material-symbols-rounded" aria-hidden="true">calendar_today</span>Choose your exact pickup time up to 30 days in advance</li>
+              <li><span class="atp-feature__ic material-symbols-rounded" aria-hidden="true">hourglass_empty</span>Extra wait time included to meet your ride</li>
+              <li><span class="atp-feature__ic material-symbols-rounded" aria-hidden="true">paid</span>Cancel at no charge up to 60 minutes in advance <a class="atp-link" href="#">See terms</a></li>
+            </ul>
+            <span class="atp-btn atp-btn--primary">Set</span>
+            <span class="atp-btn atp-btn--ghost">Cancel</span>
+          </div>
+        </div>
+        <figcaption class="atp-ex__cap">Rider - Schedule ride</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div class="atp-ex-grid atp-ex-grid--wide" aria-hidden="true">
+      <figure class="atp-ex">
+        <div class="atp-dash">
+          <div class="atp-dash__top"><span class="atp-dash__brand">Uber for Business</span><span class="atp-muted">Renaissance</span><span class="atp-avatar"></span></div>
+          <div class="atp-dash__body">
+            <div class="atp-dash__nav">
+              <span><span class="material-symbols-rounded" aria-hidden="true">home</span> Home</span><span><span class="material-symbols-rounded" aria-hidden="true">search</span> Quick search</span><span><span class="material-symbols-rounded" aria-hidden="true">business</span> Organization</span>
+              <span class="atp-dash__nav-sp"></span>
+              <span><span class="material-symbols-rounded" aria-hidden="true">build</span> General tool</span><span><span class="material-symbols-rounded" aria-hidden="true">directions_car</span> Trip tool</span><span><span class="material-symbols-rounded" aria-hidden="true">local_activity</span> Vouchers tool</span>
+              <span class="atp-dash__nav--on"><span class="material-symbols-rounded" aria-hidden="true">mail</span> Notification tool</span><span><span class="material-symbols-rounded" aria-hidden="true">receipt</span> Billing</span>
+            </div>
+            <div class="atp-dash__main">
+              <p class="atp-crumb">Notifiaction tool <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span> Notification list <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span> Create Notification</p>
+              <p class="atp-card__h">Create Notifications</p>
+              <div class="atp-dtab"><span class="atp-dtab__on">Configuration</span><span class="atp-dtab__off">Summery</span></div>
+              <div class="atp-card atp-card--panel">
+                <p class="atp-card__label atp-card__label--lg">Duration</p>
+                <p class="atp-muted">Set when the notification Delivery and expires.</p>
+                <div class="atp-twocol">
+                  <div><p class="atp-select__label">Delivery on</p><span class="atp-select"><span class="atp-select__ph">mm / dd / yyyy</span></span></div>
+                  <div><p class="atp-select__label">Expires on (optional)</p><span class="atp-select"><span class="atp-select__ph">mm / dd / yyyy</span></span></div>
+                </div>
+                <p class="atp-card__label atp-card__label--lg">Time</p>
+                <p class="atp-muted">Select the timezone and set up the time slot</p>
+                <div class="atp-twocol">
+                  <div><p class="atp-select__label">Timezone</p><span class="atp-select"><span class="atp-select__ph">Select&#8230;</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span></div>
+                  <div class="atp-twocol"><div><p class="atp-select__label">Time slot</p><span class="atp-select"><span class="atp-select__ph">00:00 AM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span></div><div><p class="atp-select__label">&nbsp;</p><span class="atp-select"><span class="atp-select__ph">00:00 AM</span><span class="atp-select__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span></div></div>
+                </div>
+              </div>
+              <div class="atp-dash__actions"><span class="atp-btn atp-btn--ghost atp-btn--sm">Back</span><span class="atp-btn atp-btn--primary atp-btn--sm">Save and continue</span></div>
+            </div>
+            <div class="atp-dash__rail">
+              <span class="atp-step atp-step--done"><span class="material-symbols-rounded" aria-hidden="true">check</span> Define details</span>
+              <span class="atp-step atp-step--done">&#9410; Choose Audience</span>
+              <span class="atp-step atp-step--on">&#9450; Schedule</span>
+              <span class="atp-step"><span class="material-symbols-rounded" aria-hidden="true">radio_button_checked</span> Preview</span>
+              <span class="atp-step"><span class="material-symbols-rounded" aria-hidden="true">check</span> Save &amp; Publish</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="atp-ex__cap">U4B - Notification empty state</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="atp-related">
+      <a class="atp-related__item" routerLink="/bdl/document/input-control/date-picker">Date picker</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/mask">&#8592; Mask</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/data-display/accordion">Accordion &#8594;</a>
+  </nav>
+
+</article>

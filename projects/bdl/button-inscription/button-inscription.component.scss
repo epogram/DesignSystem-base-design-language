@@ -1,0 +1,56 @@
+// ButtonInscription — estilos via tokens --bdl-*.
+// O background (antes da utilidade global bg-secondary) agora vem de --bdl-*.
+bdl-button-inscription {
+  .btn-inscription {
+    &__btn {
+      height: 44px;
+      border: none;
+      font-size: 0.875rem;
+      font-weight: var(--bdl-font-weight-bold);
+      font-family: var(--bdl-font-family);
+      cursor: pointer;
+      background: var(--bdl-background-secondary);
+      transition: background-color var(--bdl-timing-150) var(--bdl-ease-out);
+      white-space: nowrap;
+      color: var(--bdl-content-primary);
+
+      .material-symbols-rounded {
+        font-size: 1.25rem;
+      }
+
+      &:hover {
+        background: var(--bdl-overlay-hover);
+      }
+    }
+
+    // O sino é o que anuncia a inscrição ativa — ele só existe neste estado, e o
+    // outro é um botão de texto ("Inscrever-se"). Cor de marca + preenchimento é
+    // o mesmo par que o coração curtido usa no ButtonLike: os dois estados ativos
+    // da barra social falam a mesma língua.
+    //
+    // A seta ao lado fica na cor neutra de propósito: ela abre o menu, não diz
+    // nada sobre estar inscrito. Pintá-la de azul faria a afordância de menu
+    // parecer parte do sinal.
+    &__bell {
+      color: var(--bdl-destaque);
+      font-variation-settings:
+        'FILL' 1,
+        'wght' 500,
+        'GRAD' 0,
+        'opsz' 24;
+    }
+  }
+
+  // O gatilho é um `inline-block` no fluxo do host e herda o espaço de descida da
+  // linha, o que desalinha o botão dos circulares ao lado. Mesmo ajuste que a
+  // toolbar do canal já fazia no popover de "mais ações".
+  bdl-popover,
+  .bdl-popover__trigger {
+    display: inline-flex;
+  }
+}
+
+// O menu de cancelar não tem caixa própria: quem desenha fundo, raio, sombra e
+// padding é o `bdl-popover__body` do design system, e a coluna de opções vem do
+// `bdl-popover__menu` — a mesma construção do menu de idioma da topbar e do
+// "mais ações" do canal.

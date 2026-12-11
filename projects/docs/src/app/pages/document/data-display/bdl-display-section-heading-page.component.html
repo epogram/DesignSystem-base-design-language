@@ -1,0 +1,985 @@
+<article class="bdt-page shd">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Section heading</h1>
+    </div>
+    <p class="bdt-lead">
+      Section headings start a new section and give the user an overview of how the content is
+      structured on the screen.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="shd-hero"
+    aria-hidden="true">
+    <div class="shd-hero__art"></div>
+    <div class="shd-card shd-hero__card">
+      <div class="shd-sh">
+        <span class="shd-sh__lead"><strong class="shd-sh__h">Amenities</strong></span>
+      </div>
+      <div class="shd-li"><span class="shd-grow">Wifi</span><span class="shd-checkbox"></span></div>
+      <div class="shd-li">
+        <span class="shd-grow">Charger</span><span class="shd-checkbox"></span>
+      </div>
+      <div class="shd-sh">
+        <span class="shd-sh__lead"><strong class="shd-sh__h">Ride options</strong></span>
+      </div>
+      <div class="shd-li">
+        <span class="shd-grow">Number of seats</span
+        ><span class="shd-stepper"
+          ><span class="shd-stepper__b">&#8211;</span><span class="shd-stepper__v">2</span
+          ><span class="shd-stepper__b">&#43;</span></span
+        >
+      </div>
+      <div class="shd-li shd-li--col">
+        <span class="shd-row"
+          ><span class="shd-grow">Car temperature</span><span class="shd-muted">Average</span></span
+        ><span class="shd-row"
+          ><span>&#10052;</span
+          ><span class="shd-slider"><span class="shd-slider__knob"></span></span
+          ><span>&#128293;</span></span
+        >
+      </div>
+    </div>
+    <div class="shd-hero__art"></div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common Alternative names</h3>
+  <p class="bdt-section__desc">List heading, section header, list title, subheading, h2</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="shd-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      At a minimum, a section heading is made of a container and a heading. The top content of the
+      section heading contains trailing elements. Below, the bottom content supports an additional
+      sub-heading.
+    </p>
+    <p class="bdt-section__desc">
+      The trailing content includes the options of a text button, icon button, or trailing label.
+    </p>
+    <div
+      class="shd-stage shd-stage--tall"
+      aria-hidden="true">
+      <div class="shd-anatomy">
+        <span class="shd-pin shd-pin--heading">Heading<br /><span>(Required)</span></span>
+        <span class="shd-pin shd-pin--sub">Sub heading<br /><span>(Optional)</span></span>
+        <span class="shd-pin shd-pin--trailing">Trailing content<br /><span>(Optional)</span></span>
+        <span class="shd-pin shd-pin--top">Top content</span>
+        <span class="shd-pin shd-pin--bottom">Bottom content</span>
+        <span class="shd-pin shd-pin--label">Label</span>
+        <div class="shd-card shd-sh shd-sh--frame">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h">Heading</strong
+            ><span class="shd-sh__sub">Sub heading</span></span
+          >
+          <span class="shd-sh__trail"><span class="shd-tag">Label</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trailing content -->
+  <section
+    class="bdt-section"
+    aria-labelledby="trailing-heading">
+    <h2
+      id="trailing-heading"
+      class="bdt-section__title">
+      Trailing content
+    </h2>
+    <p class="bdt-section__desc">
+      Trailing content can be off or support a text button, icon button, or labels (up to 2).
+    </p>
+    <div class="shd-grid2">
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h">Heading</strong
+            ><span class="shd-sh__sub">Sub heading</span></span
+          >
+        </div>
+        <p class="shd-variant__name">None</p>
+        <p class="shd-muted">Trailing content off</p>
+      </div>
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h">Heading</strong
+            ><span class="shd-sh__sub">Sub heading</span></span
+          ><span class="shd-sh__trail"><span class="shd-tag">Label</span></span>
+        </div>
+        <p class="shd-variant__name">Text button</p>
+      </div>
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h">Heading</strong
+            ><span class="shd-sh__sub">Sub heading</span></span
+          ><span class="shd-sh__trail"><span class="shd-iconbtn">&#9829;</span></span>
+        </div>
+        <p class="shd-variant__name">Icon button</p>
+      </div>
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h">Heading</strong
+            ><span class="shd-sh__sub">Sub heading</span></span
+          ><span class="shd-sh__trail shd-sh__trail--col"
+            ><span class="shd-sh__h shd-sh__h--sm">Label</span
+            ><span class="shd-muted">Paragraph</span></span
+          >
+        </div>
+        <p class="shd-variant__name">Label, paragraph</p>
+        <p class="shd-muted">Either a label, paragraph, or both</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- When to use -->
+  <section
+    class="bdt-section"
+    aria-labelledby="when-heading">
+    <h2
+      id="when-heading"
+      class="bdt-section__title">
+      When to use
+    </h2>
+    <p class="bdt-section__desc">
+      Use section headings to help provide visual hierarchy and structure to UI elements related to
+      each other. Organizing content into sections with descriptive headings helps users more easily
+      find what they're looking for and better understand the relationship between different parts
+      of the content.
+    </p>
+    <p class="bdt-section__desc">
+      This is helpful for people of all abilities, especially those with disabilities. See also,
+      <a
+        class="shd-link"
+        href="#"
+        >A11y first process</a
+      >.
+    </p>
+
+    <h3 class="bdt-subsection__title">Best practice</h3>
+    <p class="bdt-section__desc">
+      Stack section headings neatly on top of lists like any other cell.
+    </p>
+    <div class="shd-dodont">
+      <div class="shd-dodont__item">
+        <div class="shd-stage shd-stage--do">
+          <div class="shd-phone">
+            <div class="shd-phone__status">
+              <span>9:41</span><span class="shd-grow"></span><span>&#128246;</span>
+            </div>
+            <div class="shd-phone__nav">
+              <span>&#8592;</span><strong class="shd-grow shd-center">Settings</strong>
+            </div>
+            <div class="shd-phone__body">
+              <div class="shd-sh shd-sh--hl">
+                <strong class="shd-sh__h">Suggested topics</strong>
+              </div>
+              <div class="shd-li">
+                <span class="shd-ic">&#9873;</span><span class="shd-grow">Feedback</span>
+              </div>
+              <div class="shd-li">
+                <span class="shd-ic">&#128278;</span
+                ><span class="shd-grow">Trip instance was incorrect</span>
+              </div>
+              <div class="shd-sh shd-sh--hl"><strong class="shd-sh__h">All topics</strong></div>
+              <div class="shd-li">
+                <span class="shd-ic">&#10138;</span
+                ><span class="shd-grow">Trip issues and adjustments</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Do place section headings neatly on top of lists like any other cell.
+        </p>
+      </div>
+      <div class="shd-dodont__item">
+        <div class="shd-stage shd-stage--dont">
+          <div class="shd-phone">
+            <div class="shd-phone__status">
+              <span>9:41</span><span class="shd-grow"></span><span>&#128246;</span>
+            </div>
+            <div class="shd-sh shd-sh--hl shd-sh--asnav">
+              <strong class="shd-sh__h">Suggested topics</strong>
+            </div>
+            <div class="shd-phone__nav">
+              <span>&#8592;</span><strong class="shd-grow shd-center">Settings</strong>
+            </div>
+            <div class="shd-phone__body">
+              <div class="shd-li">
+                <span class="shd-ic">&#9873;</span><span class="shd-grow">Feedback</span>
+              </div>
+              <div class="shd-li">
+                <span class="shd-ic">&#128278;</span
+                ><span class="shd-grow">Trip instance was incorrect</span>
+              </div>
+              <div class="shd-sh shd-sh--hl"><strong class="shd-sh__h">All topics</strong></div>
+              <div class="shd-li">
+                <span class="shd-ic">&#10138;</span
+                ><span class="shd-grow">Trip issues and adjustments</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't place section headings above navigation headers or use them in place of navigation
+          headers.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      Section headings are placed on top of a set of related UI elements (i.e., list items, cards,
+      and tiles).
+    </p>
+    <p class="bdt-section__desc">
+      The section heading isn't an interactive component; however, they contain optional trailing
+      content that can be interactive (i.e., icons and text buttons).
+    </p>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <div class="shd-states">
+      <div class="shd-state">
+        <div class="shd-stage shd-stage--plain">
+          <div class="shd-card shd-sh shd-sh--preload">
+            <span class="shd-sh__lead"
+              ><span class="shd-skel shd-skel--lg"></span><span class="shd-skel"></span></span
+            ><span class="shd-skel shd-skel--circle"></span>
+          </div>
+        </div>
+        <div class="shd-state__info">
+          <strong>Preloading</strong>
+          <p class="shd-muted">Placeholder for elements inside</p>
+          <p class="shd-muted">Background: <code>backgroundPrimary</code></p>
+        </div>
+      </div>
+      <div class="shd-state">
+        <div class="shd-stage shd-stage--plain">
+          <div class="shd-card shd-sh">
+            <span class="shd-sh__lead"
+              ><strong class="shd-sh__h">Heading</strong
+              ><span class="shd-sh__sub">Sub heading</span></span
+            ><span class="shd-tag">Label</span>
+          </div>
+        </div>
+        <div class="shd-state__info">
+          <strong>Enabled</strong>
+          <p class="shd-muted">Background: <code>backgroundPrimary</code></p>
+          <p class="shd-muted">Button: <code>backgroundTertiary</code></p>
+          <p class="shd-muted">Text: <code>contentPrimary</code></p>
+        </div>
+      </div>
+      <div class="shd-state">
+        <div class="shd-stage shd-stage--plain">
+          <div class="shd-card shd-sh">
+            <span class="shd-sh__lead"
+              ><strong class="shd-sh__h">Heading</strong
+              ><span class="shd-sh__sub">Sub heading</span></span
+            ><span class="shd-tag shd-tag--hover">Label</span>
+          </div>
+        </div>
+        <div class="shd-state__info">
+          <strong>Hover</strong>
+          <p class="shd-muted">Button: <code>backgroundTertiary</code> with a 4% black overlay</p>
+        </div>
+      </div>
+      <div class="shd-state">
+        <div class="shd-stage shd-stage--plain">
+          <div class="shd-card shd-sh">
+            <span class="shd-sh__lead"
+              ><strong class="shd-sh__h">Heading</strong
+              ><span class="shd-sh__sub">Sub heading</span></span
+            ><span class="shd-tag shd-tag--pressed">Label</span>
+          </div>
+        </div>
+        <div class="shd-state__info">
+          <strong>Pressed</strong>
+          <p class="shd-muted">Button: <code>backgroundTertiary</code> with an 8% black overlay</p>
+        </div>
+      </div>
+      <div class="shd-state">
+        <div class="shd-stage shd-stage--plain">
+          <div class="shd-card shd-sh shd-sh--focus">
+            <span class="shd-sh__lead"
+              ><strong class="shd-sh__h">Heading</strong
+              ><span class="shd-sh__sub">Sub heading</span></span
+            ><span class="shd-tag">Label</span>
+          </div>
+        </div>
+        <div class="shd-state__info">
+          <strong>Focus</strong>
+          <p class="shd-muted">Background of <code>backgroundPrimary</code></p>
+          <p class="shd-muted">Outlined in 3px border <code>borderAccent</code></p>
+        </div>
+      </div>
+      <div class="shd-state">
+        <div class="shd-stage shd-stage--plain">
+          <div class="shd-card shd-sh shd-sh--disabled">
+            <span class="shd-sh__lead"
+              ><strong class="shd-sh__h">Heading</strong
+              ><span class="shd-sh__sub">Sub heading</span></span
+            ><span class="shd-tag">Label</span>
+          </div>
+        </div>
+        <div class="shd-state__info">
+          <strong>Disabled</strong>
+          <p class="shd-muted">Background: <code>backgroundPrimary</code></p>
+          <p class="shd-muted">Button: <code>backgroundStateDisabled</code></p>
+          <p class="shd-muted">
+            Text and icons use the color token <code>contentStateDisabled</code>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      The heading and subheading inside section headings are set to wrap to the next line by
+      default. The heading and subheading text fields can be set to wrap or truncate on any number
+      of lines.
+    </p>
+
+    <h3 class="bdt-subsection__title">One line</h3>
+    <div class="shd-grid3">
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h shd-trunc">Lorem ipsum dolor sit amet, ...</strong></span
+          >
+        </div>
+        <p class="shd-muted">Heading truncated</p>
+      </div>
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h shd-trunc">Lorem ipsum dolor sit amet, ...</strong
+            ><span class="shd-sh__sub shd-trunc">Posuere urna nec tincidunt praesent...</span></span
+          >
+        </div>
+        <p class="shd-muted">Heading and subheading truncated</p>
+      </div>
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h shd-trunc">Lorem ipsum dolor sit...</strong></span
+          ><span class="shd-sh__trail"><span class="shd-sh__h shd-sh__h--sm">Amet</span></span>
+        </div>
+        <p class="shd-muted">Heading truncated with trailing label</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Two lines</h3>
+    <div class="shd-grid3">
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h shd-clamp2"
+              >Lorem ipsum dolor sit amet, consectetur adipiscing elit ...</strong
+            ></span
+          >
+        </div>
+        <p class="shd-muted">Heading truncated</p>
+      </div>
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h shd-clamp2"
+              >Lorem ipsum dolor sit amet, consectetur adipiscing elit...</strong
+            ><span class="shd-sh__sub shd-clamp2"
+              >Posuere urna nec tincidunt praesent semper feugiat nibh. Massa sed...</span
+            ></span
+          >
+        </div>
+        <p class="shd-muted">Heading and subheading truncated</p>
+      </div>
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h shd-clamp2"
+              >Lorem ipsum dolor sit amet, consectetur...</strong
+            ></span
+          ><span class="shd-sh__trail"><span class="shd-sh__h shd-sh__h--sm">Amet ...</span></span>
+        </div>
+        <p class="shd-muted">Heading truncated with trailing label</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Trailing content</h3>
+    <p class="bdt-section__desc">
+      The optional trailing text fields (label and paragraph) truncate on a single line. Trailing
+      content can be as long as leading content allows, with a spacing of 16.
+    </p>
+    <div class="shd-grid3">
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"><strong class="shd-sh__h">Lorem ipsum</strong></span
+          ><span class="shd-sh__trail"
+            ><span class="shd-sh__h shd-sh__h--sm shd-trunc">Amet porttitor ege...</span></span
+          >
+        </div>
+        <p class="shd-muted">Heading and trailing label</p>
+      </div>
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h">Lorem ipsum</strong
+            ><span class="shd-sh__sub shd-trunc">Posuere urna nec tin...</span></span
+          ><span class="shd-sh__trail shd-sh__trail--col"
+            ><span class="shd-sh__h shd-sh__h--sm shd-trunc">Amet por...</span
+            ><span class="shd-muted shd-trunc">Urna et ph...</span></span
+          >
+        </div>
+        <p class="shd-muted">Heading and subheading with trailing label and paragraph</p>
+      </div>
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h shd-clamp2">Lorem ipsum sit amet, consecte...</strong></span
+          ><span class="shd-sh__trail"
+            ><span class="shd-sh__h shd-sh__h--sm shd-trunc">Amet por...</span></span
+          >
+        </div>
+        <p class="shd-muted">Two-line heading and trailing label</p>
+      </div>
+    </div>
+    <div class="shd-grid2">
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h">Lorem ipsum dolor...</strong
+            ><span class="shd-sh__sub shd-trunc">Posuere urna nec tincidunt...</span></span
+          ><span class="shd-sh__trail shd-sh__trail--dim"
+            ><span class="shd-sh__h shd-sh__h--sm">Amet port...</span></span
+          >
+        </div>
+        <p class="shd-muted">
+          Trailing content must truncate at 30% width when competing with leading content.
+        </p>
+      </div>
+      <div class="shd-variant">
+        <div class="shd-card shd-sh">
+          <span class="shd-sh__lead"
+            ><strong class="shd-sh__h">Lorem ipsum dolor sit amet, consect ...</strong
+            ><span class="shd-sh__sub"
+              >Posuere urna nec tincidunt praesent semper feugiat...</span
+            ></span
+          ><span class="shd-sh__trail shd-sh__trail--col"
+            ><span class="shd-sh__h shd-sh__h--sm">Top content</span
+            ><span class="shd-muted">Vestibulum<br />Bottom content</span></span
+          >
+        </div>
+        <p class="shd-muted">
+          The top content (heading and trailing label) is bottom align and the bottom content
+          (subheading and trailing paragraph) is top align.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <p class="bdt-section__desc">
+      Section headings take the width of the UI elements it represents.
+    </p>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="bdt-section__desc">Section headings extend edge-to-edge.</p>
+    <div
+      class="shd-stage"
+      aria-hidden="true">
+      <div class="shd-phone">
+        <div class="shd-phone__status">
+          <span>9:41</span><span class="shd-grow"></span><span>&#128246;</span>
+        </div>
+        <div class="shd-phone__body">
+          <div class="shd-bpgrid shd-bpgrid--magenta"></div>
+          <div class="shd-sh">
+            <span class="shd-sh__lead"
+              ><strong class="shd-sh__h">Heading</strong
+              ><span class="shd-sh__sub">Sub heading</span></span
+            ><span class="shd-tag">Label</span>
+          </div>
+          <div class="shd-dim shd-dim--magenta">
+            <span class="shd-dim__badge">Small / margins on</span>
+          </div>
+          <div class="shd-dim shd-dim--magenta">
+            <span class="shd-dim__line"></span><span class="shd-dim__label">Content width</span
+            ><span class="shd-dim__line"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <p class="bdt-section__desc">
+      Section headings take the width of the set of elements it represents.
+    </p>
+    <div
+      class="shd-stage"
+      aria-hidden="true">
+      <div class="shd-dash shd-dash--bp">
+        <div class="shd-dash__top">
+          <span class="shd-skel shd-skel--lg"></span><span class="shd-grow"></span
+          ><span class="shd-avatar"></span>
+        </div>
+        <div class="shd-dash__cols">
+          <div class="shd-dash__list">
+            <div class="shd-li">
+              <span class="shd-ic">&#9829;</span><span class="shd-skel shd-grow"></span>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">&#9829;</span><span class="shd-skel shd-grow"></span>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">&#9829;</span><span class="shd-skel shd-grow"></span>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">&#9829;</span><span class="shd-skel shd-grow"></span>
+            </div>
+          </div>
+          <div class="shd-dash__main">
+            <div class="shd-sh">
+              <span class="shd-sh__lead"
+                ><strong class="shd-sh__h">Heading</strong
+                ><span class="shd-sh__sub">Sub heading</span></span
+              ><span class="shd-tag">Label</span>
+            </div>
+            <div class="shd-bpgrid shd-bpgrid--green"></div>
+            <div class="shd-dim shd-dim--green">
+              <span class="shd-dim__badge">Medium / margins on</span
+              ><span class="shd-dim__line"></span><span class="shd-dim__label">Content width</span
+              ><span class="shd-dim__line"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customizations -->
+  <section
+    class="bdt-section"
+    aria-labelledby="custom-heading">
+    <h2
+      id="custom-heading"
+      class="bdt-section__title">
+      Customizations
+    </h2>
+    <h3 class="bdt-subsection__title">Text styles</h3>
+    <p class="bdt-section__desc">
+      When you have a long list of similar items, you can use less prominent headings by overriding
+      the text style and color.
+    </p>
+    <div class="shd-dodont">
+      <div class="shd-dodont__item">
+        <div class="shd-stage shd-stage--do">
+          <div class="shd-phone">
+            <div class="shd-phone__status">
+              <span>9:41</span><span class="shd-grow"></span><span>&#128246;</span>
+            </div>
+            <div class="shd-phone__nav">
+              <span>&#8592;</span
+              ><strong class="shd-grow shd-center">Balance &#8226; $400.00</strong>
+            </div>
+            <div class="shd-phone__body">
+              <div class="shd-sh shd-sh--hl">
+                <strong class="shd-sh__h shd-sh__h--sm">June 12</strong>
+              </div>
+              <div class="shd-li">
+                <span class="shd-ic">&#128663;</span
+                ><span class="shd-grow"><strong>UberX</strong></span
+                ><span class="shd-pos">+$20.00</span>
+              </div>
+              <div class="shd-li">
+                <span class="shd-ic">&#8593;</span
+                ><span class="shd-grow"
+                  ><strong>Boost</strong><br /><span class="shd-muted">3:00 PM</span></span
+                ><span class="shd-pos">+$20.00</span>
+              </div>
+              <div class="shd-li">
+                <span class="shd-ic">&#9873;</span
+                ><span class="shd-grow"
+                  ><strong>Incentive</strong><br /><span class="shd-muted">4:00 PM</span></span
+                ><span class="shd-pos">+$20.00</span>
+              </div>
+              <div class="shd-sh shd-sh--hl">
+                <strong class="shd-sh__h shd-sh__h--sm">June 13</strong>
+              </div>
+              <div class="shd-li">
+                <span class="shd-ic">&#128663;</span
+                ><span class="shd-grow"><strong>UberX</strong></span
+                ><span class="shd-pos">+$15.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Do use a custom text style to suit the needs of your content.
+        </p>
+      </div>
+      <div class="shd-dodont__item">
+        <div class="shd-stage shd-stage--dont">
+          <div class="shd-phone">
+            <div class="shd-phone__status">
+              <span>9:41</span><span class="shd-grow"></span><span>&#128246;</span>
+            </div>
+            <div class="shd-phone__nav">
+              <span>&#8592;</span
+              ><strong class="shd-grow shd-center">Balance &#8226; $400.00</strong>
+            </div>
+            <div class="shd-phone__body">
+              <div class="shd-sh shd-sh--hl"><strong class="shd-sh__h">June 12</strong></div>
+              <div class="shd-li">
+                <span class="shd-ic">&#128663;</span
+                ><span class="shd-grow"><strong>UberX</strong></span
+                ><span class="shd-pos">+$20.00</span>
+              </div>
+              <div class="shd-li">
+                <span class="shd-ic">&#8593;</span
+                ><span class="shd-grow"
+                  ><strong>Boost</strong><br /><span class="shd-muted">3:00 PM</span></span
+                ><span class="shd-pos">+$20.00</span>
+              </div>
+              <div class="shd-li">
+                <span class="shd-ic">&#9873;</span
+                ><span class="shd-grow"
+                  ><strong>Incentive</strong><br /><span class="shd-muted">4:00 PM</span></span
+                ><span class="shd-pos">+$20.00</span>
+              </div>
+              <div class="shd-sh shd-sh--hl">
+                <strong class="shd-sh__h shd-sh__h--sm">June 13</strong>
+              </div>
+              <div class="shd-li">
+                <span class="shd-ic">&#128663;</span
+                ><span class="shd-grow"><strong>UberX</strong></span
+                ><span class="shd-pos">+$15.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't use inconsistent custom text styles for section headings with similar content.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="shd-ex-grid"
+      aria-hidden="true">
+      <figure class="shd-ex">
+        <div class="shd-phone">
+          <div class="shd-phone__nav">
+            <span>&#8592;</span><strong class="shd-grow shd-center">Settings</strong>
+          </div>
+          <div class="shd-phone__body">
+            <div class="shd-sh">
+              <strong class="shd-sh__h shd-sh__h--sm">Suggested topics</strong>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">&#9873;</span><span class="shd-grow">Feedback</span>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">&#128278;</span
+              ><span class="shd-grow">Trip instance was incorrect</span>
+            </div>
+            <div class="shd-sh"><strong class="shd-sh__h shd-sh__h--sm">All topics</strong></div>
+            <div class="shd-li">
+              <span class="shd-ic">&#10138;</span
+              ><span class="shd-grow">Trip issues and adjustments</span>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">&#9432;</span><span class="shd-grow">Using the app</span>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">&#9998;</span><span class="shd-grow">Signing up</span>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">&#9873;</span><span class="shd-grow">Feedback</span>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">&#128737;</span><span class="shd-grow">Safety and security</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="shd-ex__cap">Settings</figcaption>
+      </figure>
+      <figure class="shd-ex">
+        <div class="shd-phone">
+          <div class="shd-phone__nav"><span>&#8592;</span><span class="shd-grow"></span></div>
+          <div class="shd-phone__body">
+            <p class="shd-sh__h">Grocery</p>
+            <div class="shd-sh">
+              <strong class="shd-sh__h shd-sh__h--sm">Featured stores</strong>
+            </div>
+            <div class="shd-row">
+              <div class="shd-tile">
+                <span class="shd-tile__logo">COSTCO</span><strong>Costco</strong
+                ><span class="shd-muted">20-30 min</span
+                ><span class="shd-pos">Spend $10, Save $2</span>
+              </div>
+              <div class="shd-tile">
+                <span class="shd-tile__logo shd-tile__logo--dk">McColl's</span
+                ><strong>McColl's</strong><span class="shd-muted">20-30 min</span>
+              </div>
+            </div>
+            <div class="shd-sh">
+              <strong class="shd-sh__h shd-sh__h--sm">Holiday items</strong
+              ><span class="shd-sh__trail"><span class="shd-link">See all</span></span>
+            </div>
+            <div class="shd-row">
+              <span class="shd-thumb"></span><span class="shd-thumb"></span
+              ><span class="shd-thumb"></span>
+            </div>
+            <div class="shd-sh">
+              <strong class="shd-sh__h shd-sh__h--sm">Your favorites</strong
+              ><span class="shd-sh__trail"><span class="shd-link">See all</span></span>
+            </div>
+          </div>
+          <div class="shd-phone__tabbar">
+            <span>Home</span><span>Search</span><span>Orders</span><span>Account</span
+            ><span>Eats pass</span>
+          </div>
+        </div>
+        <figcaption class="shd-ex__cap">Grocery</figcaption>
+      </figure>
+      <figure class="shd-ex">
+        <div class="shd-phone">
+          <div class="shd-phone__body">
+            <div class="shd-row"><span class="shd-ic">&#10005;</span></div>
+            <p class="shd-sh__h">Explore</p>
+            <div class="shd-sh"><strong class="shd-sh__h shd-sh__h--sm">Uber Presents</strong></div>
+            <div class="shd-photo shd-photo--blue"></div>
+          </div>
+        </div>
+        <figcaption class="shd-ex__cap">Explore</figcaption>
+      </figure>
+      <figure class="shd-ex">
+        <div class="shd-phone">
+          <div class="shd-phone__nav"><span>&#8592;</span><span class="shd-grow"></span></div>
+          <div class="shd-phone__body">
+            <p class="shd-sh__h">Payment options</p>
+            <div class="shd-seg">
+              <span class="shd-seg__opt shd-seg__opt--on">Personal</span
+              ><span class="shd-seg__opt">Business</span>
+            </div>
+            <div class="shd-sh"><strong class="shd-sh__h shd-sh__h--sm">Uber Cash</strong></div>
+            <div class="shd-li">
+              <span class="shd-ic">&#128181;</span
+              ><span class="shd-grow"
+                ><strong>Uber Cash</strong><br /><span class="shd-muted">$34.34</span></span
+              ><span class="shd-switch shd-switch--on"></span>
+            </div>
+            <div class="shd-sh">
+              <strong class="shd-sh__h shd-sh__h--sm">Payment methods</strong>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">P</span
+              ><span class="shd-grow"
+                ><strong>PayPal - sam&#64;mail.com</strong><br /><span class="shd-pos"
+                  >Default payment</span
+                ></span
+              ><span class="shd-ic">&#8250;</span>
+            </div>
+            <div class="shd-li">
+              <span class="shd-ic">&#63743;</span
+              ><span class="shd-grow"><strong>Apple Pay</strong></span
+              ><span class="shd-ic">&#8250;</span>
+            </div>
+            <div class="shd-sh">
+              <strong class="shd-sh__h shd-sh__h--sm">Vouchers</strong
+              ><span class="shd-sh__trail"><span class="shd-tag">See details</span></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="shd-ex__cap">Payments</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="shd-ex-grid shd-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="shd-ex">
+        <div class="shd-dash">
+          <div class="shd-dash__top">
+            <span class="shd-dash__brand">Uber for Business</span><span class="shd-grow"></span
+            ><span class="shd-muted">&#9432; Help</span><span class="shd-avatar"></span>
+          </div>
+          <div class="shd-dash__cols">
+            <div class="shd-dash__nav">
+              <span>&#8962; Home</span><span>Travel programs</span><span>Meal programs</span
+              ><span>Vouchers</span><span>Central</span
+              ><span class="shd-dash__nav--on">Sustainability</span><span>Programs</span>
+            </div>
+            <div class="shd-dash__main">
+              <div class="shd-sh">
+                <span class="shd-sh__lead"
+                  ><strong class="shd-sh__h">Sustainability</strong
+                  ><span class="shd-sh__sub"
+                    >This is overview of your carbon footprint. Date shown over the past 6
+                    months.</span
+                  ></span
+                ><span class="shd-sh__trail"><span class="shd-tag">&#8593; Share</span></span>
+              </div>
+              <div class="shd-row">
+                <span class="shd-stat"
+                  ><span class="shd-muted">Total Green Trips</span><strong>1431</strong></span
+                ><span class="shd-stat"
+                  ><span class="shd-muted">Green Trip %</span><strong>14.27</strong></span
+                ><span class="shd-stat"
+                  ><span class="shd-muted">Total Emission (gCO2)</span><strong>781K</strong></span
+                ><span class="shd-stat"
+                  ><span class="shd-muted">Avg (gCO2 / Mile)</span><strong>136.11</strong></span
+                >
+              </div>
+              <div class="shd-banner">Read how Uber can help you become more green</div>
+              <div class="shd-sh">
+                <strong class="shd-sh__h shd-sh__h--sm">In depth look</strong>
+              </div>
+              <div class="shd-row">
+                <span class="shd-chart"></span><span class="shd-chart"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="shd-ex__cap">Sustainability</figcaption>
+      </figure>
+      <figure class="shd-ex">
+        <div class="shd-dash">
+          <div class="shd-dash__top">
+            <span class="shd-dash__brand">Michelangelo Studio</span><span class="shd-grow"></span
+            ><span class="shd-search">&#128269; Search projects</span
+            ><span class="shd-avatar"></span>
+          </div>
+          <div class="shd-dash__main shd-dash__main--full">
+            <div class="shd-sh">
+              <span class="shd-grow"
+                ><span class="shd-ic">&#10005;</span>
+                <strong class="shd-sh__h">Create new project</strong></span
+              ><span class="shd-sh__trail"><span class="shd-tag">&#9734; Favorite</span></span>
+            </div>
+            <p class="shd-sh__h shd-sh__h--sm">1. General</p>
+            <div class="shd-card">
+              <div class="shd-sh">
+                <strong class="shd-sh__h shd-sh__h--sm">&#9636; General info</strong>
+              </div>
+              <span class="shd-field__label">Project name *</span>
+              <div class="shd-field"></div>
+              <span class="shd-field__label">Description *</span>
+              <div class="shd-field shd-field--tall"></div>
+              <div class="shd-sh">
+                <strong class="shd-sh__h shd-sh__h--sm">&#9678; Project Tier *</strong>
+              </div>
+              <div class="shd-row">
+                <span class="shd-tier shd-tier--on"
+                  ><span class="shd-radio shd-radio--on"></span>Tier 1</span
+                ><span class="shd-tier"><span class="shd-radio"></span>Tier 2</span
+                ><span class="shd-tier"><span class="shd-radio"></span>Tier 3</span
+                ><span class="shd-tier"><span class="shd-radio"></span>Tier 4</span>
+              </div>
+            </div>
+            <p class="shd-sh__h shd-sh__h--sm">2. Ownership and reviews</p>
+          </div>
+        </div>
+        <figcaption class="shd-ex__cap">Create a new project</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="shd-related">
+      <a
+        class="shd-related__item"
+        routerLink="/bdl/document/data-display/list-item"
+        >List item</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/progress-steps"
+      >&#8592; Progress steps</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/tag"
+      >Tag &#8594;</a
+    >
+  </nav>
+</article>

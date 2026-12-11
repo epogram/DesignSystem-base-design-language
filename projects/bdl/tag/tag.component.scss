@@ -1,0 +1,107 @@
+/* Tag — clone de baseui/tag (kinds deprecated). Sem borda (borderColor null nos deprecated). */
+.bdl-tag {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  vertical-align: middle;
+  white-space: nowrap;
+  cursor: default;
+}
+/* sizes (height + padding + font + radius) */
+.bdl-tag--small {
+  height: 24px;
+  padding: 4px 6px;
+  font: var(--bdl-font-LabelSmall);
+  border-radius: var(--bdl-radius-200); /* 4px */
+}
+.bdl-tag--medium {
+  height: 32px;
+  padding: 4px 8px;
+  font: var(--bdl-font-LabelMedium);
+  border-radius: var(--bdl-radius-300); /* 8px */
+}
+.bdl-tag--large {
+  height: 40px;
+  padding: 8px 10px;
+  font: var(--bdl-font-LabelLarge);
+  border-radius: var(--bdl-radius-300);
+}
+
+/* shape=pill — arredonda por completo e abre o padding lateral, senão o texto encosta
+   na curva. Vem depois das classes de size de propósito: é ela que sobrescreve o raio. */
+.bdl-tag--pill {
+  border-radius: 999px;
+}
+.bdl-tag--pill.bdl-tag--small {
+  padding-inline: 10px;
+}
+.bdl-tag--pill.bdl-tag--medium {
+  padding-inline: 14px;
+}
+.bdl-tag--pill.bdl-tag--large {
+  padding-inline: 18px;
+}
+
+/* ── Cores por kind × estado ─────────────────────────────────────────────── */
+/* secondary (outlined/claro): bg=*-bg-l, fg=*-text-l | primary (solid): bg=*-bg, fg=white */
+.bdl-tag--neutral.bdl-tag--subtle { background-color: var(--bdl-tag-gray-bg-l); color: var(--bdl-tag-gray-text-l); }
+.bdl-tag--neutral.bdl-tag--solid { background-color: var(--bdl-tag-gray-bg); color: var(--bdl-white); }
+.bdl-tag--neutral.bdl-tag--disabled { background-color: var(--bdl-gray-50); color: var(--bdl-gray-200); }
+
+.bdl-tag--primary.bdl-tag--subtle { background-color: var(--bdl-tag-gray-bg-l); color: var(--bdl-tag-gray-text-l); }
+.bdl-tag--primary.bdl-tag--solid { background-color: var(--bdl-tag-gray-bg); color: var(--bdl-white); }
+.bdl-tag--primary.bdl-tag--disabled { background-color: var(--bdl-gray-50); color: var(--bdl-gray-300); }
+
+.bdl-tag--accent.bdl-tag--subtle { background-color: var(--bdl-tag-blue-bg-l); color: var(--bdl-tag-blue-text-l); }
+.bdl-tag--accent.bdl-tag--solid { background-color: var(--bdl-tag-blue-bg); color: var(--bdl-white); }
+.bdl-tag--accent.bdl-tag--disabled { background-color: var(--bdl-blue-50); color: var(--bdl-blue-300); }
+
+.bdl-tag--positive.bdl-tag--subtle { background-color: var(--bdl-tag-green-bg-l); color: var(--bdl-tag-green-text-l); }
+.bdl-tag--positive.bdl-tag--solid { background-color: var(--bdl-tag-green-bg); color: var(--bdl-white); }
+.bdl-tag--positive.bdl-tag--disabled { background-color: var(--bdl-green-50); color: var(--bdl-green-300); }
+
+/* warning (deprecated): solid = yellow300 bg + yellow900 font (especial) */
+.bdl-tag--warning.bdl-tag--subtle { background-color: var(--bdl-tag-yellow-bg-l); color: var(--bdl-tag-yellow-text-l); }
+.bdl-tag--warning.bdl-tag--solid { background-color: var(--bdl-yellow-300); color: var(--bdl-yellow-900); }
+.bdl-tag--warning.bdl-tag--disabled { background-color: var(--bdl-yellow-50); color: var(--bdl-yellow-200); }
+
+.bdl-tag--negative.bdl-tag--subtle { background-color: var(--bdl-tag-red-bg-l); color: var(--bdl-tag-red-text-l); }
+.bdl-tag--negative.bdl-tag--solid { background-color: var(--bdl-tag-red-bg); color: var(--bdl-white); }
+.bdl-tag--negative.bdl-tag--disabled { background-color: var(--bdl-red-50); color: var(--bdl-red-300); }
+
+/* tertiary (ghost): exatamente os tokens do kind tertiary do botão
+   (button.component.scss), para os dois lerem como a mesma coisa. Padding e fonte
+   continuam vindo da classe de size, como no botão — o tertiary muda cor, não caixa.
+   Vale para todos os kinds por definição: esta hierarquia não carrega cor semântica. */
+.bdl-tag--ghost {
+  background-color: var(--bdl-button-tertiary-fill);
+  color: var(--bdl-button-tertiary-text);
+}
+
+.bdl-tag--disabled { cursor: not-allowed; }
+
+/* enhancer + action (✕) */
+.bdl-tag__start {
+  display: inline-flex;
+  align-items: center;
+  margin-right: var(--bdl-sizing-scale100);
+}
+.bdl-tag__label {
+  display: inline-flex;
+  align-items: center;
+}
+.bdl-tag__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: var(--bdl-sizing-scale100);
+  cursor: pointer;
+  border-radius: 50%;
+}
+.bdl-tag__action:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+.bdl-tag--disabled .bdl-tag__action {
+  cursor: not-allowed;
+}

@@ -1,0 +1,93 @@
+.bdl-banner {
+  display: grid;
+  grid-template-columns: min-content auto min-content;
+  grid-template-rows: auto minmax(0, min-content);
+  column-gap: var(--bdl-sizing-scale600);  // 16px
+  border-radius: 12px;                     // radius400
+  margin: var(--bdl-sizing-scale600);       // 16px all sides
+
+  &--nested {
+    border-radius: 8px;                    // radius300
+  }
+}
+
+// Col 1: artwork / leading icon
+.bdl-banner__leading {
+  display: flex;
+  align-items: center;
+
+  &--artwork {
+    padding-inline-start: var(--bdl-sizing-scale600);  // 16px
+  }
+}
+
+// Col 2 row 1: message content (title + body)
+.bdl-banner__message-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-block-start: var(--bdl-sizing-scale600);  // 16px
+
+  &--trailing {
+    padding-block-end: var(--bdl-sizing-scale600);   // 16px when action is trailing
+  }
+}
+
+.bdl-banner__title {
+  font: var(--bdl-font-LabelMedium);
+}
+
+.bdl-banner__message {
+  font: var(--bdl-font-ParagraphMedium);
+}
+
+// Col 3: trailing action (spans 2 rows)
+.bdl-banner__trailing {
+  display: flex;
+  grid-row-end: span 2;
+  margin-inline-start: auto;
+}
+
+// Trailing icon-only button
+.bdl-banner__trailing-icon-btn {
+  align-items: center;
+  background: none;
+  border: none;
+  border-start-end-radius: 12px;
+  border-end-end-radius: 12px;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  padding-inline-start: var(--bdl-sizing-scale600);
+  padding-inline-end: var(--bdl-sizing-scale600);
+
+  &--nested {
+    border-start-end-radius: 8px;
+    border-end-end-radius: 8px;
+  }
+
+  &:hover {
+    box-shadow: inset 999px 999px 0 rgba(0, 0, 0, 0.04);
+  }
+
+  &:active {
+    box-shadow: inset 999px 999px 0 rgba(0, 0, 0, 0.08);
+  }
+}
+
+// Trailing text-button container
+.bdl-banner__trailing-btn-wrap {
+  display: flex;
+  align-items: center;
+  padding-inline-end: var(--bdl-sizing-scale600);
+}
+
+// Col 2 row 2: below action
+.bdl-banner__below {
+  grid-column-start: 2;
+
+  &--active {
+    padding-block-start: var(--bdl-sizing-scale300);  // 8px
+    padding-block-end: var(--bdl-sizing-scale600);    // 16px
+  }
+}

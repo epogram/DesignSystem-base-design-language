@@ -1,0 +1,646 @@
+<article class="bdt-page tbs">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Navigation</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Tabs</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Tabs are a navigational component that allows users to move easily between groups of related
+      content.
+    </p>
+  </header>
+
+  <!-- Hero — Pets tabs -->
+  <div
+    class="tbs-hero"
+    aria-hidden="true">
+    <div class="tbs-phone tbs-phone--hero">
+      <div class="tbs-statusbar"><span>9:41</span><span class="tbs-signal"></span></div>
+      <span class="tbs-ic">&#8592;</span>
+      <strong class="tbs-h1 tbs-h1--lg">Pets</strong>
+      <div class="tbs-bar tbs-bar--fixed">
+        <span class="tbs-tab tbs-tab--active">Dogs</span><span class="tbs-tab">Cats</span
+        ><span class="tbs-tab">Fish</span>
+      </div>
+      <div class="tbs-li"><span class="tbs-av"></span><span>Alaskan husky</span></div>
+      <div class="tbs-li"><span class="tbs-av"></span><span>Basset hound</span></div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Tabs, sections, folders, tab group, tab navigation</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="tbs-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Principles ──────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="principles-heading">
+    <h2
+      id="principles-heading"
+      class="bdt-section__title">
+      Principles
+    </h2>
+    <p class="bdt-section__desc">
+      Tabs are modeled after the traditional desktop metaphor of folders containing files. This
+      mental model is guided by the principles listed:
+    </p>
+    <div class="tbs-figure">
+      <div
+        class="tbs-tree"
+        aria-hidden="true">
+        <span class="tbs-folder tbs-folder--root"></span>
+        <span class="tbs-tree__trunk"></span>
+        <div class="tbs-tree__row">
+          <div class="tbs-tree__leaf">
+            <span class="tbs-tree__riser"></span><span class="tbs-folder"></span
+            ><span class="tbs-tree__lbl">Tab 1</span>
+          </div>
+          <div class="tbs-tree__leaf">
+            <span class="tbs-tree__riser"></span><span class="tbs-folder"></span
+            ><span class="tbs-tree__lbl">Tab 2</span>
+          </div>
+          <div class="tbs-tree__leaf">
+            <span class="tbs-tree__riser"></span><span class="tbs-folder"></span
+            ><span class="tbs-tree__lbl">Tab 3</span>
+          </div>
+          <div class="tbs-tree__leaf">
+            <span class="tbs-tree__riser"></span><span class="tbs-folder"></span
+            ><span class="tbs-tree__lbl">Tab 4</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <h3 class="bdt-subsection__title">Navigational</h3>
+    <p class="bdt-section__desc">
+      Tabs allow users to move back and forth between groups of related content.
+    </p>
+    <h3 class="bdt-subsection__title">Related but distinct</h3>
+    <p class="bdt-section__desc">
+      Content within a set of tabs should be related under a larger organizing principle, but
+      tapping a tab changes the view to show new content. Only one tab can be selected at a time.
+    </p>
+    <h3 class="bdt-subsection__title">Peers of equal hierarchy</h3>
+    <p class="bdt-section__desc">
+      Tabs are peers to one another and live at the same hierarchical level in the navigation
+      structure.
+    </p>
+    <h3 class="bdt-subsection__title">Scalable</h3>
+    <p class="bdt-section__desc">
+      Tabs can scroll horizontally to allow for overflow and localization.
+    </p>
+  </section>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      The tabs component is made up of a container with a border on the bottom. Inside are
+      individual tabs that contain a label and an optional icon. When a tab is active, a highlight
+      indicates where users are in the navigation. At least 2 tabs are required to make a tab
+      component.
+    </p>
+    <div class="tbs-figure">
+      <div
+        class="tbs-bar"
+        aria-hidden="true">
+        <span class="tbs-tab tbs-tab--active">Cats</span><span class="tbs-tab">Dogs</span
+        ><span class="tbs-tab">Birds</span><span class="tbs-tab">Reptiles</span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Leading icons</h3>
+    <p class="bdt-section__desc">
+      A leading icon can be added to the tabs. Make sure that your tab content fits as specified.
+    </p>
+    <div class="tbs-figure">
+      <div
+        class="tbs-bar"
+        aria-hidden="true">
+        <span class="tbs-tab tbs-tab--active"
+          ><span class="tbs-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >home</span
+            ></span
+          >Home</span
+        ><span class="tbs-tab"
+          ><span class="tbs-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >search</span
+            ></span
+          >Search</span
+        ><span class="tbs-tab"
+          ><span class="tbs-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >person</span
+            ></span
+          >Account</span
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Usage ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use tabs to organize groups of related content and allow users to navigate back and forth
+      between them easily.
+    </p>
+    <p class="bdt-section__desc">
+      For example, tabs can present different pages of a menu, different views of a map, or modes of
+      transportation.
+    </p>
+  </section>
+
+  <!-- ── Behavior ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      There are 2 ways to move between tabs: tapping on an inactive tab or swiping the content. Tabs
+      can rubberband on either side to indicate there are no more tabs.
+    </p>
+    <p class="bdt-section__desc">
+      A highlighted line indicates an active tab under the label. Switching to another tab animates
+      the highlight to move to the selected tab.
+    </p>
+    <p class="bdt-section__desc">
+      There are 2 types of tabs: <strong>fixed</strong> width and <strong>intrinsic</strong> width.
+      A group of fixed-width all have equal width. For intrinsic-width tabs, the text determines the
+      width. Both types support the addition of leading icons.
+    </p>
+
+    <h3 class="bdt-subsection__title">Width</h3>
+    <h4 class="tbs-h4">Fixed-width</h4>
+    <p class="bdt-section__desc">
+      Fixed-width tabs are defined by dividing the container's width by the number of tabs. Use a
+      maximum of 4 tabs on mobile screens or smaller containers. All tabs should fit in the width of
+      their container and therefore do not scroll.
+    </p>
+    <div class="tbs-dodont">
+      <div class="tbs-dodont__item">
+        <p class="tbs-dodont__tag tbs-dodont__tag--do">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do
+        </p>
+        <div
+          class="tbs-bar tbs-bar--fixed"
+          aria-hidden="true">
+          <span class="tbs-tab tbs-tab--active">Cats</span><span class="tbs-tab">Dogs</span
+          ><span class="tbs-tab">Birder</span><span class="tbs-tab">Reptiles</span>
+        </div>
+        <p class="bdt-section__desc">
+          Do ensure all tab labels fit inside their container when using fixed-width tabs.
+        </p>
+      </div>
+      <div class="tbs-dodont__item">
+        <p class="tbs-dodont__tag tbs-dodont__tag--dont">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't
+        </p>
+        <div
+          class="tbs-bar tbs-bar--fixed tbs-bar--clip"
+          aria-hidden="true">
+          <span class="tbs-tab tbs-tab--active">Cats</span><span class="tbs-tab">Dogs</span
+          ><span class="tbs-tab">Birds</span><span class="tbs-tab">Reptile</span>
+        </div>
+        <p class="bdt-section__desc">
+          Don't allow content to get cut off when using fixed-width tabs, as they don't support
+          scrolling. This could make users think they can scroll to see more tabs.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="tbs-h4">Intrinsic width</h4>
+    <p class="bdt-section__desc">
+      The tab's width equals the label's length plus padding on either side. Or in other words, the
+      tab should shrink in size to be as narrow as possible without causing text to wrap or
+      truncate.
+    </p>
+    <p class="bdt-section__desc">
+      When all the tabs don't fit in the viewport, they can scroll horizontally to allow for
+      overflow. This behavior is beneficial when labels need to be localized in many languages.
+    </p>
+
+    <h3 class="bdt-subsection__title">Horizontal scroll</h3>
+    <p class="bdt-section__desc">
+      When tabs overflow in intrinsic-width tabs, the tabs component can be scrolled independently
+      from the content. Arriving at the last tab aligns the last tab to the right side of the
+      screen, overflowing the other screens to the left.
+    </p>
+    <div class="tbs-figure">
+      <div
+        class="tbs-bar tbs-bar--scroll"
+        aria-hidden="true">
+        <span class="tbs-tab">Tendered</span><span class="tbs-tab">Created</span
+        ><span class="tbs-tab tbs-tab--active">Available</span
+        ><span class="tbs-tab">Driver assigned</span><span class="tbs-tab">Delivered</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── States ──────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="states-heading">
+    <h2
+      id="states-heading"
+      class="bdt-section__title">
+      States
+    </h2>
+    <h3 class="bdt-subsection__title">Wrapping and truncation</h3>
+    <p class="bdt-section__desc">
+      Tab text doesn't wrap and shouldn't be truncated for usability reasons. Use intrinsic-width
+      tabs when you need longer labels since they support scrolling.
+    </p>
+    <div class="tbs-dodont">
+      <div class="tbs-dodont__item">
+        <p class="tbs-dodont__tag tbs-dodont__tag--do">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do
+        </p>
+        <div
+          class="tbs-phone"
+          aria-hidden="true">
+          <div class="tbs-statusbar"><span>9:41</span><span class="tbs-signal"></span></div>
+          <span class="tbs-ic">&#8592;</span><strong class="tbs-h1 tbs-h1--lg">Safety</strong>
+          <div class="tbs-bar tbs-bar--fixed">
+            <span class="tbs-tab tbs-tab--active">Ride check</span
+            ><span class="tbs-tab">Driver screening</span>
+          </div>
+        </div>
+        <p class="bdt-section__desc">
+          Do use short labels, to ensure they're visible without truncation.
+        </p>
+      </div>
+      <div class="tbs-dodont__item">
+        <p class="tbs-dodont__tag tbs-dodont__tag--dont">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't
+        </p>
+        <div
+          class="tbs-phone"
+          aria-hidden="true">
+          <div class="tbs-statusbar"><span>9:41</span><span class="tbs-signal"></span></div>
+          <span class="tbs-ic">&#8592;</span><strong class="tbs-h1 tbs-h1--lg">Safety</strong>
+          <div class="tbs-bar tbs-bar--fixed">
+            <span class="tbs-tab tbs-tab--active tbs-tab--clip2">Ride check: Connecting…</span
+            ><span class="tbs-tab">Driver screening</span>
+          </div>
+        </div>
+        <p class="bdt-section__desc">Don't truncate longer labels in tabs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Breakpoints ─────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="bp-heading">
+    <h2
+      id="bp-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="bdt-section__desc">
+      In most cases, position tabs at the top of a page above the related content. The tab component
+      should span the full width of the screen in native mobile or mobile web environments, with the
+      bottom border clearly separating the navigational element from the content.
+    </p>
+    <div class="tbs-figure">
+      <div
+        class="tbs-phone tbs-phone--narrow"
+        aria-hidden="true">
+        <span class="tbs-ic">&#8592;</span><strong class="tbs-h1">Otto's Tacos</strong>
+        <div class="tbs-bar">
+          <span class="tbs-tab tbs-tab--active">Picked for you</span
+          ><span class="tbs-tab">Tacos</span><span class="tbs-tab">Breakfast</span
+          ><span class="tbs-tab">Salad and</span>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="tbs-h4">Narrow scroll views</h4>
+    <p class="bdt-section__desc">
+      Tabs can be pinned to the header, allowing content to scroll beneath or move with the page
+      content.
+    </p>
+    <div class="tbs-twoup">
+      <figure class="tbs-case">
+        <div
+          class="tbs-phone"
+          aria-hidden="true">
+          <strong class="tbs-h1">Receipts</strong>
+          <div class="tbs-bar tbs-bar--fixed">
+            <span class="tbs-tab tbs-tab--active">Rides</span><span class="tbs-tab">Bikes</span
+            ><span class="tbs-tab">Scooter</span><span class="tbs-tab">Eats</span>
+          </div>
+          <span class="tbs-thumb tbs-thumb--map"></span>
+        </div>
+        <figcaption>Tabs are pinned to the header with content scrolling beneath.</figcaption>
+      </figure>
+      <figure class="tbs-case">
+        <div
+          class="tbs-phone"
+          aria-hidden="true">
+          <strong class="tbs-h1">Receipts</strong>
+          <div class="tbs-bar tbs-bar--fixed">
+            <span class="tbs-tab tbs-tab--active">Rides</span><span class="tbs-tab">Bikes</span
+            ><span class="tbs-tab">Scooter</span><span class="tbs-tab">Eats</span>
+          </div>
+          <span class="tbs-thumb tbs-thumb--map"></span>
+        </div>
+        <figcaption>Tabs that move with content and scroll under the header.</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <p class="bdt-section__desc">
+      Use the intrinsic-width tab component on wider surfaces such as tablets and desktop screens.
+      The tab component should still span the entire container's width, but the first tab should
+      align with the content. To allow the tabs to align correctly with content that has larger
+      margins, we've provided an extra auto-layout object to simulate the extra underline.
+    </p>
+    <p class="bdt-section__desc">
+      Because of Figma's limitation, it might be necessary to crop or extend this line using your
+      own shape.
+    </p>
+    <div class="tbs-figure">
+      <div
+        class="tbs-wide"
+        aria-hidden="true">
+        <strong>Uber Freight</strong>
+        <div class="tbs-bar tbs-bar--scroll">
+          <span class="tbs-tab tbs-tab--active">Tendered (6)</span
+          ><span class="tbs-tab">Created (41)</span><span class="tbs-tab">Available (93)</span
+          ><span class="tbs-tab">Driver assigned (17)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Examples ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="tbs-examples tbs-examples--narrow"
+      aria-hidden="true">
+      <figure class="tbs-phone">
+        <div class="tbs-statusbar"><span>9:41</span><span class="tbs-signal"></span></div>
+        <span class="tbs-ic">&#8592;</span>
+        <strong class="tbs-h1 tbs-h1--lg">Food preferences</strong>
+        <div class="tbs-bar tbs-bar--fixed">
+          <span class="tbs-tab tbs-tab--active">Liked</span><span class="tbs-tab">Disliked</span>
+        </div>
+        <div class="tbs-li">
+          <span class="tbs-av"></span><span class="tbs-grow">Juice &amp; smoothies</span
+          ><span class="tbs-ic">&#8250;</span>
+        </div>
+        <div class="tbs-li">
+          <span class="tbs-av"></span><span class="tbs-grow">Ramen</span
+          ><span class="tbs-ic">&#8250;</span>
+        </div>
+        <div class="tbs-li">
+          <span class="tbs-av"></span><span class="tbs-grow">Thai</span
+          ><span class="tbs-ic">&#8250;</span>
+        </div>
+        <div class="tbs-li">
+          <span class="tbs-av"></span><span class="tbs-grow">Street Food</span
+          ><span class="tbs-ic">&#8250;</span>
+        </div>
+        <div class="tbs-li">
+          <span class="tbs-av"></span><span class="tbs-grow">BBQ</span
+          ><span class="tbs-ic">&#8250;</span>
+        </div>
+        <div class="tbs-li">
+          <span class="tbs-av"></span><span class="tbs-grow">Sushi</span
+          ><span class="tbs-ic">&#8250;</span>
+        </div>
+        <div class="tbs-li">
+          <span class="tbs-av"></span><span class="tbs-grow">Burgers</span
+          ><span class="tbs-ic">&#8250;</span>
+        </div>
+        <figcaption>Food preferences</figcaption>
+      </figure>
+      <figure class="tbs-phone">
+        <div class="tbs-statusbar"><span>9:41</span><span class="tbs-signal"></span></div>
+        <div class="tbs-li tbs-li--bare">
+          <span class="tbs-ic">&#8592;</span><span class="tbs-grow tbs-center">Smashburger</span
+          ><span class="tbs-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >person</span
+            ></span
+          ><span class="tbs-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >satellite_alt</span
+            ></span
+          >
+        </div>
+        <div class="tbs-bar tbs-bar--fixed">
+          <span class="tbs-tab tbs-tab--active">Highlights</span><span class="tbs-tab">Menu</span
+          ><span class="tbs-tab">About</span>
+        </div>
+        <span class="tbs-thumb tbs-thumb--photo"></span>
+        <strong>Smash Tots&#174;</strong>
+        <span class="tbs-muted">Hot sauce aioli, pickles, organic arugula, and&#8230;</span>
+        <span class="tbs-thumb tbs-thumb--photo"></span>
+        <strong>Double Classic Smash&#174; Burger</strong>
+        <figcaption>Smashburger</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="tbs-examples tbs-examples--wide"
+      aria-hidden="true">
+      <!-- Uber Freight — My loads -->
+      <figure class="tbs-desktop">
+        <div class="tbs-desktop__chrome">
+          <strong>Uber Freight</strong><span class="tbs-grow"></span
+          ><span class="tbs-muted">Search</span><span class="tbs-muted">Saved lanes</span
+          ><span class="tbs-muted">My Loads</span><span class="tbs-av tbs-av--sm"></span>
+        </div>
+        <div class="tbs-desktop__body">
+          <strong class="tbs-h1 tbs-h1--lg">My loads</strong>
+          <div class="tbs-bar">
+            <span class="tbs-tab tbs-tab--active">Booked loads</span
+            ><span class="tbs-tab">Past loads</span>
+          </div>
+          <table class="tbs-dt">
+            <thead>
+              <tr>
+                <th>Pickup</th>
+                <th>Delivery</th>
+                <th>Document status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Los Lunas, NM</td>
+                <td>El Paso, TX</td>
+                <td>Docs needed</td>
+                <td>&#8250;</td>
+              </tr>
+              <tr>
+                <td>Dallas, TX</td>
+                <td>Roanoke, TX</td>
+                <td>Processing docs</td>
+                <td>&#8250;</td>
+              </tr>
+              <tr>
+                <td>San Antonio, TX</td>
+                <td>Fort Worth, TX</td>
+                <td>Processing docs</td>
+                <td>&#8250;</td>
+              </tr>
+              <tr>
+                <td>Missouri City, TX</td>
+                <td>San Antonio, TX</td>
+                <td>Approved</td>
+                <td>&#8250;</td>
+              </tr>
+              <tr>
+                <td>Houston, TX</td>
+                <td>Laredo, TX</td>
+                <td>Approved</td>
+                <td>&#8250;</td>
+              </tr>
+              <tr>
+                <td>San Antonio, TX</td>
+                <td>Temple, TX</td>
+                <td>Approved</td>
+                <td>&#8250;</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <figcaption>Uber Freight — My loads</figcaption>
+      </figure>
+
+      <!-- An UberX Trip -->
+      <figure class="tbs-desktop">
+        <div class="tbs-desktop__body">
+          <div class="tbs-trip">
+            <div class="tbs-trip__info">
+              <strong class="tbs-h1 tbs-h1--lg">An UberX Trip in Colchester, VT, USA</strong>
+              <span class="tbs-muted">COMPLETE &middot; Wed, 2018-7-16, 8:52 PM GMT</span>
+              <div class="tbs-bar">
+                <span class="tbs-tab tbs-tab--active">Basic</span><span class="tbs-tab">Fare</span
+                ><span class="tbs-tab">ETA</span><span class="tbs-tab">Location</span>
+              </div>
+              <div class="tbs-metrics">
+                <div class="tbs-metric">
+                  <span class="tbs-muted">Overall trip point quality</span
+                  ><strong class="tbs-metric__bad">28/100</strong
+                  ><span class="tbs-pill tbs-pill--bad">Poor</span>
+                </div>
+                <div class="tbs-metric">
+                  <span class="tbs-muted">Invalid locations count</span><strong>82%</strong
+                  ><span class="tbs-pill">146 out of 178</span>
+                </div>
+              </div>
+            </div>
+            <span class="tbs-thumb tbs-thumb--map tbs-trip__map"></span>
+          </div>
+        </div>
+        <figcaption>An UberX Trip</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="tbs-related">
+      <a
+        class="tbs-related__item"
+        routerLink="/bdl/document/navigation/bottom-navigation"
+        >Navigation bottom</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/navigation/side-navigation"
+      >&#8592; Side navigation</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/navigation/tree-view"
+      >Tree view &#8594;</a
+    >
+  </nav>
+</article>

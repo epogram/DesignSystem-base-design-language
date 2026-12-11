@@ -1,0 +1,84 @@
+.bdl-sn {
+  font: var(--bdl-font-ParagraphSmall);
+  font-family: var(--bdl-font-family);
+  color: var(--bdl-content-primary);
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bdl-sn__sub {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bdl-sn__li {
+  list-style: none;
+}
+
+.bdl-sn__link {
+  color: inherit;
+  outline: none;
+  text-decoration: none;
+
+  &:focus > .bdl-sn__item {
+    outline: 3px solid var(--bdl-border-accent);
+    outline-offset: -3px;
+    border-left-color: transparent !important;
+  }
+}
+
+.bdl-sn__item {
+  box-sizing: border-box;
+  border-left: 4px solid transparent;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-right: var(--bdl-sizing-scale500);
+  cursor: default;
+
+  // Group label (no itemId) — bold + uppercase
+  // font-size set by depth selectors below
+  &--group {
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--bdl-content-primary);
+  }
+
+  // Leaf link — 16px, normal weight
+  &--selectable {
+    font-size: 16px;
+    font-weight: normal;
+    cursor: pointer;
+
+    &:hover {
+      color: var(--bdl-content-primary);
+    }
+  }
+
+  &--active {
+    background-color: var(--bdl-background-secondary);
+    border-left-color: var(--bdl-border-selected);
+    color: var(--bdl-content-primary);
+  }
+
+  &--disabled {
+    color: var(--bdl-content-secondary);
+    cursor: not-allowed;
+
+    &:hover {
+      color: var(--bdl-content-secondary);
+    }
+  }
+}
+
+// Level 1 group labels (top-level categories: GETTING STARTED, COMPONENTS…) — 16px
+.bdl-sn > .bdl-sn__sub > .bdl-sn__li .bdl-sn__item--group {
+  font-size: 16px;
+}
+
+// Level 2+ group labels (sub-group titles: component names under Components…) — 14px
+.bdl-sn > .bdl-sn__sub > .bdl-sn__li .bdl-sn__sub .bdl-sn__item--group {
+  font-size: 14px;
+}

@@ -1,0 +1,67 @@
+// Panel — fiel ao styled-components do accordion (border-bottom, header, chevron, content).
+.bdl-panel {
+  display: block;
+  width: 100%;
+  border-bottom: 1px solid var(--bdl-border-opaque);
+}
+
+.bdl-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  // padding: scale600 vertical, scale700 horizontal
+  padding: var(--bdl-sizing-scale600) var(--bdl-sizing-scale700);
+  border: none;
+  background-color: var(--bdl-background-primary);
+  color: var(--bdl-content-primary);
+  font: var(--bdl-font-LabelMedium);
+  text-align: left;
+  cursor: pointer;
+  outline-offset: -3px;
+
+  &:focus-visible { outline: 3px solid var(--bdl-border-accent); }
+  &:disabled { cursor: not-allowed; color: var(--bdl-content-state-disabled); }
+}
+
+.bdl-panel__title { flex: 1; }
+
+// Wrapper do toggle (chevron padrão ou conteúdo projetado via [bdlPanelToggle]).
+.bdl-panel__toggle {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+.bdl-panel__chevron {
+  flex-shrink: 0;
+  // ToggleIcon do baseweb tem caixa 24×24 ($size={24}) → header 56px de altura.
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  font-size: 24px;
+  line-height: 24px;
+  color: var(--bdl-content-tertiary);
+  transition: transform var(--bdl-timing-500) var(--bdl-ease-decelerate);
+  // ToggleIconGroup: rotate(-180deg) quando expandido
+  &--open { transform: rotate(-180deg); }
+}
+
+// Animação de altura via grid-template-rows 0fr → 1fr (suave, sem medir JS).
+.bdl-panel__contentwrap {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--bdl-timing-500) var(--bdl-ease-decelerate);
+  background-color: var(--bdl-background-primary);
+}
+.bdl-panel__contentwrap--open { grid-template-rows: 1fr; }
+.bdl-panel__contentinner { overflow: hidden; min-height: 0; }
+
+.bdl-panel__content {
+  // padding: top scale800, bottom scale1000, sides scale800
+  padding: var(--bdl-sizing-scale800) var(--bdl-sizing-scale800) var(--bdl-sizing-scale1000);
+  color: var(--bdl-content-primary);
+  font: var(--bdl-font-ParagraphSmall);
+}

@@ -1,0 +1,256 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Expression</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Illicons</h1>
+    </div>
+    <p class="bdt-lead">
+      Illicons are the expressive visual assets used across Uber product experiences. Rooted in
+      transportation iconography, they provide clarity and consistency at scale. The set covers
+      color, form, motion, and tone, and stays aligned with the design system foundations.
+    </p>
+  </header>
+
+  <!-- Hero — featured illustrations (decorative) -->
+  <figure
+    class="il-hero"
+    aria-hidden="true">
+    @for (h of hero; track $index) {
+      <span class="il-hero__item">
+        @if (h.bubble) {
+          <span class="il-bubble il-bubble--hero">{{ h.bubble }}</span>
+        }
+        @if (h.wheelchair) {
+          <svg
+            class="il-wheelchair"
+            viewBox="0 0 24 24">
+            <circle
+              class="il-wheelchair__wheel"
+              cx="9"
+              cy="16"
+              r="6" />
+            <circle
+              class="il-wheelchair__head"
+              cx="11"
+              cy="4"
+              r="2" />
+            <path
+              class="il-wheelchair__body"
+              d="M11 7v5h5l2.5 6" />
+          </svg>
+        }
+        <svg
+          class="il-car il-car--{{ h.tone }}"
+          viewBox="0 0 64 32">
+          <path
+            class="il-car__body"
+            d="M4 25C4 22 6 21 9 21L16 21C19 14 24 12 30 12L40 12C47 12 51 16 54 21L59 22C62 23 62 25 62 26C62 28 61 28 60 28L4 28Z" />
+          <path
+            class="il-car__glass"
+            d="M21 21C23 16 26 14 30 14L39 14C43 14 46 16 48 21Z" />
+          <circle
+            class="il-car__tire"
+            cx="17"
+            cy="28"
+            r="4.2" />
+          <circle
+            class="il-car__tire"
+            cx="47"
+            cy="28"
+            r="4.2" />
+          <circle
+            class="il-car__hub"
+            cx="17"
+            cy="28"
+            r="1.7" />
+          <circle
+            class="il-car__hub"
+            cx="47"
+            cy="28"
+            r="1.7" />
+        </svg>
+      </span>
+    }
+  </figure>
+
+  <!-- Gallery -->
+  <section
+    class="bdt-section bdt-section--flush"
+    aria-label="Illicon gallery">
+    <div class="il-grid">
+      @for (item of illicons; track item.name + (item.sub ?? '')) {
+        <figure
+          class="il-tile"
+          [class.il-tile--ghost]="item.ghost">
+          <span class="il-tile__art">
+            <svg
+              class="il-car"
+              viewBox="0 0 64 32"
+              aria-hidden="true">
+              <path
+                class="il-car__body"
+                d="M4 25C4 22 6 21 9 21L16 21C19 14 24 12 30 12L40 12C47 12 51 16 54 21L59 22C62 23 62 25 62 26C62 28 61 28 60 28L4 28Z" />
+              <path
+                class="il-car__glass"
+                d="M21 21C23 16 26 14 30 14L39 14C43 14 46 16 48 21Z" />
+              <circle
+                class="il-car__tire"
+                cx="17"
+                cy="28"
+                r="4.2" />
+              <circle
+                class="il-car__tire"
+                cx="47"
+                cy="28"
+                r="4.2" />
+              <circle
+                class="il-car__hub"
+                cx="17"
+                cy="28"
+                r="1.7" />
+              <circle
+                class="il-car__hub"
+                cx="47"
+                cy="28"
+                r="1.7" />
+            </svg>
+            @switch (item.emblem) {
+              @case ('baby') {
+                <svg
+                  class="il-emblem"
+                  viewBox="0 0 24 24">
+                  <path d="M5 13a7 7 0 0 1 14 0v3a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" />
+                  <path
+                    d="M7 9a5 5 0 0 1 10 0"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4" />
+                </svg>
+              }
+              @case ('bike') {
+                <svg
+                  class="il-emblem il-emblem--stroke"
+                  viewBox="0 0 24 24">
+                  <circle
+                    cx="6"
+                    cy="16"
+                    r="4" />
+                  <circle
+                    cx="18"
+                    cy="16"
+                    r="4" />
+                  <path d="M6 16l5-8 4 8M11 8h4" />
+                </svg>
+              }
+              @case ('ski') {
+                <svg
+                  class="il-emblem il-emblem--stroke"
+                  viewBox="0 0 24 24">
+                  <path d="M5 18 17 6M9 19 21 7" />
+                </svg>
+              }
+              @case ('dollar') {
+                <span class="il-emblem il-emblem--text">$</span>
+              }
+              @case ('hello') {
+                <span class="il-bubble">Hello</span>
+              }
+              @case ('hola') {
+                <span class="il-bubble">Hola</span>
+              }
+              @case ('clock') {
+                <svg
+                  class="il-emblem il-emblem--stroke"
+                  viewBox="0 0 24 24">
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="8.5" />
+                  <path d="M12 7v5l3.5 2.5" />
+                </svg>
+              }
+              @case ('leaf') {
+                <svg
+                  class="il-emblem il-emblem--leaf"
+                  viewBox="0 0 24 24">
+                  <path d="M4 20C4 11 11 4 20 4c0 9-7 16-16 16z" />
+                </svg>
+              }
+              @case ('heart') {
+                <svg
+                  class="il-emblem il-emblem--heart"
+                  viewBox="0 0 24 24">
+                  <path
+                    d="M12 21C5.5 15.5 3 11.7 3 8.2A4.6 4.6 0 0 1 12 6 4.6 4.6 0 0 1 21 8.2C21 11.7 18.5 15.5 12 21z" />
+                </svg>
+              }
+              @case ('diamond') {
+                <svg
+                  class="il-emblem"
+                  viewBox="0 0 24 24">
+                  <path d="M12 3l8 9-8 9-8-9z" />
+                </svg>
+              }
+              @case ('person') {
+                <svg
+                  class="il-emblem il-emblem--person"
+                  viewBox="0 0 24 24">
+                  <circle
+                    cx="12"
+                    cy="7"
+                    r="4" />
+                  <path d="M4.5 20a7.5 7.5 0 0 1 15 0z" />
+                </svg>
+              }
+              @case ('bag') {
+                <svg
+                  class="il-emblem il-emblem--stroke"
+                  viewBox="0 0 24 24">
+                  <rect
+                    x="4"
+                    y="9"
+                    width="16"
+                    height="10"
+                    rx="2.5" />
+                  <path d="M9 9V7.5A3 3 0 0 1 15 7.5V9" />
+                </svg>
+              }
+              @case ('key') {
+                <svg
+                  class="il-emblem il-emblem--stroke"
+                  viewBox="0 0 24 24">
+                  <circle
+                    cx="8"
+                    cy="8"
+                    r="3.8" />
+                  <path d="M10.7 10.7 20 20M16.5 16.5 19 14M14 14l2.5-2.5" />
+                </svg>
+              }
+            }
+          </span>
+          <figcaption class="il-tile__label">
+            <span class="il-tile__name">{{ item.name }}</span>
+            @if (item.sub) {
+              <span class="il-tile__sub">{{ item.sub }}</span>
+            }
+          </figcaption>
+        </figure>
+      }
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/styles/elevation"
+      >&#8592; Elevation</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/expression/icons"
+      >Icons &#8594;</a
+    >
+  </nav>
+</article>

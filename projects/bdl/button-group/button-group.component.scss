@@ -1,0 +1,26 @@
+.bdl-button-group {
+  display: flex;
+  column-gap: var(--bdl-sizing-scale300); // 8px
+  row-gap: var(--bdl-sizing-scale300);    // 8px default
+
+  // xSmall/mini: larger vertical gap when wrapping
+  &.bdl-button-group--xsmall {
+    row-gap: var(--bdl-sizing-scale500); // 12px
+  }
+
+  // wrap variants
+  &--wrap {
+    flex-wrap: wrap;
+  }
+  &--nowrap {
+    overflow-x: auto;
+    scrollbar-width: none;
+    &::-webkit-scrollbar { display: none; }
+  }
+
+  // padding variants (default = 16px horizontal)
+  &--pad-default {
+    padding-left: var(--bdl-sizing-scale600);  // 16px
+    padding-right: var(--bdl-sizing-scale600);
+  }
+}

@@ -1,0 +1,70 @@
+// Table Grid (P4.23) — CSS grid table, clone fiel do baseui/table-grid
+// Token mapping: baseweb font350 = 16px/500, font200 = 14px/400
+// border300 = rgba(0,0,0,0.12); shadow400 = 0 1px 4px hsla(0,0%,0%,.16)
+// NOTE: body cells have NO border in original baseweb (only head cells have shadow)
+
+/* ── Root (CSS grid) ── */
+bdl-styled-grid-table,
+[bdlStyledGridTable] {
+  display: grid;
+  // height and overflow from flex-table but flex-direction reset
+  height: 100%;
+  overflow: auto;
+  border: 1px solid var(--bdl-table-border, rgba(0, 0, 0, 0.12));
+  border-radius: var(--bdl-radius-200, 4px);
+  background-color: var(--bdl-background-primary, #fff);
+  box-sizing: border-box;
+  // Creates stacking context for z-index on sticky cells
+  transform: scale(1);
+}
+
+/* ── Head cell (sticky) ── */
+bdl-styled-grid-head-cell,
+[bdlStyledGridHeadCell],
+.bdl-tg__head-cell {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--bdl-sizing-scale500, 12px) var(--bdl-sizing-scale600, 16px);
+  // baseweb font350: 16px/500/line-height:20px
+  font-family: var(--bdl-font-family, inherit);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--bdl-content-primary, #000);
+  background-color: var(--bdl-background-primary, #fff);
+  box-shadow: var(--bdl-shadow-400, 0 1px 4px rgba(0, 0, 0, 0.16));
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  // head cells have right border only (from table styled-components.tsx)
+  border-right: 1px solid var(--bdl-table-border, rgba(0, 0, 0, 0.12));
+
+  &:focus {
+    outline: 3px solid var(--bdl-border-accent, #276ef1);
+    outline-offset: -3px;
+  }
+}
+
+/* ── Body cell ── */
+bdl-styled-body-cell,
+[bdlStyledBodyCell] {
+  display: block;
+  padding: var(--bdl-sizing-scale300, 8px) var(--bdl-sizing-scale600, 16px);
+  // baseweb font200: 14px/400/line-height:20px
+  font-family: var(--bdl-font-family, inherit);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--bdl-content-primary, #000);
+  // No border on body cells in original baseweb (StyledBodyCell has no border)
+  // overflow: hidden removed — original uses overflow: visible (default)
+
+  &.bdl-tg__body-cell--striped {
+    background-color: var(--bdl-background-secondary, #f6f6f6);
+  }
+
+  &:focus {
+    outline: 3px solid var(--bdl-border-accent, #276ef1);
+    outline-offset: -3px;
+  }
+}

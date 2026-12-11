@@ -1,0 +1,64 @@
+/* Dnd list — clone de baseui/dnd-list styled-components. */
+.bdl-dnd-list {
+  display: block;
+  width: 100%; /* Root */
+}
+
+.bdl-dnd-list__list {
+  padding-left: 0;
+  margin: 0;
+  position: relative;
+}
+.bdl-dnd-list--dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.bdl-dnd-list__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  cursor: grab;
+  position: relative; /* necessário p/ o z-index do item arrastado valer (passar por cima) */
+  touch-action: none; /* evita scroll ao arrastar no touch */
+  padding: var(--bdl-sizing-scale600); /* 16 */
+  color: var(--bdl-content-primary);
+  background-color: var(--bdl-background-primary);
+  border-width: 2px;
+  border-style: solid;
+  border-color: transparent;
+  box-sizing: border-box;
+}
+/* hover só fora do arraste */
+.bdl-dnd-list__list:not(.bdl-dnd-list--dragging) .bdl-dnd-list__item:hover {
+  border-color: var(--bdl-border-selected);
+}
+.bdl-dnd-list__item:focus-visible {
+  outline: 3px solid var(--bdl-border-accent);
+  outline-offset: -3px;
+}
+/* arrastado (mouse) ou selecionado (teclado): borda + (no arraste) sombra/cursor */
+.bdl-dnd-list__item--selected {
+  border-color: var(--bdl-border-selected);
+}
+.bdl-dnd-list__item--dragged {
+  cursor: grabbing;
+  border-color: var(--bdl-border-selected);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.32);
+}
+
+/* Drag handle (ícone Grab, largura scale800) */
+.bdl-dnd-list__handle {
+  display: flex;
+  align-items: center;
+  width: var(--bdl-sizing-scale800); /* 24 */
+  margin-right: var(--bdl-sizing-scale600); /* 16 */
+  color: var(--bdl-content-state-disabled);
+}
+
+/* Label (font300 = ParagraphMedium, flex-grow 1) */
+.bdl-dnd-list__label {
+  flex-grow: 1;
+  font: var(--bdl-font-ParagraphMedium);
+}

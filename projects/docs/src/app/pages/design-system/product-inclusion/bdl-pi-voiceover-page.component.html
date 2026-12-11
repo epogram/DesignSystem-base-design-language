@@ -1,0 +1,868 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Mobile screen readers</p>
+    <h1 class="bdt-title">VoiceOver</h1>
+  </header>
+
+  <!-- ── VoiceOver 101 screencast ──────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="screencast-heading">
+    <h2
+      id="screencast-heading"
+      class="bdt-section__title">
+      VoiceOver 101 screencast
+    </h2>
+    <div class="pi-video-embed">
+      <div class="pi-video-placeholder">
+        <span class="pi-video-icon">&#9654;</span>
+        <span class="pi-video-title">VoiceOver 101</span>
+        <span class="pi-video-sub">Base design system</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Getting started ────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="getting-started-heading">
+    <h2
+      id="getting-started-heading"
+      class="bdt-section__title">
+      Getting started
+    </h2>
+
+    <h3 class="bdt-subsection__title">Turn VoiceOver on and off</h3>
+    <ul class="bdt-list">
+      <li>Triple-click the side button (iPhone X and later)</li>
+      <li>Triple-click the Home button (other models)</li>
+      <li>Use Siri and say &#8220;Turn on VoiceOver&#8221; or &#8220;Turn off VoiceOver.&#8221;</li>
+    </ul>
+
+    <blockquote class="bdt-blockquote">
+      <p>
+        If you don't see this option you may need to configure it in settings. Search for
+        &#8220;Accessibility shortcut&#8221;
+      </p>
+    </blockquote>
+
+    <div class="pi-settings-mockup">
+      <div class="pi-settings-group">
+        <p class="pi-settings-label">Accessibility</p>
+        <p class="pi-settings-desc">Navigate to Settings &#8594; Accessibility</p>
+      </div>
+      <div class="pi-settings-group">
+        <p class="pi-settings-label">Accessibility shortcut</p>
+        <p class="pi-settings-desc">
+          Set up an accessibility shortcut so you can triple-click the side button to turn VoiceOver
+          on and off.
+        </p>
+      </div>
+    </div>
+
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do configure an accessibility shortcut for VoiceOver.</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't leave the accessibility shortcut unconfigured. Users may not be able to quickly
+          enable VoiceOver.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Navigating ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="navigating-heading">
+    <h2
+      id="navigating-heading"
+      class="bdt-section__title">
+      Navigating
+    </h2>
+    <ul class="bdt-list">
+      <li>
+        Touch one finger and drag over elements and VoiceOver speaks the attributes of the element
+        that your finger is on.
+      </li>
+      <li>
+        Touch a button or control with one finger while tapping with another finger to activate the
+        control.
+      </li>
+      <li>
+        With one finger, swipe right to move forward and swipe left to move back. This is a slower
+        way to navigate but can be useful when using the rotor.
+      </li>
+      <li>
+        With an element highlighted, double-tap to activate a control, like a button or a menu
+        option.
+      </li>
+    </ul>
+  </section>
+
+  <!-- ── ScreenCurtain ──────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="screencurtain-heading">
+    <h2
+      id="screencurtain-heading"
+      class="bdt-section__title">
+      ScreenCurtain
+    </h2>
+    <p class="bdt-paragraph">
+      ScreenCurtain turns off your screen while still allowing you to navigate with VoiceOver. It's
+      a great way to test how your experience might feel for blind users.
+    </p>
+    <p class="bdt-paragraph">
+      With three fingers, quickly triple-tap the screen. If the Zoom feature is used with VoiceOver,
+      tap the screen four times with three fingers.
+    </p>
+  </section>
+
+  <!-- ── Rotor ──────────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="rotor-heading">
+    <h2
+      id="rotor-heading"
+      class="bdt-section__title">
+      Rotor
+    </h2>
+    <p class="bdt-paragraph">
+      Once an element is highlighted, VO users can swipe up and down on elements that are adjustable
+      to change a value. Or they can access menu items for elements with a custom action menu.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Learn VoiceOver...</strong>
+        <span>Apple support</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── VoiceOver accessibility attributes ────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="attributes-heading">
+    <h2
+      id="attributes-heading"
+      class="bdt-section__title">
+      VoiceOver accessibility attributes
+    </h2>
+    <p class="bdt-paragraph">
+      Accessibility attributes are chained together to speak audible descriptions of what's on a
+      screen. Each attribute helps the user answer key questions like, Who are you? What are you?
+      What happens after I interact with you? And where are you on the screen?
+    </p>
+
+    <!-- Label + Value + Trait + Hint diagram -->
+    <div class="pi-attr-diagram pi-attr-diagram--centered">
+      <div class="pi-attr-annotated">
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--red">
+          <span>Label</span>
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--blue">
+          <span>Hint</span>
+        </div>
+        <div class="pi-attr-annotated__sample">
+          <span class="pi-attr-icon">&#128266;</span>
+          &#8220;<code>On</code>, <code class="pi-attr-box pi-attr-box--red">Setting</code>,
+          <code class="pi-attr-box pi-attr-box--teal">Switch</code>, Double-tap to toggle.&#8221;
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--blue">
+          <span>value</span>
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--teal">
+          <span>trait</span>
+        </div>
+        <div class="pi-toggle-mockup">
+          <div class="pi-toggle-track pi-toggle-track--on">
+            <div class="pi-toggle-thumb"></div>
+          </div>
+        </div>
+      </div>
+      <p class="bdt-caption"><strong>Label + Value + Trait + Hint</strong></p>
+    </div>
+
+    <!-- Attributes table -->
+    <div class="pi-table-wrap">
+      <table class="pi-table">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Definition</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>label</code></td>
+            <td>The UI text or a description of content (required)</td>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>Usually a number, or sometimes a state</td>
+          </tr>
+          <tr>
+            <td><code>trait</code></td>
+            <td>
+              What your element is and how to interact with it like a button or image (predefined
+              list)
+            </td>
+          </tr>
+          <tr>
+            <td><code>hint</code></td>
+            <td>
+              Explains what happens after you interact with an element or how to use non-standard
+              controls
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── Label ──────────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="label-heading">
+    <h2
+      id="label-heading"
+      class="bdt-section__title">
+      Label
+    </h2>
+    <p class="bdt-paragraph">
+      <strong>Answers: <em>Who are you? Or what is your name?</em></strong>
+    </p>
+    <p class="bdt-paragraph">
+      A concise identifier or description of the content. This is usually the UI text but can vary
+      depending on context.
+    </p>
+    <p class="bdt-paragraph">
+      <strong>Casing:</strong> Sentence case; <strong>Punctuation:</strong> None
+    </p>
+
+    <!-- Phone mockup with label example -->
+    <div class="pi-phone-mockup pi-phone-mockup--centered">
+      <div class="pi-phone-header">
+        <span class="pi-phone-back">&#8249;</span>
+        <span>For Sam &#9662;</span>
+      </div>
+      <div class="pi-phone-item pi-phone-item--active">
+        <span class="pi-phone-dot">&#9679;</span>
+        <span>Home</span>
+      </div>
+      <div class="pi-phone-item">
+        <span class="pi-phone-dot">&#9679;</span>
+        <span>321 8th Street</span>
+        <span class="pi-phone-close">&#10005;</span>
+      </div>
+      <div class="pi-phone-item">
+        <span class="pi-phone-dot">&#9632;</span>
+        <span class="pi-phone-placeholder">Add stop</span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Always provide a label</h3>
+    <p class="bdt-paragraph">It's a good practice to always provide a <code>label</code>.</p>
+
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do always provide a label.</p>
+        <p class="bdt-caption">Voiced preview: &#8220;Remove destination, Button.&#8221;</p>
+        <p class="bdt-caption">Label: Remove destination</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Trait: Button</p>
+        <p class="bdt-caption">Hint: n/a</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't leave off the label. Without a label, VoiceOver might speak the name of an asset or
+          possibly nothing at all.
+        </p>
+        <p class="bdt-caption">Voiced preview: &#8220;X underscore filled, Button.&#8221;</p>
+      </div>
+    </div>
+
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Related</strong>
+        <span>How to write good labels</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Value ──────────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="value-heading">
+    <h2
+      id="value-heading"
+      class="bdt-section__title">
+      Value
+    </h2>
+    <p class="bdt-paragraph">
+      <strong>Answers: <em>How much? Or what state?</em></strong>
+    </p>
+    <p class="bdt-paragraph">
+      The current value of an element, when not represented by the label. This can be a number or a
+      state, or text typed into a text input.
+    </p>
+    <p class="bdt-paragraph">
+      <strong>Casing:</strong> Sentence; <strong>Punctuation:</strong> None
+    </p>
+
+    <h3 class="bdt-subsection__title">Switch example</h3>
+    <div class="pi-toggle-demo">
+      <span class="pi-toggle-label">Walk to pickup spot</span>
+      <div class="pi-toggle-mockup">
+        <div class="pi-toggle-track pi-toggle-track--on">
+          <div class="pi-toggle-thumb"></div>
+        </div>
+      </div>
+    </div>
+    <p class="bdt-paragraph">
+      Voiced preview: &#8220;Walk to pickup, On, Button, Double-tap to toggle.&#8221;
+    </p>
+    <p class="bdt-paragraph">Label: Walk to pickup spot</p>
+    <p class="bdt-paragraph">Value: On | Off</p>
+    <p class="bdt-paragraph">Trait: Button</p>
+    <p class="bdt-paragraph">Hint: Double-tap to toggle</p>
+
+    <h3 class="bdt-subsection__title">Value rating example</h3>
+    <p class="bdt-paragraph">
+      Voiced preview: &#8220;Driver rating, 3 stars, Adjustable, Swipe up or down with one finger to
+      adjust the value.&#8221;
+    </p>
+    <p class="bdt-paragraph">Label: Rate your driver</p>
+    <p class="bdt-paragraph">Value: 1 star | 2 stars | 3 stars | 4 stars | 5 stars | No rating</p>
+    <p class="bdt-paragraph">Trait: Adjustable</p>
+    <p class="bdt-paragraph">Hint: Swipe up or down with one finger to adjust the value.</p>
+
+    <h3 class="bdt-subsection__title">Increment/Decrement</h3>
+    <p class="bdt-paragraph">
+      VoiceOver users can swipe up and down on adjustable elements to increase or decrease a value.
+      Be sure to specify the increment values for elements with this trait.
+    </p>
+    <p class="bdt-paragraph">
+      For example, you want a slider to increase or decrease by 50% each time they use the rotor. So
+      you may spec your values as: 0% | 50% | 100%
+    </p>
+
+    <h3 class="bdt-subsection__title">Announce a value change</h3>
+    <p class="bdt-paragraph">
+      If a user changes the control's value, VoiceOver will immediately announce the new value and
+      nothing else. For example, tapping a switch from on to off will just announce
+      &#8220;Off&#8221; and skip over the label, trait, and hint to save users time.
+    </p>
+  </section>
+
+  <!-- ── Trait ──────────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="trait-heading">
+    <h2
+      id="trait-heading"
+      class="bdt-section__title">
+      Trait
+    </h2>
+    <p class="bdt-paragraph">
+      <strong>Answers: <em>What are you?</em></strong>
+    </p>
+    <p class="bdt-paragraph">Traits declare what your element is and how to interact with it.</p>
+    <p class="bdt-paragraph">
+      Apple has <strong>predefined</strong> traits that can be combined to describe an element and
+      its state.
+    </p>
+    <p class="bdt-paragraph">
+      You can assign more than one trait for an element. It's very common to pair
+      <code>button</code> and <code>image</code> or <code>button</code> and <code>selected</code>.
+    </p>
+    <p class="bdt-paragraph"><strong>Casing:</strong> n/a; <strong>Punctuation:</strong> n/a</p>
+
+    <h3 class="bdt-subsection__title">Traits and usage</h3>
+    <div class="pi-table-wrap">
+      <table class="pi-table">
+        <thead>
+          <tr>
+            <th>Trait</th>
+            <th>Trait spoken</th>
+            <th>Hint spoken</th>
+            <th>Usage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>button</code></td>
+            <td>Button</td>
+            <td>n/a</td>
+            <td>
+              Most elements that are actionable, e.g. buttons, icons, avatars, list items, switches,
+              and more.
+            </td>
+          </tr>
+          <tr>
+            <td><code>link</code></td>
+            <td>Link</td>
+            <td>n/a</td>
+            <td>
+              Links that open a URL in an external browser. Use when it takes users out of your
+              application and into Safari.
+            </td>
+          </tr>
+          <tr>
+            <td><code>image</code></td>
+            <td>Image</td>
+            <td>n/a</td>
+            <td>Graphics or photos. Is often combined with the button and link trait.</td>
+          </tr>
+          <tr>
+            <td><code>header</code></td>
+            <td>Heading</td>
+            <td>n/a</td>
+            <td>
+              Headings that divide content into sections. Note that users can use the rotor to jump
+              quickly from one heading to the next.
+            </td>
+          </tr>
+          <tr>
+            <td><code>staticText</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>Static text that doesn't change like simple non-actionable paragraph text.</td>
+          </tr>
+          <tr>
+            <td><code>tabBar</code></td>
+            <td>Tab bar</td>
+            <td>&#8220;1 of 3&#8221;, &#8220;2 of 3&#8221;, etc</td>
+            <td>A navigational element that behaves like a tab bar</td>
+          </tr>
+          <tr>
+            <td><code>searchField</code></td>
+            <td>Search field</td>
+            <td>Double-tap to edit</td>
+            <td>
+              A text field that allows you to search. Hints change with the field's state and cursor
+              location.
+            </td>
+          </tr>
+          <tr>
+            <td><code>selected</code></td>
+            <td>Selected</td>
+            <td>n/a</td>
+            <td>
+              Shows that something is selected or active, like a selected list item or a selected
+              tab.
+            </td>
+          </tr>
+          <tr>
+            <td><code>notEnabled</code></td>
+            <td>Dimmed</td>
+            <td>n/a</td>
+            <td>
+              Components that are disabled temporarily, like a button that is disabled until a form
+              is filled out.
+            </td>
+          </tr>
+          <tr>
+            <td><code>adjustable</code></td>
+            <td>Adjustable</td>
+            <td>Swipe up or down with one finger to adjust the value</td>
+            <td>
+              Elements that users can adjust in a continuous manner, such as a slider or selector.
+            </td>
+          </tr>
+          <tr>
+            <td><code>updatesFrequently</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>
+              Tells VO to not read out the label or value when it updates constantly. E.g. the
+              readout of a stopwatch where the values = seconds.
+            </td>
+          </tr>
+          <tr>
+            <td><code>playSound</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>
+              Elements that play a sound. This will cause VO to moderate volume levels for other
+              sounds or speech in use at the time.
+            </td>
+          </tr>
+          <tr>
+            <td><code>startsMediaSession</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>
+              Silences VO during a media session that should not be interrupted. E.g. you might use
+              this to silence VoiceOver speech while the user is recording audio.
+            </td>
+          </tr>
+          <tr>
+            <td><code>allowsDirectInteraction</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>
+              This allows users to interact as though VO was off. For example tapping a piano key to
+              play a note, painting with a paintbrush, or signing a signature on a document.
+            </td>
+          </tr>
+          <tr>
+            <td><code>causesPageTurn</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>
+              Will keep reading when VoiceOver finishes reading the text within it. E.g., reading a
+              page in a book will continue reading the next page.
+            </td>
+          </tr>
+          <tr>
+            <td><code>keyBoardKey</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>Elements that behave like a keyboard key.</td>
+          </tr>
+          <tr>
+            <td><code>summaryElement</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>
+              Should be used sparsely to provide a summary of the current situation or state when
+              the application starts.
+            </td>
+          </tr>
+          <tr>
+            <td><code>textfields *</code></td>
+            <td>Text field</td>
+            <td>Double-tap to edit</td>
+            <td>
+              *This isn't technically a trait you can assign, but if you have a text field input,
+              iOS will detect these automatically.
+            </td>
+          </tr>
+          <tr>
+            <td><code>secureTextField *</code></td>
+            <td>Secure text field</td>
+            <td>Double-tap to edit</td>
+            <td>
+              *This isn't technically a trait you can assign, but if you have a secure text field
+              input, iOS will detect these automatically.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>UIAccessibilityTraits</strong>
+        <span>Apple's developer documentation on traits</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Hint ──────────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="hint-heading">
+    <h2
+      id="hint-heading"
+      class="bdt-section__title">
+      Hint
+    </h2>
+    <p class="bdt-paragraph">
+      <strong>Answers: <em>What happens after I interact with you?</em></strong>
+    </p>
+    <p class="bdt-paragraph">
+      An optional brief phrase that describes what will happen after the user interacts with an
+      element. Only provide a hint when the results of an action are not obvious from the element's
+      <code>label</code> and <code>trait</code> combined.
+    </p>
+    <p class="bdt-paragraph">
+      Most of the time, you don't need a <code>hint</code>, but sometimes a hint may be used to
+      provide details on how to use non-standard controls. This is usually for complex interactions
+      that slide, drag or allow typing. Avoid hints for common standard elements like buttons and
+      links.
+    </p>
+    <p class="bdt-paragraph">
+      <strong>Casing:</strong> Sentence case; <strong>Punctuation:</strong> Yes, usually a period.
+    </p>
+
+    <h3 class="bdt-subsection__title">Arriving now Spotlight example</h3>
+    <p class="bdt-paragraph">
+      For instance, if you allow users to display a colored light by tapping on a button, you might
+      want to provide a <code>hint</code> that describes this result if it's not clear from the
+      label. A <code>hint</code> makes sense here because the <code>label</code> of the button
+      describes the item itself (Spotlight), not what happens when a user taps it.
+    </p>
+    <p class="bdt-paragraph">
+      Voiced preview: &#8220;Spotlight. Off, Button, Displays a colored light that helps your driver
+      spot you.&#8221;
+    </p>
+    <p class="bdt-paragraph">Label: Spotlight</p>
+    <p class="bdt-paragraph">Value: off | red | orange | yellow | green | blue | indigo | violet</p>
+    <p class="bdt-paragraph">Trait: Button</p>
+    <p class="bdt-paragraph">Hint: Displays a colored light that helps your driver spot you</p>
+
+    <h3 class="bdt-subsection__title">New users versus Power users</h3>
+    <p class="bdt-paragraph">
+      Hints are useful for new users when using your design for the first time.
+    </p>
+    <p class="bdt-paragraph">
+      Power users often turn off hints to navigate faster once they have learned how to interact
+      with complex controls or standard actions in an experience. Therefore, don't use hints to
+      explain essential information because it's very possible your users won't hear it.
+    </p>
+
+    <blockquote class="bdt-blockquote">
+      <p>
+        Spoken hints are turned on by default, but power users often turn them off under Verbosity.
+        They should <strong>not</strong> be used for essential messaging or information.
+      </p>
+    </blockquote>
+
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Related</strong>
+        <span>How to write good usage hints</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Frame ──────────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="frame-heading">
+    <h2
+      id="frame-heading"
+      class="bdt-section__title">
+      Frame
+    </h2>
+    <p class="bdt-paragraph">
+      <strong>Answers: <em>Where are you?</em></strong>
+    </p>
+    <p class="bdt-paragraph">
+      This determines where your element is onscreen and is used for drawing a cursor around the
+      element. For most UI views, you usually don't need to worry about this because it's computed
+      for you based on where things land in the view hierarchy. But you can modify it if needed when
+      the frame is too small. This is defined in screen coordinates.
+    </p>
+  </section>
+
+  <!-- ── Magic tap ──────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="magic-tap-heading">
+    <h2
+      id="magic-tap-heading"
+      class="bdt-section__title">
+      Magic tap
+    </h2>
+    <p class="bdt-paragraph">
+      The Magic Tap is a two-finger double-tap that performs the most intended action. Think of it
+      as a global shortcut. It can trigger actions that are not necessarily related to the element
+      highlighted on the screen.
+    </p>
+    <p class="bdt-paragraph">
+      For example, in the Phone app, a Magic Tap picks up or hangs up a phone call, and in the Clock
+      app, a Magic Tap starts and stops the stopwatch.
+    </p>
+    <p class="bdt-paragraph">What could a magic tap do in Uber apps?</p>
+  </section>
+
+  <!-- ── Code ───────────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="code-heading">
+    <h2
+      id="code-heading"
+      class="bdt-section__title">
+      Code
+    </h2>
+    <p class="bdt-paragraph">
+      Learn how to support VoiceOver within the user interfaces you create.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Uber VoiceOver...</strong>
+        <span>by Ramik Sadana</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Additional Resources ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="resources-heading">
+    <h2
+      id="resources-heading"
+      class="bdt-section__title">
+      Additional Resources
+    </h2>
+
+    <h3 class="bdt-subsection__title">General</h3>
+    <ul class="bdt-list">
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >What's New in Accessibility (Video - WWDC 2016)</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >36 Seconds That Changed Everything - How the iPhone Learned to Talk</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Checklist: How to make your iOS app more accessible</a
+        >
+      </li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">People using VoiceOver</h3>
+    <ul class="bdt-list">
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >YouTuber Molly Burke - How I use technology as a blind person!</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >How blind Joy requests and takes Uber with voiceover on her iPhone!</a
+        >
+      </li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Writing VoiceOver content</h3>
+    <ul class="bdt-list">
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Writing Great Accessibility Labels (Video - WWDC 2019)</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Crafting Useful Labels and Hints</a
+        >
+      </li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">VoiceOver concepts</h3>
+    <ul class="bdt-list">
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Making Apps More Accessible With Custom Actions (Video - WWCD 2019)</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Making View Controllers Accessible</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >SwiftUI Accessibility: Traits - Flawless iOS</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >How do I force VoiceOver Focus to be on another control? - Issue #41 ...</a
+        >
+      </li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">VoiceOver and images</h3>
+    <ul class="bdt-list">
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >SwiftUI Accessibility: Images - Flawless iOS</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Picture This, or Maybe Not: a Review of the New Image Description Feature in iOS 11</a
+        >
+      </li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Maps</h3>
+    <ul class="bdt-list">
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Accessible maps for blindness or visual impairment on iOS</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Voice guidance in Maps, built for people with impaired vision (Google Maps)</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Maps you can hear and touch (Citylab)</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >VoiceOver efficiency with custom rotors - WWDC 2020 - Videos (Apple)</a
+        >
+      </li>
+    </ul>
+  </section>
+
+  <!-- ── Pagination ─────────────────────────────────────────────────────────── -->
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/product-inclusion/mobile-screen-readers"
+      >&#8592; Mobile screen readers</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/product-inclusion/talkback"
+      >TalkBack &#8594;</a
+    >
+  </nav>
+</article>

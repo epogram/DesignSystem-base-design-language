@@ -1,0 +1,956 @@
+<article class="bdt-page pgn">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Navigation</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Pagination</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Pagination communicates the number of pages or other content loaded within a given context. It
+      shows the user where they are and enables access to the previous, next, and last pages.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="pgn-hero"
+    aria-hidden="true">
+    <div class="pgn-tablecard">
+      <div class="pgn-row">
+        <span class="pgn-date">Mar 16, 12:34</span><span class="pgn-av"></span
+        ><span class="pgn-grow"
+          ><strong>Abdul Rahman</strong><br /><span class="pgn-muted">Abdul.Rahman</span></span
+        ><span class="pgn-tag">Draft</span><span class="pgn-kebab">&#8942;</span>
+      </div>
+      <div class="pgn-row">
+        <span class="pgn-date">Mar 15, 12:34</span><span class="pgn-av"></span
+        ><span class="pgn-grow"
+          ><strong>Margaret Castro</strong><br /><span class="pgn-muted">margaret.c</span></span
+        ><span class="pgn-tag pgn-tag--ok">Ready</span><span class="pgn-kebab">&#8942;</span>
+      </div>
+      <div class="pgn-overflow pgn-overflow--center">
+        <span class="pgn-of-sel">&#8249; Prev</span><span class="pgn-of-page">2 &#9662;</span
+        ><span class="pgn-of-total">of 77</span><span class="pgn-of-sel">Next &#8250;</span>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Numbered pagination, content pagination, pagination controls, data pagination
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="pgn-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      Pagination consists of chevrons to navigate forward and backward and numbered page buttons or
+      a numbered select to access all pages.
+    </p>
+
+    <h3 class="bdt-subsection__title">Numbered pagination</h3>
+    <p class="bdt-section__desc">
+      Numbered pagination allows easy navigation to a specific page by selecting the page number. It
+      also allows for navigating forward and backward from the current page.
+    </p>
+    <div class="pgn-figure">
+      <div
+        class="pgn-num"
+        aria-hidden="true">
+        <span
+          class="pgn-btn pgn-anno"
+          data-anno="Previous button (Optional)"
+          >&#8249;</span
+        >
+        <span
+          class="pgn-btn pgn-anno pgn-anno--b"
+          data-anno="Page number (Required)"
+          >1</span
+        ><span class="pgn-btn">2</span>
+        <span
+          class="pgn-btn pgn-btn--active pgn-anno"
+          data-anno="Selected current page (Required)"
+          >3</span
+        >
+        <span class="pgn-btn">4</span><span class="pgn-btn">5</span><span class="pgn-btn">6</span
+        ><span class="pgn-btn">7</span><span class="pgn-btn">8</span><span class="pgn-btn">9</span>
+        <span
+          class="pgn-btn pgn-anno pgn-anno--end"
+          data-anno="Next button (Optional)"
+          >&#8250;</span
+        >
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Overflow pagination</h3>
+    <p class="bdt-section__desc">
+      Overflow pagination is comprised of a select for the current page, the total quantity of
+      pages, a previous and next button to navigate through the pages, and an optional menu to
+      select the amount of data displayed per page.
+    </p>
+    <div class="pgn-figure">
+      <div
+        class="pgn-overflow pgn-overflow--full"
+        aria-hidden="true">
+        <span
+          class="pgn-of-rows pgn-anno pgn-anno--b"
+          data-anno="Rows per page (Optional)"
+          >Rows per page <span class="pgn-of-page">10 &#9662;</span></span
+        >
+        <span class="pgn-grow"></span>
+        <span
+          class="pgn-of-sel pgn-anno"
+          data-anno="Previous button (Optional)"
+          >&#8249; Prev</span
+        >
+        <span
+          class="pgn-of-page pgn-anno pgn-anno--b"
+          data-anno="Selected current page (Required)"
+          >2 &#9662;</span
+        >
+        <span
+          class="pgn-of-total pgn-anno"
+          data-anno="Total pages (Required)"
+          >of 77</span
+        >
+        <span
+          class="pgn-of-sel pgn-anno pgn-anno--b pgn-anno--end"
+          data-anno="Next button (Optional)"
+          >Next &#8250;</span
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Usage ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use pagination when there are too many results to show on one page, so there are shorter
+      system load times and the user isn't overwhelmed by too much information.
+    </p>
+    <p class="bdt-section__desc">
+      Pagination is usually used for table listings, search results, and directories.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Numbered vs overflow pagination">
+      <thead>
+        <tr>
+          <th>Numbered pagination</th>
+          <th>Overflow pagination</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            Users select the previous chevron, next chevron, and page number buttons to navigate
+            between pages that display one page at a time.
+          </td>
+          <td>
+            Users can select the number of rows per page. They can select the exact page they want
+            and navigate through pages with the previous and next buttons.
+          </td>
+        </tr>
+        <tr>
+          <td>9 or fewer pages</td>
+          <td>10+ pages</td>
+        </tr>
+        <tr>
+          <td>Most commonly used for search results</td>
+          <td>Most commonly used with a data table</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Pagination, infinite scrolling, or load more</h3>
+    <table
+      class="bdt-table"
+      aria-label="Pagination vs infinite scrolling vs load more">
+      <thead>
+        <tr>
+          <th></th>
+          <th>Pagination</th>
+          <th>Infinite scrolling</th>
+          <th>Load more</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Behavior</td>
+          <td>
+            Allows you to identify exactly where you are in the search results and the amount of
+            data and information there is
+          </td>
+          <td>
+            Content loads as users are scrolling and give the user the sense that everything is
+            downloaded already
+          </td>
+          <td>Users have the option of loading more after they reach the bottom of the page</td>
+        </tr>
+        <tr>
+          <td>Use cases</td>
+          <td>Search results, text-heavy content</td>
+          <td>Content discovery, browsing, visual heavy content</td>
+          <td>Content discovery, browsing, visual heavy content</td>
+        </tr>
+        <tr>
+          <td>Platform</td>
+          <td>More common on web</td>
+          <td>More common on mobile and tablets</td>
+          <td>More common on mobile and tablets</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Placement</h3>
+    <p class="bdt-section__desc">
+      Place pagination at the bottom of the page. This allows the user to see all the details and
+      content before moving on to more information.
+    </p>
+    <div class="pgn-dodont">
+      <div class="pgn-dodont__item">
+        <p class="pgn-dodont__tag pgn-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <div
+          class="pgn-tablecard"
+          aria-hidden="true">
+          <span class="pgn-muted">List of all the revisions for this model</span
+          ><span class="pgn-skel"></span><span class="pgn-skel pgn-skel--70"></span>
+          <div class="pgn-overflow">
+            <span class="pgn-of-rows"
+              >Rows per page <span class="pgn-of-page">10 &#9662;</span></span
+            ><span class="pgn-grow"></span><span class="pgn-of-sel">&#8249; Prev</span
+            ><span class="pgn-of-page">2 &#9662;</span><span class="pgn-of-total">of 77</span
+            ><span class="pgn-of-sel">Next &#8250;</span>
+          </div>
+        </div>
+        <p class="bdt-section__desc">Do place pagination on the bottom of the page.</p>
+      </div>
+      <div class="pgn-dodont__item">
+        <p class="pgn-dodont__tag pgn-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</p>
+        <div
+          class="pgn-tablecard"
+          aria-hidden="true">
+          <div class="pgn-overflow">
+            <span class="pgn-of-rows"
+              >Rows per page <span class="pgn-of-page">10 &#9662;</span></span
+            ><span class="pgn-grow"></span><span class="pgn-of-sel">&#8249; Prev</span
+            ><span class="pgn-of-page">2 &#9662;</span><span class="pgn-of-total">of 77</span
+            ><span class="pgn-of-sel">Next &#8250;</span>
+          </div>
+          <span class="pgn-muted">List of all the revisions for this model</span
+          ><span class="pgn-skel"></span><span class="pgn-skel pgn-skel--70"></span>
+        </div>
+        <p class="bdt-section__desc">Do not place pagination on the top of the page.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Identify the current page</h3>
+    <p class="bdt-section__desc">
+      Clearly identify which page the user is on by displaying the current page number and the total
+      number of pages to give the user context regarding where they are in the information.
+    </p>
+    <div class="pgn-dodont">
+      <div class="pgn-dodont__item">
+        <p class="pgn-dodont__tag pgn-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <div
+          class="pgn-tablecard"
+          aria-hidden="true">
+          <div class="pgn-row">
+            <span class="pgn-grow"><strong>Carbon_base_color_token</strong></span
+            ><span class="pgn-tag pgn-tag--ok">Completed</span>
+          </div>
+          <div class="pgn-overflow pgn-overflow--end">
+            <div class="pgn-num">
+              <span class="pgn-btn">&#8249;</span><span class="pgn-btn">1</span
+              ><span class="pgn-btn pgn-btn--active">2</span><span class="pgn-btn">3</span
+              ><span class="pgn-btn">&#8250;</span>
+            </div>
+          </div>
+        </div>
+        <p class="bdt-section__desc">
+          Do clearly indicate the current page and the total number of pages.
+        </p>
+      </div>
+      <div class="pgn-dodont__item">
+        <p class="pgn-dodont__tag pgn-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</p>
+        <div
+          class="pgn-tablecard"
+          aria-hidden="true">
+          <div class="pgn-row">
+            <span class="pgn-grow"><strong>Carbon_base_color_token</strong></span
+            ><span class="pgn-tag pgn-tag--ok">Completed</span>
+          </div>
+          <div class="pgn-overflow pgn-overflow--end">
+            <div class="pgn-num">
+              <span class="pgn-btn">&#8249;</span><span class="pgn-btn">&#8250;</span>
+            </div>
+          </div>
+        </div>
+        <p class="bdt-section__desc">
+          Don't only include the navigation in pagination, because users like to know how the
+          approximate of data they are sorting.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Behavior ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <h3 class="bdt-subsection__title">Number pagination</h3>
+    <p class="bdt-section__desc">
+      There are two ways to navigate between pages. Tapping on the previous chevron navigates
+      backward, and tapping the next chevron navigates forward from your current location. You can
+      also tap the page number buttons to navigate directly to that page regardless of your
+      location.
+    </p>
+    <p class="bdt-section__desc">A highlighted square indicates an active page.</p>
+    <div class="pgn-figure">
+      <div
+        class="pgn-num"
+        aria-hidden="true">
+        <span class="pgn-btn pgn-btn--active">1</span><span class="pgn-btn">2</span
+        ><span class="pgn-btn">3</span><span class="pgn-btn">4</span><span class="pgn-btn">5</span
+        ><span class="pgn-btn">6</span><span class="pgn-btn">&#8250;</span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Overflow pagination</h3>
+    <p class="bdt-section__desc">
+      Tapping on the rows per page select will activate a dropdown menu to select the number of rows
+      per page. This will change the range that is currently in view.
+    </p>
+    <p class="bdt-section__desc">
+      There are two ways to navigate between pages. Tapping on the previous button navigates
+      backward and tapping on the next button navigates forward from your current location. You can
+      also select a specific page number from the dropdown menu to navigate directly to that page
+      regardless of your location.
+    </p>
+    <div class="pgn-figure">
+      <div
+        class="pgn-overflow pgn-overflow--full"
+        aria-hidden="true">
+        <span class="pgn-of-rows">Rows per page <span class="pgn-of-page">10 &#9662;</span></span
+        ><span class="pgn-grow"></span><span class="pgn-of-page">1 &#9662;</span
+        ><span class="pgn-of-total">of 10</span><span class="pgn-of-sel">Next &#8250;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── States ──────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="states-heading">
+    <h2
+      id="states-heading"
+      class="bdt-section__title">
+      States
+    </h2>
+    <h3 class="bdt-subsection__title">Numbered pagination</h3>
+    <dl class="pgn-states">
+      <div class="pgn-states__row">
+        <span class="pgn-swatch"
+          ><span class="pgn-num"
+            ><span class="pgn-btn pgn-btn--skel">&#8249;</span
+            ><span class="pgn-btn pgn-btn--skel"></span
+            ><span class="pgn-btn pgn-btn--skel"></span></span
+        ></span>
+        <div>
+          <dt>Preloading</dt>
+          <dd>Placeholder for the pagination buttons</dd>
+        </div>
+      </div>
+      <div class="pgn-states__row">
+        <span class="pgn-swatch"
+          ><span class="pgn-num"
+            ><span class="pgn-btn">&#8249;</span><span class="pgn-btn">1</span
+            ><span class="pgn-btn pgn-btn--active">2</span><span class="pgn-btn">3</span
+            ><span class="pgn-btn">&#8250;</span></span
+          ></span
+        >
+        <div>
+          <dt>Enabled</dt>
+          <dd>
+            Text: <code>contentPrimary</code><br />Current page button:
+            <code>backgroundInversePrimary</code>
+          </dd>
+        </div>
+      </div>
+      <div class="pgn-states__row">
+        <span class="pgn-swatch"
+          ><span class="pgn-num"
+            ><span class="pgn-btn">&#8249;</span><span class="pgn-btn pgn-btn--hover">1</span
+            ><span class="pgn-btn pgn-btn--active">2</span><span class="pgn-btn">3</span
+            ><span class="pgn-btn">&#8250;</span></span
+          ></span
+        >
+        <div>
+          <dt>Hover</dt>
+          <dd>
+            Text: <code>contentPrimary</code><br />Current page button:
+            <code>backgroundInversePrimary</code><br />Background:
+            <code>backgroundTertiary</code> with a 4% black overlay
+          </dd>
+        </div>
+      </div>
+      <div class="pgn-states__row">
+        <span class="pgn-swatch"
+          ><span class="pgn-num"
+            ><span class="pgn-btn">&#8249;</span><span class="pgn-btn pgn-btn--press">1</span
+            ><span class="pgn-btn pgn-btn--active">2</span><span class="pgn-btn">3</span
+            ><span class="pgn-btn">&#8250;</span></span
+          ></span
+        >
+        <div>
+          <dt>Pressed</dt>
+          <dd>
+            Text: <code>contentPrimary</code><br />Current page button:
+            <code>backgroundInversePrimary</code><br />Background:
+            <code>backgroundTertiary</code> with an 8% black overlay
+          </dd>
+        </div>
+      </div>
+      <div class="pgn-states__row">
+        <span class="pgn-swatch"
+          ><span class="pgn-num pgn-num--disabled"
+            ><span class="pgn-btn">&#8249;</span><span class="pgn-btn">1</span
+            ><span class="pgn-btn pgn-btn--active">2</span><span class="pgn-btn">3</span
+            ><span class="pgn-btn">&#8250;</span></span
+          ></span
+        >
+        <div>
+          <dt>Disabled</dt>
+          <dd>
+            Text: <code>contentStateDisabled</code><br />Current page button:
+            <code>backgroundStateDisabled</code>
+          </dd>
+        </div>
+      </div>
+    </dl>
+
+    <h3 class="bdt-subsection__title">Overflow pagination</h3>
+    <dl class="pgn-states">
+      <div class="pgn-states__row">
+        <span class="pgn-swatch"
+          ><span class="pgn-overflow pgn-overflow--full"
+            ><span class="pgn-of-page pgn-btn--skel"></span><span class="pgn-grow"></span
+            ><span class="pgn-of-page pgn-btn--skel"></span
+            ><span class="pgn-of-sel">Next</span></span
+          ></span
+        >
+        <div>
+          <dt>Preloading</dt>
+          <dd>Placeholder</dd>
+        </div>
+      </div>
+      <div class="pgn-states__row">
+        <span class="pgn-swatch"
+          ><span class="pgn-overflow pgn-overflow--full"
+            ><span class="pgn-of-rows"
+              >Rows per page <span class="pgn-of-page">10 &#9662;</span></span
+            ><span class="pgn-grow"></span><span class="pgn-of-sel">&#8249; Prev</span
+            ><span class="pgn-of-page">2 &#9662;</span><span class="pgn-of-total">of 77</span
+            ><span class="pgn-of-sel">Next &#8250;</span></span
+          ></span
+        >
+        <div>
+          <dt>Enabled</dt>
+          <dd>
+            Content: <code>contentPrimary</code><br />Select: <code>backgroundTertiary</code
+            ><br />Background: <code>backgroundPrimary</code>
+          </dd>
+        </div>
+      </div>
+      <div class="pgn-states__row">
+        <span class="pgn-swatch"
+          ><span class="pgn-overflow pgn-overflow--full"
+            ><span class="pgn-of-rows"
+              >Rows per page <span class="pgn-of-page pgn-btn--hover">10 &#9662;</span></span
+            ><span class="pgn-grow"></span><span class="pgn-of-page pgn-btn--hover">2 &#9662;</span
+            ><span class="pgn-of-total">of 77</span
+            ><span class="pgn-of-sel">Next &#8250;</span></span
+          ></span
+        >
+        <div>
+          <dt>Hover</dt>
+          <dd>
+            Content: <code>contentPrimary</code><br />Select containers:
+            <code>backgroundTertiary</code> and 4% overlay<br />Background:
+            <code>backgroundPrimary</code>
+          </dd>
+        </div>
+      </div>
+      <div class="pgn-states__row">
+        <span class="pgn-swatch"
+          ><span class="pgn-overflow pgn-overflow--full"
+            ><span class="pgn-of-rows"
+              >Rows per page <span class="pgn-of-page">10 &#9662;</span></span
+            ><span class="pgn-grow"></span
+            ><span class="pgn-of-page pgn-of-page--active">2 &#9662;</span
+            ><span class="pgn-of-total">of 77</span
+            ><span class="pgn-of-sel">Next &#8250;</span></span
+          ></span
+        >
+        <div>
+          <dt>Active</dt>
+          <dd>Select containers receive 3px <code>borderSelected</code> outline</dd>
+        </div>
+      </div>
+      <div class="pgn-states__row">
+        <span class="pgn-swatch"
+          ><span class="pgn-overflow pgn-overflow--full pgn-overflow--disabled"
+            ><span class="pgn-of-rows"
+              >Rows per page <span class="pgn-of-page">10 &#9662;</span></span
+            ><span class="pgn-grow"></span><span class="pgn-of-page">2 &#9662;</span
+            ><span class="pgn-of-total">of 77</span
+            ><span class="pgn-of-sel">Next &#8250;</span></span
+          ></span
+        >
+        <div>
+          <dt>Disabled</dt>
+          <dd>
+            Content: <code>contentStateDisabled</code><br />Select:
+            <code>backgroundStateDisabled</code><br />Background: <code>backgroundPrimary</code>
+          </dd>
+        </div>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ── Breakpoints ─────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="bp-heading">
+    <h2
+      id="bp-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <h4 class="pgn-h4">Numbered pagination</h4>
+    <p class="bdt-section__desc">
+      Numbered pagination should span the full width of the screen in native mobile or mobile web
+      environments. The maximum number of pages corresponds directly with the width of the viewport.
+    </p>
+    <figure class="pgn-bp pgn-bp--magenta">
+      <span class="pgn-bp__badge">Small / margins on</span>
+      <div class="pgn-num pgn-num--span">
+        <span class="pgn-btn">&#8249;</span><span class="pgn-btn">1</span
+        ><span class="pgn-btn pgn-btn--active">2</span><span class="pgn-btn">3</span
+        ><span class="pgn-btn">4</span><span class="pgn-btn">5</span
+        ><span class="pgn-btn">&#8250;</span>
+      </div>
+      <figcaption>Content width</figcaption>
+    </figure>
+    <h4 class="pgn-h4">Overflow pagination</h4>
+    <p class="bdt-section__desc">
+      Overflow pagination should span the screen in native mobile or mobile web environments. The
+      optional row per page is not available for the narrow viewport.
+    </p>
+    <figure class="pgn-bp pgn-bp--magenta">
+      <span class="pgn-bp__badge">Small / margins on</span>
+      <div class="pgn-overflow pgn-overflow--full">
+        <span class="pgn-of-sel">&#8249; Prev</span><span class="pgn-grow"></span
+        ><span class="pgn-of-page">2 &#9662;</span><span class="pgn-of-total">of 77</span
+        ><span class="pgn-of-sel">Next &#8250;</span>
+      </div>
+      <figcaption>Content width</figcaption>
+    </figure>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <h4 class="pgn-h4">Numbered pagination</h4>
+    <p class="bdt-section__desc">
+      Numbered pagination should span the full width of the container and may have a maximum of 9
+      pages.
+    </p>
+    <figure class="pgn-bp pgn-bp--green">
+      <span class="pgn-bp__badge pgn-bp__badge--green">Medium / margins on</span>
+      <div class="pgn-num pgn-num--span">
+        <span class="pgn-btn">&#8249;</span><span class="pgn-btn">1</span
+        ><span class="pgn-btn pgn-btn--active">2</span><span class="pgn-btn">3</span
+        ><span class="pgn-btn">4</span><span class="pgn-btn">5</span><span class="pgn-btn">6</span
+        ><span class="pgn-btn">7</span><span class="pgn-btn">8</span><span class="pgn-btn">9</span
+        ><span class="pgn-btn">&#8250;</span>
+      </div>
+      <figcaption>Content width</figcaption>
+    </figure>
+    <h4 class="pgn-h4">Overflow pagination</h4>
+    <p class="bdt-section__desc">Overflow pagination should span the width of the container.</p>
+    <figure class="pgn-bp pgn-bp--green">
+      <span class="pgn-bp__badge pgn-bp__badge--green">Medium / margins on</span>
+      <div class="pgn-overflow pgn-overflow--full">
+        <span class="pgn-of-rows">Rows per page <span class="pgn-of-page">10 &#9662;</span></span
+        ><span class="pgn-grow"></span><span class="pgn-of-sel">&#8249; Prev</span
+        ><span class="pgn-of-page">2 &#9662;</span><span class="pgn-of-total">of 77</span
+        ><span class="pgn-of-sel">Next &#8250;</span>
+      </div>
+      <figcaption>Content width</figcaption>
+    </figure>
+  </section>
+
+  <!-- ── Examples ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="pgn-examples pgn-examples--narrow"
+      aria-hidden="true">
+      <!-- Uber Search -->
+      <figure class="pgn-phone">
+        <div class="pgn-phone__bar"><span>9:41</span><span class="pgn-phone__signal"></span></div>
+        <div class="pgn-phone__body">
+          <span class="pgn-ico"><span class="material-symbols-rounded" aria-hidden="true">arrow_back</span></span>
+          <strong class="pgn-phone__h1">Search</strong>
+          <div class="pgn-search"><span class="pgn-ico"><span class="material-symbols-rounded" aria-hidden="true">search</span></span> Placeholder</div>
+          <ul class="pgn-list">
+            <li>
+              <span class="pgn-thumb pgn-thumb--sq"></span
+              ><span class="pgn-grow"
+                ><strong>One Hit for Uber One</strong><br /><span class="pgn-muted"
+                  >Global | Feb 7</span
+                ></span
+              >
+            </li>
+            <li>
+              <span class="pgn-thumb pgn-thumb--sq"></span
+              ><span class="pgn-grow"
+                ><strong>New year, new Uber Pro</strong><br /><span class="pgn-muted"
+                  >Feb 6</span
+                ></span
+              >
+            </li>
+            <li>
+              <span class="pgn-thumb pgn-thumb--sq"></span
+              ><span class="pgn-grow"
+                ><strong>Uber's 2022 Cravings report</strong><br /><span class="pgn-muted"
+                  >Jan 10</span
+                ></span
+              >
+            </li>
+            <li>
+              <span class="pgn-thumb pgn-thumb--sq"></span
+              ><span class="pgn-grow"
+                ><strong>A Year in Rear View: How India Ubered in 2022</strong><br /><span
+                  class="pgn-muted"
+                  >Dec 30, 2022</span
+                ></span
+              >
+            </li>
+            <li>
+              <span class="pgn-thumb pgn-thumb--sq"></span
+              ><span class="pgn-grow"
+                ><strong>Your Uber has arrived!</strong><br /><span class="pgn-muted"
+                  >Dec 16, 2022</span
+                ></span
+              >
+            </li>
+            <li>
+              <span class="pgn-thumb pgn-thumb--sq"></span
+              ><span class="pgn-grow"
+                ><strong>Family friendly rides arrive in Melbourne</strong><br /><span
+                  class="pgn-muted"
+                  >Dec 13, 2022</span
+                ></span
+              >
+            </li>
+            <li>
+              <span class="pgn-thumb pgn-thumb--sq"></span
+              ><span class="pgn-grow"
+                ><strong>Uber's Emergency Button</strong><br /><span class="pgn-muted"
+                  >Mar 15, 2019</span
+                ></span
+              >
+            </li>
+          </ul>
+          <div class="pgn-num pgn-num--center">
+            <span class="pgn-btn">&#8249;</span><span class="pgn-btn">1</span
+            ><span class="pgn-btn pgn-btn--active">2</span><span class="pgn-btn">3</span
+            ><span class="pgn-btn">&#8250;</span>
+          </div>
+          <span class="pgn-phone__home"></span>
+        </div>
+        <figcaption>Uber Search</figcaption>
+      </figure>
+
+      <!-- Uber careers -->
+      <figure class="pgn-phone">
+        <div class="pgn-phone__bar"><span>9:41</span><span class="pgn-phone__signal"></span></div>
+        <div class="pgn-phone__body pgn-phone__body--flush">
+          <div class="pgn-blogbar">
+            <strong>Uber Blog</strong><span class="pgn-grow"></span
+            ><span class="pgn-ico"><span class="material-symbols-rounded" aria-hidden="true">search</span></span><span class="pgn-pill">Sign up</span
+            ><span class="pgn-ico"><span class="material-symbols-rounded" aria-hidden="true">menu</span></span>
+          </div>
+          <div class="pgn-phone__pad">
+            <strong class="pgn-phone__h2">Careers</strong>
+            <div class="pgn-card2">
+              <span class="pgn-thumb pgn-thumb--wide"></span><span class="pgn-muted">Careers</span
+              ><strong>Helping build Advertising at Uber from the ground up</strong
+              ><span class="pgn-muted">October 24, 2022 / Global</span>
+            </div>
+            <div class="pgn-card2">
+              <span class="pgn-thumb pgn-thumb--wide"></span><span class="pgn-muted">Careers</span
+              ><strong>Uber gave Chris the confidence and autonomy to be independent</strong
+              ><span class="pgn-muted">October 20, 2022 / Global</span>
+            </div>
+            <div class="pgn-num pgn-num--center">
+              <span class="pgn-btn">&#8249;</span><span class="pgn-btn">1</span
+              ><span class="pgn-btn pgn-btn--active">2</span><span class="pgn-btn">3</span
+              ><span class="pgn-btn">&#8250;</span>
+            </div>
+          </div>
+          <span class="pgn-phone__home"></span>
+        </div>
+        <figcaption>Uber careers</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="pgn-examples pgn-examples--wide"
+      aria-hidden="true">
+      <!-- Uber for Business -->
+      <figure class="pgn-desktop">
+        <div class="pgn-desktop__chrome">
+          <strong>Uber for Business</strong><span class="pgn-grow"></span
+          ><span class="pgn-muted">Help</span><span class="pgn-ico"><span class="material-symbols-rounded" aria-hidden="true">notifications</span></span
+          ><span class="pgn-av pgn-av--lbl">AB</span>
+        </div>
+        <div class="pgn-desktop__body">
+          <nav class="pgn-side">
+            <span>Home</span><span>Travel programs</span><span>Meal program</span
+            ><span>Vouchers</span><span>Central</span>
+            <span class="pgn-side__gap"></span>
+            <span>People</span><span>Insights</span><span>Programs</span><span>Billing</span>
+          </nav>
+          <div class="pgn-main">
+            <strong class="pgn-main__h">Activity</strong>
+            <div class="pgn-tabs2">
+              <span class="pgn-tabs2__on">All activity</span><span>Reviewed</span>
+            </div>
+            <div class="pgn-filters">
+              <span class="pgn-chip">Program &#9662;</span
+              ><span class="pgn-chip">Filter by name</span
+              ><span class="pgn-chip">2021/05/24 - 2021/11/24</span><span class="pgn-grow"></span
+              ><span class="pgn-chip pgn-chip--dark">Export</span>
+            </div>
+            <table class="pgn-dt">
+              <thead>
+                <tr>
+                  <th></th>
+                  <th>Date</th>
+                  <th>Name</th>
+                  <th>Location</th>
+                  <th>Program</th>
+                  <th>Policy</th>
+                  <th>Amount (USD)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>&#8250;</td>
+                  <td>11/22/2021</td>
+                  <td>Dominic Lawson</td>
+                  <td>Milan</td>
+                  <td>Travel</td>
+                  <td>Business Travel</td>
+                  <td>$ 24.00</td>
+                </tr>
+                <tr>
+                  <td>&#8250;</td>
+                  <td>11/22/2021</td>
+                  <td>Dominic Lawson</td>
+                  <td>Milan</td>
+                  <td>Travel</td>
+                  <td>Business Travel</td>
+                  <td>$ 24.00</td>
+                </tr>
+                <tr>
+                  <td>&#8250;</td>
+                  <td>11/22/2021</td>
+                  <td>Dominic Lawson</td>
+                  <td>Milan</td>
+                  <td>Travel</td>
+                  <td>Business Travel</td>
+                  <td>$ 24.00</td>
+                </tr>
+                <tr>
+                  <td>&#8250;</td>
+                  <td>11/22/2021</td>
+                  <td>Dominic Lawson</td>
+                  <td>Milan</td>
+                  <td>Travel</td>
+                  <td>Business Travel</td>
+                  <td>$ 24.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="pgn-overflow pgn-overflow--full">
+              <span class="pgn-of-rows"
+                >Rows per page <span class="pgn-of-page">10 &#9662;</span></span
+              ><span class="pgn-grow"></span><span class="pgn-of-sel">&#8249; Prev</span
+              ><span class="pgn-of-page">2 &#9662;</span><span class="pgn-of-total">of 14</span
+              ><span class="pgn-of-sel">Next &#8250;</span>
+            </div>
+          </div>
+        </div>
+        <figcaption>Uber for Business</figcaption>
+      </figure>
+
+      <!-- Uber Experiments -->
+      <figure class="pgn-desktop">
+        <div class="pgn-desktop__chrome">
+          <strong>Uber Experiments</strong
+          ><span class="pgn-search pgn-search--sm"
+            ><span class="pgn-ico"><span class="material-symbols-rounded" aria-hidden="true">search</span></span> Search for experiment key or owner</span
+          ><span class="pgn-muted">Advanced search</span><span class="pgn-grow"></span
+          ><span class="pgn-muted">Help</span><span class="pgn-av pgn-av--sm"></span>
+        </div>
+        <div class="pgn-desktop__body">
+          <nav class="pgn-side">
+            <span class="pgn-chip pgn-chip--dark">+ New experiment</span>
+            <span class="pgn-side__gap"></span>
+            <span>My experiments</span><span>Starred experiments</span><span>Recently viewed</span
+            ><span>All experiments</span>
+          </nav>
+          <div class="pgn-main">
+            <table class="pgn-dt pgn-dt--exp">
+              <thead>
+                <tr>
+                  <th>Experiment key</th>
+                  <th>Timeframe</th>
+                  <th>Owner</th>
+                  <th>Team</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>Experiment one</strong><br /><span class="pgn-muted"
+                      >Description of experimentati...</span
+                    >
+                  </td>
+                  <td>Start Dec 10, 2020<br />End Feb 15, 2021</td>
+                  <td>Sandra<br /><span class="pgn-muted">1234&#64;uber.com</span></td>
+                  <td>Driver</td>
+                  <td><span class="pgn-tag pgn-tag--ok">Active</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>Experiment two</strong><br /><span class="pgn-muted"
+                      >Description of experimentati...</span
+                    >
+                  </td>
+                  <td>Start Dec 10, 2020<br />End Feb 15, 2021</td>
+                  <td>Rob<br /><span class="pgn-muted">1234&#64;uber.com</span></td>
+                  <td>Rider</td>
+                  <td><span class="pgn-tag">Draft</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>Experiment three</strong><br /><span class="pgn-muted"
+                      >Description of experimentati...</span
+                    >
+                  </td>
+                  <td>Start Dec 10, 2020<br />End Feb 15, 2021</td>
+                  <td>Sarah<br /><span class="pgn-muted">1234&#64;uber.com</span></td>
+                  <td>Eats</td>
+                  <td><span class="pgn-tag pgn-tag--warn">Pending review</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>Experiment four</strong><br /><span class="pgn-muted"
+                      >Description of experimentati...</span
+                    >
+                  </td>
+                  <td>Start Dec 10, 2020<br />End Feb 15, 2021</td>
+                  <td>Andrew<br /><span class="pgn-muted">1234&#64;uber.com</span></td>
+                  <td>Marketplace</td>
+                  <td><span class="pgn-tag pgn-tag--mute">Inactive</span></td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="pgn-num pgn-num--end">
+              <span class="pgn-btn pgn-btn--active">1</span><span class="pgn-btn">2</span
+              ><span class="pgn-btn">3</span><span class="pgn-btn">4</span
+              ><span class="pgn-btn">5</span><span class="pgn-btn">6</span
+              ><span class="pgn-btn">7</span><span class="pgn-btn">&#8250;</span
+              ><span class="pgn-kebab">&#8942;</span>
+            </div>
+          </div>
+        </div>
+        <figcaption>Uber Experiments</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="pgn-related">
+      <a
+        class="pgn-related__item"
+        routerLink="/bdl/document/navigation/page-controls"
+        >Page controls</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/navigation/page-controls"
+      >&#8592; Page controls</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/navigation/side-navigation"
+      >Side navigation &#8594;</a
+    >
+  </nav>
+</article>

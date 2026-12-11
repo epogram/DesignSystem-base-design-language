@@ -1,0 +1,2511 @@
+<article class="bdt-page lit">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">List item</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Lists are vertical indexes of text or images arranged horizontally in a row. Lists are often
+      vertically stacked and facilitate efficient scanning. The list item is one of our most-used
+      components, and it makes up more than 80% of Uber's user interface. With its simple anatomy,
+      the list item element is highly versatile to accommodate different use cases.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="lit-hero"
+    aria-hidden="true">
+    <div class="lit-hero__pattern"></div>
+    <div class="lit-card lit-hero__card">
+      <div class="lit-item">
+        <span class="lit-avatar"></span
+        ><span class="lit-body"
+          ><strong>Sam</strong><br /><span class="lit-muted">(415) 555-2143</span></span
+        ><span class="lit-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >forum</span
+          ></span
+        ><span class="lit-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >call</span
+          ></span
+        >
+      </div>
+      <span class="lit-cell"></span>
+      <div class="lit-item">
+        <span class="lit-ic lit-ic--lead"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >directions_walk</span
+          ></span
+        ><span class="lit-body"
+          ><strong>Walk to pickup</strong><br /><span class="lit-muted">3 min walk</span></span
+        ><span class="lit-switch lit-switch--on"></span>
+      </div>
+      <span class="lit-cell"></span>
+      <div class="lit-item">
+        <span class="lit-ic lit-ic--lead"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >account_balance</span
+          ></span
+        ><span class="lit-body"
+          ><strong>Work</strong><br /><span class="lit-muted">1455 Market St</span></span
+        ><span class="lit-chev"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >chevron_right</span
+          ></span
+        >
+      </div>
+      <span class="lit-cell"></span>
+      <div class="lit-item">
+        <span class="lit-ic lit-ic--lead"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >train</span
+          ></span
+        ><span class="lit-body"
+          ><strong>Muni</strong><br /><span class="lit-muted">5 J Line</span></span
+        ><span class="lit-body lit-right"
+          ><strong>$4</strong><br /><span class="lit-muted">Closest cash</span></span
+        >
+      </div>
+      <span class="lit-cell"></span>
+      <div class="lit-item">
+        <span class="lit-ic lit-ic--lead"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >group</span
+          ></span
+        ><span class="lit-body"><strong>Manage trusted contacts</strong></span
+        ><span class="lit-chev"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >chevron_right</span
+          ></span
+        >
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">List, list cell, list view</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack
+    <a
+      class="lit-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Screencasts -->
+  <section
+    class="bdt-section"
+    aria-labelledby="screencasts-heading">
+    <h2
+      id="screencasts-heading"
+      class="bdt-section__title">
+      Screencasts
+    </h2>
+    <p class="bdt-section__desc">
+      Here are some screencasts explaining the structure and usage of the list item component.
+    </p>
+    <div
+      class="lit-screencasts"
+      aria-hidden="true">
+      <figure class="lit-screencast">
+        <div class="lit-screencast__thumb">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >play_arrow</span
+          >
+        </div>
+        <figcaption>
+          <strong>List item 3.0</strong><br /><span class="lit-muted"
+            >A short walks you through new and improved list items</span
+          >
+        </figcaption>
+      </figure>
+      <figure class="lit-screencast">
+        <div class="lit-screencast__thumb">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >play_arrow</span
+          >
+        </div>
+        <figcaption>
+          <strong>Custom artwork</strong><br /><span class="lit-muted"
+            >Learn how to use list item with custom artwork</span
+          >
+        </figcaption>
+      </figure>
+      <figure class="lit-screencast">
+        <div class="lit-screencast__thumb">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >play_arrow</span
+          >
+        </div>
+        <figcaption>
+          <strong>Custom content</strong><br /><span class="lit-muted"
+            >Learn how to insert custom content into the list item</span
+          >
+        </figcaption>
+      </figure>
+      <figure class="lit-screencast">
+        <div class="lit-screencast__thumb">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >play_arrow</span
+          >
+        </div>
+        <figcaption>
+          <strong>Dividers</strong><br /><span class="lit-muted"
+            >Cell divider, indent, or section divider? How do you choose?</span
+          >
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      A list contents of a piece of art on the leading side (optional), labels in the middle (up to
+      3), and a variety of possible elements on the trailing side (typically buttons or controls).
+    </p>
+    <p class="bdt-section__desc">In its basic setup, a list item consists of these elements:</p>
+    <ul class="bdt-list">
+      <li>A piece of art on the leading side (optional)</li>
+      <li>Labels in the middle (up to 3)</li>
+      <li>A variety of possible elements on the trailing side (typically buttons or controls)</li>
+    </ul>
+
+    <div
+      class="lit-stage"
+      aria-hidden="true">
+      <div class="lit-anatomy">
+        <span class="lit-anno lit-anno--lead lit-anno--head">Leading content</span>
+        <span class="lit-anno lit-anno--trail lit-anno--head">Trailing content</span>
+        <div class="lit-card lit-anatomy__card">
+          <div class="lit-item">
+            <span class="lit-pin lit-pin--l">Avatar/image</span><span class="lit-avatar"></span
+            ><span class="lit-body"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span><br /><span
+                class="lit-muted"
+                >Support paragraph</span
+              ></span
+            ><span class="lit-radio lit-radio--on"></span
+            ><span class="lit-pin lit-pin--r">Radio button</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-pin lit-pin--l">Badge</span><span class="lit-badge"></span
+            ><span class="lit-body"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+            ><span class="lit-check">&#10003;</span><span class="lit-pin lit-pin--r">Checkbox</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-pin lit-pin--l">Large icon</span
+            ><span class="lit-ic lit-ic--lead lit-ic--lg"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+            ><span class="lit-switch lit-switch--on"></span
+            ><span class="lit-pin lit-pin--r">Switch</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-pin lit-pin--l">Medium icon</span
+            ><span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+            ><span class="lit-stepper"><span>&#8722;</span>0<span>&#43;</span></span
+            ><span class="lit-pin lit-pin--r">Stepper</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-pin lit-pin--l">Small icon</span
+            ><span class="lit-ic lit-ic--lead lit-ic--sm"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+            ><span class="lit-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-pin lit-pin--r">2 icon buttons</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-pin lit-pin--l">Up to 3 lines of text</span
+            ><span class="lit-body"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span><br /><span
+                class="lit-muted"
+                >Support paragraph</span
+              ></span
+            ><span class="lit-chip">Action</span
+            ><span class="lit-pin lit-pin--r">Secondary text button</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-body"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+            ><span class="lit-chev"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            ><span class="lit-pin lit-pin--r">Chevron</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-body lit-outline"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+            ><span class="lit-body lit-right lit-outline"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+            ><span class="lit-chev"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            ><span class="lit-pin lit-pin--r">Text and chevron</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-body"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+            ><span class="lit-dot"></span><span class="lit-pin lit-pin--r">Badge</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item lit-outline">
+            <span class="lit-body"
+              ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span><br /><span
+                class="lit-muted"
+                >Support paragraph</span
+              ></span
+            ><span class="lit-pin lit-pin--l lit-pin--low">3rd line has its own row</span
+            ><span class="lit-pin lit-pin--r lit-pin--low"
+              >Cell divider starts with the text edge and ends at the right edge of the screen</span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leading content -->
+  <section
+    class="bdt-section"
+    aria-labelledby="leading-heading">
+    <h2
+      id="leading-heading"
+      class="bdt-section__title">
+      Leading content
+    </h2>
+    <p class="bdt-section__desc">
+      Leading content can be an icon, a badge illustration, or a photo, configured in any size. For
+      icons, however, we recommend sticking to the small (24 px), medium (28 px), or large (36 px)
+      size.
+    </p>
+  </section>
+
+  <!-- Trailing content -->
+  <section
+    class="bdt-section"
+    aria-labelledby="trailing-heading">
+    <h2
+      id="trailing-heading"
+      class="bdt-section__title">
+      Trailing content
+    </h2>
+    <p class="bdt-section__desc">Display trailing content as follows:</p>
+    <ul class="bdt-list">
+      <li>Controls, icons, and circular buttons: Centered in a 64-column space</li>
+      <li>Pill buttons, labels, and all others: Flush right</li>
+    </ul>
+  </section>
+
+  <!-- When to use -->
+  <section
+    class="bdt-section"
+    aria-labelledby="whentouse-heading">
+    <h2
+      id="whentouse-heading"
+      class="bdt-section__title">
+      When to use
+    </h2>
+    <p class="bdt-section__desc">
+      List items can be used for stacking information to make visual scanning easy. Since the cells
+      inside are aligned side by side, they allow users to scan a series of labels or content
+      vertically to find what they need more quickly. They are ideal for search results, settings,
+      navigating, and more.
+    </p>
+    <p class="bdt-section__desc">
+      List items are also used for selection patterns when inset. In these cases, list items can
+      also behave like radio buttons or checkboxes. See also:
+      <a
+        class="lit-link"
+        href="#"
+        >Selection list items</a
+      >.
+    </p>
+    <div
+      class="lit-stage"
+      aria-hidden="true">
+      <div class="lit-arranged">
+        <span class="lit-arranged__art"></span><span class="lit-arranged__bar"></span
+        ><span class="lit-arranged__bar"></span>
+      </div>
+    </div>
+    <p class="lit-cap lit-cap--accent">Cells horizontally arranged</p>
+    <div
+      class="lit-stage"
+      aria-hidden="true">
+      <div class="lit-card lit-card--mid">
+        <p class="lit-card__h">All topics</p>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >report_problem</span
+            ></span
+          ><span class="lit-body">Trip issues and adjustments</span>
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >info</span
+            ></span
+          ><span class="lit-body">Using the app</span>
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >edit</span
+            ></span
+          ><span class="lit-body">Signing up</span>
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >forum</span
+            ></span
+          ><span class="lit-body">Feedback</span>
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >accessible</span
+            ></span
+          ><span class="lit-body">Accessability</span>
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >security</span
+            ></span
+          ><span class="lit-body">Safety and security</span>
+        </div>
+      </div>
+    </div>
+    <p class="lit-cap lit-cap--accent">Easier to scan quickly</p>
+    <p class="bdt-section__desc">
+      See also:
+      <a
+        class="lit-link"
+        href="#"
+        >Card versus list item</a
+      >
+    </p>
+  </section>
+
+  <!-- Best practices -->
+  <section
+    class="bdt-section"
+    aria-labelledby="best-heading">
+    <h2
+      id="best-heading"
+      class="bdt-section__title">
+      Best practices
+    </h2>
+
+    <h3 class="bdt-subsection__title">Adhere to Base list styles</h3>
+    <div class="lit-dodont">
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--do">
+          <div class="lit-card lit-card--mid">
+            <p class="lit-card__h">Settings</p>
+            <div class="lit-item">
+              <span class="lit-avatar"></span
+              ><span class="lit-body"
+                ><strong>Aurora Espinosa</strong><br /><span class="lit-muted"
+                  >415-555-8600 · aaa@email.com</span
+                ></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+            <p class="lit-card__label">Favorites</p>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >home</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Home</strong><br /><span class="lit-muted">123 Main St</span></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >account_balance</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Work</strong><br /><span class="lit-muted">1455 Market St</span></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-body"><strong>More saved places</strong></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+            <p class="lit-card__label">Trusted contacts</p>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >security</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Manage Trusted contacts</strong><br /><span class="lit-muted"
+                  >Share your trip with family and friends in a single tap</span
+                ></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">Do use Base list styling to create lists.</p>
+      </div>
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--dont">
+          <div class="lit-card lit-card--mid lit-card--dark">
+            <p class="lit-card__h">Settings</p>
+            <div class="lit-item">
+              <span class="lit-avatar"></span
+              ><span class="lit-body"
+                ><strong>Stephen Aguilar</strong><br /><span class="lit-muted"
+                  >415-555-8600 · aa@email.com</span
+                ></span
+              >
+            </div>
+            <p class="lit-card__label">Favorites</p>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >home</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Home</strong><br /><span class="lit-muted">123 Main St</span></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >account_balance</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Work</strong><br /><span class="lit-muted">1455 Market St</span></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+            <div class="lit-item">
+              <span class="lit-body"><strong>More Saved Places</strong></span>
+            </div>
+            <p class="lit-card__label">Trusted Contacts</p>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >security</span
+                ></span
+              ><span class="lit-body"><strong>Manage Trusted contacts</strong></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't copy the treatment of other design systems when building a list.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Stick to one artwork size</h3>
+    <p class="bdt-section__desc">
+      Choose an artwork size and stick to it for most list items on a page. Mixing artwork sizes
+      misaligns text and dividers and creates an unappealing aesthetic.
+    </p>
+    <div class="lit-dodont">
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--do">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-avatar"></span
+              ><span class="lit-body"
+                ><strong>Olivia Hayes</strong><br /><span class="lit-muted"
+                  >281-555-8000</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >forum</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >call</span
+                ></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-avatar"></span
+              ><span class="lit-body"
+                ><strong>Stephen Aguilar</strong><br /><span class="lit-muted"
+                  >210-555-8000</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >forum</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >call</span
+                ></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-avatar"></span
+              ><span class="lit-body"
+                ><strong>Willie James Dixon</strong><br /><span class="lit-muted"
+                  >415-555-8000</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >forum</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >call</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do use one size of artwork to align text and dividers and create a clean vertical scan
+          line.
+        </p>
+      </div>
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--caution">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-avatar lit-avatar--lg"></span
+              ><span class="lit-body"
+                ><strong>Olivia Hayes</strong><br /><span class="lit-muted"
+                  >281-555-8000</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >forum</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >call</span
+                ></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-avatar"></span
+              ><span class="lit-body"
+                ><strong>Stephen Aguilar</strong><br /><span class="lit-muted"
+                  >210-555-8000</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >forum</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >call</span
+                ></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-avatar lit-avatar--sm"></span
+              ><span class="lit-body"
+                ><strong>Willie James Dixon</strong><br /><span class="lit-muted"
+                  >415-555-8000</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >forum</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >call</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >warning</span
+          >
+          Caution</span
+        >
+        <p class="bdt-dodont__caption">
+          Avoid misaligning text and dividers by mixing artwork sizes. This creates a crooked
+          vertical scan line.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Eliminate gray backgrounds for artwork</h3>
+    <p class="bdt-section__desc">
+      Avoid using gray backgrounds for icons. We use a gray background for buttons to indicate that
+      they are tappable, and we don't want list icons to look like separate touch targets.
+    </p>
+    <div class="lit-dodont">
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--do">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >home</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Home</strong><br /><span class="lit-muted">321 Mission St</span></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >account_balance</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Work</strong><br /><span class="lit-muted">555 Market St</span></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do use icons without a gray background when the entire row is a touch target.
+        </p>
+      </div>
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--dont">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead lit-ic--gray"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >home</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Home</strong><br /><span class="lit-muted">321 Mission St</span></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead lit-ic--gray"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >account_balance</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Work</strong><br /><span class="lit-muted">555 Market St</span></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Avoid using an icon with a gray background, as this is the visual language of our buttons
+          and is actionable. This would communicate that there are 2 touch targets when there is 1.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Restrict the use of chevrons</h3>
+    <div class="bdt-callout">
+      Restrict the use of chevron in list items to navigate users to a subset of options, not to
+      indicate something is tappable.
+    </div>
+    <div class="lit-dodont">
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--do">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead">&#9647;</span
+              ><span class="lit-body"
+                ><strong>Update card</strong><br /><span class="lit-muted">…5678</span></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do use a chevron when navigating into a menu of items. This list item takes you to a whole
+          list of credit cards and back to this screen.
+        </p>
+      </div>
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--dont">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >directions_car</span
+                ></span
+              ><span class="lit-body"
+                ><strong>UberX</strong><br /><span class="lit-muted">5:30 PM</span></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >arrow_forward</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't use a chevron as an affordance for moving forward in a flow. In this example,
+          tapping UberX moves you forward and doesn't bring you to a list of products.
+        </p>
+      </div>
+    </div>
+    <div class="lit-dodont">
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--do">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >favorite</span
+                ></span
+              ><span class="lit-body"><strong>Select your favorite places</strong></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do use a chevron as an affordance to take the user through a list of favorite places.
+        </p>
+      </div>
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--dont">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >favorite</span
+                ></span
+              ><span class="lit-body"><strong>Select your favorite places</strong></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >arrow_forward</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't use a right arrow in lists to indicate opening a menu.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Avoid several icon indicators</h3>
+    <div class="lit-dodont">
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--do">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead">&#9647;</span
+              ><span class="lit-body"
+                ><strong>Driver's license</strong><br /><span class="lit-bad"
+                  >Needs attention</span
+                ></span
+              ><span class="lit-ic lit-ic--err"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >warning</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do use an icon as trailing content to represent status like an error state. Note that the
+          icon is not a separate tap target from the row.
+        </p>
+      </div>
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--dont">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead">&#9647;</span
+              ><span class="lit-body"
+                ><strong>Driver's license</strong>
+                <span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >info</span
+                ><br /><span class="lit-bad">Needs attention &#9888;</span></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Avoid using many icons inside a list. If you need many indicators, you might consider
+          breaking the content into multiple list items.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Do not use tags inline with text</h3>
+    <div class="lit-dodont lit-dodont--single">
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--dont">
+          <div class="lit-card lit-card--wide">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >group</span
+                ></span
+              ><span class="lit-body"
+                ><strong>A group</strong> <span class="lit-tag">New</span><br /><span
+                  class="lit-muted"
+                  >Share ride info with others coming along for a smoother trip</span
+                ></span
+              ><span class="lit-radio"></span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't use tags inline with text. Our design system doesn't support this approach, and it
+          can cause issues with accessibility, truncation, and localization.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <h3 class="bdt-subsection__title">Alignment</h3>
+    <div
+      class="lit-twocol"
+      aria-hidden="true">
+      <div class="lit-card lit-card--mid">
+        <p class="lit-card__label lit-center">With artwork</p>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >home</span
+            ></span
+          ><span class="lit-body"
+            ><strong>Pickup</strong><br /><span class="lit-muted">5:55 PM</span></span
+          >
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >account_balance</span
+            ></span
+          ><span class="lit-body"
+            ><strong>Dropoff</strong><br /><span class="lit-muted">5:55 PM</span></span
+          >
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >call</span
+            ></span
+          ><span class="lit-body"
+            ><strong>Telephone</strong><br /><span class="lit-muted">415-555-8000</span></span
+          >
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-avatar"></span
+          ><span class="lit-body"
+            ><strong>Driver</strong><br /><span class="lit-muted"
+              >Funmi Nwaneri · 5.00 &#9733;</span
+            ></span
+          >
+        </div>
+      </div>
+      <div class="lit-card lit-card--mid">
+        <p class="lit-card__label lit-center">Without artwork</p>
+        <div class="lit-item">
+          <span class="lit-body"
+            ><strong>Pickup</strong><br /><span class="lit-muted">5:55 PM</span></span
+          >
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-body"
+            ><strong>Dropoff</strong><br /><span class="lit-muted">5:55 PM</span></span
+          >
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-body"
+            ><strong>Telephone</strong><br /><span class="lit-muted">415-555-8000</span></span
+          >
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-body"
+            ><strong>Driver</strong><br /><span class="lit-muted"
+              >Funmi Nwaneri · 5.00 &#9733;</span
+            ></span
+          >
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Multiple lines</h3>
+    <p class="bdt-section__desc">In multi-line list items that contain 2 lines of text or more:</p>
+    <ul class="bdt-list">
+      <li>
+        Spacing between each line is 4 px, and the label and paragraph are vertically centered
+      </li>
+      <li>
+        Cell height expands with 16 px top and bottom padding (12 px for compact list items) from
+        the text
+      </li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Single line</h3>
+    <p class="bdt-section__desc">
+      The cell height in the single-line case is 64 px, and the label is vertically centered.
+    </p>
+  </section>
+
+  <!-- Dividers -->
+  <section
+    class="bdt-section"
+    aria-labelledby="dividers-heading">
+    <h2
+      id="dividers-heading"
+      class="bdt-section__title">
+      Dividers
+    </h2>
+    <p class="bdt-section__desc">
+      List items use cell dividers between individual cells and section dividers between groups of
+      cells. Since cell dividers appear between content, they should never appear on the
+      <strong>last</strong> list item cell or section on a page.
+    </p>
+    <p class="bdt-section__desc">
+      For detailed guidelines on divider usage, see
+      <a
+        class="lit-link"
+        href="#"
+        >Dividers</a
+      >.
+    </p>
+    <div class="bdt-callout bdt-callout--warning">
+      <strong>Dividers across iOS, Android, and web.</strong> Although Android does not natively use
+      dividers for list items, we prioritize our cross-platform consistency in Base. Using a line
+      divider for one platform will also show on the others (iOS, Android, and web).
+    </div>
+    <div
+      class="lit-twocol"
+      aria-hidden="true">
+      <div class="lit-phone">
+        <div class="lit-phone__status">
+          <span>9:41</span
+          ><span class="lit-status-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >signal_cellular_alt</span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >wifi</span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >battery_full</span
+            ></span
+          >
+        </div>
+        <div class="lit-phone__body">
+          <div class="lit-item">
+            <span
+              class="lit-back material-symbols-rounded"
+              aria-hidden="true"
+              >arrow_back</span
+            ><span class="lit-body lit-center"><strong>History</strong></span>
+          </div>
+          <div class="lit-item">
+            <span class="lit-body"
+              ><strong>Home</strong><br /><span class="lit-muted"
+                >321 Mission Street, San Francisco</span
+              ></span
+            >
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-body"
+              ><strong>Work</strong><br /><span class="lit-muted"
+                >1455 Market Street, San Francisco</span
+              ></span
+            >
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-body"
+              ><strong>One Medical</strong><br /><span class="lit-muted"
+                >503 2nd St, San Francisco</span
+              ></span
+            >
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-body"
+              ><strong>Target</strong><br /><span class="lit-muted"
+                >1690 Folsom St, San Francisco</span
+              ></span
+            >
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-body"
+              ><strong>Tartine Bakery</strong><br /><span class="lit-muted"
+                >600 Guerrero St, San Francisco</span
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+      <div class="lit-phone">
+        <div class="lit-phone__status">
+          <span>9:41</span
+          ><span class="lit-status-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >signal_cellular_alt</span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >wifi</span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >battery_full</span
+            ></span
+          >
+        </div>
+        <div class="lit-phone__body">
+          <div class="lit-item">
+            <span
+              class="lit-back material-symbols-rounded"
+              aria-hidden="true"
+              >arrow_back</span
+            ><span class="lit-body lit-center"><strong>Settings</strong></span>
+          </div>
+          <p class="lit-card__label">Suggested topics</p>
+          <div class="lit-item">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >forum</span
+              ></span
+            ><span class="lit-body">Feedback</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-ic lit-ic--lead">&#9888;</span
+            ><span class="lit-body">Trip instance was incorrect</span>
+          </div>
+          <span class="lit-section-div"></span>
+          <p class="lit-card__label">All topics</p>
+          <div class="lit-item">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >report_problem</span
+              ></span
+            ><span class="lit-body">Trip issues and adjustments</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >info</span
+              ></span
+            ><span class="lit-body">Using the app</span>
+          </div>
+          <span class="lit-cell"></span>
+          <div class="lit-item">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >edit</span
+              ></span
+            ><span class="lit-body">Signing up</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="lit-twocol-cap">
+      <div>
+        <h4 class="lit-h4">Cell dividers</h4>
+        <p class="bdt-section__desc">
+          Cell dividers are 1 px lines used to define the boundary between list items. All list
+          items have cell dividers even those that are not interactive. Cell dividers begin with the
+          text's leading edge and end at the right edge of the screen.
+        </p>
+      </div>
+      <div>
+        <h4 class="lit-h4">Section dividers</h4>
+        <p class="bdt-section__desc">
+          Section dividers are 2 px lines used when defining the end of one group of list items and
+          the beginning of another. Section dividers fit edge to edge in the container.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tap targets -->
+  <section
+    class="bdt-section"
+    aria-labelledby="taptargets-heading">
+    <h2
+      id="taptargets-heading"
+      class="bdt-section__title">
+      Tap targets
+    </h2>
+    <p class="bdt-section__desc">
+      It's good practice to use large tap targets on a list item and ensure controls have a tap
+      target of at least 48 px. Tap targets greatly affect the treatment of icons and buttons in a
+      list item.
+    </p>
+
+    <h3 class="bdt-subsection__title">Single tap target</h3>
+    <div class="lit-dodont">
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--do">
+          <div class="lit-card">
+            <div class="lit-item lit-item--tap">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >bolt</span
+                ></span
+              ><span class="lit-body"><strong>Master bedroom</strong></span
+              ><span class="lit-switch lit-switch--on"></span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do make the entire list item tappable to ensure a large tap target. (Tap target area
+          activates the trailing control)
+        </p>
+      </div>
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--dont">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >bolt</span
+                ></span
+              ><span class="lit-body"><strong>Master bedroom</strong></span
+              ><span class="lit-switch lit-switch--on lit-switch--tap"></span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't make tap targets smaller than 48 px. Make the entire list item a tap target when
+          there is only one action.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">2 Tap targets</h3>
+    <div class="lit-dodont">
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--do">
+          <div class="lit-card">
+            <div class="lit-item lit-item--tap2">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >bolt</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Master bedroom</strong><br /><span class="lit-muted">3 lights</span></span
+              ><span class="lit-switch lit-switch--on lit-switch--tap"></span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do create large tap targets that rest on the cell height. Ensure tap targets for controls
+          are at least 48 px.
+        </p>
+      </div>
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--dont">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >bolt</span
+                ></span
+              ><span class="lit-body"
+                ><strong>Master bedroom</strong><br /><span class="lit-muted">3 lights</span></span
+              ><span class="lit-switch lit-switch--on lit-switch--tapsm"></span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't create tap targets that are smaller than the minimum 48 px.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">3 Tap targets</h3>
+    <p class="bdt-section__desc">
+      List items can also be customized to support 3 tap targets. This works well for our 3-icon
+      button configuration.
+    </p>
+    <div class="lit-dodont">
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--do">
+          <div class="lit-card">
+            <div class="lit-item lit-item--tap3">
+              <span class="lit-avatar"></span
+              ><span class="lit-body"
+                ><strong>Aurora Espinosa</strong><br /><span class="lit-muted"
+                  >1-415-555-8000</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >photo_camera</span
+                ></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >call</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do use the 2-icon button configuration when you need 3 tap targets.
+        </p>
+      </div>
+      <div class="lit-dodont__item">
+        <div class="lit-stage lit-stage--dont">
+          <div class="lit-card">
+            <div class="lit-item">
+              <span class="lit-avatar"></span
+              ><span class="lit-body"
+                ><strong>Aurora Espinosa</strong> &#9679;<br /><span class="lit-muted"
+                  >1-415-555-8000
+                  <span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >call</span
+                  >
+                  2</span
+                ></span
+              ><span class="lit-chip">Share</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't create tap targets that are smaller than the minimum 48 px. Embed content into more
+          cues to try a different configuration.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- States -->
+  <section
+    class="bdt-section"
+    aria-labelledby="states-heading">
+    <h2
+      id="states-heading"
+      class="bdt-section__title">
+      States
+    </h2>
+    <h3 class="bdt-subsection__title">Full width</h3>
+    <p class="bdt-section__desc">
+      When list items are full-width and have a single tap target, its states look like this.
+    </p>
+    <div class="lit-states">
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st">
+            <span class="lit-skel lit-skel--ic"></span><span class="lit-skel"></span>
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Preloading</strong>
+          <p>
+            Preloading states indicate an interim state when the content isn't being loaded. This
+            state for most image and text content uses the placeholder component.
+          </p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Enabled</strong></span
+            ><span class="lit-chev"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            >
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Enabled</strong>
+          <p>The state before a user interacts with a list item.</p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--hover">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Hover</strong></span
+            ><span class="lit-chev"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            >
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Hover</strong>
+          <p>
+            The state that appears when the user pauses over the list item using a cursor. 8% black
+            overlay.
+          </p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--pressed">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Pressed</strong></span
+            ><span class="lit-chev"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            >
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Pressed</strong>
+          <p>
+            Pressed states indicate a user-initiated tap. The pressed feedback layers are on top of
+            the list item starting from where the user tapped. 8% black overlay.
+          </p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--focus">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Focus</strong></span
+            ><span class="lit-chev"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            >
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Focus</strong>
+          <p>
+            Focus states for list items show when a user highlights them using a keyboard or voice.
+          </p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--active">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Active</strong></span
+            ><span class="lit-check">&#10003;</span>
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Active</strong>
+          <p>
+            Active states indicate which item from a set of options is currently being viewed. This
+            state is typically highly emphasized.
+          </p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--disabled">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Disabled</strong></span
+            ><span class="lit-chev"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            >
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Disabled</strong>
+          <p>
+            Disabled states indicate when an element is not interactive. The text uses the color
+            token <code class="lit-code">contentStateDisabled</code> and images get dimmed to 40%
+            opacity.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Selection list items</h3>
+    <p class="bdt-section__desc">
+      When list items get insets (16 px), they also get a rounded container (12 px) outlined with
+      stroke. These are more commonly used for selection patterns.
+    </p>
+    <div class="lit-states">
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--inset">
+            <span class="lit-skel lit-skel--ic"></span><span class="lit-skel"></span>
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Preloading</strong>
+          <p>Placeholders and outlined in 2 px border <code class="lit-code">borderOpaque</code></p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--inset">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Enabled</strong></span
+            ><span class="lit-check-box"></span>
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Enabled</strong>
+          <p>Outlined in 2px border <code class="lit-code">borderOpaque</code></p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--inset lit-st--hover">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Hover</strong></span
+            ><span class="lit-check-box"></span>
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Hover</strong>
+          <p>
+            Outlined in 2 px border <code class="lit-code">borderOpaque</code> and with a 4% black
+            overlay
+          </p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--inset lit-st--pressed">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Pressed</strong></span
+            ><span class="lit-check-box"></span>
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Pressed</strong>
+          <p>
+            Outlined in 2 px border <code class="lit-code">borderOpaque</code> and with a 8% black
+            overlay
+          </p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--inset lit-st--focus">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Focus</strong></span
+            ><span class="lit-check-box"></span>
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Focus</strong>
+          <p>Outlined in 3 px border <code class="lit-code">borderAccent</code></p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--inset lit-st--selected">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Active</strong></span
+            ><span class="lit-check">&#10003;</span>
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Active</strong>
+          <p>Outlined in 3 px border <code class="lit-code">borderSelected</code></p>
+        </div>
+      </div>
+      <div class="lit-states__row">
+        <div class="lit-states__demo">
+          <div class="lit-item lit-st lit-st--inset lit-st--disabled">
+            <span class="lit-ic lit-ic--lead"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >favorite</span
+              ></span
+            ><span class="lit-body"><strong>Disabled</strong></span
+            ><span class="lit-check-box"></span>
+          </div>
+        </div>
+        <div class="lit-states__copy">
+          <strong>Disabled</strong>
+          <p>
+            Outlined in 2 px border <code class="lit-code">borderStateDisabled</code>. The text uses
+            the color token <code class="lit-code">contentStateDisabled</code> and images get dimmed
+            to 40% opacity
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      List items have up to 3 text labels (label, paragraph, and support paragraph), which can wrap
+      to multiple lines or truncate on a single line.
+    </p>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <p class="bdt-section__desc">
+      List items can work for both normal and compact grid themes. Below are examples of how list
+      items may be formatted in small, medium, and large breakpoint grids.
+    </p>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="lit-bp lit-bp--magenta"
+      aria-hidden="true">
+      <span class="lit-bp__badge lit-bp__badge--magenta">Compact / Small (320 to 599)</span>
+      <div class="lit-bp__phone">
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead">&#9647;</span
+          ><span class="lit-body"
+            ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+          ><span class="lit-chip">Action</span>
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead">&#9647;</span
+          ><span class="lit-body"
+            ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+          ><span class="lit-chip">Action</span>
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead">&#9647;</span
+          ><span class="lit-body"><strong>Label</strong></span>
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead">&#9647;</span
+          ><span class="lit-body"
+            ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+          ><span class="lit-body lit-right"><strong>Label</strong></span>
+        </div>
+      </div>
+      <span class="lit-bp__dim">Content width</span>
+    </div>
+    <p class="lit-cap-strong">Compact / Small (320 to 599)</p>
+    <p class="bdt-section__desc">
+      For viewports 599 and below, the width of the list item spans all 4 columns with 16 px spacing
+      on either side.
+    </p>
+
+    <h3 class="bdt-subsection__title">Medium</h3>
+    <div
+      class="lit-bp lit-bp--green"
+      aria-hidden="true">
+      <span class="lit-bp__badge lit-bp__badge--green"
+        >Compact / Medium / Margins off (600-1135)</span
+      >
+      <div class="lit-bp__panel">
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >favorite</span
+            ></span
+          ><span class="lit-body"
+            ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+          >
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >favorite</span
+            ></span
+          ><span class="lit-body"
+            ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+          >
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >favorite</span
+            ></span
+          ><span class="lit-body"
+            ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+          >
+        </div>
+      </div>
+      <span class="lit-bp__dim">Content width</span>
+    </div>
+    <p class="lit-cap-strong">Compact / Medium / Margin off (600-1135)</p>
+    <p class="bdt-section__desc">On a medium grid, a list item can have a span of 8.</p>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="lit-bp lit-bp--blue"
+      aria-hidden="true">
+      <span class="lit-bp__badge lit-bp__badge--blue"
+        >Compact / Large / Margin off (1136 to up)</span
+      >
+      <div class="lit-bp__panel lit-bp__panel--wide">
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >favorite</span
+            ></span
+          ><span class="lit-body"
+            ><strong>Label</strong><br /><span class="lit-muted"
+              >Paragraph · Support paragraph</span
+            ></span
+          ><span class="lit-body lit-right"
+            ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+          >
+        </div>
+        <span class="lit-cell"></span>
+        <div class="lit-item">
+          <span class="lit-ic lit-ic--lead"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >favorite</span
+            ></span
+          ><span class="lit-body"
+            ><strong>Label</strong><br /><span class="lit-muted"
+              >Paragraph · Support paragraph</span
+            ></span
+          ><span class="lit-body lit-right"
+            ><strong>Label</strong><br /><span class="lit-muted">Paragraph</span></span
+          >
+        </div>
+      </div>
+      <span class="lit-bp__dim">Content width</span>
+    </div>
+    <p class="lit-cap-strong">Compact / Large / Margin off (1136 to up)</p>
+    <p class="bdt-section__desc">
+      List items on a large grid can be set to span 6, 12, or a different number of columns
+      depending on the amount of content.
+    </p>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="lit-ex-grid"
+      aria-hidden="true">
+      <figure class="lit-ex">
+        <div class="lit-phone">
+          <div class="lit-phone__body">
+            <div class="lit-item">
+              <span class="lit-card__label lit-grow">Order again</span
+              ><span class="lit-link">See all</span>
+            </div>
+            <div class="lit-item">
+              <span class="lit-thumb"></span
+              ><span class="lit-body"
+                ><strong>Torchy's Tacos</strong><br /><span class="lit-muted"
+                  >8-10 items · 30 min</span
+                ><br /><span class="lit-muted">Ordered on Jul 25, 2020</span></span
+              ><span class="lit-chip">Add</span>
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-thumb"></span
+              ><span class="lit-body"
+                ><strong>Thai Express</strong><br /><span class="lit-muted">24 items · 30 min</span
+                ><br /><span class="lit-muted">Ordered on Jul 28, 2020</span></span
+              ><span class="lit-chip">Add</span>
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-thumb"></span
+              ><span class="lit-body"
+                ><strong>BurgerTex</strong><br /><span class="lit-muted">3 items · 30 min</span
+                ><br /><span class="lit-muted">Ordered on Jul 31, 2020</span></span
+              ><span class="lit-chip">Add</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="lit-ex__cap">Carousel lists</figcaption>
+      </figure>
+      <figure class="lit-ex">
+        <div class="lit-phone">
+          <div class="lit-phone__body">
+            <div class="lit-item">
+              <span
+                class="lit-back material-symbols-rounded"
+                aria-hidden="true"
+                >arrow_back</span
+              ><span class="lit-body lit-center"><strong>Switch rider</strong></span>
+            </div>
+            <div class="lit-item">
+              <span class="lit-avatar"></span><span class="lit-body"><strong>Sam</strong></span>
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-avatar lit-avatar--blue">A</span
+              ><span class="lit-body"><strong>Andre</strong></span>
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-avatar"></span><span class="lit-body"><strong>Richard</strong></span>
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead">&#43;</span
+              ><span class="lit-body"><strong>Add contact</strong></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="lit-ex__cap">Rider switcher</figcaption>
+      </figure>
+      <figure class="lit-ex">
+        <div class="lit-phone">
+          <div class="lit-phone__body">
+            <p class="lit-card__h">Payment methods</p>
+            <div class="lit-item">
+              <span class="lit-cc lit-cc--paypal"></span
+              ><span class="lit-body"
+                ><strong>PayPal</strong><br /><span class="lit-muted">user@mail.com</span></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-cc"></span
+              ><span class="lit-body"
+                ><strong>Mastercard ···1234</strong><br /><span class="lit-muted"
+                  >Message</span
+                ></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-cc"></span
+              ><span class="lit-body"
+                ><strong>Mastercard ···1234</strong><br /><span class="lit-muted"
+                  >Message</span
+                ></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-cc lit-cc--visa"></span
+              ><span class="lit-body"><strong>Visa ···1234</strong></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+            <span class="lit-section-div"></span>
+            <p class="lit-card__label">Payment options</p>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead">&#43;</span
+              ><span class="lit-body"><strong>Add payment method</strong></span
+              ><span class="lit-chev"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <figcaption class="lit-ex__cap">Payment methods</figcaption>
+      </figure>
+      <figure class="lit-ex">
+        <div class="lit-phone">
+          <div class="lit-phone__body">
+            <div class="lit-item">
+              <span
+                class="lit-back material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              >
+              ><span class="lit-body lit-center"><strong>Sort and filter</strong></span
+              ><span class="lit-link">Clear</span>
+            </div>
+            <p class="lit-card__label">Filter</p>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead">&#8593;</span
+              ><span class="lit-body"
+                ><strong>Pickup</strong><br /><span class="lit-muted">Closest</span></span
+              ><span class="lit-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >search</span
+                ></span
+              >
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead">&#9673;</span
+              ><span class="lit-body"
+                ><strong>Local</strong><br /><span class="lit-muted">up to 100 mi</span></span
+              ><span class="lit-check">&#10003;</span>
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead">&#9201;</span
+              ><span class="lit-body"
+                ><strong>Short</strong><br /><span class="lit-muted">100 to 300 mi</span></span
+              ><span class="lit-check">&#10003;</span>
+            </div>
+            <span class="lit-section-div"></span>
+            <p class="lit-card__label">Sort</p>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead">&#9670;</span
+              ><span class="lit-body"><strong>Recommended</strong></span
+              ><span class="lit-radio lit-radio--on"></span>
+            </div>
+            <span class="lit-cell"></span>
+            <div class="lit-item">
+              <span class="lit-ic lit-ic--lead">&#9201;</span
+              ><span class="lit-body"><strong>Most recent</strong></span
+              ><span class="lit-radio"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="lit-ex__cap">Freight filters</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="lit-ex-grid lit-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="lit-ex">
+        <div class="lit-dash">
+          <div class="lit-dash__top">
+            <span class="lit-dash__brand">Uber Eats Manager</span><span class="lit-grow"></span
+            ><span class="lit-avatar lit-avatar--sm"></span>
+          </div>
+          <div class="lit-dash__body">
+            <div class="lit-dash__nav">
+              <span>All stores</span><span>&#8962; Home</span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >account_balance</span
+                >
+                Stores</span
+              ><span class="lit-dash__nav--on">&#127860; Menus</span><span>&#128202; Reports</span
+              ><span>&#9881; Settings</span>
+            </div>
+            <div class="lit-dash__main">
+              <p class="lit-dash__h">Menus</p>
+              <div class="lit-item">
+                <span class="lit-body"
+                  ><strong>Afternoon</strong><br /><span class="lit-muted"
+                    >Mon-Fri · 11:00 AM - 4:00 PM</span
+                  ></span
+                ><span class="lit-chip">Add item</span
+                ><span class="lit-chev"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  ></span
+                >
+              </div>
+              <span class="lit-cell"></span>
+              <div class="lit-item">
+                <span class="lit-body"
+                  ><strong>Late Night</strong><br /><span class="lit-muted"
+                    >Everyday · 9:00 PM - 2:00 AM</span
+                  ></span
+                ><span class="lit-chip">Add item</span
+                ><span class="lit-chev"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  ></span
+                >
+              </div>
+            </div>
+            <div class="lit-dash__rail">
+              <p class="lit-card__label">Apply to stores</p>
+              <div class="lit-item">
+                <span class="lit-body">Main Unit</span><span class="lit-check">&#10003;</span>
+              </div>
+              <span class="lit-cell"></span>
+              <div class="lit-item">
+                <span class="lit-body">Main Store</span><span class="lit-check">&#10003;</span>
+              </div>
+              <span class="lit-cell"></span>
+              <div class="lit-item">
+                <span class="lit-body">More Run</span><span class="lit-check">&#10003;</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="lit-ex__cap">Menu add stores</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="lit-related">
+      <a
+        class="lit-related__item"
+        routerLink="/bdl/document/data-display/section-heading"
+        >Section heading</a
+      >
+      <a
+        class="lit-related__item"
+        routerLink="/bdl/document/action/tile"
+        >Tile</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/empty-state"
+      >&#8592; Empty state</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/message-card"
+      >Message card &#8594;</a
+    >
+  </nav>
+</article>

@@ -1,0 +1,437 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Expression</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Motion</h1>
+    </div>
+    <p class="bdt-lead">
+      Motion gives Uber products a fluid, focused, and intuitive feel. This section covers the
+      motion built into Base components and provides a scalable framework — from standardized
+      transition patterns to custom animations — that keeps in-product motion consistent across
+      Uber.
+    </p>
+  </header>
+
+  <figure
+    class="mo-hero"
+    aria-hidden="true">
+    <span class="mo-hero__clip"></span>
+    <span class="mo-hero__clip"></span>
+  </figure>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Animation, transitions, movement, micro-interactions, micro-animations
+  </p>
+
+  <!-- Principles -->
+  <section
+    class="bdt-section"
+    aria-labelledby="principles-heading">
+    <h2
+      id="principles-heading"
+      class="bdt-section__title">
+      Principles
+    </h2>
+    @for (p of principles; track p.term) {
+      <h3 class="bdt-subsection__title">{{ p.term }}</h3>
+      <p class="bdt-section__desc">{{ p.desc }}</p>
+    }
+  </section>
+
+  <!-- Accessible motion -->
+  <section
+    class="bdt-section"
+    aria-labelledby="accessible-heading">
+    <h2
+      id="accessible-heading"
+      class="bdt-section__title">
+      Accessible motion
+    </h2>
+    <p class="bdt-section__desc">
+      Sensitivity to motion can be temporary or chronic, and may affect individuals in a variety of
+      ways. Motion has the potential to trigger physical reactions like seizures, migraines, nausea,
+      and dizziness. It also has the potential to negatively affect cognition and concentration. The
+      following accessibility guidelines serve to moderate problematic motion, and in many cases,
+      improve user experiences for all.
+    </p>
+
+    <h3 class="bdt-subsection__title">Minimize flashing</h3>
+    <p class="bdt-section__desc">
+      Flashing can cause seizures in those who are photosensitive. Avoid flashing colors in
+      animations, and minimize unintentional flashing by always using appropriate transition
+      patterns over jump cuts, and by using placeholders to stabilize loading elements.
+    </p>
+
+    <h3 class="bdt-subsection__title">Avoid autonomous movement &amp; looping</h3>
+    <p class="bdt-section__desc">
+      Some motion is essential for product functionality, such as map movements, progress
+      indicators, and transitions responding to user interactions. However, non-essential animations
+      shouldn't play or loop for longer than five seconds without sufficient controls for users to
+      pause, stop, or hide them. Avoid auto-scrolling carousels, and auto-playing videos. Instead,
+      give control of motion to users so they can engage and disengage with content at will.
+    </p>
+
+    <h3 class="bdt-subsection__title">Design alternatives for reduced motion</h3>
+    <p class="bdt-section__desc">
+      Steps should be taken to accommodate users who enable reduced motion parameters on their
+      personal devices. Larger movements, including screen transitions, should be replaced with a
+      simple 100 ms crossfade. Non-essential animations such as animated brand illustrations should
+      be replaced with static counterparts.
+    </p>
+    <figure
+      class="mo-fig"
+      aria-hidden="true">
+      <div class="mo-phone">
+        <div class="mo-phone__status">
+          <span>7:58</span>
+          <span class="mo-phone__sys">
+            <span class="mo-sig"><i></i><i></i><i></i><i></i></span>
+            <span class="mo-batt"></span>
+          </span>
+        </div>
+        <div class="mo-phone__bar">
+          <span class="mo-phone__back"
+            ><bdl-icon
+              [d]="backPath"
+              size="18"
+          /></span>
+        </div>
+        <h4 class="mo-phone__title">Settings</h4>
+        <div class="mo-phone__row mo-phone__row--person">
+          <span class="mo-phone__avatar"></span>
+          <span class="mo-phone__rowtext">
+            <strong>Person Name</strong>
+            <em>(555) 555-5555</em>
+            <em>email&#64;email.com</em>
+          </span>
+          <bdl-icon
+            class="mo-phone__chev"
+            [d]="chevronPath"
+            size="16" />
+        </div>
+        @for (r of settingsRows; track r.title) {
+          <div class="mo-phone__row">
+            <span class="mo-phone__icon"
+              ><bdl-icon
+                [d]="r.icon"
+                size="20"
+            /></span>
+            <span class="mo-phone__rowtext">
+              <strong>{{ r.title }}</strong>
+              @if (r.sub) {
+                <em>{{ r.sub }}</em>
+              }
+            </span>
+            <bdl-icon
+              class="mo-phone__chev"
+              [d]="chevronPath"
+              size="16" />
+          </div>
+        }
+        <span class="mo-phone__home"></span>
+      </div>
+      <span class="mo-fig__note">Slow 4x</span>
+      <figcaption class="bdt-figcaption">
+        A 100 ms crossfade replaces a drill transition when a device has reduced-motion enabled.
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- Transitions overview -->
+  <section
+    class="bdt-section"
+    aria-labelledby="transitions-heading">
+    <h2
+      id="transitions-heading"
+      class="bdt-section__title">
+      Transitions overview
+    </h2>
+    <p class="bdt-section__desc">
+      Transitions guide users through content and account for the majority of UI motion. Failing to
+      transition between views results in a sudden jump between states, which can be disorienting
+      and taxing on cognitive load.
+    </p>
+    <p class="bdt-section__desc">
+      Transitions between screens communicate their relationship to each other, and give clues to
+      how users can navigate between them. Base uses five kinds of relationship-based transitions.
+    </p>
+    <p class="bdt-section__desc">
+      <strong
+        >Learn more about these patterns in the
+        <a
+          class="bdt-link"
+          routerLink="/bdl/design-system/expression/transitions"
+          >Transitions</a
+        >
+        section.</strong
+      >
+    </p>
+    <ol class="bdt-ordered">
+      @for (t of transitionPatterns; track t) {
+        <li>{{ t }}</li>
+      }
+    </ol>
+    <div
+      class="mo-tiles"
+      aria-hidden="true">
+      <!-- 1 — Context change: media card with pagination dots -->
+      <figure class="mo-tile">
+        <span class="mo-tile__num">1</span>
+        <span class="mo-card">
+          <span class="mo-card__media"></span>
+          <span class="mo-card__line"></span>
+          <span class="mo-card__line mo-card__line--short"></span>
+          <span class="mo-card__dots"><i></i><i></i><i></i></span>
+        </span>
+      </figure>
+      <!-- 2 — Drill forward and back: list rows -->
+      <figure class="mo-tile">
+        <span class="mo-tile__num">2</span>
+        <span class="mo-card mo-card--list">
+          @for (r of listRows; track r) {
+            <span class="mo-card__row">
+              <i class="mo-card__avatar"></i>
+              <span class="mo-card__lines"><b></b><b class="mo-card__line--short"></b></span>
+              <i class="mo-card__chev"></i>
+            </span>
+          }
+        </span>
+      </figure>
+      <!-- 3 — Slide forward and back (highlighted) -->
+      <figure class="mo-tile mo-tile--accent">
+        <span class="mo-tile__num mo-tile__num--accent">3</span>
+        <span class="mo-card">
+          <span class="mo-card__media mo-card__media--accent"></span>
+          <span class="mo-card__line mo-card__line--accent"></span>
+          <span class="mo-card__line mo-card__line--accent mo-card__line--short"></span>
+          <span class="mo-card__dots mo-card__dots--accent"><i></i><i></i><i></i></span>
+        </span>
+      </figure>
+      <!-- 4 — Enter and exit transitions: article -->
+      <figure class="mo-tile">
+        <span class="mo-tile__num">4</span>
+        <span class="mo-card">
+          <span class="mo-card__line mo-card__line--title"></span>
+          <span class="mo-card__line"></span>
+          <span class="mo-card__line mo-card__line--short"></span>
+          <span class="mo-card__pill"></span>
+          <span class="mo-card__line mo-card__line--short"></span>
+        </span>
+      </figure>
+      <!-- 5 — Continuity transitions: gallery grid -->
+      <figure class="mo-tile">
+        <span class="mo-tile__num">5</span>
+        <span class="mo-card mo-card--grid">
+          @for (g of gridCells; track $index) {
+            <i></i>
+          }
+        </span>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Timing overview -->
+  <section
+    class="bdt-section"
+    aria-labelledby="timing-heading">
+    <h2
+      id="timing-heading"
+      class="bdt-section__title">
+      Timing Overview
+    </h2>
+    <p class="bdt-section__desc">
+      Timing is the careful combination of easing and duration. It's the secret sauce for natural
+      and lively movement, and gives motion its character.
+      <strong>Base motion is smooth, direct, and efficient.</strong>
+    </p>
+    <p class="bdt-section__desc">
+      We use Quintic easing for most UI motion, creating quick and smooth movements with heavy
+      acceleration and deceleration.
+    </p>
+    <p class="bdt-section__desc">
+      <strong
+        >Learn about using Base easing in the
+        <a
+          class="bdt-link"
+          routerLink="/bdl/design-system/expression/timing"
+          >Timing</a
+        >
+        section.</strong
+      >
+    </p>
+
+    <figure
+      class="mo-fig"
+      aria-hidden="true">
+      <div class="mo-ease">
+        <span class="mo-ease__y">Change</span>
+        <span class="mo-ease__x">Time</span>
+        <svg
+          class="mo-ease__svg"
+          viewBox="0 0 320 240"
+          preserveAspectRatio="none">
+          <path
+            class="mo-ease__curve"
+            d="M12 224 C 150 224 168 18 308 18"
+            fill="none"
+            stroke-width="3" />
+        </svg>
+      </div>
+      <p class="mo-ease__cap">Highest velocity</p>
+      <div class="mo-ease__dots">
+        <span style="opacity: 0.12"></span>
+        <span style="opacity: 0.25"></span>
+        <span class="mo-ease__dot--peak"></span>
+        <span style="opacity: 0.45"></span>
+        <span style="opacity: 0.3"></span>
+        <span style="opacity: 0.18"></span>
+        <span style="opacity: 0.1"></span>
+      </div>
+      <figcaption class="bdt-figcaption">
+        Quintic easing uses heavy acceleration and deceleration.
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- Choreography -->
+  <section
+    class="bdt-section"
+    aria-labelledby="choreography-heading">
+    <h2
+      id="choreography-heading"
+      class="bdt-section__title">
+      Choreography
+    </h2>
+    <p class="bdt-section__desc">
+      Beyond standardized transitions and built-in component motion, our system unifies custom
+      animations through choreography guidelines and atomic animation patterns.
+    </p>
+    <p class="bdt-section__desc">
+      Base choreography defines how we move (and how we don't move) in a way that looks and feels
+      like Uber. These guidelines are general enough to apply to any animation, but ensure that
+      motion looks clean, focused, and consistent across products.
+    </p>
+
+    @for (c of choreography; track c.title) {
+      <h3 class="bdt-subsection__title">{{ c.title }}</h3>
+      <p class="bdt-section__desc mo-prewrap">{{ c.desc }}</p>
+      <div
+        class="bdt-dodont"
+        aria-hidden="true">
+        <div class="bdt-dodont__item">
+          <span class="bdt-dodont__tag bdt-dodont__tag--do">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >check</span
+            >
+            Do
+          </span>
+          <span class="mo-dodont__art mo-dodont__art--do"></span>
+          <p class="bdt-dodont__caption">{{ c.do }}</p>
+        </div>
+        <div class="bdt-dodont__item">
+          <span class="bdt-dodont__tag bdt-dodont__tag--dont">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            >
+            Don't
+          </span>
+          <span class="mo-dodont__art mo-dodont__art--dont"></span>
+          <p class="bdt-dodont__caption">{{ c.dont }}</p>
+        </div>
+      </div>
+    }
+  </section>
+
+  <!-- Atomic animation patterns -->
+  <section
+    class="bdt-section"
+    aria-labelledby="atomic-heading">
+    <h2
+      id="atomic-heading"
+      class="bdt-section__title">
+      Atomic animation patterns
+    </h2>
+    <p class="bdt-section__desc">
+      Atomic animation patterns are basic building blocks for our motion system. These patterns can
+      be used alone or combined for animations of any complexity.
+    </p>
+    <p class="bdt-section__desc">
+      Enter and exit patterns can be used to introduce and dismiss elements, while Transformation
+      patterns allow elements to move and change.
+    </p>
+    <p class="bdt-section__desc">
+      Default easing and durations have been provided as a good starting point.
+      <strong
+        >However, it's important to prototype all animations and adjust as necessary — Larger
+        movements may need more time.</strong
+      >
+    </p>
+
+    <h3 class="bdt-subsection__title">Enter and exit</h3>
+    @for (p of enterExit; track p.name) {
+      <div class="mo-pat">
+        <span
+          class="mo-pat__demo"
+          aria-hidden="true"
+          ><span class="mo-pat__shape"></span
+        ></span>
+        <div class="mo-pat__body">
+          <h4 class="mo-pat__name">{{ p.name }}</h4>
+          <p class="mo-pat__desc mo-prewrap">{{ p.desc }}</p>
+        </div>
+        <dl class="mo-pat__spec">
+          <dt>Enter</dt>
+          @for (line of p.enter; track $index) {
+            <dd>{{ line }}</dd>
+          }
+        </dl>
+        <dl class="mo-pat__spec">
+          <dt>Exit</dt>
+          @for (line of p.exit ?? []; track $index) {
+            <dd>{{ line }}</dd>
+          }
+        </dl>
+      </div>
+    }
+
+    <h3 class="bdt-subsection__title">Transformation</h3>
+    @for (p of transformation; track p.name) {
+      <div class="mo-pat mo-pat--single">
+        <span
+          class="mo-pat__demo"
+          aria-hidden="true"
+          ><span class="mo-pat__shape"></span
+        ></span>
+        <div class="mo-pat__body">
+          <h4 class="mo-pat__name">{{ p.name }}</h4>
+          <p class="mo-pat__desc mo-prewrap">{{ p.desc }}</p>
+        </div>
+        <dl class="mo-pat__spec">
+          @for (line of p.spec ?? []; track $index) {
+            <dd>{{ line }}</dd>
+          }
+        </dl>
+      </div>
+    }
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/expression/icons"
+      >&#8592; Icons</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/expression/transitions"
+      >Transitions &#8594;</a
+    >
+  </nav>
+</article>

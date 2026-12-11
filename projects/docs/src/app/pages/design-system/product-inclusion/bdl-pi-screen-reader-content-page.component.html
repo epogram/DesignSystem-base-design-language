@@ -1,0 +1,488 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Mobile screen readers</p>
+    <h1 class="bdt-title">Screen reader content</h1>
+  </header>
+
+  <!-- ── Principles ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="principles-heading">
+    <h2
+      id="principles-heading"
+      class="bdt-section__title">
+      Principles
+    </h2>
+    <p class="bdt-paragraph">
+      In general, consider these principles when creating accessibility elements and their content.
+    </p>
+
+    <h3 class="bdt-subsection__title">Respect time</h3>
+    <p class="bdt-paragraph">
+      Screen reader users value brevity tremendously. Be brief and group elements; remembering more
+      words and elements = more time spent navigating through your experience.
+    </p>
+
+    <h3 class="bdt-subsection__title">Avoid redundancy</h3>
+    <p class="bdt-paragraph">
+      Don't repeat things already implied for a specific context or covered by other attributes.
+    </p>
+  </section>
+
+  <!-- ── How to write good labels ───────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="labels-heading">
+    <h2
+      id="labels-heading"
+      class="bdt-section__title">
+      How to write good labels
+    </h2>
+    <p class="bdt-paragraph">
+      On VoiceOver, this attribute is called <code>label</code> and on Android, it's called
+      <code>contentDescription</code>. These are the attributes you use to define text alternatives
+      on mobile.
+    </p>
+
+    <h3 class="bdt-subsection__title">Sentence case</h3>
+    <p class="bdt-paragraph">
+      Capitalize the first character in your label/contentDescription so the screen reader will read
+      the label with the correct inflection.
+    </p>
+
+    <h3 class="bdt-subsection__title">Don't end with a period</h3>
+    <p class="bdt-paragraph">
+      Your control's label is not a sentence, so no need to end it with a period. This rule excludes
+      blocks of text where the full sentences are separated by periods. For example, Do: &#8220;Walk
+      to pickup, Button.&#8221; Don't: &#8220;Walk to pickup. Button.&#8221;
+    </p>
+
+    <h3 class="bdt-subsection__title">Be brief</h3>
+    <p class="bdt-paragraph">Screenreader users value brevity over most things.</p>
+    <p class="bdt-paragraph">
+      It takes much more time to get through content with a screen reader, so clear, concise content
+      is critical.
+    </p>
+    <p class="bdt-paragraph">
+      It's tempting initially to over-explain concepts in a UI, but you don't need to. If you find
+      yourself adding additional words that aren't on the screen for a sighted user, stop and ask,
+      why aren't these words also on the screen for a sighted user?
+    </p>
+    <p class="bdt-paragraph">
+      Aim to provide the <em>same</em> content sighted users get. If this is often happening, it's a
+      signal your UI text may be unclear to <em>all</em> users of all abilities.
+    </p>
+
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>
+          Do be very brief and respect their time. Use a single word when possible like
+          &#8220;Delete&#8221;.
+        </p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>Don't use a verbose label/contentDescription, like &#8220;Delete current item&#8221;*</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">*Unless it's really cute</h3>
+    <p class="bdt-paragraph">
+      Verbose descriptions when can, when appropriate, make your experience fun.
+    </p>
+  </section>
+
+  <!-- ── Avoid the "Button Button" problem ──────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="button-problem-heading">
+    <h2
+      id="button-problem-heading"
+      class="bdt-section__title">
+      Avoid the &#8220;Button Button&#8221; problem
+    </h2>
+
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do use the label/contentDescription to name the element or describe its content.</p>
+        <p class="bdt-caption">VoiceOver</p>
+        <p class="bdt-caption">Voiced preview: &#8220;Choose UberX, Button.&#8221;</p>
+        <p class="bdt-caption">Label: Choose UberX</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Trait: Button</p>
+        <p class="bdt-caption">Hint: n/a</p>
+        <p class="bdt-caption">TalkBack</p>
+        <p class="bdt-caption">
+          Voiced preview: &#8220;Choose UberX, Button. Double-tap to activate.&#8221;
+        </p>
+        <p class="bdt-caption">ContentDescription: Choose UberX</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Role: Button</p>
+        <p class="bdt-caption">Action: Double tap to activate (Android default)</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't use the label/contentDescription to describe what your element is or does (like a
+          button or tab) because this info is spoken from the trait attribute already.
+        </p>
+        <p class="bdt-caption">VoiceOver</p>
+        <p class="bdt-caption">Voiced preview: &#8220;Choose UberX button, Button.&#8221;</p>
+        <p class="bdt-caption">Label: Choose UberX button</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Trait: Button</p>
+        <p class="bdt-caption">Hint: n/a</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Don't be a broken record ───────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="broken-record-heading">
+    <h2
+      id="broken-record-heading"
+      class="bdt-section__title">
+      Don't be a broken record
+    </h2>
+
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do consider context and reduce repetition when it makes sense.</p>
+        <p class="bdt-caption">VoiceOver</p>
+        <p class="bdt-caption">1. &#8220;Filters, Heading&#8221;</p>
+        <p class="bdt-caption">2. &#8220;All, 1 of 4, Button, Selected.&#8221;</p>
+        <p class="bdt-caption">3. &#8220;Priority, 2 of 4, Button.&#8221;</p>
+        <p class="bdt-caption">4. &#8220;Updates, 3 of 4, Button.&#8221;</p>
+        <p class="bdt-caption">5. &#8220;Social, 4 of 4, Button.&#8221;</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>Don't repeat a word across elements when it's already apparent in the context.</p>
+        <p class="bdt-caption">VoiceOver</p>
+        <p class="bdt-caption">1. &#8220;Filters messages, Heading.&#8221;</p>
+        <p class="bdt-caption">2. &#8220;All messages, 1 of 4, Button, Selected.&#8221;</p>
+        <p class="bdt-caption">3. &#8220;Priority messages, 2 of 4, Button.&#8221;</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Update labels when the UI changes ──────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="update-labels-heading">
+    <h2
+      id="update-labels-heading"
+      class="bdt-section__title">
+      Update labels when the UI changes
+    </h2>
+    <p class="bdt-paragraph">
+      Update the labels when your UI changes. So, when you have a &#8220;Request UberX&#8221; button
+      that changes to a &#8220;Request Black&#8221; when a new vehicle is chosen, remember to update
+      your attributes so the screen reader speaks the correct button state.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Button state 1</span>
+        <p class="bdt-caption">Voiced preview: &#8220;Choose UberX, Button.&#8221;</p>
+        <p class="bdt-caption">Label: Choose [Product name]</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Trait: Button</p>
+        <p class="bdt-caption">Hint: n/a</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Button state 2</span>
+        <p class="bdt-caption">Voiced preview: &#8220;Choose Transit, Button.&#8221;</p>
+        <p class="bdt-caption">Label: Choose [Product name]</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Trait: Button</p>
+        <p class="bdt-caption">Hint: n/a</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Update labels on progress components ───────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="progress-heading">
+    <h2
+      id="progress-heading"
+      class="bdt-section__title">
+      Update labels on progress components
+    </h2>
+    <p class="bdt-paragraph">
+      Add labels to your meaningful animations like progress components, so that the screen reader
+      will speak that content in your app is loading or in progress.
+    </p>
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Loading bar example</span>
+        <p class="bdt-caption">Voiced preview: &#8220;Loading, 25% Complete.&#8221;</p>
+        <p class="bdt-caption">Label: Loading</p>
+        <p class="bdt-caption">Value: [%] complete</p>
+        <p class="bdt-caption">Trait: updates frequency</p>
+        <p class="bdt-caption">Hint: n/a</p>
+        <p class="bdt-caption">Announcements:</p>
+        <p class="bdt-caption">Announce &#8220;loading complete&#8221; when done</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Spinner example</span>
+        <p class="bdt-caption">Voiced preview: &#8220;Loading&#8221;</p>
+        <p class="bdt-caption">Label: Loading</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Trait: n/a</p>
+        <p class="bdt-caption">Hint: n/a</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── How to write good usage hints ──────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="hints-heading">
+    <h2
+      id="hints-heading"
+      class="bdt-section__title">
+      How to write good usage hints
+    </h2>
+    <p class="bdt-paragraph">
+      On VoiceOver a usage hint attribute is called <code>hint</code> and on Android, it is called
+      an <code>action</code>. Both may be used to provide details on how to use non-standard
+      controls.
+    </p>
+    <p class="bdt-paragraph">
+      On Talkback, actions are required on every actionable element. It's generated by the screen
+      reader based on the role. They can not be left off, but they can be modified. Actions are
+      announced as &#8220;double-tap to activate,&#8221; by default or &#8220;double-tap and hold to
+      long-press.&#8221;
+    </p>
+    <p class="bdt-paragraph">
+      &#8220;double-tap to [X],&#8221; or &#8220;double-tap and hold to [X]&#8221;.
+    </p>
+
+    <blockquote class="bdt-blockquote">
+      <p>
+        Spoken usage hints are turned on by default but power users often turn them off. They should
+        <strong>not</strong> be used for essential messaging or information.
+      </p>
+    </blockquote>
+
+    <h3 class="bdt-subsection__title">Avoid redundancy</h3>
+    <p class="bdt-paragraph">
+      On VoiceOver, only provide a <code>hint</code> when the results of an action are not obvious
+      from the element's <code>label</code> and <code>trait</code> combined. Most of the time, you
+      don't need a <code>hint</code>.
+    </p>
+    <p class="bdt-paragraph">
+      On TalkBack, avoid modifying the action if it's reiterating what the
+      <code>contentDescription</code> and <code>role</code> already describes.
+    </p>
+
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>
+          On VoiceOver, do leave off the hint when the label and trait are clear by themselves on
+          VoiceOver. On Android leave the action unmodified unless it clarifies the gesture they
+          need to use.
+        </p>
+        <p class="bdt-caption">VoiceOver</p>
+        <p class="bdt-caption">Voiced preview: &#8220;Back, button.&#8221;</p>
+        <p class="bdt-caption">Label: Back</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Trait: Button</p>
+        <p class="bdt-caption">Hint: n/a</p>
+        <p class="bdt-caption">TalkBack</p>
+        <p class="bdt-caption">
+          Voiced preview: &#8220;Back. Button. Double-tap to activate.&#8221;
+        </p>
+        <p class="bdt-caption">ContentDescription: Back</p>
+        <p class="bdt-caption">Role: Button</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Action: Double-tap to activate (Android default)</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't provide a hint that reiterates what is already clear from the label /
+          contentDescription.
+        </p>
+        <p class="bdt-caption">VoiceOver</p>
+        <p class="bdt-caption">
+          Voiced preview: &#8220;Back, Button, Returns to the previous screen.&#8221;
+        </p>
+        <p class="bdt-caption">Label: Back</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Trait: Button</p>
+        <p class="bdt-caption">Hint: Returns to the previous screen.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Avoid mentioning gestures</h3>
+    <p class="bdt-paragraph">
+      Gestures are different when a screen reader is on. For example, swiping up activates the rotor
+      in VoiceOver. Avoid saying, &#8220;swipe up to see full list&#8221;. &#8220;Scroll up to see
+      the full list&#8221; would be better.
+    </p>
+    <p class="bdt-paragraph">
+      VoiceOver and TalkBack users can also set up specific gestures to interact with elements in
+      your application. If you name a different gesture in a hint, it could be very confusing.
+    </p>
+
+    <h3 class="bdt-subsection__title">VoiceOver hints</h3>
+    <p class="bdt-paragraph"><strong>Avoid explaining how to use standard controls</strong></p>
+    <p class="bdt-paragraph">
+      In the VoiceOver world, a <code>hint</code> can be left off when the <code>label</code> and
+      <code>trait</code> are clear by themselves, and this saves users time. Hints are often left
+      off on buttons and links because users know how to interact with them.
+    </p>
+
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Do leave off the hint when the label and trait are clear by themselves.</p>
+        <p class="bdt-caption">VoiceOver</p>
+        <p class="bdt-caption">Voiced preview: &#8220;Place order, Button&#8221;</p>
+        <p class="bdt-caption">Label: Place order</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Trait: Button</p>
+        <p class="bdt-caption">Hint: n/a</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>Avoid explaining how to use standard controls like buttons and links.</p>
+        <p class="bdt-caption">VoiceOver</p>
+        <p class="bdt-caption">
+          Voiced preview: &#8220;Place order, Button, Double-tap to purchase.&#8221;
+        </p>
+        <p class="bdt-caption">Label: Place order</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Trait: Button</p>
+        <p class="bdt-caption">Hint: Double-tap to purchase.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Avoid imperatives</h3>
+    <p class="bdt-paragraph">
+      If it's not clear what will happen after interacting with control from the label and trait
+      combined, a hint may be used. Begin hints with a verb that explains the results of the action
+      in a brief phrase, like &#8220;Plays the song&#8221; or &#8220;Opens google maps&#8221;
+    </p>
+    <p class="bdt-paragraph">
+      Avoid beginning the words with the imperative verb because it sounds too demanding.*
+    </p>
+    <p class="bdt-paragraph">
+      *Apple breaks its own rules about this sometimes for controls like switches they say,
+      &#8220;double-tap to toggle&#8221;. So it may not apply when you're creating a not standard
+      control.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>accessibilityHint</strong>
+        <span>developer.apple.com</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Localization ───────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="localization-heading">
+    <h2
+      id="localization-heading"
+      class="bdt-section__title">
+      Localization
+    </h2>
+    <p class="bdt-paragraph">
+      Localize all strings, including accessibility attribute strings. In general, screen readers
+      speak in the language the user specifies in international settings.
+    </p>
+  </section>
+
+  <!-- ── Writing valuable annotations ───────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="annotations-heading">
+    <h2
+      id="annotations-heading"
+      class="bdt-section__title">
+      Writing valuable annotations
+    </h2>
+    <p class="bdt-paragraph">
+      The content we write here is for engineers to implement for our users. So, when writing
+      annotations, consider how your projects' engineers will implement them.
+    </p>
+
+    <h3 class="bdt-subsection__title">Integrate annotations</h3>
+    <p class="bdt-paragraph">
+      Include your screen reader annotations on the same page as your designs, so engineers can't
+      miss them. This also frames accessibility as a core function, not an add-on.
+    </p>
+
+    <h3 class="bdt-subsection__title">Talk with your engineers</h3>
+    <p class="bdt-paragraph">
+      These annotations are for your team's engineers. Respect their expertise and save time by
+      talking with them about what you're trying to accomplish.
+    </p>
+
+    <h3 class="bdt-subsection__title">All about interactions</h3>
+    <p class="bdt-paragraph">
+      When using Base or building a custom component, communicate with engineering about components'
+      actions and how you will communicate them to users. Pay attention to button actions, lists
+      with actions, and icon-only buttons.
+    </p>
+  </section>
+
+  <!-- ── References ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="references-heading">
+    <h2
+      id="references-heading"
+      class="bdt-section__title">
+      References
+    </h2>
+    <ul class="bdt-list">
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Apple Writing Great Accessibility Labels</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Apple Accessibility Programming Guide for iOS</a
+        >
+      </li>
+      <li>
+        <a
+          class="bdt-link"
+          href="#"
+          >Writing Great Accessibility Labels</a
+        >
+      </li>
+    </ul>
+  </section>
+
+  <!-- ── Pagination ─────────────────────────────────────────────────────────── -->
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/product-inclusion/talkback"
+      >&#8592; TalkBack</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/product-inclusion/annotations"
+      >Annotations &#8594;</a
+    >
+  </nav>
+</article>

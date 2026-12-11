@@ -1,0 +1,122 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Content design</p>
+    <h1 class="bdt-title">Capitalization</h1>
+    <p class="bdt-lead">
+      There are many ways to capitalize words and phrases, including all caps, sentence case, and title case. We use
+      sentence case, with few exceptions. It's conversational, easy to read, and takes up less space than other styles.
+    </p>
+  </header>
+
+  <!-- TL;DR -->
+  <section class="bdt-section" aria-labelledby="tldr-heading">
+    <h2 id="tldr-heading" class="bdt-section__title">TL;DR</h2>
+    <div class="cap-tldr">
+      <ul class="bdt-list">
+        <li>Use sentence case for everything <em>except</em>:
+          <ul class="bdt-list bdt-list--sub">
+            <li>Proper nouns</li>
+            <li>The <strong>GO</strong> button</li>
+            <li>Some legal document names</li>
+            <li>Formally named products, features, and programs</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Use sentence case for everything -->
+  <section class="bdt-section" aria-labelledby="sentence-heading">
+    <h2 id="sentence-heading" class="bdt-section__title">Use sentence case for everything</h2>
+    <p class="bdt-section__desc">
+      Capitalize only the first word of strings and sentences, and lowercase all others. This guidance applies to
+      headers, subheads, button labels, and everything else.
+    </p>
+
+    <div class="cap-dodont">
+      <div class="cap-col">
+        <div class="cap-frame cap-frame--do">
+          <div class="cap-phone" aria-hidden="true">
+            <div class="cap-phone__status">
+              <span>9:41</span>
+              <span class="cap-sys"><span class="cap-sig"><i></i><i></i><i></i><i></i></span><span class="cap-batt"></span></span>
+            </div>
+            <span class="cap-phone__back">&#8592;</span>
+            <h4 class="cap-phone__title">Your trips</h4>
+            <div class="cap-seg"><span class="cap-seg__opt cap-seg__opt--on">Rides</span><span class="cap-seg__opt">Delivery</span></div>
+            @for (t of trips; track $index) {
+              <div class="cap-trip">
+                <span class="cap-trip__thumb"></span>
+                <span class="cap-trip__lines"><strong>{{ t.date }}</strong><em>{{ t.code }}</em><em>{{ t.price }}</em></span>
+                <span class="cap-trip__chev"></span>
+              </div>
+            }
+          </div>
+        </div>
+        <span class="cap-tag cap-tag--do">&#10003; Do</span>
+        <p class="cap-caption">Use sentence case for headers, subheads, button labels, and everything else</p>
+      </div>
+
+      <div class="cap-col">
+        <div class="cap-frame cap-frame--dont">
+          <div class="cap-phone" aria-hidden="true">
+            <div class="cap-phone__status">
+              <span>9:41</span>
+              <span class="cap-sys"><span class="cap-sig"><i></i><i></i><i></i><i></i></span><span class="cap-batt"></span></span>
+            </div>
+            <span class="cap-phone__back">&#8592;</span>
+            <h4 class="cap-phone__title">Your Trips</h4>
+            <div class="cap-seg"><span class="cap-seg__opt cap-seg__opt--on">Rides</span><span class="cap-seg__opt">Delivery</span></div>
+            @for (t of trips; track $index) {
+              <div class="cap-trip">
+                <span class="cap-trip__thumb"></span>
+                <span class="cap-trip__lines"><strong>{{ t.date }}</strong><em>{{ t.code }}</em><em>{{ t.price }}</em></span>
+                <span class="cap-trip__chev"></span>
+              </div>
+            }
+          </div>
+        </div>
+        <span class="cap-tag cap-tag--dont">&#10005; Don't</span>
+        <p class="cap-caption">Don't use title case, except for proper nouns</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Exceptions -->
+  <section class="bdt-section" aria-labelledby="exceptions-heading">
+    <h2 id="exceptions-heading" class="bdt-section__title">Exceptions</h2>
+    <p class="bdt-section__desc">
+      Retain capitalization for proper nouns and words that are capitalized for stylistic reasons:
+    </p>
+    <ul class="bdt-list">
+      <li>Cities, names of people, days of the week, and months</li>
+      <li>The <em>GO</em> button</li>
+      <li>Names of some legal documents, like <strong>Terms &amp; Conditions</strong></li>
+      <li>Uber products, features, and programs that are formally named (for instance <strong>Uber Black</strong>, <strong>Uber Pro</strong>, <strong>Emergency Button</strong>, <strong>Vouchers</strong>), in conjunction with design, marketing, product, operations, and legal teams</li>
+    </ul>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>Choose a side</td><td>Choose A Side</td></tr>
+        <tr><td>Organize and plan upcoming travel</td><td>Organize and Plan Upcoming Travel</td></tr>
+        <tr><td>Where to?</td><td>Where To?</td></tr>
+        <tr><td>Uber Pet</td><td>Uber pet</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Related resources -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related resources</h2>
+    <div class="cap-related">
+      <span class="cap-related__card">Acronyms</span>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/content-design/abbreviations">&#8592; Abbreviations</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/content-design/contractions">Contractions &#8594;</a>
+  </nav>
+
+</article>

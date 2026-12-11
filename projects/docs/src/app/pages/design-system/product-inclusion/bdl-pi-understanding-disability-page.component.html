@@ -1,0 +1,476 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Building a11y first</p>
+    <h1 class="bdt-title">Understanding disability</h1>
+  </header>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="a11y-heading">
+    <h2
+      id="a11y-heading"
+      class="bdt-section__title">
+      What is a-11-y?
+    </h2>
+    <p class="bdt-paragraph">
+      A-11-y is a numeronym that is short for accessibility. There are 11 letters between the first
+      and last letters in the word. It looks like it would read phonetically as the word ally, which
+      many people use to describe a person who is an accessibility advocate.
+    </p>
+    <div class="pi-numeronym">
+      <span class="pi-numeronym-a">a</span>
+      <span class="pi-numeronym-11">11</span>
+      <span class="pi-numeronym-y">y</span>
+    </div>
+    <p class="bdt-caption">A-11-y is a numeronym that is short for accessibility</p>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="destination-heading">
+    <h2
+      id="destination-heading"
+      class="bdt-section__title">
+      Before destination input
+    </h2>
+    <p class="bdt-paragraph">
+      Before we dig into the world of accessibility, let's transport ourselves back a few years
+      before 2015, when you had to request a ride, get in the car, and then <em>verbally</em> tell
+      your driver your destination. It seems strange now, but Uber didn't have destination input to
+      type in your address. This made it difficult for deaf or hard-of-hearing drivers to
+      communicate with riders. You'd often see them resort to signs, asking them to write on paper
+      or handing them their phone to type directly into the driver app.
+    </p>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="tap-heading">
+    <h2
+      id="tap-heading"
+      class="bdt-section__title">
+      One tap to request
+    </h2>
+    <p class="bdt-paragraph">
+      One of the main reasons destination input didn't exist was because of the leading principles
+      we had for the rider app at the time. One of the main principles was "one tap to request." And
+      the thought was that providing the fewest number of taps, or the fewest number of steps, would
+      lead to the best and lowest friction UI for most.
+    </p>
+    <p class="bdt-paragraph">
+      And although it was rooted in good intentions, it didn't quite go far enough. It wasn't
+      designed to consider
+      <em>all</em> users, only that middle or average user with an average set of abilities. Adding
+      destination input was viewed as solving an "edge case" and something that would slow down the
+      request flow. So sadly, it wasn't a feature that was prioritized at the time.
+    </p>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="asking-heading">
+    <h2
+      id="asking-heading"
+      class="bdt-section__title">
+      Asking for a destination
+    </h2>
+    <p class="bdt-paragraph">
+      Fortunately, a group of passionate design ops folks recognized the friction and opportunities
+      that a more inclusive design might bring for everyone. This group pushed for destination input
+      and launched an experiment to ask for your destination, which added one more step in the
+      request flow.
+    </p>
+    <p class="bdt-paragraph">
+      It turned out that even though there was one more step and a little more friction, the average
+      person liked having everything done upfront before getting into the car because it felt less
+      stressful. So solving for that high friction that we saw with deaf users ended up making the
+      experience better for everyone.
+    </p>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="people-heading">
+    <h2
+      id="people-heading"
+      class="bdt-section__title">
+      Destination first, people first
+    </h2>
+    <p class="bdt-paragraph">
+      Fast forward a bit, and destination input has become so popular that in 2016, only a year
+      later, rides became destination first, and I like to call this "people first." It unlocked
+      many location-based features we have come to know and love today, like upfront pricing,
+      multiple stops, et cetera. And the most remarkable thing about this is that it improves the
+      experiences across the Uber ecosystem, and our competitors quickly followed suit, making this
+      feature an industry standard.
+    </p>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="edges-heading">
+    <h2
+      id="edges-heading"
+      class="bdt-section__title">
+      Get to the middle from the edges
+    </h2>
+    <blockquote class="bdt-blockquote">
+      <p>17. Get to the middle from the edges. <cite>-77 Things</cite></p>
+    </blockquote>
+    <p class="bdt-paragraph">
+      Destination first is an excellent example of getting to the middle from the edges. And it's
+      the idea that when solving for the challenging cases, those edge cases, as people say, you end
+      up making the experience better for everyone that's in the middle.
+    </p>
+    <p class="bdt-paragraph">
+      This isn't a novel approach. It's been practiced for centuries, way before software pixels or
+      apps. It's a human-centric approach that has powered many of the innovations we take for
+      granted.
+    </p>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="tech-heading">
+    <h2
+      id="tech-heading"
+      class="bdt-section__title">
+      Tech created for disabilities
+    </h2>
+    <p class="bdt-paragraph">
+      For example, let's look at some of the everyday modern technologies we enjoy that were
+      initially created for people with disabilities.
+    </p>
+
+    <h3 class="bdt-subsection__title">Bicycles</h3>
+    <p class="bdt-paragraph">
+      Can you imagine growing up without a bike? This was initially created by a paraplegic named
+      Stephan Farffler back in 1655. He created something called the manumotive carriage, which was
+      the first wheelchair. And then that became the precursor to the modern-day bicycle.
+    </p>
+
+    <h3 class="bdt-subsection__title">Audiobooks</h3>
+    <p class="bdt-paragraph">
+      Audiobooks were initially created for veterans returning from World War I with vision injuries
+      or vision impairment. And now they're enjoyed by everyone, whether you're a busy parent who
+      only has time to read books while you're folding little laundry. Or if you work a lot and like
+      to listen while you're working. It's really enjoyed by everyone now.
+    </p>
+
+    <h3 class="bdt-subsection__title">Fidget spinners</h3>
+    <p class="bdt-paragraph">
+      Fidget spinners were originally created for people with disabilities, like autism, as a
+      self-stimulation toy to help manage stress. But now you see them used by all kids, it's a
+      common household toy.
+    </p>
+
+    <h3 class="bdt-subsection__title">Touchscreens</h3>
+    <p class="bdt-paragraph">
+      Wayne Westerman initially created this in 1998. He was struggling with tendonitis and carpal
+      tunnel. So he made a technology that would help him continue working without pain. He created
+      a company called Finger Works, and then Steve Jobs bought it and incorporated it into the
+      iPhone. Now it's just a part of our everyday lives. So if you think about it, tendinitis gave
+      us the iPhone.
+    </p>
+
+    <h3 class="bdt-subsection__title">Text messages</h3>
+    <p class="bdt-paragraph">
+      Text messages were originally developed for deaf users, and now everyone enjoys them. I'd say
+      even more so than phone calls, especially for some of the younger generations. This was
+      created in the day when the main communication method was over the phone. So text messages
+      were created for people with hearing disabilities.
+    </p>
+
+    <h3 class="bdt-subsection__title">Email</h3>
+    <p class="bdt-paragraph">
+      Don't we all love email? Vince Cerf originally created the protocol, so he could communicate
+      with his wife, who was deaf, while he was at work.
+    </p>
+
+    <h3 class="bdt-subsection__title">Closed captioning</h3>
+    <p class="bdt-paragraph">
+      It was originally developed for deaf users to enjoy videos and movies, but now it's enjoyed by
+      everyone. People often use closed captioning when scrolling a social media feed or sitting in
+      a library to avoid disturbing the person next to them. It's something that we have come to
+      love and expect out of our experiences now.
+    </p>
+
+    <h3 class="bdt-subsection__title">FaceTime and Zoom</h3>
+    <p class="bdt-paragraph">
+      Can you imagine our lives in a pandemic without this? We wouldn't have jobs, so this was
+      originally created for deaf users because a lot of times people who grew up in a completely
+      Deaf community, sign language will be their first language and written language will be their
+      second. So it's much faster for them to sign to each other over video. Now has become a
+      standard for communicating and working. Can you imagine our lives without this technology?
+    </p>
+    <p class="bdt-paragraph">
+      These are great examples of how making things better for people with disabilities proves to
+      make lives better for everyone again and again. We know the value of creating products for
+      people with disabilities. And we know this work benefits everyone. So, where do we start?
+    </p>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="understanding-heading">
+    <h2
+      id="understanding-heading"
+      class="bdt-section__title">
+      Understanding disability
+    </h2>
+    <p class="bdt-paragraph">
+      Designing with accessibility in mind first starts with understanding disability better. It
+      will require us to look at disability from a different lens.
+    </p>
+    <p class="bdt-paragraph">
+      Suppose you think back to our destination first example. The rider app and the initial
+      versions we created were considered great designs. But with that, we had many assumptions. We
+      assumed that all of the drivers on the platform could hear, that they could speak, and that
+      they could process spoken words. And for both riders and drivers, there was also an assumption
+      that everyone on the platform happened to speak the same language.
+    </p>
+    <p class="bdt-paragraph">
+      Considering all the factors and the abilities for the interaction to work. You can see how a
+      mismatch might occur depending on who's driving and who's riding. And when you start to learn
+      how to see these mismatches. We get closer to understanding disability, and you'll start to be
+      able to identify key moments when a mismatch might occur.
+    </p>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="mismatch-heading">
+    <h2
+      id="mismatch-heading"
+      class="bdt-section__title">
+      Mismatched human interaction
+    </h2>
+    <p class="bdt-paragraph">
+      Disability is a mismatch between the interaction of the features of a person's body or mind
+      and the features of the environment in which they live. In 2001, the world health organization
+      redefined disability as a social model. So instead of being an attribute of a person or
+      someone's personal health condition, it's now defined as a mismatched human interaction.
+    </p>
+    <div class="pi-comparison">
+      <div class="pi-comparison-item pi-comparison-item--old">
+        <div class="pi-comparison-icon">&#8800;</div>
+        <div class="pi-comparison-label">Personal health condition</div>
+      </div>
+      <div class="pi-comparison-item pi-comparison-item--new">
+        <div class="pi-comparison-icon">&#61;</div>
+        <div class="pi-comparison-label">Mismatched human interaction</div>
+      </div>
+    </div>
+    <p class="bdt-caption">
+      Disability is not a personal health condition, it's a mismatched human interaction
+    </p>
+    <p class="bdt-paragraph">
+      What's great about this is that it's a huge shift from placing ownership on a single person to
+      the broader community and the environment. And the environment itself could stand to conform
+      to a broader range of people and their abilities. It shifts the focus off of people's bodies
+      and minds, which they really can't change; it makes the environment in the world around us THE
+      design problem. In other words, this isn't just one person's problem, it's a collective
+      problem to evolve the environments and the products that we create to work for everyone.
+    </p>
+    <div class="pi-book">
+      <div class="pi-book-cover"></div>
+      <div class="pi-book-info">
+        <strong>Mismatch</strong>
+        <span>How Inclusion Shapes Design by Kat Holmes</span>
+      </div>
+    </div>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="types-heading">
+    <h2
+      id="types-heading"
+      class="bdt-section__title">
+      Types
+    </h2>
+    <p class="bdt-paragraph">
+      There are a variety of different types of disabilities. And there could potentially be a
+      mismatch between the environment that you're in and your ability to move your
+      <strong>body</strong>, see, hear, think and process, and speak.
+    </p>
+    <div class="pi-types-icons">
+      <div class="pi-type-icon">
+        <div class="pi-icon pi-icon--moving"></div>
+        <span>Moving</span>
+      </div>
+      <div class="pi-type-icon">
+        <div class="pi-icon pi-icon--seeing"></div>
+        <span>Seeing</span>
+      </div>
+      <div class="pi-type-icon">
+        <div class="pi-icon pi-icon--hearing"></div>
+        <span>Hearing</span>
+      </div>
+      <div class="pi-type-icon">
+        <div class="pi-icon pi-icon--thinking"></div>
+        <span>Thinking</span>
+      </div>
+      <div class="pi-type-icon">
+        <div class="pi-icon pi-icon--speaking"></div>
+        <span>Speaking</span>
+      </div>
+    </div>
+    <p class="bdt-caption">Types of disability</p>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="severity-heading">
+    <h2
+      id="severity-heading"
+      class="bdt-section__title">
+      Severity
+    </h2>
+    <p class="bdt-paragraph">
+      And within each type, the severity level can range from mild to moderate to substantial.
+    </p>
+    <p class="bdt-paragraph">
+      For example, if we take a look at one category of hearing. You have the potential to have mild
+      hearing loss, which might be that you're hard of hearing in one ear. You could have moderate,
+      which could be hearing loss in both ears, or you could have substantial, where you're
+      completely deaf in both ears.
+    </p>
+    <div class="pi-severity-table">
+      <div class="pi-severity-row pi-severity-row--mild">
+        <span class="pi-severity-level">Mild</span>
+        <span class="pi-severity-desc">"Hard of hearing" - in 1 ear</span>
+      </div>
+      <div class="pi-severity-row pi-severity-row--moderate">
+        <span class="pi-severity-level">Moderate</span>
+        <span class="pi-severity-desc">"Hearing Loss" - Both ears</span>
+      </div>
+      <div class="pi-severity-row pi-severity-row--substantial">
+        <span class="pi-severity-level">Substantial</span>
+        <span class="pi-severity-desc">Deaf - Both ears</span>
+      </div>
+    </div>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="spectrum-heading">
+    <h2
+      id="spectrum-heading"
+      class="bdt-section__title">
+      Permanent / Temporary / Situational
+    </h2>
+    <p class="bdt-paragraph">
+      And for all these different types and levels of severity, there's also the spectrum of whether
+      it's permanent, temporary, or situational. So you could be permanently deaf, and you were born
+      that way. Or you could have some hearing loss because you have an ear infection, and it's only
+      temporary. Or it could be situational. You could be in a situation where you can't hear, like
+      a concert, a loud bar, or driving in noisy traffic.
+    </p>
+    <div class="pi-spectrum-cards">
+      <div class="pi-spectrum-card pi-spectrum-card--permanent">
+        <strong>Permanent</strong>
+        <span>Deaf</span>
+      </div>
+      <div class="pi-spectrum-card pi-spectrum-card--temporary">
+        <strong>Temporary</strong>
+        <span>Ear infection<br />Injury</span>
+      </div>
+      <div class="pi-spectrum-card pi-spectrum-card--situational">
+        <strong>Situational</strong>
+        <span>Bartending<br />Driving in noisy traffic</span>
+      </div>
+    </div>
+  </section>
+
+  <section
+    class="bdt-section"
+    aria-labelledby="persona-heading">
+    <h2
+      id="persona-heading"
+      class="bdt-section__title">
+      Persona spectrum
+    </h2>
+    <p class="bdt-paragraph">
+      As you start to layer all of these different things together. You'll end up with something
+      that's called a
+      <strong>persona spectrum</strong>. This allows us to design for a full spectrum of different
+      needs, motivations, and contexts. By doing so, we can avoid many biases and assumptions built
+      into that single average persona we typically define.
+    </p>
+    <table class="pi-table pi-table--persona">
+      <thead>
+        <tr>
+          <th></th>
+          <th>Permanent</th>
+          <th>Temporary</th>
+          <th>Situational</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Moving</strong></td>
+          <td>One arm</td>
+          <td>Broken arm</td>
+          <td>A parent holding an infant</td>
+        </tr>
+        <tr>
+          <td><strong>Seeing</strong></td>
+          <td>Blind</td>
+          <td>Dilated eyes</td>
+          <td>Driving at night</td>
+        </tr>
+        <tr>
+          <td><strong>Hearing</strong></td>
+          <td>Deaf</td>
+          <td>Ear infection</td>
+          <td>Noisy bar</td>
+        </tr>
+        <tr>
+          <td><strong>Thinking</strong></td>
+          <td>Dementia</td>
+          <td>Post-op pain meds</td>
+          <td>Distracting environment</td>
+        </tr>
+        <tr>
+          <td><strong>Speaking</strong></td>
+          <td>Non-verbal</td>
+          <td>Laryngitis</td>
+          <td>Heavy accent</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="bdt-paragraph">
+      And I often think that this is not only learning more about disabilities, the different types,
+      the different contexts, and the assistive technology that people are using, but it's really
+      about knowing your audience. And knowing that we're never designing for that perfect
+      environment or that perfect set of circumstances. Because at the end of the day, depending on
+      your context or your situation, we're all going to find ourselves on this persona spectrum. So
+      all of these considerations are for <em>everyone</em> at some point&#8594;
+    </p>
+    <p class="bdt-paragraph">
+      Now that we have learned some foundational ideas related to accessibility and inclusion, let's
+      look at how to build products that can work for everyone.
+    </p>
+    <div class="pi-next-step">
+      <a routerLink="/bdl/design-system/product-inclusion/a11y-first-process">
+        <strong>Up next: A11y first process &#8594;</strong>
+      </a>
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/product-inclusion/alternative-text"
+      >&#8592; Alternative text</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/product-inclusion/a11y-first-process"
+      >A11y first process &#8594;</a
+    >
+  </nav>
+</article>

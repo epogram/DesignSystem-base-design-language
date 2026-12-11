@@ -1,0 +1,1244 @@
+<article class="bdt-page pop">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Popover</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      A popover is a small overlay container with a carrot that appears to display contextual
+      information. Popovers usually appear when users interact with an element on the page and
+      remain open until dismissed. Popovers can be presented modally and non-modally and customized
+      to support a wide variety of short content.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="pop-hero"
+    aria-hidden="true">
+    <div class="pop-hero__pattern"></div>
+    <div class="pop-phone pop-phone--dark">
+      <div class="pop-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+      <div class="pop-phone__body">
+        <div class="pop pop--below pop-hero__pop">
+          <span class="pop__pointer"></span>
+          <div class="pop__head"><p class="pop__h">A menu of all Uber services</p></div>
+          <p class="pop__p">Find rides, delivery, and more.</p>
+          <div class="pop__foot">
+            <span class="pop__page">1 of 3</span><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+        </div>
+        <div class="pop-tabbar">
+          <span>&#8962;<br />Home</span><span>&#9783;<br />Services</span
+          ><span>&#9201;<br />Activity</span><span>&#128100;<br />Account</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Tooltip, hover popup, helper, onboarding tip, guided help</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack
+    <a
+      class="pop-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      At a minimum, a popover must always have a heading and a button to dismiss or exit the
+      container. For more information on available customization, check out the
+      <a
+        class="pop-link"
+        href="#"
+        >Specs</a
+      >
+      tab.
+    </p>
+    <div
+      class="pop-stage pop-stage--tall"
+      aria-hidden="true">
+      <div class="pop pop--above pop-anatomy">
+        <span class="pop-pin pop-pin--art">Artwork<br /><span>(optional)</span></span>
+        <span class="pop-pin pop-pin--head">Heading<br /><span>(recommended)</span></span>
+        <span class="pop-pin pop-pin--page"
+          >Pagination<br /><span>(required for multi-step)</span></span
+        >
+        <span class="pop-pin pop-pin--close">Close button<br /><span>(recommended)</span></span>
+        <span class="pop-pin pop-pin--content">Content<br /><span>(required)</span></span>
+        <span class="pop-pin pop-pin--pointer">Pointer<br /><span>(required)</span></span>
+        <span class="pop__close">&#10005;</span>
+        <div class="pop__head">
+          <span class="pop-badge"></span>
+          <p class="pop__h pop-outline">Heading</p>
+        </div>
+        <p class="pop__p pop-outline">
+          You can swap out this paragraph instance with any custom content.
+        </p>
+        <div class="pop__foot">
+          <span class="pop__page pop-outline">1 of 3</span><span class="pop-btn">Previous</span
+          ><span class="pop-btn pop-btn--dark">Next</span>
+        </div>
+        <span class="pop__pointer pop__pointer--down pop-outline"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Artwork -->
+  <section
+    class="bdt-section"
+    aria-labelledby="artwork-heading">
+    <h2
+      id="artwork-heading"
+      class="bdt-section__title">
+      Artwork
+    </h2>
+    <p class="bdt-section__desc">
+      The popover component provides two options for artwork types – Badge and Icon. The sizes of
+      each are <strong>not modifiable</strong>.
+    </p>
+    <div
+      class="pop-twocol-cap"
+      aria-hidden="true">
+      <figure class="pop-opt">
+        <div class="pop pop--plain">
+          <span class="pop__close">&#10005;</span>
+          <div class="pop__head">
+            <span class="pop-badge"></span>
+            <p class="pop__h">Heading</p>
+          </div>
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop__foot">
+            <span class="pop__page">2 of 3</span><span class="pop-btn">Previous</span
+            ><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+        </div>
+        <figcaption>Badge (56)</figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop pop--plain">
+          <span class="pop__head"
+            ><span class="pop-ic">&#9829;</span>
+            <p class="pop__h">Heading</p></span
+          >
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop__foot">
+            <span class="pop__page">2 of 3</span><span class="pop-btn">Previous</span
+            ><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+        </div>
+        <figcaption>Icon (28)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Content container -->
+  <section
+    class="bdt-section"
+    aria-labelledby="content-heading">
+    <h2
+      id="content-heading"
+      class="bdt-section__title">
+      Content container
+    </h2>
+    <p class="bdt-section__desc">
+      Popovers come with default Text content in their content containers. This container also takes
+      custom views, meaning you can provide any additional elements to better convey information.
+    </p>
+    <div
+      class="pop-twocol-cap"
+      aria-hidden="true">
+      <figure class="pop-opt">
+        <div class="pop pop--plain">
+          <div class="pop__head"><p class="pop__h">Heading</p></div>
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop__foot">
+            <span class="pop__page">2 of 3</span><span class="pop-btn">Previous</span
+            ><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+        </div>
+        <figcaption>Text</figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop pop--plain">
+          <div class="pop__head"><p class="pop__h">Heading</p></div>
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop-check"><span class="pop-check__box"></span> Don't show again</div>
+          <div class="pop__foot">
+            <span class="pop__page">2 of 3</span><span class="pop-btn">Previous</span
+            ><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+        </div>
+        <figcaption>Custom content</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Pagination -->
+  <section
+    class="bdt-section"
+    aria-labelledby="pagination-heading">
+    <h2
+      id="pagination-heading"
+      class="bdt-section__title">
+      Pagination
+    </h2>
+    <h3 class="bdt-subsection__title">Single step</h3>
+    <div
+      class="pop-stage"
+      aria-hidden="true">
+      <div class="pop pop--below pop--plain">
+        <span class="pop__pointer"></span>
+        <div class="pop__head"><p class="pop__h">Heading</p></div>
+        <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+        <div class="pop__foot"><span class="pop-btn pop-btn--dark">Done</span></div>
+      </div>
+    </div>
+    <h3 class="bdt-subsection__title">Multi-step</h3>
+    <div
+      class="pop-trio"
+      aria-hidden="true">
+      <figure class="pop-opt">
+        <div class="pop pop--plain pop--xs">
+          <div class="pop__head"><p class="pop__h">Heading</p></div>
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop__foot">
+            <span class="pop__page">1 of 3</span><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+        </div>
+        <figcaption>First page</figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop pop--plain pop--xs">
+          <div class="pop__head"><p class="pop__h">Heading</p></div>
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop__foot">
+            <span class="pop__page">2 of 3</span><span class="pop-btn">Previous</span
+            ><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+        </div>
+        <figcaption>Middle page</figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop pop--plain pop--xs">
+          <div class="pop__head"><p class="pop__h">Heading</p></div>
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop__foot">
+            <span class="pop__page">3 of 3</span><span class="pop-btn">Previous</span
+            ><span class="pop-btn pop-btn--dark">Done</span>
+          </div>
+        </div>
+        <figcaption>Last page</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Pointer -->
+  <section
+    class="bdt-section"
+    aria-labelledby="pointer-heading">
+    <h2
+      id="pointer-heading"
+      class="bdt-section__title">
+      Pointer
+    </h2>
+    <div
+      class="pop-trio pop-trio--2x2"
+      aria-hidden="true">
+      <figure class="pop-opt">
+        <div class="pop pop--above pop--plain pop--xs">
+          <div class="pop__head"><p class="pop__h">Heading</p></div>
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop__foot">
+            <span class="pop__page">1 of 3</span><span class="pop-btn">Previous</span
+            ><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+          <span class="pop__pointer pop__pointer--down"></span>
+        </div>
+        <figcaption>Above (all viewports)</figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop pop--below pop--plain pop--xs">
+          <span class="pop__pointer"></span>
+          <div class="pop__head"><p class="pop__h">Heading</p></div>
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop__foot">
+            <span class="pop__page">1 of 3</span><span class="pop-btn">Previous</span
+            ><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+        </div>
+        <figcaption>Below (all viewports)</figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop pop--lead pop--plain pop--xs">
+          <span class="pop__pointer pop__pointer--right"></span>
+          <div class="pop__head"><p class="pop__h">Heading</p></div>
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop__foot">
+            <span class="pop__page">1 of 3</span><span class="pop-btn">Previous</span
+            ><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+        </div>
+        <figcaption>Leading (wide viewports)</figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop pop--trail pop--plain pop--xs">
+          <span class="pop__pointer pop__pointer--left"></span>
+          <div class="pop__head"><p class="pop__h">Heading</p></div>
+          <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          <div class="pop__foot">
+            <span class="pop__page">1 of 3</span><span class="pop-btn">Previous</span
+            ><span class="pop-btn pop-btn--dark">Next</span>
+          </div>
+        </div>
+        <figcaption>Trailing (wide viewports)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      A popover is a container that displays additional information or options related to a specific
+      element on a page. It can provide context-sensitive help, display related content, or provide
+      a short list of options for users to interact quickly with.
+    </p>
+    <h3 class="bdt-subsection__title">Types of popovers</h3>
+    <table
+      class="bdt-table"
+      aria-label="Types of popovers">
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Instructional</td>
+          <td>Tell users how to interact with or use a feature. They are action-oriented.</td>
+        </tr>
+        <tr>
+          <td>Informational</td>
+          <td>Teach users what a feature is. They are not action-oriented.</td>
+        </tr>
+      </tbody>
+    </table>
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <div
+      class="pop-twocol-cap"
+      aria-hidden="true">
+      <figure class="pop-opt">
+        <div class="pop-phone pop-phone--sm">
+          <div class="pop-tabbar pop-tabbar--top">
+            <span class="pop-tabbar__on">&#128663; Rides</span><span>&#127860; Delivery</span>
+          </div>
+          <div class="pop-phone__body pop-phone__body--dim">
+            <div class="pop pop--below pop--plain pop--xs">
+              <span class="pop__pointer"></span>
+              <div class="pop__head"><p class="pop__h">Toggle between services</p></div>
+              <p class="pop__p">Tap to go anywhere, get anything.</p>
+              <div class="pop__foot">
+                <span class="pop__page">4 of 4</span><span class="pop-btn">Previous</span
+                ><span class="pop-btn pop-btn--dark">Done</span>
+              </div>
+            </div>
+            <div class="pop-li">
+              <span class="pop-ic">&#127970;</span
+              ><span class="pop-grow"
+                ><strong>Work</strong><br /><span class="pop-muted">1455 Market St</span></span
+              >
+            </div>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Instructional</strong><br /><span class="pop-muted"
+            >Use to educate users on how to use a feature or navigate through a screen (e.g.
+            onboarding, screen tours, interactive tutorials)</span
+          >
+        </figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop-card-demo">
+          <div class="pop-row">
+            <strong>Experiment parameters</strong> <span class="pop-ic">&#9432;</span>
+          </div>
+          <div class="pop pop--above pop--plain pop--xs">
+            <div class="pop__head"><p class="pop__h">Experiment parameters</p></div>
+            <p class="pop__p">
+              To get your experiment up and running, you'll need to pick out the parameters that
+              make it unique. Start by searching Files namespaces to select the parameters that will
+              help you narrow down your criteria.
+            </p>
+            <div class="pop__foot">
+              <span class="pop__page">1 of 3</span><span class="pop-btn pop-btn--dark">Next</span>
+            </div>
+            <span class="pop__pointer pop__pointer--down"></span>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Informational</strong><br /><span class="pop-muted"
+            >Use to provide context, supplementary details, or actions needed to a specific element
+            or feature on the screen. Disclosure popovers are a way to progressively disclose more
+            detailed or secondary content without cluttering the main interface.</span
+          >
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Best practices -->
+  <section
+    class="bdt-section"
+    aria-labelledby="best-heading">
+    <h2
+      id="best-heading"
+      class="bdt-section__title">
+      Best practices
+    </h2>
+    <h3 class="bdt-subsection__title">Allow users to opt in to popover experiences</h3>
+    <p class="bdt-section__desc">
+      By providing this option, users can choose to participate in guided tours or experiences at
+      their discretion, empowering them to explore features and functionalities in a manner that
+      suits their preferences and pace.
+    </p>
+
+    <h3 class="bdt-subsection__title">Show one at a time</h3>
+    <p class="bdt-section__desc">
+      Restricting popovers to one at a time provides focused engagement, allowing users to
+      concentrate on the presented content without distraction or cognitive overload.
+    </p>
+
+    <h3 class="bdt-subsection__title">Avoid page jumps</h3>
+    <p class="bdt-section__desc">
+      Multi-step popovers should not jump between different pages of a flow to prevent confusion,
+      maintain user control, and ensure accessibility for users, particularly those relying on
+      assistive technology.
+    </p>
+    <div class="bdt-callout bdt-callout--warning">
+      This is particularly crucial for delivering a positive experience to individuals using
+      assistive technology. Page jumps can significantly disorient users, leading to a slowdown in
+      task completion.
+    </div>
+
+    <h3 class="bdt-subsection__title">Avoid redundant imagery</h3>
+    <p class="bdt-section__desc">
+      The inclusion of images should be purposeful and avoid redundancy, especially when depicting
+      the UI element to which the popover refers. Popover assets should serve a distinct and
+      complementary role, such as providing supplementary information, visual cues, or enhancing the
+      user's understanding of the content.
+    </p>
+    <div class="pop-dodont">
+      <div class="pop-dodont__item">
+        <div class="pop-stage pop-stage--dont">
+          <div class="pop-phone pop-phone--sm">
+            <div class="pop-map"></div>
+            <div class="pop pop--plain pop--xs">
+              <span class="pop-badge pop-badge--red">&#9650;</span>
+              <div class="pop__head"><p class="pop__h">What labels mean</p></div>
+              <p class="pop__p">
+                The map then shows you areas with high earnings, indicated by warm colors and
+                arrows.
+              </p>
+              <div class="pop__foot">
+                <span class="pop__page">2 of 3</span><span class="pop-btn">Previous</span
+                ><span class="pop-btn pop-btn--dark">Next</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't include redundant imagery that duplicates the UI element the popover already refers
+          to.
+        </p>
+      </div>
+      <div class="pop-dodont__item">
+        <div class="pop-stage pop-stage--do">
+          <div class="pop-phone pop-phone--sm">
+            <div class="pop-map"></div>
+            <div class="pop pop--plain pop--xs">
+              <span class="pop__close">&#10005;</span>
+              <div class="pop__head"><p class="pop__h">What labels mean</p></div>
+              <p class="pop__p">
+                The map then shows you areas with high earnings, indicated by warm colors and
+                arrows.
+              </p>
+              <div class="pop__foot">
+                <span class="pop__page">2 of 3</span><span class="pop-btn">Previous</span
+                ><span class="pop-btn pop-btn--dark">Next</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Do keep popover assets distinct and complementary rather than duplicating the referenced
+          UI element.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tooltip versus popover and dialog -->
+  <section
+    class="bdt-section"
+    aria-labelledby="vs-heading">
+    <h2
+      id="vs-heading"
+      class="bdt-section__title">
+      Tooltip versus popover and dialog
+    </h2>
+    <p class="bdt-section__desc">
+      Popovers are typically larger and more interactive, capable of housing more controls and
+      displaying contextual information. Tooltips, on the other hand, are smaller and lightweight,
+      providing brief hints or descriptions of elements on the screen. There will be times when the
+      use cases for these components overlap. The questions below can help guide you in choosing the
+      right component for your use case.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Tooltip versus popover and dialog">
+      <thead>
+        <tr>
+          <th>Question</th>
+          <th>Answer</th>
+          <th>Component</th>
+          <th>Consideration</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Do you need to present the UI modally?</td>
+          <td>Yes</td>
+          <td>Popover</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>
+            Do you need to chain together a series of UI components for a multi-step experience?
+          </td>
+          <td>Yes</td>
+          <td>Popover</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Does your UI need navigation?</td>
+          <td>No</td>
+          <td>Tooltip</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Does your UI have a simple image?</td>
+          <td>Yes</td>
+          <td>Popover</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Is your content no more than a single line of text with no action?</td>
+          <td>Yes</td>
+          <td>Tooltip</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Are you giving the user a hint?</td>
+          <td>Yes</td>
+          <td>Tooltip</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Are you providing feedback messaging?</td>
+          <td>Yes</td>
+          <td>Snackbar</td>
+          <td>Explore messaging patterns and components</td>
+        </tr>
+        <tr>
+          <td>Are you providing error messaging?</td>
+          <td>Yes</td>
+          <td>Dialog, Banner, Inline messaging</td>
+          <td>Explore messaging patterns and components</td>
+        </tr>
+        <tr>
+          <td>Does the content need to auto-dismiss?</td>
+          <td>Yes</td>
+          <td>Snackbar</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Is the UI content really long?</td>
+          <td>Yes</td>
+          <td>Dialog</td>
+          <td>Sheet</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      Popovers are interactive elements that appear above content after being triggered by a user
+      tap or click on elements such as buttons, links, menus, or icons. They typically remain open
+      until dismissed and appear near the triggering object for easy reference. Additionally,
+      popovers can be presented modally and non-modally, with or without an overlay, depending on
+      the content and user needs.
+    </p>
+
+    <h3 class="bdt-subsection__title">Anchoring</h3>
+    <p class="bdt-section__desc">
+      Popovers are always anchored to a parent view that they're describing.
+    </p>
+    <div
+      class="pop-stage"
+      aria-hidden="true">
+      <div class="pop-anchorgrid">
+        <span class="pop-anchorgrid__lbl pop-anchorgrid__lbl--tl">Leading</span
+        ><span class="pop-anchorgrid__lbl pop-anchorgrid__lbl--tc">Center</span
+        ><span class="pop-anchorgrid__lbl pop-anchorgrid__lbl--tr">Trailing</span>
+        <span class="pop-anchorgrid__lbl pop-anchorgrid__lbl--lt">Top</span
+        ><span class="pop-anchorgrid__lbl pop-anchorgrid__lbl--lm">Middle</span
+        ><span class="pop-anchorgrid__lbl pop-anchorgrid__lbl--lb">Bottom</span>
+        <span class="pop-skel pop-skel--a"></span><span class="pop-skel pop-skel--b"></span
+        ><span class="pop-skel pop-skel--c"></span>
+      </div>
+    </div>
+    <h4 class="pop-h4">Pointer origin</h4>
+    <p class="bdt-section__desc">
+      Pointer origins can be horizontal (applicable to Leading/Trailing positioning) and vertical
+      (applicable to Above/Below positioning).
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Pointer origin">
+      <thead>
+        <tr>
+          <th>Origin</th>
+          <th>Positioning</th>
+          <th>Pointer alignment</th>
+          <th>Supported viewports</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Horizontal</td>
+          <td>Leading, Trailing</td>
+          <td>Top, Middle, Bottom</td>
+          <td>Wide</td>
+        </tr>
+        <tr>
+          <td>Vertical</td>
+          <td>Above, Below</td>
+          <td>Leading, Center, Trailing</td>
+          <td>Narrow, Wide</td>
+        </tr>
+      </tbody>
+    </table>
+    <h4 class="pop-h4">Combination positioning</h4>
+    <p class="bdt-section__desc">
+      You can also provide the popover component with your preferred positioning, so it will try to
+      position itself on those origins.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Combination positioning">
+      <thead>
+        <tr>
+          <th>Position</th>
+          <th>Positioning</th>
+          <th>Supported viewports</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Horizontal only</td>
+          <td>Leading, Trailing</td>
+          <td>Wide</td>
+        </tr>
+        <tr>
+          <td>Vertical only</td>
+          <td>Above, Below</td>
+          <td>Narrow, Wide</td>
+        </tr>
+        <tr>
+          <td>Any</td>
+          <td>Leading, Trailing, Above, Below</td>
+          <td>Wide</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Presentation types -->
+  <section
+    class="bdt-section"
+    aria-labelledby="presentation-heading">
+    <h2
+      id="presentation-heading"
+      class="bdt-section__title">
+      Presentation types
+    </h2>
+    <table
+      class="bdt-table"
+      aria-label="Presentation types">
+      <thead>
+        <tr>
+          <th>Popover type</th>
+          <th>Presentation</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Instructional</td>
+          <td>Modal</td>
+          <td>
+            These popovers can auto-trigger after system events (e.g., signup completion) or
+            user-initiated (e.g., tapping 'get to know your safety toolkit' for a tutorial). They're
+            also linkable for multi-step guidance chains.
+          </td>
+        </tr>
+        <tr>
+          <td>Informational</td>
+          <td>Non-modal</td>
+          <td>
+            Informational popovers usually open on demand when the user triggers them. Tapping or
+            clicking on an element, like an icon or a button, reveals the popover.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Modal</h3>
+    <p class="bdt-section__desc">
+      A modal popover blocks the background, allowing interaction solely with its content until
+      dismissed. It includes an overlay to signal the inaccessible background. Use when background
+      content isn't required for the task.
+    </p>
+    <h4 class="pop-h4">Spotlight shapes</h4>
+    <div class="bdt-callout">
+      For guidance on how to use the spotlight, refer to this
+      <a
+        class="pop-link"
+        href="#"
+        >Figma tutorial</a
+      >.
+    </div>
+    <p class="bdt-section__desc">
+      In the context of onboarding, feature tours, walkthroughs, modal popovers can support a
+      spotlight feature to bring focus to the item they point to. The popover supports two types of
+      spotlight shapes:
+    </p>
+    <div
+      class="pop-twocol-cap"
+      aria-hidden="true">
+      <figure class="pop-opt">
+        <div class="pop-phone pop-phone--sm">
+          <div class="pop-tabbar pop-tabbar--top">
+            <span class="pop-tabbar__on">&#128663; Rides</span><span>&#127860; Delivery</span>
+          </div>
+          <div class="pop-phone__body pop-phone__body--dim">
+            <span class="pop-spot pop-spot--row"></span>
+            <div class="pop pop--below pop--plain pop--xs">
+              <span class="pop__pointer"></span><span class="pop__close">&#10005;</span>
+              <div class="pop__head"><p class="pop__h">Toggle between services</p></div>
+              <p class="pop__p">Tap to go anywhere, get anything.</p>
+              <div class="pop__foot">
+                <span class="pop__page">4 of 4</span><span class="pop-btn">Previous</span
+                ><span class="pop-btn pop-btn--dark">Done</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Content row</strong><br /><span class="pop-muted"
+            >Highlight the entire row of the element. Use for smaller components and elements within
+            a component.</span
+          >
+        </figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop-phone pop-phone--sm">
+          <div class="pop-tabbar pop-tabbar--top">
+            <span class="pop-search">&#128269; Where to?</span>
+          </div>
+          <div class="pop-phone__body pop-phone__body--dim">
+            <span class="pop-spot pop-spot--wrap"></span>
+            <div class="pop pop--below pop--plain pop--xs">
+              <span class="pop__pointer"></span><span class="pop__close">&#10005;</span>
+              <div class="pop__head"><p class="pop__h">Enter your destination here</p></div>
+              <p class="pop__p">Tap to get a ride.</p>
+              <div class="pop__foot">
+                <span class="pop__page">1 of 4</span><span class="pop-btn">Previous</span
+                ><span class="pop-btn pop-btn--dark">Next</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Do – Content wrap</strong><br /><span class="pop-muted"
+            >Highlight a specific element that matches the shape of its parent. Use when
+            highlighting a larger module / group of elements on screen.</span
+          >
+        </figcaption>
+      </figure>
+    </div>
+    <h4 class="pop-h4">Element padding</h4>
+    <table
+      class="bdt-table"
+      aria-label="Element padding">
+      <thead>
+        <tr>
+          <th>Shape</th>
+          <th>Padding value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code class="pop-code">contentWrap</code></td>
+          <td>8</td>
+        </tr>
+        <tr>
+          <td><code class="pop-code">contentRow</code></td>
+          <td>0</td>
+        </tr>
+      </tbody>
+    </table>
+    <h4 class="pop-h4">Element corner radius</h4>
+    <p class="bdt-section__desc">
+      The element corner radius can be either of our defined corner radius sizes. We recommend using
+      a size bigger than the parent view. If you don't provide this value, the component will
+      automatically apply a large corner radius (16).
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Element corner radius">
+      <thead>
+        <tr>
+          <th>Original corner radius</th>
+          <th>Spotlight corner radius</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code class="pop-code">xSmall(4)</code></td>
+          <td><code class="pop-code">small(8)</code></td>
+        </tr>
+        <tr>
+          <td><code class="pop-code">small(8)</code></td>
+          <td><code class="pop-code">medium(12)</code></td>
+        </tr>
+        <tr>
+          <td><code class="pop-code">medium(12)</code></td>
+          <td><code class="pop-code">large(16)</code></td>
+        </tr>
+        <tr>
+          <td><code class="pop-code">pill(999)</code></td>
+          <td><code class="pop-code">pill(999)</code></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Non-modal</h3>
+    <p class="bdt-section__desc">
+      To open with a keyboard, hit the <code class="pop-code">Enter</code> or
+      <code class="pop-code">Space</code> keys with the trigger focused. To close, hit
+      <code class="pop-code">Esc</code> or <code class="pop-code">Tab</code> out.
+    </p>
+  </section>
+
+  <!-- Dismissal patterns -->
+  <section
+    class="bdt-section"
+    aria-labelledby="dismissal-heading">
+    <h2
+      id="dismissal-heading"
+      class="bdt-section__title">
+      Dismissal patterns
+    </h2>
+    <div class="bdt-callout bdt-callout--warning">
+      Popover <strong>requires</strong> a dismiss action with a Close icon button or a text button
+      like 'Got it'.<br />Exception: User-triggered Popovers (often informational)
+    </div>
+    <h3 class="bdt-subsection__title">Primary</h3>
+    <div
+      class="pop-trio"
+      aria-hidden="true">
+      <figure class="pop-opt">
+        <div class="pop-spotdemo">
+          <div class="pop pop--plain pop--xs">
+            <span class="pop__close">&#10005;</span>
+            <div class="pop__head"><p class="pop__h">Heading</p></div>
+            <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Close button</strong> (Close from content)<br /><span class="pop-muted"
+            >A user can interact with an explicit close button to dismiss the popover and return to
+            the parent view.</span
+          >
+        </figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop-spotdemo">
+          <div class="pop pop--plain pop--xs">
+            <div class="pop__head"><p class="pop__h">Heading</p></div>
+            <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+            <div class="pop__foot">
+              <span class="pop__page">1 of 3</span><span class="pop-btn">Previous</span
+              ><span class="pop-btn pop-btn--dark">Done</span>
+            </div>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Popover button</strong> (Close from content)<br /><span class="pop-muted"
+            >A user can interacts with a primary button within the popover to acknowledge the
+            message, e.g., 'Got it' or 'Done'</span
+          >
+        </figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop-spotdemo pop-spotdemo--light">
+          <div class="pop pop--plain pop--xs">
+            <div class="pop__head"><p class="pop__h">Heading</p></div>
+            <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Web – Mouse leave</strong><br /><span class="pop-muted"
+            >When a Popover is prompted by hovering on an element, a mouse leave dismisses it</span
+          >
+        </figcaption>
+      </figure>
+    </div>
+    <h3 class="bdt-subsection__title">Secondary / Supplementary</h3>
+    <div class="bdt-callout bdt-callout--warning">
+      An explicit text button or a Close button is required besides the supplemental ESC key and
+      overlay dismissal. Supplemental actions should not be the primary way to dismiss components,
+      as it may not be intuitive to some users.
+    </div>
+    <div
+      class="pop-twocol-cap"
+      aria-hidden="true">
+      <figure class="pop-opt">
+        <div class="pop-spotdemo">
+          <div class="pop pop--plain pop--xs">
+            <div class="pop__head"><p class="pop__h">Heading</p></div>
+            <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+            <div class="pop__foot"><span class="pop-btn pop-btn--dark">Got it</span></div>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Tap on overlay</strong><br /><span class="pop-muted"
+            >A user taps outside of the popover, anywhere on the overlay, to dismiss it</span
+          >
+        </figcaption>
+      </figure>
+      <figure class="pop-opt">
+        <div class="pop-spotdemo pop-spotdemo--light">
+          <div class="pop pop--plain pop--xs">
+            <span class="pop__esc">Esc</span>
+            <div class="pop__head">
+              <p class="pop__h">Heading</p>
+              <span class="pop__close pop__close--inline">&#10005;</span>
+            </div>
+            <p class="pop__p">You can swap out this paragraph instance with any custom content.</p>
+          </div>
+        </div>
+        <figcaption>
+          <strong>Web – Esc key</strong><br /><span class="pop-muted"
+            >A user can press ESC on the keyboard or an ESC gesture for screen readers exit/dismiss
+            the popover</span
+          >
+        </figcaption>
+      </figure>
+    </div>
+    <div class="pop-dodont">
+      <div class="pop-dodont__item">
+        <div class="pop-stage pop-stage--do">
+          <div class="pop-phone pop-phone--sm">
+            <div class="pop-map"></div>
+            <div class="pop pop--plain pop--xs">
+              <div class="pop__head"><p class="pop__h">Tap 'Go' to start</p></div>
+              <p class="pop__p">After you go online, you'll receive a trip request.</p>
+              <div class="pop__foot"><span class="pop-btn pop-btn--dark">Got it</span></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          If there isn't a Close button, there must be a primary or secondary button to dismiss the
+          popover.
+        </p>
+      </div>
+      <div class="pop-dodont__item">
+        <div class="pop-stage pop-stage--dont">
+          <div class="pop-phone pop-phone--sm">
+            <div class="pop-map"></div>
+            <div class="pop pop--plain pop--xs">
+              <div class="pop__head"><p class="pop__h">Tap 'Go' to start</p></div>
+              <p class="pop__p">After you go online, you'll receive a trip request.</p>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">A popover cannot have no button to dismiss.</p>
+      </div>
+    </div>
+    <h3 class="bdt-subsection__title">Multi-step navigation</h3>
+    <p class="bdt-section__desc">
+      In instances where text buttons for dismissal are unavailable, the 'X' button serves as a
+      universal symbol for closing or exiting the popover, providing users with a clear and
+      accessible means to control their interaction.
+    </p>
+    <div
+      class="pop-stage"
+      aria-hidden="true">
+      <div class="pop pop--plain pop--xs">
+        <span class="pop__close">&#10005;</span>
+        <div class="pop__head"><p class="pop__h">Learn more ways to go with Uber</p></div>
+        <p class="pop__p">Discover products for all your needs.</p>
+        <div class="pop__foot">
+          <span class="pop__page">3 of 4</span><span class="pop-btn">Previous</span
+          ><span class="pop-btn pop-btn--dark">Next</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      Since popover is a container its content will wrap to the next line. The popover container
+      itself will only grow taller as the content wraps.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Wrapping">
+      <thead>
+        <tr>
+          <th>Element</th>
+          <th>numberOfLines</th>
+          <th>maxNumberOfLines</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Heading</td>
+          <td>2</td>
+          <td>2</td>
+        </tr>
+        <tr>
+          <td>Text content</td>
+          <td>2</td>
+          <td>3</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <h3 class="bdt-subsection__title">Sizing</h3>
+    <table
+      class="bdt-table"
+      aria-label="Sizing">
+      <thead>
+        <tr>
+          <th>Dimension</th>
+          <th>Narrow viewport (&lt;600px)</th>
+          <th>Wide viewport</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>minWidth</td>
+          <td><code class="pop-code">minViewportWidth(320)-48</code></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>maxWidth</td>
+          <td><code class="pop-code">viewPortWidth-32</code></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>minHeight</td>
+          <td>Intrinsic height</td>
+          <td>Intrinsic height</td>
+        </tr>
+        <tr>
+          <td>maxHeight</td>
+          <td><code class="pop-code">viewPortHeight/2 - safeAreaHeight</code></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <h3 class="bdt-subsection__title">Mobile</h3>
+    <div
+      class="pop-ex-grid"
+      aria-hidden="true">
+      <figure class="pop-ex">
+        <div class="pop-phone pop-phone--sm">
+          <div class="pop-tabbar pop-tabbar--top">
+            <span class="pop-tabbar__on">&#128663; Rides</span><span>&#127860; Delivery</span>
+          </div>
+          <div class="pop-phone__body pop-phone__body--dim">
+            <div class="pop pop--below pop--plain pop--xs">
+              <span class="pop__pointer"></span><span class="pop__close">&#10005;</span>
+              <div class="pop__head"><p class="pop__h">Toggle between services</p></div>
+              <p class="pop__p">Tap to go anywhere, get anything.</p>
+              <div class="pop__foot">
+                <span class="pop__page">4 of 4</span><span class="pop-btn">Previous</span
+                ><span class="pop-btn pop-btn--dark">Done</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="pop-ex__cap">Smart app tour</figcaption>
+      </figure>
+      <figure class="pop-ex">
+        <div class="pop-phone pop-phone--sm">
+          <div class="pop-phone__body">
+            <div class="pop-card-demo">
+              <div class="pop-row"><strong>Tracking your status</strong></div>
+              <div class="pop pop--above pop--plain pop--xs">
+                <div class="pop__head"><p class="pop__h">Tracking your status</p></div>
+                <p class="pop__p">
+                  To keep your Uber Pro status, stay within the January 365 12-up phone. If
+                  eligible, today your call drops.
+                </p>
+                <div class="pop__foot"><span class="pop-btn pop-btn--dark">Next</span></div>
+                <span class="pop__pointer pop__pointer--down"></span>
+              </div>
+              <div class="pop-row">
+                <span class="pop-bad">8% </span><span class="pop-grow pop-muted">Cancellation</span
+                ><span class="pop-ok">96%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="pop-ex__cap">Driving score</figcaption>
+      </figure>
+      <figure class="pop-ex">
+        <div class="pop-phone pop-phone--sm">
+          <div class="pop-phone__body">
+            <p class="pop-h2">Shopping list</p>
+            <div class="pop-li">
+              <span class="pop-thumb"></span
+              ><span class="pop-grow"><strong>Aisle 15, Lunch &amp; Dinner</strong></span>
+            </div>
+            <div class="pop pop--below pop--plain pop--xs">
+              <span class="pop__pointer"></span><span class="pop__close">&#10005;</span>
+              <div class="pop__head"><p class="pop__h">Shop items by aisle</p></div>
+              <p class="pop__p">You can now find items with the in-store location.</p>
+              <div class="pop__foot"><span class="pop-btn pop-btn--dark">Got it</span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="pop-ex__cap">Shopping list</figcaption>
+      </figure>
+      <figure class="pop-ex">
+        <div class="pop-phone pop-phone--sm pop-phone--earn">
+          <div class="pop-map pop-map--heat"></div>
+          <div class="pop pop--plain pop--xs">
+            <div class="pop__head"><p class="pop__h">Looking for surge?</p></div>
+            <p class="pop__p">
+              A surge multiplier when you'll get a surge trip, you'll see an icon at the top right.
+            </p>
+            <div class="pop__foot">
+              <span class="pop__page">3 of 3</span><span class="pop-btn">Previous</span
+              ><span class="pop-btn pop-btn--dark">Done</span>
+            </div>
+          </div>
+          <span class="pop-go">GO</span>
+        </div>
+        <figcaption class="pop-ex__cap">Earner heatmap</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="pop-related">
+      <a
+        class="pop-related__item"
+        routerLink="/bdl/document/data-display/tooltip"
+        >Tooltip</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/placeholder"
+      >&#8592; Placeholder</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/progress-bar"
+      >Progress bar &#8594;</a
+    >
+  </nav>
+</article>

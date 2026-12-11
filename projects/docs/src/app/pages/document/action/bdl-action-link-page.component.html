@@ -1,0 +1,372 @@
+<article class="bdt-page aln">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Action</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Link</h1>
+      <span class="bdt-badge bdt-badge--partial">Partially stable</span>
+    </div>
+    <p class="bdt-lead">A link is text that navigates to another location.</p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="aln-hero" aria-hidden="true">
+    <div class="aln-hero__pattern"></div>
+    <div class="aln-phone aln-hero__phone">
+      <div class="aln-phone__status"><span>9:41</span><span>&#9646;&#9646;&#9646;</span></div>
+      <div class="aln-phone__bar"><span class="aln-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+      <div class="aln-phone__body">
+        <p class="aln-phone__display">Legal</p>
+        <p class="aln-phone__h2">Terms and Conditions for Renewable Memberships</p>
+        <p class="aln-prose">
+          Participation in the Program is subject to these terms and conditions for Renewable Membership and the general
+          <a class="aln-link" href="#">U.S. Terms of Use</a>, <a class="aln-link" href="#">Privacy Policy</a>,
+          <a class="aln-link" href="#">Uber's Community Guidelines</a>, and the
+          <a class="aln-link" href="#">Uber Cash Purchase Agreement</a>, which are incorporated herein (collectively, the
+          "Renewable Membership Terms").
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common Alternative names</h3>
+  <p class="bdt-section__desc">Hyperlink, URL</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">A link is made of text and an underline.</p>
+
+    <div class="aln-anatomy" aria-hidden="true">
+      <span class="aln-anno aln-anno--accent aln-anno--right">Link text<br /><em>(Required)</em></span>
+      <span class="aln-anno__line"></span>
+      <a class="aln-link aln-link--lg" href="#">Link</a>
+      <span class="aln-anno__line"></span>
+      <span class="aln-anno aln-anno--accent">Underline<br /><em>(Required)</em></span>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Use a link to allow users to navigate to a new destination or a different section on a page.
+    </p>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <ul class="bdt-list">
+      <li>Navigate to another page or website.</li>
+      <li>Jump or scroll to a new place on this page (anchor links).</li>
+      <li>Link to emails or phone numbers (can launch an app).</li>
+    </ul>
+  </section>
+
+  <!-- Link versus button -->
+  <section class="bdt-section" aria-labelledby="vs-button-heading">
+    <h2 id="vs-button-heading" class="bdt-section__title">Link versus button?</h2>
+    <p class="bdt-section__desc">
+      There are many, many articles debating the topic. UX movement wrote an <a class="aln-link" href="#">article</a> in 2010
+      with a very polarized but popular view:
+    </p>
+    <blockquote class="aln-quote">Buttons are for actions. Links are for navigation.</blockquote>
+    <p class="bdt-section__desc">While Base mostly aligns with this dichotomy, there are many gray areas.</p>
+    <p class="bdt-section__desc">
+      The boundary between buttons and links is fuzzy because a button may take users to a new page as it performs an action.
+      As well as many menus and navigation components commonly contain buttons. So the answer depends on the context and the
+      surrounding elements. These guidelines may help the boundary more clear:
+    </p>
+
+    <div class="aln-compare">
+      <div class="aln-compare__col">
+        <h3 class="aln-compare__title">Buttons</h3>
+        <ul class="bdt-list">
+          <li>Performs an action, like sending a form, saving, editing
+            <ul class="bdt-list"><li>Opens a dialog, modal, or menu, or changes the content on the page</li></ul>
+          </li>
+          <li>Label text should be concise.
+            <ul class="bdt-list"><li>For example, "Edit"</li></ul>
+          </li>
+          <li>Common in mobile and web contexts</li>
+        </ul>
+      </div>
+      <div class="aln-compare__col">
+        <h3 class="aln-compare__title">Links</h3>
+        <ul class="bdt-list">
+          <li>The link is written as a sentence or as part of a sentence
+            <ul class="bdt-list"><li>For example, "Participation in the Program is subject to these <a class="aln-link" href="#">terms and conditions for Renewable Membership</a>"</li></ul>
+          </li>
+          <li>Redirects to an external site or document</li>
+          <li>Label text can be longer
+            <ul class="bdt-list"><li>For example, "Uber Cash Purchase Agreement"</li></ul>
+          </li>
+          <li>Common in web contexts but less common in mobile</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="aln-dodont">
+      <div class="aln-dodont__item">
+        <div class="aln-stage aln-stage--do">
+          <div class="aln-card aln-card--inline">
+            <p class="aln-row"><span><span class="aln-ic material-symbols-rounded" aria-hidden="true">favorite</span> Favorites</span><span class="aln-btn aln-btn--secondary aln-btn--xs">Edit</span></p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use a button treatment with gray background protection, not a link, to indicate an action.</p>
+      </div>
+      <div class="aln-dodont__item">
+        <div class="aln-stage aln-stage--dont">
+          <div class="aln-card aln-card--inline">
+            <p class="aln-row"><span><span class="aln-ic material-symbols-rounded" aria-hidden="true">favorite</span> Favorites</span><a class="aln-link" href="#">Edit</a></p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use a link treatment for actions.</p>
+      </div>
+    </div>
+
+    <div class="aln-dodont">
+      <div class="aln-dodont__item">
+        <div class="aln-stage aln-stage--do">
+          <div class="aln-card aln-card--sheet">
+            <span class="aln-btn aln-btn--primary aln-btn--block">Save</span>
+            <span class="aln-btn aln-btn--tertiary aln-btn--block">Cancel</span>
+            <span class="aln-grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use a button, instead of a link, for an action like cancelling a task.</p>
+      </div>
+      <div class="aln-dodont__item">
+        <div class="aln-stage aln-stage--dont">
+          <div class="aln-card aln-card--sheet">
+            <span class="aln-btn aln-btn--primary aln-btn--block">Save</span>
+            <p class="aln-cancel-link"><a class="aln-link" href="#">Cancel</a></p>
+            <span class="aln-grabber"></span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use a link treatment for an action like cancelling a task.</p>
+      </div>
+    </div>
+
+    <p class="bdt-section__desc">
+      For accessibility purposes, we must ensure we have the appropriate minimum touch targets in a mobile context for actions
+      we'd like users to take. See also <a class="aln-link" href="#">building with minimum touch targets</a>.
+    </p>
+  </section>
+
+  <!-- Links embedded in a sentence -->
+  <section class="bdt-section" aria-labelledby="embedded-heading">
+    <h2 id="embedded-heading" class="bdt-section__title">Links embedded in a sentence</h2>
+    <p class="bdt-section__desc">
+      Links embedded within sentences can be difficult to translate and challenging for screen reader users to navigate. To
+      make things easier, it may help to place a link or button below a paragraph or link the entire sentence instead of just
+      parts. The order of words in a sentence is specific to the language, so a sentence that works in English and French may
+      not be correct in Chinese or Japanese. Check out <a class="aln-link" href="#">global writing guidelines for syntax</a>
+      too.
+    </p>
+  </section>
+
+  <!-- Figma component how-to -->
+  <section class="bdt-section" aria-labelledby="figma-heading">
+    <h2 id="figma-heading" class="bdt-section__title">Figma component how-to</h2>
+    <h3 class="bdt-subsection__title">Figma text styles</h3>
+    <p class="bdt-section__desc">
+      Any <a class="aln-link" href="#">typography</a> style that is a paragraph or label class can be converted into a link by
+      setting the weight to semibold and underlining it.
+    </p>
+
+    <div class="aln-dodont">
+      <div class="aln-dodont__item">
+        <div class="aln-stage aln-stage--do">
+          <div class="aln-card aln-card--inline">
+            <p class="aln-card__h">Terms and Conditions for Renewable Memberships</p>
+            <p class="aln-prose">
+              Participation in the Program is subject to these terms and conditions for Renewable Membership and the general
+              <a class="aln-link" href="#">U.S. Terms of Use</a>, <a class="aln-link" href="#">Privacy Policy</a>,
+              <a class="aln-link" href="#">Uber's Community Guidelines</a>, and the
+              <a class="aln-link" href="#">Uber Cash Purchase Agreement</a>, which are incorporated herein (collectively, the
+              "Renewable Membership Terms").
+            </p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use semibold weight and an underline to style links.</p>
+      </div>
+      <div class="aln-dodont__item">
+        <div class="aln-stage aln-stage--dont">
+          <div class="aln-card aln-card--inline">
+            <p class="aln-card__h">Terms and Conditions for Renewable Memberships</p>
+            <p class="aln-prose">
+              Participation in the Program is subject to these terms and conditions for Renewable Membership and the general
+              <a class="aln-link aln-link--coloronly" href="#">U.S. Terms of Use</a>,
+              <a class="aln-link aln-link--coloronly" href="#">Privacy Policy</a>,
+              <a class="aln-link aln-link--coloronly" href="#">Uber's Community Guidelines</a>, and the
+              <a class="aln-link aln-link--coloronly" href="#">Uber Cash Purchase Agreement</a>, which are incorporated herein
+              (collectively, the "Renewable Membership Terms").
+            </p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use different styles for links. In this example, color differences alone are not sufficient for accessibility. Adding underlines helps users who may not perceive color and those who are less tech-savvy.</p>
+      </div>
+    </div>
+
+    <p class="bdt-section__desc">
+      For designers in Figma, if you're starting with a paragraph style, you will need to detach the type style to achieve
+      this. This is a known limitation in Figma. <em>*Sad cat*</em>
+    </p>
+
+    <div class="aln-figma" aria-hidden="true">
+      <div class="aln-figma__panel">
+        <div class="aln-figma__row"><span class="aln-figma__aa">Aa</span><span>Paragraph/Medium</span><span class="aln-figma__detach">Detach style</span></div>
+        <div class="aln-figma__controls"><span>T</span><span>+</span></div>
+      </div>
+      <span class="aln-figma__arrow material-symbols-rounded" aria-hidden="true">arrow_downward</span>
+      <div class="aln-figma__panel aln-figma__panel--menu">
+        <ul class="aln-figma__menu">
+          <li>Light</li>
+          <li>Regular</li>
+          <li class="aln-figma__menu-on"><span class="material-symbols-rounded" aria-hidden="true">check</span> Medium</li>
+          <li>Bold</li>
+        </ul>
+        <div class="aln-figma__controls"><span>0</span><span>=</span><span>+</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">
+      Tapping or clicking on a link navigates to a new location or scrolls to a new place on a page. Links to emails and phone
+      numbers can launch an app.
+    </p>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <div class="aln-states" aria-hidden="true">
+      <div class="aln-states__row">
+        <span class="aln-states__chip"><a class="aln-link" href="#">Link</a></span>
+        <div class="aln-states__copy"><strong>Enabled</strong><p>Text and underline: <code class="aln-code">contentPrimary</code>.</p></div>
+      </div>
+      <div class="aln-states__row">
+        <span class="aln-states__chip"><a class="aln-link aln-st--hover" href="#">Link</a></span>
+        <div class="aln-states__copy"><strong>Hover</strong><p>Text and underline: <code class="aln-code">contentSecondary</code>.</p></div>
+      </div>
+      <div class="aln-states__row">
+        <span class="aln-states__chip"><a class="aln-link aln-st--visited" href="#">Link</a></span>
+        <div class="aln-states__copy"><strong>Visited</strong><p>Text and underline: <code class="aln-code">contentSecondary</code>.</p></div>
+      </div>
+      <div class="aln-states__row">
+        <span class="aln-states__chip"><a class="aln-link aln-st--visited aln-st--focus" href="#">Link</a></span>
+        <div class="aln-states__copy"><strong>Focus</strong><p>Text and underline: <code class="aln-code">contentSecondary</code>.<br />Focus outline: <code class="aln-code">2 borderAccent</code>.</p></div>
+      </div>
+      <div class="aln-states__row">
+        <span class="aln-states__chip"><a class="aln-link aln-st--disabled" href="#">Link</a></span>
+        <div class="aln-states__copy"><strong>Disabled</strong><p>Text and underline: <code class="aln-code">contentStateDisabled</code>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <div class="aln-wrap">
+      <div class="aln-wrap__demo">
+        <p class="aln-prose aln-prose--narrow"><a class="aln-link" href="#">A link with super long text that wraps to the next line</a></p>
+      </div>
+      <div class="aln-wrap__copy">
+        <h3 class="bdt-subsection__title">Wrapping</h3>
+        <p class="bdt-section__desc">
+          A link will wrap onto the next line if it does not fit into its parent container by breaking at the last word that
+          fits on the current line.
+        </p>
+      </div>
+    </div>
+    <div class="aln-wrap">
+      <div class="aln-wrap__demo">
+        <p class="aln-prose aln-prose--narrow"><a class="aln-link aln-link--hyphen" href="#">Hippopotomonstrosesquippedaliophobia</a></p>
+      </div>
+      <div class="aln-wrap__copy">
+        <h3 class="bdt-subsection__title">Hyphenating</h3>
+        <p class="bdt-section__desc">Extra long words that take up more space than their container will hyphenate.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <p class="bdt-section__desc">
+      For both narrow and wide viewports, the width of the link is usually the same as its text content. The link will
+      hyphenate when it reaches the width of its container.
+    </p>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <div class="aln-ex-grid" aria-hidden="true">
+      <figure class="aln-ex">
+        <div class="aln-card aln-card--inline">
+          <p class="aln-card__display">There's emergency help if you need it</p>
+          <p class="aln-prose">
+            In an emergency, speed and accuracy are critical. If you call 911 from the Uber app, the app displays your live
+            location and trip details, so you can share them with the emergency dispatcher. And in a
+            <a class="aln-link" href="#">growing number of US cities</a>, this information is automatically provided to the
+            authorities.
+          </p>
+          <p><a class="aln-link" href="#">See how it works</a></p>
+        </div>
+      </figure>
+      <figure class="aln-ex">
+        <div class="aln-card aln-card--dark">
+          <p class="aln-card__h aln-card__h--inv">911 Assistance</p>
+          <p class="aln-prose aln-prose--inv">Here is your current trip information. You can share it with authorities when you call 911.</p>
+          <p class="aln-field aln-field--inv"><span><span class="material-symbols-rounded" aria-hidden="true">directions_car</span> Honda Civic - FXD6172</span></p>
+          <p class="aln-field aln-field--inv"><span><span class="material-symbols-rounded" aria-hidden="true">place</span> 1562 Pablano St.</span></p>
+          <span class="aln-btn aln-btn--danger aln-btn--block"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span> Swipe to call 911</span>
+        </div>
+      </figure>
+    </div>
+
+    <div class="aln-ex aln-ex--single" aria-hidden="true">
+      <div class="aln-card aln-card--cookies">
+        <div class="aln-cookie-art"></div>
+        <div class="aln-card__body">
+          <p class="aln-card__h aln-card__h--row">About cookies on this site <span class="aln-x material-symbols-rounded" aria-hidden="true">close</span></p>
+          <p class="aln-prose">
+            This website uses third-party cookies in order to serve you relevant ads on other websites. Learn more by visiting
+            our <a class="aln-link" href="#">Cookie Policy</a>, or opt out of third-party ad cookies using the button below.
+          </p>
+          <p class="aln-modal-actions"><span class="aln-btn aln-btn--tertiary aln-btn--sm">Opt out</span><span class="aln-btn aln-btn--primary aln-btn--sm">Accept</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="aln-related">
+      <a class="aln-related__item" routerLink="/bdl/document/action/button">Button</a>
+      <a class="aln-related__item" routerLink="/bdl/document/navigation/breadcrumbs">Breadcrumbs</a>
+    </div>
+
+    <h3 class="bdt-subsection__title">References</h3>
+    <ul class="aln-refs">
+      <li><a class="aln-link" href="https://uxmovement.com/buttons/when-to-use-a-button-or-link/">https://uxmovement.com/buttons/when-to-use-a-button-or-link/</a></li>
+      <li><a class="aln-link" href="#">https://uxiu.edu/writings/buttons-vs-links-basic</a></li>
+      <li><a class="aln-link" href="#">https://a11y-101.com/design/button-vs-link</a></li>
+      <li><a class="aln-link" href="#">https://usabilityyale.edu/web-accessibility/articles/links#link-text</a></li>
+    </ul>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/action/button-group">&#8592; Button group</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/action/sliding-button">Sliding button &#8594;</a>
+  </nav>
+
+</article>

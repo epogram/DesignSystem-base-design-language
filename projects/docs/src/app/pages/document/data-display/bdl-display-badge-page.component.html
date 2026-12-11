@@ -1,0 +1,1463 @@
+<article class="bdt-page bdg">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Badge</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      The Badge component includes two distinct types: Notification badge and Hint badge. Each type
+      serves a different purpose. Do not use them interchangeably.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="bdg-hero"
+    aria-hidden="true">
+    <div class="bdg-hero__pattern"></div>
+    <div class="bdg-card bdg-hero__card">
+      <div class="bdg-li">
+        <span class="bdg-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >mail</span
+          ></span
+        ><span class="bdg-grow"><strong>Messages</strong></span
+        ><span class="bdg-nb bdg-nb--accent">1</span>
+      </div>
+      <div class="bdg-li">
+        <span class="bdg-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >local_offer</span
+          ></span
+        ><span class="bdg-grow"
+          ><strong>Promotions</strong><br /><span class="bdg-muted"
+            >You have 1 available</span
+          ></span
+        ><span class="bdg-chev">&#8250;</span>
+      </div>
+      <div class="bdg-li">
+        <span class="bdg-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >account_balance_wallet</span
+          ></span
+        ><span class="bdg-grow"
+          ><strong>Unlock $20 in Uber Cash</strong><br /><span class="bdg-muted"
+            >Finish 4 orders by Nov 23</span
+          ></span
+        ><span class="bdg-chev">&#8250;</span>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <table
+    class="bdt-table"
+    aria-label="Common alternative names">
+    <thead>
+      <tr>
+        <th>Canonical name</th>
+        <th>Also know as</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Notification badge</td>
+        <td>Circle badge, numeric badge, count badge, alert badge</td>
+      </tr>
+      <tr>
+        <td>Hint badge</td>
+        <td>Dot badge, status dot</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Overview -->
+  <section
+    class="bdt-section"
+    aria-labelledby="overview-heading">
+    <h2
+      id="overview-heading"
+      class="bdt-section__title">
+      Overview
+    </h2>
+    <p class="bdt-section__desc">
+      There are two types of badge: <strong>Notification badge</strong> and
+      <strong>Hint badge</strong>.
+    </p>
+    <div class="bdg-defs">
+      <div class="bdg-def">
+        <div class="bdg-def__art">
+          <span class="bdg-ic bdg-ic--lg"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >shopping_cart</span
+            ></span
+          ><span class="bdg-nb bdg-nb--accent bdg-def__nb">99+</span>
+        </div>
+        <div>
+          <strong>Notification badge</strong>
+          <p class="bdt-section__desc">
+            A small circular indicator that overlays a UI element to signal that something needs the
+            user's attention. It is action oriented and typically represents new or pending items
+            such as unread messages, items in a cart, or approvals to review and may include a count
+            or icon.
+          </p>
+        </div>
+      </div>
+      <div class="bdg-def">
+        <div class="bdg-def__art">
+          <span class="bdg-circle bdg-circle--photo"></span
+          ><span class="bdg-hb bdg-hb--accent bdg-def__hb"></span>
+        </div>
+        <div>
+          <strong>Hint badge</strong>
+          <p class="bdt-section__desc">
+            A small dot that overlays a UI element to signal that something has changed or is new.
+            Unlike notification badge, it carries no number or icon –the dot itself is the signal.
+            Use it when an update has occurred but the exact count doesn't matter, such as unread
+            messages or an active status.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Platform names</h3>
+    <table
+      class="bdt-table"
+      aria-label="Platform names">
+      <thead>
+        <tr>
+          <th>Environment</th>
+          <th>Notification badge</th>
+          <th>Hint badge</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>iOS</td>
+          <td>NotificationBadge</td>
+          <td>HintBadge</td>
+        </tr>
+        <tr>
+          <td>Android</td>
+          <td>BaseNotification</td>
+          <td>BaseDotNotification</td>
+        </tr>
+        <tr>
+          <td>React</td>
+          <td>NotificationCircle</td>
+          <td>HintDot</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+
+    <h3 class="bdt-subsection__title">Notification badge</h3>
+    <div
+      class="bdg-stage"
+      aria-hidden="true">
+      <div class="bdg-anatomy">
+        <figure class="bdg-anatomy__item">
+          <span class="bdg-anno bdg-anno--l">Number<br /><span>Required</span></span>
+          <span class="bdg-anno bdg-anno--r">Container<br /><span>Required</span></span>
+          <span class="bdg-nb bdg-nb--xl bdg-nb--ghost">2</span>
+        </figure>
+        <figure class="bdg-anatomy__item">
+          <span class="bdg-anno bdg-anno--l">Icon<br /><span>Required</span></span>
+          <span class="bdg-anno bdg-anno--r">Container<br /><span>Required</span></span>
+          <span class="bdg-nb bdg-nb--xl bdg-nb--ghost">&#9829;</span>
+        </figure>
+      </div>
+    </div>
+    <p class="bdg-note">Anatomy is enlarged for demonstration.</p>
+    <table
+      class="bdt-table"
+      aria-label="Notification badge anatomy">
+      <tbody>
+        <tr>
+          <td>Container</td>
+          <td>
+            The circular shape that holds all badge content. Notification badge comes in two sizes:
+            small and medium.
+          </td>
+        </tr>
+        <tr>
+          <td>Label</td>
+          <td>
+            The number or capped string displayed inside the container. When the count exceeds 99,
+            the label displays as "99+"
+          </td>
+        </tr>
+        <tr>
+          <td>Icon</td>
+          <td>
+            A filled icon displayed inside the container instead of a label. Use this when the badge
+            represents a role or status rather than a count.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <div
+      class="bdg-stage"
+      aria-hidden="true">
+      <span class="bdg-nb bdg-nb--accent">2</span><span class="bdg-nb bdg-nb--accent">99+</span
+      ><span class="bdg-nb bdg-nb--accent bdg-nb--icon">&#9829;</span>
+    </div>
+    <table
+      class="bdt-table"
+      aria-label="Supported content type">
+      <thead>
+        <tr>
+          <th>Supported content type</th>
+          <th>Supported</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Number (count)</td>
+          <td>Yes</td>
+        </tr>
+        <tr>
+          <td>Capped string ("99+")</td>
+          <td>Yes</td>
+        </tr>
+        <tr>
+          <td>Filled icon</td>
+          <td>Yes</td>
+        </tr>
+        <tr>
+          <td>Custom content*</td>
+          <td>No</td>
+        </tr>
+        <tr>
+          <td>Outlined icon*</td>
+          <td>No</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="bdt-callout bdt-callout--warning">
+      <strong>*React web implementations</strong> may technically allow unsupported content to be
+      passed, but it will not be supported or guaranteed to render as expected.
+    </div>
+    <div
+      class="bdg-stage bdg-stage--rows"
+      aria-hidden="true">
+      <div class="bdg-sizerow">
+        <code class="bdg-code">small</code><code class="bdg-code">16x</code
+        ><span class="bdg-nb bdg-nb--accent">2</span><span class="bdg-nb bdg-nb--accent">99+</span
+        ><span class="bdg-nb bdg-nb--accent bdg-nb--icon">&#9829;</span>
+      </div>
+      <div class="bdg-sizerow">
+        <code class="bdg-code">medium</code><code class="bdg-code">20x</code
+        ><span class="bdg-nb bdg-nb--md bdg-nb--accent">2</span
+        ><span class="bdg-nb bdg-nb--md bdg-nb--accent">99+</span
+        ><span class="bdg-nb bdg-nb--md bdg-nb--accent bdg-nb--icon">&#9829;</span>
+      </div>
+    </div>
+    <table
+      class="bdt-table"
+      aria-label="Notification badge sizes">
+      <thead>
+        <tr>
+          <th>Size reference</th>
+          <th>Container size</th>
+          <th>Icon size</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Small</td>
+          <td>16x16</td>
+          <td>10</td>
+        </tr>
+        <tr>
+          <td>Medium</td>
+          <td>20x20</td>
+          <td>12</td>
+        </tr>
+      </tbody>
+    </table>
+    <h4 class="bdg-h4">Layout constraints</h4>
+    <p class="bdt-section__desc">
+      The notification badge container hugs its content. It does not support fixed-width behavior.
+      Do not stretch the container to fill the layout it is placed in.
+    </p>
+
+    <h3 class="bdt-subsection__title">Hint badge</h3>
+    <div
+      class="bdg-stage"
+      aria-hidden="true">
+      <figure class="bdg-anatomy__item">
+        <span class="bdg-anno bdg-anno--l">Dot<br /><span>Required</span></span>
+        <span class="bdg-anno bdg-anno--r"
+          >Outline<br /><span>Recommended, must match background color</span></span
+        >
+        <span class="bdg-hb bdg-hb--xl bdg-hb--accent"></span>
+      </figure>
+    </div>
+    <p class="bdg-note">Anatomy is enlarged for demonstration.</p>
+    <table
+      class="bdt-table"
+      aria-label="Hint badge anatomy">
+      <tbody>
+        <tr>
+          <td>Container</td>
+          <td>The circular dot. Fixed size. No label or icon — the dot itself is the signal.</td>
+        </tr>
+      </tbody>
+    </table>
+    <table
+      class="bdt-table"
+      aria-label="Hint badge supported content">
+      <thead>
+        <tr>
+          <th>Supported content type</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>The hint badge contains no configurable content. It is a dot only</td>
+        </tr>
+      </tbody>
+    </table>
+    <h4 class="bdg-h4">Layout constraints</h4>
+    <div
+      class="bdg-stage"
+      aria-hidden="true">
+      <div class="bdg-sizerow">
+        <code class="bdg-code">8x</code><span class="bdg-hb bdg-hb--accent"></span>
+      </div>
+      <div class="bdg-sizerow"><code class="bdg-code">8x</code></div>
+    </div>
+    <p class="bdt-section__desc">
+      The hint badge container is fixed size (8x8) and does not grow or shrink.
+      <strong>Do not stretch or resize it.</strong>
+    </p>
+  </section>
+
+  <!-- Variants -->
+  <section
+    class="bdt-section"
+    aria-labelledby="variants-heading">
+    <h2
+      id="variants-heading"
+      class="bdt-section__title">
+      Variants
+    </h2>
+
+    <h3 class="bdt-subsection__title">Notification badge</h3>
+    <h4 class="bdg-h4">Types</h4>
+    <div
+      class="bdg-twocol"
+      aria-hidden="true">
+      <div class="bdg-phone bdg-phone--ex">
+        <div class="bdg-phone__status">
+          <span>9:41</span
+          ><span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >schedule</span
+            >
+            &#9926; &#9737;</span
+          >
+        </div>
+        <div class="bdg-phone__body">
+          <span class="bdg-back">&#8592;</span>
+          <p class="bdg-card__h">Favorites</p>
+          <div class="bdg-li bdg-li--line">
+            <span class="bdg-circle bdg-circle--photo"
+              ><span class="bdg-hb bdg-hb--positive bdg-hb--br"></span></span
+            ><span class="bdg-grow"
+              ><strong>Avery</strong><br /><span class="bdg-muted"
+                >Avery is a verified Platinum driver for providing outstanding service to their
+                riders.</span
+              ></span
+            ><span class="bdg-chev">&#8250;</span>
+          </div>
+          <div class="bdg-li bdg-li--line">
+            <span class="bdg-circle bdg-circle--photo"
+              ><span class="bdg-hb bdg-hb--positive bdg-hb--br"></span></span
+            ><span class="bdg-grow"
+              ><strong>Reina</strong><br /><span class="bdg-muted"
+                >Reina is a Diamond driver for providing outstanding service.</span
+              ></span
+            ><span class="bdg-chev">&#8250;</span>
+          </div>
+          <div class="bdg-li bdg-li--line">
+            <span class="bdg-circle bdg-circle--photo"
+              ><span class="bdg-hb bdg-hb--positive bdg-hb--br"></span></span
+            ><span class="bdg-grow"
+              ><strong>Gabby</strong><br /><span class="bdg-muted"
+                >Gabby is a verified Gold driver for providing outstanding service.</span
+              ></span
+            ><span class="bdg-chev">&#8250;</span>
+          </div>
+          <div class="bdg-tabbar">
+            <span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >home</span
+              ><br />Home</span
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >search</span
+              ><br />Search</span
+            ><span class="bdg-tabbar__b"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >mail</span
+              ><span class="bdg-nb bdg-nb--negative bdg-nb--abs">1</span><br />Inbox</span
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >person</span
+              ><br />Account</span
+            >
+          </div>
+        </div>
+      </div>
+      <div class="bdg-types">
+        <p><strong>Notification badge types</strong></p>
+        <p>
+          <strong>Count</strong> <em>(Recommended)</em><br /><span class="bdt-section__desc"
+            >Displays a number or capped value. Use when the information is quantifiable, such as
+            unread messages, pending actions, or cart items.</span
+          >
+        </p>
+        <p>
+          <strong>Icon</strong> <em>(Recommended)</em><br /><span class="bdt-section__desc"
+            >Displays a filled icon without no number. Use when the badge represents a type of
+            notification or alert but does not need quantification.</span
+          >
+        </p>
+      </div>
+    </div>
+
+    <h4 class="bdg-h4">Size</h4>
+    <div
+      class="bdg-twocol-cap"
+      aria-hidden="true">
+      <figure class="bdg-opt">
+        <div class="bdg-tabbar bdg-tabbar--card">
+          <span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >home</span
+            ><br />Label</span
+          ><span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >dashboard</span
+            ><br />Services</span
+          ><span class="bdg-tabbar__b"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >schedule</span
+            ><span class="bdg-nb bdg-nb--negative bdg-nb--abs">2</span><br />Activity</span
+          ><span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >person</span
+            ><br />Account</span
+          >
+        </div>
+        <figcaption>
+          <strong>Small</strong> Use inside dense or compact UI elements such as navigation tabs or
+          icon-only buttons.
+        </figcaption>
+      </figure>
+      <figure class="bdg-opt">
+        <div class="bdg-li bdg-li--card">
+          <span class="bdg-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >mail</span
+            ></span
+          ><span class="bdg-grow"><strong>Messsages</strong></span
+          ><span class="bdg-nb bdg-nb--md bdg-nb--accent bdg-nb--icon">&#9829;</span>
+        </div>
+        <figcaption>
+          <strong>Medium</strong> Use when the badge needs to be more visually prominent or when the
+          parent element is larger.
+        </figcaption>
+      </figure>
+    </div>
+    <div class="bdt-callout">
+      <strong>The notification badge has no minimum tap target of its own.</strong> Always attach it
+      to a parent element with a tap target of at least 44 or click target of 28.
+    </div>
+
+    <h4 class="bdg-h4">Color</h4>
+    <p class="bdt-section__desc">
+      Use color to communicate the type of information — <strong>not for decoration</strong>. *The
+      only five colors are approved for usage.
+    </p>
+    <div class="bdt-callout bdt-callout--warning">
+      Custom colors are not supported for notification badge. Use only the five colors.
+      <strong
+        >*React web has a color variant called <code class="bdg-code">primary</code> that is
+        deprecated. Do not use.</strong
+      >
+    </div>
+    <div
+      class="bdg-stage bdg-stage--rows bdg-colorlist"
+      aria-hidden="true">
+      <div class="bdg-sizerow">
+        <span class="bdg-colorlist__lbl">Accent</span><span class="bdg-nb bdg-nb--accent">2</span>
+      </div>
+      <div class="bdg-sizerow">
+        <span class="bdg-colorlist__lbl">Positive</span
+        ><span class="bdg-nb bdg-nb--positive">2</span>
+      </div>
+      <div class="bdg-sizerow">
+        <span class="bdg-colorlist__lbl">Warning</span><span class="bdg-nb bdg-nb--warning">2</span>
+      </div>
+      <div class="bdg-sizerow">
+        <span class="bdg-colorlist__lbl">Negative</span
+        ><span class="bdg-nb bdg-nb--negative">2</span>
+      </div>
+      <div class="bdg-sizerow">
+        <span class="bdg-colorlist__lbl">OnBrand</span><span class="bdg-nb bdg-nb--onbrand">2</span>
+      </div>
+    </div>
+    <table
+      class="bdt-table"
+      aria-label="Notification badge color">
+      <thead>
+        <tr>
+          <th>Color</th>
+          <th>When to use</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Accent (recommended for most contexts)</td>
+          <td>New activity or general notifications with no specific urgency</td>
+        </tr>
+        <tr>
+          <td>Success</td>
+          <td>Positive or completed states -order confirmed, payment received</td>
+        </tr>
+        <tr>
+          <td>Warning</td>
+          <td>Caution -something needs attention before it fails or expire</td>
+        </tr>
+        <tr>
+          <td>Error</td>
+          <td>Failed state - action failed, account issue required resolution</td>
+        </tr>
+        <tr>
+          <td>onBrand</td>
+          <td>Placed on brand-color surfaces such as a branded header or primary button</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Hint badge</h3>
+    <h4 class="bdg-h4">Size</h4>
+    <div
+      class="bdg-twocol"
+      aria-hidden="true">
+      <div class="bdg-phone bdg-phone--ex">
+        <div class="bdg-phone__status">
+          <span>9:41</span
+          ><span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >schedule</span
+            >
+            &#9926; &#9737;</span
+          >
+        </div>
+        <div class="bdg-phone__body">
+          <span class="bdg-back">&#8592;</span>
+          <p class="bdg-card__h">Messages</p>
+          <p class="bdg-muted">You have 2 unread messages</p>
+          <div class="bdg-li bdg-li--line">
+            <span class="bdg-grow"
+              ><strong>Privacy notice update</strong><br /><span class="bdg-muted"
+                >Updates the notice go into effect on Oct 1</span
+              ></span
+            ><span class="bdg-hb bdg-hb--accent"></span>
+          </div>
+          <div class="bdg-li bdg-li--line">
+            <span class="bdg-grow"
+              ><strong>Big event coming?</strong><br /><span class="bdg-muted"
+                >Reserve a ride in advance and never be late...</span
+              ></span
+            ><span class="bdg-hb bdg-hb--accent"></span>
+          </div>
+          <div class="bdg-li bdg-li--line">
+            <span class="bdg-grow"
+              ><strong>Go green</strong><br /><span class="bdg-muted"
+                >Request Uber Green in select cities on your next trip...</span
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+      <div class="bdg-types">
+        <p><strong>Size</strong></p>
+        <p class="bdt-section__desc">
+          The hint badge has one size. The parent component determines the tap target.
+          <strong>Always attach the badge to an element with a tap target of at least 44.</strong>
+        </p>
+      </div>
+    </div>
+
+    <h4 class="bdg-h4">Color</h4>
+    <p class="bdt-section__desc">
+      Use color to communicate the type of update – not for decoration.
+    </p>
+    <div class="bdt-callout bdt-callout--warning">
+      Custom colors are not supported on hint badge. Use only the five colors.
+      <strong
+        >*React web has a color variant called <code class="bdg-code">primary</code> that is
+        deprecated. Do not use.</strong
+      >
+    </div>
+    <div
+      class="bdg-stage bdg-stage--rows bdg-colorlist"
+      aria-hidden="true">
+      <div class="bdg-sizerow">
+        <span class="bdg-colorlist__lbl">Accent</span><span class="bdg-hb bdg-hb--accent"></span>
+      </div>
+      <div class="bdg-sizerow">
+        <span class="bdg-colorlist__lbl">Positive</span
+        ><span class="bdg-hb bdg-hb--positive"></span>
+      </div>
+      <div class="bdg-sizerow">
+        <span class="bdg-colorlist__lbl">Warning</span><span class="bdg-hb bdg-hb--warning"></span>
+      </div>
+      <div class="bdg-sizerow">
+        <span class="bdg-colorlist__lbl">Negative</span
+        ><span class="bdg-hb bdg-hb--negative"></span>
+      </div>
+      <div class="bdg-sizerow">
+        <span class="bdg-colorlist__lbl">OnBrand</span><span class="bdg-hb bdg-hb--onbrand"></span>
+      </div>
+    </div>
+    <table
+      class="bdt-table"
+      aria-label="Hint badge color">
+      <thead>
+        <tr>
+          <th>Color</th>
+          <th>When to use</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Accent (recommended for most contexts)</td>
+          <td>New or unread content — new messages, new features available</td>
+        </tr>
+        <tr>
+          <td>Success</td>
+          <td>Active or available status — user is online</td>
+        </tr>
+        <tr>
+          <td>Warning</td>
+          <td>Cautionary status – attention may be needed</td>
+        </tr>
+        <tr>
+          <td>Error</td>
+          <td>Alert – something is wrong and needs resolution</td>
+        </tr>
+        <tr>
+          <td>onBrand</td>
+          <td>Placed on brand-color surfaces</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+
+    <h3 class="bdt-subsection__title">Notification badge</h3>
+    <p class="bdt-section__desc">
+      Use a notification badge when users need clear, actionable information like a specific number
+      of pending items.
+    </p>
+    <h4 class="bdg-h4">Badge must be attached to a parent element</h4>
+    <div class="bdg-dodont">
+      <div class="bdg-dodont__item">
+        <div class="bdg-stage bdg-stage--do">
+          <span class="bdg-circle bdg-circle--lg bdg-c-blue"
+            ><span class="bdg-ic bdg-ic--lg"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >person</span
+              ></span
+            ><span class="bdg-nb bdg-nb--accent bdg-nb--abs">99+</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Attach notification badge to a parent element like Tab, Avatar, or ListItem. The parent
+          provides the tap target and context.
+        </p>
+      </div>
+      <div class="bdg-dodont__item">
+        <div class="bdg-stage bdg-stage--dont">
+          <span class="bdg-nb bdg-nb--negative bdg-nb--solo">99+</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          A standalone notification badge lacks a sufficient touch target and accessible context, so
+          it should be paired with an interactive element.
+        </p>
+      </div>
+    </div>
+    <h4 class="bdg-h4">Hide badge for zero count</h4>
+    <div class="bdg-dodont">
+      <div class="bdg-dodont__item">
+        <div class="bdg-stage bdg-stage--do">
+          <div class="bdg-tabbar bdg-tabbar--card">
+            <span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >home</span
+              ><br />Label</span
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >dashboard</span
+              ><br />Services</span
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >schedule</span
+              ><br />Activity</span
+            >
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Hide notification badge when the count is 0 or null. No badge is the correct zero state.
+        </p>
+      </div>
+      <div class="bdg-dodont__item">
+        <div class="bdg-stage bdg-stage--dont">
+          <div class="bdg-tabbar bdg-tabbar--card">
+            <span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >home</span
+              ><br />Label</span
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >dashboard</span
+              ><br />Services</span
+            ><span class="bdg-tabbar__b"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >schedule</span
+              ><span class="bdg-nb bdg-nb--negative bdg-nb--abs">0</span><br />Activity</span
+            >
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">Avoid showing a badge with a count of 0.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Hint badge</h3>
+    <p class="bdt-section__desc">
+      Use a hint badge as a subtle signal that something has changed, without emphasizing quantity.
+    </p>
+    <h4 class="bdg-h4">Hint badges for status indicators</h4>
+    <div class="bdg-dodont">
+      <div class="bdg-dodont__item">
+        <div class="bdg-stage bdg-stage--do">
+          <div class="bdg-phone bdg-phone--ex">
+            <div class="bdg-phone__body">
+              <div class="bdg-li">
+                <span class="bdg-back">&#8592;</span
+                ><span class="bdg-grow"><strong>Jenny</strong></span
+                ><span class="bdg-ic"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >call</span
+                  ></span
+                >
+              </div>
+              <div class="bdg-li">
+                <span class="bdg-circle bdg-circle--photo"
+                  ><span class="bdg-hb bdg-hb--positive bdg-hb--br"></span></span
+                ><span class="bdg-bubble">No I can meet you</span>
+              </div>
+              <div class="bdg-chips">
+                <span class="bdg-chip">I have arrived</span
+                ><span class="bdg-chip">Stuck in traffic</span
+                ><span class="bdg-chip">On my way</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Use hint badge to indicate status: online, offline, or unread when the presence of the
+          signal matters more than a count.
+        </p>
+      </div>
+      <div class="bdg-dodont__item">
+        <div class="bdg-stage bdg-stage--dont">
+          <div class="bdg-phone bdg-phone--ex">
+            <div class="bdg-phone__body">
+              <div class="bdg-li">
+                <span class="bdg-search"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >search</span
+                  >
+                  Search for "pizza"</span
+                ><span class="bdg-ic"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >shopping_cart</span
+                  ><span class="bdg-nb bdg-nb--negative bdg-nb--abs">2</span></span
+                >
+              </div>
+              <div class="bdg-trio">
+                <span class="bdg-tile">&#127829; Pizza</span
+                ><span class="bdg-tile">&#127828; Burger</span
+                ><span class="bdg-tile"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >restaurant</span
+                  >
+                  Healthy</span
+                >
+              </div>
+              <div class="bdg-img"></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Avoid using hint badge when the quantity matters to the user. Use NotificationBadge with
+          the count type instead.
+        </p>
+      </div>
+    </div>
+    <h4 class="bdg-h4">Manage badge dismissal logic</h4>
+    <div class="bdg-dodont">
+      <div class="bdg-dodont__item">
+        <div class="bdg-stage bdg-stage--do">
+          <div class="bdg-card bdg-card--inline">
+            <p class="bdg-card__h bdg-card__h--sm">Go anywhere</p>
+            <div class="bdg-trio bdg-trio--3">
+              <span class="bdg-tile"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >directions_car</span
+                >
+                Ride<span class="bdg-hb bdg-hb--accent bdg-hb--tr"></span></span
+              ><span class="bdg-tile"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >schedule</span
+                >
+                Hourly<span class="bdg-hb bdg-hb--accent bdg-hb--tr"></span></span
+              ><span class="bdg-tile"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >hotel</span
+                >
+                Hotels<span class="bdg-hb bdg-hb--accent bdg-hb--tr"></span></span
+              ><span class="bdg-tile"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >event</span
+                >
+                Reserve</span
+              ><span class="bdg-tile"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >elderly</span
+                >
+                Seniors</span
+              ><span class="bdg-tile"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >two_wheeler</span
+                >
+                2-Wheels</span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Define a dismissal condition before shipping a feature with a badge –a time limit or a
+          user action such as visiting the feature once.
+        </p>
+      </div>
+      <div class="bdg-dodont__item">
+        <div class="bdg-stage bdg-stage--dont">
+          <div class="bdg-card bdg-card--inline">
+            <p class="bdg-card__h bdg-card__h--sm">Inbox</p>
+            <p class="bdg-muted">You have 0 unread messages</p>
+            <div class="bdg-li bdg-li--line">
+              <span class="bdg-circle bdg-circle--photo"></span
+              ><span class="bdg-grow"
+                ><strong>Louis</strong><br /><span class="bdg-muted"
+                  >Departure from the Mission · Jun 2</span
+                ></span
+              ><span class="bdg-hb bdg-hb--accent"></span>
+            </div>
+            <div class="bdg-li bdg-li--line">
+              <span class="bdg-circle bdg-circle--photo"></span
+              ><span class="bdg-grow"
+                ><strong>Linda</strong><br /><span class="bdg-muted"
+                  >I'm arriving early 10:30 ETA · May 20</span
+                ></span
+              ><span class="bdg-hb bdg-hb--accent"></span>
+            </div>
+            <div class="bdg-li bdg-li--line">
+              <span class="bdg-circle bdg-circle--photo"></span
+              ><span class="bdg-grow"
+                ><strong>Zach</strong><br /><span class="bdg-muted"
+                  >I'm around the corner of 7th Street · May 18</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't leave a badge indefinitely. The badge component does not manage dismissal logic –the
+          feature team is responsible for defining when it disappears.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior and interaction -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior and interaction
+    </h2>
+    <h3 class="bdt-subsection__title">Supported states</h3>
+    <table
+      class="bdt-table"
+      aria-label="Supported states">
+      <thead>
+        <tr>
+          <th>State</th>
+          <th>Notification badge</th>
+          <th>Hint badge</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Default</td>
+          <td>Visible with configured color and value</td>
+          <td>Visible with configured color</td>
+        </tr>
+        <tr>
+          <td>Disabled</td>
+          <td>Hidden. Do not show on a disabled parent element</td>
+          <td>Hidden. Do not show on a disabled parent element</td>
+        </tr>
+        <tr>
+          <td>Loading</td>
+          <td>Not applicable</td>
+          <td>Not applicable</td>
+        </tr>
+      </tbody>
+    </table>
+    <h3 class="bdt-subsection__title">User interactions</h3>
+    <p class="bdt-section__desc">
+      Neither notification badge and hint badge is interaction on its own.
+      <strong
+        >The badge has no tap behavior –interaction happens through the parent element.</strong
+      >
+    </p>
+    <div class="bdt-callout bdt-callout--warning">
+      <strong>Do not attach a tap handler to the badge. Attach it to the parent.</strong> The badge
+      updates in response to the parent interaction, not to a direct tap/click on the badge itself.
+    </div>
+
+    <h3 class="bdt-subsection__title">Edge cases</h3>
+    <h4 class="bdg-h4">Notification badge</h4>
+    <table
+      class="bdt-table"
+      aria-label="Notification badge edge cases">
+      <tbody>
+        <tr>
+          <td>Count is 0</td>
+          <td>Hide the badge. Do not show a badge with a count of zero.</td>
+        </tr>
+        <tr>
+          <td>Count is null or undefined</td>
+          <td>Hide the badge. Treat null as zero.</td>
+        </tr>
+        <tr>
+          <td>Count exceeds 99</td>
+          <td>Display "99+" as a string. Do not pass a raw integer above 99.</td>
+        </tr>
+        <tr>
+          <td>Count increases rapidly</td>
+          <td>Cap at "99+" or switch to HintBadge.</td>
+        </tr>
+        <tr>
+          <td>Icon name is invalid</td>
+          <td>Badge renders an empty container. Validate icon names before passing them.</td>
+        </tr>
+        <tr>
+          <td>Count is 2 or more digits</td>
+          <td>
+            The badge container transitions from a circle to a pill shape automatically to
+            accommodate the wider label.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <h4 class="bdg-h4">Hint badge</h4>
+    <table
+      class="bdt-table"
+      aria-label="Hint badge edge cases">
+      <tbody>
+        <tr>
+          <td>Status is unknown or loading</td>
+          <td>Hide the badge. Do not show the dot until the status is confirmed.</td>
+        </tr>
+        <tr>
+          <td>No dismissal condition defined</td>
+          <td>
+            The badge persists indefinitely. Always define a dismissal condition before shipping –a
+            user action or a time limit set by the feature team.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Dynamic behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="dynamic-heading">
+    <h2
+      id="dynamic-heading"
+      class="bdt-section__title">
+      Dynamic behavior
+    </h2>
+    <p class="bdt-section__desc">Both badge types respond to live data.</p>
+
+    <h3 class="bdt-subsection__title">Notification badge</h3>
+    <p class="bdt-section__desc">Define when the badge count increments and decrements.</p>
+    <div
+      class="bdg-twocol"
+      aria-hidden="true">
+      <div class="bdg-phone bdg-phone--ex">
+        <div class="bdg-phone__body">
+          <p class="bdg-card__h bdg-card__h--sm">Keep track</p>
+          <div class="bdg-li bdg-li--line">
+            <span class="bdg-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >mail</span
+              ></span
+            ><span class="bdg-grow"><strong>Messages</strong></span
+            ><span class="bdg-nb bdg-nb--md bdg-nb--accent">17</span>
+          </div>
+          <div class="bdg-li bdg-li--line">
+            <span class="bdg-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >local_offer</span
+              ></span
+            ><span class="bdg-grow"
+              ><strong>Promotions</strong><br /><span class="bdg-muted"
+                >You have 3 available</span
+              ></span
+            ><span class="bdg-chev">&#8250;</span>
+          </div>
+          <div class="bdg-li bdg-li--line">
+            <span class="bdg-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >account_balance_wallet</span
+              ></span
+            ><span class="bdg-grow"
+              ><strong>Unlock $20 in Uber Cash</strong><br /><span class="bdg-muted"
+                >Finish 4 orders by Nov 23</span
+              ></span
+            ><span class="bdg-chev">&#8250;</span>
+          </div>
+          <div class="bdg-tabbar">
+            <span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >home</span
+              ><br />Home</span
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >dashboard</span
+              ><br />Services</span
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >schedule</span
+              ><br />Activity</span
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >person</span
+              ><br />Account</span
+            >
+          </div>
+        </div>
+      </div>
+      <div class="bdg-types">
+        <p><strong>Messages</strong></p>
+        <p class="bdt-section__desc">
+          Messaging surfaces count decrements as messages are read. Badge disappears when count
+          reaches zero.
+        </p>
+      </div>
+    </div>
+    <div
+      class="bdg-twocol"
+      aria-hidden="true">
+      <div class="bdg-phone bdg-phone--ex">
+        <div class="bdg-phone__status">
+          <span>9:41</span
+          ><span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >schedule</span
+            >
+            &#9926; &#9737;</span
+          >
+        </div>
+        <div class="bdg-phone__body">
+          <div class="bdg-li">
+            <span class="bdg-grow"><strong>1009 N 42nd St &#9662;</strong></span
+            ><span class="bdg-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >notifications</span
+              ></span
+            ><span class="bdg-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >shopping_cart</span
+              ><span class="bdg-nb bdg-nb--negative bdg-nb--abs">5</span></span
+            >
+          </div>
+          <div class="bdg-li">
+            <span class="bdg-search"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >search</span
+              >
+              Search for "pizza"</span
+            >
+          </div>
+          <div class="bdg-trio">
+            <span class="bdg-tile">&#127829; Pizza</span
+            ><span class="bdg-tile">&#127828; Burger</span
+            ><span class="bdg-tile"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >restaurant</span
+              >
+              Healthy</span
+            ><span class="bdg-tile"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >shopping_cart</span
+              >
+              Grocery</span
+            >
+          </div>
+          <p class="bdg-card__label">Featured on Uber Eats</p>
+        </div>
+      </div>
+      <div class="bdg-types">
+        <p><strong>Shopping cart</strong></p>
+        <p class="bdt-section__desc">
+          Count updates as items are added or removed. Badge disappears when the cart is empty.
+        </p>
+      </div>
+    </div>
+    <div
+      class="bdg-twocol"
+      aria-hidden="true">
+      <div class="bdg-phone bdg-phone--ex">
+        <div class="bdg-phone__body">
+          <div class="bdg-li">
+            <span class="bdg-search"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >search</span
+              >
+              Search for groceries, drinks, etc.</span
+            ><span class="bdg-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >dashboard</span
+              ><span class="bdg-hb bdg-hb--accent bdg-hb--tr"></span
+            ></span>
+          </div>
+          <div class="bdg-banner">
+            Cheers to the new year<br /><span class="bdg-muted">Popular champagne &#8594;</span>
+          </div>
+          <p class="bdg-card__label">Nearby</p>
+          <div class="bdg-trio bdg-trio--2">
+            <span class="bdg-img bdg-img--sm"></span><span class="bdg-img bdg-img--sm"></span>
+          </div>
+        </div>
+      </div>
+      <div class="bdg-types">
+        <p><strong>Filter</strong></p>
+        <p class="bdt-section__desc">
+          Count reflects the number of active filters. Badge disappears when all filters are
+          cleared.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Hint badge</h3>
+    <p class="bdt-section__desc">
+      Badge appears when a new state is detected and disappears when the condition is resolved.
+    </p>
+    <div
+      class="bdg-twocol"
+      aria-hidden="true">
+      <div class="bdg-phone bdg-phone--ex">
+        <div class="bdg-phone__body">
+          <p class="bdg-card__h bdg-card__h--sm">Promotions</p>
+          <div class="bdg-trio bdg-trio--2">
+            <span class="bdg-tile bdg-tile--promo"
+              ><span class="bdg-hb bdg-hb--accent bdg-hb--tr"></span>30% off flowers for Mother's
+              day<br /><span class="bdg-muted">May 12</span></span
+            ><span class="bdg-tile bdg-tile--promo"
+              ><span class="bdg-hb bdg-hb--accent bdg-hb--tr"></span>10% off on $50+ on retail<br /><span
+                class="bdg-muted"
+                >May 30</span
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+      <div class="bdg-types">
+        <p><strong>Promotions</strong></p>
+        <p class="bdt-section__desc">
+          Define when the badge disappears after the user visits the promotion or feature.
+        </p>
+      </div>
+    </div>
+    <div
+      class="bdg-twocol"
+      aria-hidden="true">
+      <div class="bdg-phone bdg-phone--ex">
+        <div class="bdg-phone__status">
+          <span>9:41</span
+          ><span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >schedule</span
+            >
+            &#9926; &#9737;</span
+          >
+        </div>
+        <div class="bdg-phone__body">
+          <div class="bdg-li">
+            <span class="bdg-back">&#8592;</span><span class="bdg-grow"><strong>Jenny</strong></span
+            ><span class="bdg-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >call</span
+              ></span
+            >
+          </div>
+          <p class="bdg-muted bdg-center">Wed, Feb 27, 9:41 AM</p>
+          <div class="bdg-audio">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >play_arrow</span
+            >
+            &#9636;&#9636;&#9636;&#9636; 0:00
+          </div>
+          <p class="bdg-muted bdg-center">Do you need me to come inside?</p>
+          <div class="bdg-li">
+            <span class="bdg-circle bdg-circle--photo"
+              ><span class="bdg-hb bdg-hb--positive bdg-hb--br"></span></span
+            ><span class="bdg-bubble">No I can meet you there.</span>
+          </div>
+        </div>
+      </div>
+      <div class="bdg-types">
+        <p><strong>Status</strong></p>
+        <p class="bdt-section__desc">
+          Status surfaces (online/offline, read/unread): badge updates in real time as the status
+          changes.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platform differences -->
+  <section
+    class="bdt-section"
+    aria-labelledby="platform-heading">
+    <h2
+      id="platform-heading"
+      class="bdt-section__title">
+      Platform differences
+    </h2>
+    <h3 class="bdt-subsection__title">iOS</h3>
+    <div class="bdt-callout bdt-callout--warning">
+      <strong>Hint badge outline</strong><br />On iOS, hint badge automatically apply an outline
+      that matches the background color.
+      <ul class="bdt-list">
+        <li>You do not need to manually set the outline color</li>
+        <li>This behavior is enabled by default</li>
+      </ul>
+      To disable this behavior, set <code class="bdg-code">.maskAttachment(false)</code>
+    </div>
+    <h3 class="bdt-subsection__title">React</h3>
+    <div class="bdt-callout bdt-callout--warning">
+      <strong>Tag vs. Badge</strong><br />In React web, the Tag component does not currently support
+      the layout and positioning needed to be reliably overlaid or positioned on top of other
+      elements (like the Badge component does). While the Badge component supports this behavior in
+      React, Tag has not yet been extended to handle this pattern. Use the Badge component for now,
+      with plans to migrate once Tag supports this behavior.
+    </div>
+  </section>
+
+  <!-- Responsive behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="responsive-heading">
+    <h2
+      id="responsive-heading"
+      class="bdt-section__title">
+      Responsive behavior
+    </h2>
+    <p class="bdt-section__desc">
+      Both notification badge and hint badge behave the same across narrow and wide viewports.
+      Neither reflows or resizes based on viewport width.
+    </p>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="bdg-related">
+      <a
+        class="bdg-related__item"
+        routerLink="/bdl/document/data-display/avatar"
+        >Avatar</a
+      >
+      <a
+        class="bdg-related__item"
+        routerLink="/bdl/document/action/button"
+        >Button</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/avatar"
+      >&#8592; Avatar</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/divider"
+      >Divider &#8594;</a
+    >
+  </nav>
+</article>

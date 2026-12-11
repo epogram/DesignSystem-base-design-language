@@ -1,0 +1,112 @@
+<article class="bdt-page amn">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Menu</h1>
+    </div>
+    <p class="bdt-lead">A Menu is a container to nest various hierarchical information, features, or settings.</p>
+  </header>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+
+    <h3 class="bdt-subsection__title">Menu container</h3>
+    <div class="amn-anatomy">
+      <div class="amn-anatomy__stage" aria-hidden="true">
+        <span class="amn-anno amn-anno--accent amn-pin-items">Menu items</span>
+        <div class="amn-menu">
+          <p class="amn-menu__header">Header</p>
+          <p class="amn-menu__opt">Option</p>
+          <p class="amn-menu__opt">Option</p>
+          <p class="amn-menu__header">Header</p>
+          <p class="amn-menu__opt">Option</p>
+          <p class="amn-menu__opt">Option</p>
+          <p class="amn-menu__header">Header</p>
+          <p class="amn-menu__opt">Option</p>
+          <p class="amn-menu__opt">Option</p>
+          <span class="amn-menu__scroll"></span>
+        </div>
+        <span class="amn-anno amn-anno--accent amn-pin-scroll">Scroll<br />indicator</span>
+        <span class="amn-anno amn-anno--accent amn-pin-shadow">Drop shadow</span>
+        <span class="amn-anno amn-anno--accent amn-pin-corner">12 Round corner</span>
+      </div>
+      <div class="amn-anatomy__copy">
+        <h4 class="amn-h4">Menu container anatomy</h4>
+        <p class="bdt-section__desc">
+          Each menu is a container with an array of menu items. The container is a temporary surface with 12 round corners and
+          <code class="amn-code">shallow-below</code> drop shadow. The scroll indicator is visible when the list is longer than
+          the container.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Menu Items</h3>
+    <p class="bdt-section__desc">
+      Menu items are not just a group of options. Some menus may have sub-menus or multiple selections, and some may need
+      headers and dividers to help organize the options.
+    </p>
+
+    <div class="amn-items">
+      <div class="amn-items__row">
+        <div class="amn-items__demo" aria-hidden="true">
+          <div class="amn-item amn-item--search"><span class="amn-ic material-symbols-rounded" aria-hidden="true">search</span> Search</div>
+        </div>
+        <div class="amn-items__copy"><strong>Search</strong><p>An extensive menu may require a search field to filter the options.</p></div>
+      </div>
+      <div class="amn-items__row">
+        <div class="amn-items__demo" aria-hidden="true">
+          <div class="amn-item amn-item--header">Header</div>
+        </div>
+        <div class="amn-items__copy"><strong>Header</strong><p>The header is not interactive. It's just a label used to categorize or group menu options.</p></div>
+      </div>
+      <div class="amn-items__row">
+        <div class="amn-items__demo" aria-hidden="true">
+          <div class="amn-item"><span class="amn-ic material-symbols-rounded" aria-hidden="true">favorite</span><span class="amn-item__label">Standard option</span><span class="amn-check"></span></div>
+        </div>
+        <div class="amn-items__copy"><strong>Standard</strong><p>The standard menu option is just often just a label to name the options. It can have a leading and trailing enhancer icon and a trailing enhancer label. It can also support an optional check box for multiple selections.</p></div>
+      </div>
+      <div class="amn-items__row">
+        <div class="amn-items__demo" aria-hidden="true">
+          <div class="amn-item"><span class="amn-ic material-symbols-rounded" aria-hidden="true">favorite</span><span class="amn-item__label">Chevron option</span><span class="amn-ic material-symbols-rounded" aria-hidden="true">chevron_right</span></div>
+        </div>
+        <div class="amn-items__copy"><strong>Chevron</strong><p>The menu option with a chevron is used to drill down to sub-menus. It can have a leading and trailing enhancer icon and a trailing enhancer label. It can also support an optional check box for multiple selections.</p></div>
+      </div>
+      <div class="amn-items__row">
+        <div class="amn-items__demo" aria-hidden="true">
+          <div class="amn-item"><span class="amn-ic material-symbols-rounded" aria-hidden="true">drag_indicator</span><span class="amn-item__label">Grabber option</span><span class="amn-switch amn-switch--on"></span></div>
+        </div>
+        <div class="amn-items__copy"><strong>Grabber</strong><p>The menu option with the grabber is highly interactive. Users can re-arrange menu option orders and also pared with an optional switch. It can have a leading and trailing enhancer icon and a trailing enhancer label.</p></div>
+      </div>
+      <div class="amn-items__row">
+        <div class="amn-items__demo" aria-hidden="true">
+          <div class="amn-item amn-item--paragraph">The paragraph item describes an option in more detail.</div>
+        </div>
+        <div class="amn-items__copy"><strong>Paragraph</strong><p>The paragraph menu item is not interactive. It is used for instructions or further describing the options.</p></div>
+      </div>
+      <div class="amn-items__row">
+        <div class="amn-items__demo" aria-hidden="true">
+          <div class="amn-item amn-item--divider"><span class="amn-rule"></span></div>
+        </div>
+        <div class="amn-items__copy"><strong>Divider</strong><p>The divider is a decorative element separating different sections of menu options.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">Use a menu to display:</p>
+    <ul class="bdt-list">
+      <li>navigational lists</li>
+      <li>lists of actions</li>
+    </ul>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/file-upload">&#8592; File upload</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/pin-code">PIN code &#8594;</a>
+  </nav>
+
+</article>

@@ -1,0 +1,211 @@
+// App Nav Bar — clone fiel do baseui/app-nav-bar
+
+.bdl-anb__root {
+  box-sizing: border-box;
+  background-color: var(--bdl-background-primary, #fff);
+  border-bottom: 1px solid var(--bdl-border-opaque, #f3f3f3);
+  // font300 = 16px/24px (ParagraphMedium)
+  font: var(--bdl-font-ParagraphMedium);
+  // Page margins: 16px min, 36px at medium (600px+), 64px at large (1136px+)
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+
+  @media screen and (min-width: 600px) {
+    padding-inline-start: 36px;
+    padding-inline-end: 36px;
+  }
+
+  @media screen and (min-width: 1136px) {
+    padding-inline-start: 64px;
+    padding-inline-end: 64px;
+  }
+}
+
+/* ── Desktop layout ── */
+.bdl-anb__desktop {
+  display: flex;
+  flex-direction: column;
+}
+
+.bdl-anb__menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--bdl-grid-maxWidth, 1280px);
+  margin: 0 auto;
+  // paddingBlockStart/End: 18px (from StyledDesktopMenu)
+  padding-block-start: 18px;
+  padding-block-end: 18px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ── App name / Title ── */
+.bdl-anb__name {
+  // font550 = HeadingXSmall = 700 20px/28px
+  font: var(--bdl-font-HeadingXSmall);
+  color: var(--bdl-content-primary, #000);
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ── Primary nav container ── */
+.bdl-anb__primary {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-grow: 1;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  align-items: center;
+  // paddingInlineEnd: scale1000 (40px)
+  padding-inline-end: var(--bdl-sizing-scale1000, 40px);
+}
+
+/* ── Nav item ── */
+.bdl-anb__item {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  // marginLeft/Right: scale700 (20px); first-child marginLeft: 0; last-child marginRight: 0
+  margin-left: var(--bdl-sizing-scale700, 20px);
+  margin-right: var(--bdl-sizing-scale700, 20px);
+  // primary kind: paddingTop/Bottom: 0
+  padding-top: 0;
+  padding-bottom: 0;
+  color: var(--bdl-content-tertiary, #6b6b6b);
+  cursor: pointer;
+  white-space: nowrap;
+  // active indicator via border-bottom (2px — matches baseweb borderBottomWidth: 2px)
+  border-bottom: 2px solid transparent;
+
+  &:first-child {
+    margin-left: 0;
+  }
+
+  &:last-child {
+    margin-right: 0;
+  }
+
+  &:hover {
+    color: var(--bdl-content-primary, #000);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--bdl-border-accent, #276ef1);
+    outline-offset: -3px;
+  }
+
+  &--active {
+    color: var(--bdl-content-primary, #000);
+    border-bottom-color: var(--bdl-border-selected, #000);
+    cursor: default;
+  }
+
+  // secondary kind: paddingTop/Bottom: scale750 (22px), nowrap
+  &--secondary {
+    padding-top: var(--bdl-sizing-scale750, 22px);
+    padding-bottom: var(--bdl-sizing-scale750, 22px);
+    white-space: nowrap;
+    // reset bottom border for secondary (active uses it)
+    border-bottom-color: transparent;
+
+    &.bdl-anb__item--active {
+      border-bottom-color: var(--bdl-border-selected, #000);
+    }
+  }
+}
+
+/* ── User menu ── */
+.bdl-anb__user {
+  flex-shrink: 0;
+}
+
+.bdl-anb__user-btn {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  color: var(--bdl-content-primary, #000);
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 3px solid var(--bdl-border-accent, #276ef1);
+    outline-offset: -3px;
+  }
+}
+
+.bdl-anb__username {
+  font: var(--bdl-font-ParagraphMedium);
+  font-weight: var(--bdl-font-weight-medium, 500);
+}
+
+/* ── User dropdown ── */
+.bdl-anb__user-dropdown {
+  background: var(--bdl-background-primary, #fff);
+  border: 1px solid var(--bdl-border-opaque, #f3f3f3);
+  border-radius: var(--bdl-radius-200, 4px);
+  box-shadow: var(--bdl-shadow-600, 0 4px 16px rgba(0,0,0,.16));
+  min-width: 220px;
+  overflow: hidden;
+}
+
+.bdl-anb__user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  // paddingTop/Bottom: scale650 (18px)
+  padding-top: var(--bdl-sizing-scale650, 18px);
+  padding-bottom: var(--bdl-sizing-scale650, 18px);
+  padding-left: 16px;
+  padding-right: 0;
+  border-bottom: 1px solid var(--bdl-border-opaque, #f3f3f3);
+}
+
+.bdl-anb__user-name {
+  font: var(--bdl-font-ParagraphMedium);
+  font-weight: var(--bdl-font-weight-medium, 500);
+  color: var(--bdl-content-primary, #000);
+}
+
+.bdl-anb__user-subtitle {
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-secondary, #545454);
+}
+
+.bdl-anb__user-item {
+  padding: 12px 16px;
+  font: var(--bdl-font-ParagraphMedium);
+  color: var(--bdl-content-primary, #000);
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--bdl-background-secondary, #f6f6f6);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--bdl-border-accent, #276ef1);
+    outline-offset: -3px;
+  }
+}
+
+/* ── Secondary nav ── */
+.bdl-anb__secondary {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  max-width: var(--bdl-grid-maxWidth, 1280px);
+  margin: 0 auto;
+  width: 100%;
+  overflow: auto;
+}

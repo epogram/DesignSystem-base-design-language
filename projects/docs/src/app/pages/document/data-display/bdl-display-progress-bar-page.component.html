@@ -1,0 +1,1221 @@
+<article class="bdt-page prb">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Progress bar</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      A progress bar is a graphical representation of progress over time. It's typically used to
+      show the progress of an ongoing process, like content loading, file uploading, or the
+      completion of steps for an Uber Eats order.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="prb-hero"
+    aria-hidden="true">
+    <div class="prb-hero__art"></div>
+    <div class="prb-card prb-hero__card">
+      <div class="prb-row">
+        <p class="prb-h">Payment</p>
+        <span class="prb-grow"></span
+        ><span class="prb-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >more_horiz</span
+          ></span
+        >
+      </div>
+      <div class="prb-row">
+        <span class="prb-grow prb-muted">Total amount due</span
+        ><span class="prb-muted">Credit limit</span>
+      </div>
+      <div class="prb-row">
+        <strong class="prb-grow">$10,306.00</strong><strong>$15,000.00</strong>
+      </div>
+      <div class="prb-bar">
+        <span
+          class="prb-bar__fill"
+          style="width: 62%"></span>
+      </div>
+      <p class="prb-muted">Next auto payment: Nov 12</p>
+      <span class="prb-btn">Make payment</span>
+    </div>
+    <div class="prb-hero__art"></div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Loading bar, activity, linear progress, progress loader, progress indicator, pulsing progress,
+    infinite progress, segmented progress, steps left, tracker
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack
+    <a
+      class="prb-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <div
+      class="prb-stage prb-stage--tall"
+      aria-hidden="true">
+      <div class="prb-anatomy">
+        <span class="prb-pin prb-pin--ind">Progress indicator<br /><span>(Required)</span></span>
+        <span class="prb-pin prb-pin--track">Track<br /><span>(Required)</span></span>
+        <div class="prb-bar prb-bar--lg">
+          <span
+            class="prb-bar__fill"
+            style="width: 60%"></span>
+        </div>
+        <p class="prb-anatomy__cap">60% complete</p>
+        <span class="prb-pin prb-pin--label">Label<br /><span>(Optional)</span></span>
+      </div>
+    </div>
+    <p class="prb-cap-strong">Determinate progress bar</p>
+
+    <div
+      class="prb-stage prb-stage--tall"
+      aria-hidden="true">
+      <div class="prb-anatomy">
+        <span class="prb-pin prb-pin--ind">Progress indicator<br /><span>(Required)</span></span>
+        <span class="prb-pin prb-pin--track">Track<br /><span>(Required)</span></span>
+        <div class="prb-bar prb-bar--lg prb-bar--indeterminate">
+          <span class="prb-bar__pulse"></span>
+        </div>
+        <p class="prb-anatomy__cap">Loading...</p>
+        <span class="prb-pin prb-pin--label">Label<br /><span>(Optional)</span></span>
+      </div>
+    </div>
+    <p class="prb-cap-strong">Indeterminate progress bar</p>
+
+    <div
+      class="prb-stage prb-stage--tall"
+      aria-hidden="true">
+      <div class="prb-anatomy">
+        <span class="prb-pin prb-pin--complete">Complete step<br /><span>(Required)</span></span>
+        <span class="prb-pin prb-pin--active">Active step<br /><span>(Required)</span></span>
+        <span class="prb-pin prb-pin--incomplete"
+          >Incomplete step<br /><span>(Required)</span></span
+        >
+        <div class="prb-steps prb-steps--lg">
+          <span class="prb-step prb-step--done"></span
+          ><span class="prb-step prb-step--active"></span><span class="prb-step"></span>
+        </div>
+        <p class="prb-anatomy__cap">Preparing your order...</p>
+        <span class="prb-pin prb-pin--label">Label<br /><span>(Optional)</span></span>
+      </div>
+    </div>
+    <p class="prb-cap-strong">Stepped progress bar</p>
+    <p class="bdt-section__desc">
+      A stepped progress bar component contains a series of segments representing steps. At least 2
+      segments are required to complete a stepped progress bar. An optional label may be added
+      below.
+    </p>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use progress bars to show progress in terms of time, goals, or steps.
+    </p>
+    <p class="bdt-section__desc">
+      Progress bars can indicate the status of activities like loading content, the wait time until
+      your ride, or the completion of steps for an Uber Eats order, for example.
+    </p>
+    <p class="bdt-section__desc">
+      There are 3 types of progress bars: <strong>indeterminate</strong>,
+      <strong>determinate</strong>, and <strong>stepped</strong>. Depending on the use case, one bar
+      type may be more appropriate than others.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Progress bar types">
+      <thead>
+        <tr>
+          <th>Progress bar type</th>
+          <th>Wait time</th>
+          <th>Duration</th>
+          <th># of steps</th>
+          <th>Behavior</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Indeterminate</td>
+          <td>Unknown</td>
+          <td>Short</td>
+          <td>Single</td>
+          <td>Pulses continuously</td>
+        </tr>
+        <tr>
+          <td>Determinate</td>
+          <td>Known</td>
+          <td>Long</td>
+          <td>Single or multiple</td>
+          <td>Fills the bar from start to end</td>
+        </tr>
+        <tr>
+          <td>Stepped</td>
+          <td>Known or unknown</td>
+          <td>Long</td>
+          <td>Multiple</td>
+          <td>Each segment can pulse or fill from start to end until all steps are complete</td>
+        </tr>
+      </tbody>
+    </table>
+    <h3 class="bdt-subsection__title">Common surfaces</h3>
+    <ul class="bdt-list">
+      <li>Top of a screen</li>
+      <li>Bottom edge of a sheet header</li>
+      <li>Edge of a card or image</li>
+      <li>Inside a list item or inline with content</li>
+    </ul>
+  </section>
+
+  <!-- Indeterminate -->
+  <section
+    class="bdt-section"
+    aria-labelledby="indeterminate-heading">
+    <h2
+      id="indeterminate-heading"
+      class="bdt-section__title">
+      Indeterminate
+    </h2>
+    <p class="bdt-section__desc"><em>(Open-ended progress)</em></p>
+    <p class="bdt-section__desc">
+      Use an indeterminate progress bar for a single-step process when the duration is short, and
+      the time it takes to complete is unknown. Indeterminate progress components pulse to indicate
+      activity but do not visualize the remaining time.
+    </p>
+  </section>
+
+  <!-- Determinate -->
+  <section
+    class="bdt-section"
+    aria-labelledby="determinate-heading">
+    <h2
+      id="determinate-heading"
+      class="bdt-section__title">
+      Determinate
+    </h2>
+    <p class="bdt-section__desc"><em>(Measurable progress)</em></p>
+    <p class="bdt-section__desc">
+      When the wait time is known and the duration is longer, use a determinate progress bar for
+      single or multiple-step processes. They indicate activities with a clear start and end and
+      measure how far along a process is. They are better suited when the user needs to know the
+      status of an action, such as the time remaining to download a file or install an update.
+      Provide an estimate of the total time of the task if wait time is very high.
+    </p>
+    <div class="prb-dodont">
+      <div class="prb-dodont__item">
+        <div class="prb-stage prb-stage--do">
+          <div class="prb-card prb-card--center">
+            <div class="prb-bar">
+              <span
+                class="prb-bar__fill"
+                style="width: 70%"></span>
+            </div>
+            <p class="prb-cap-strong prb-center">70% complete</p>
+            <div class="prb-bar">
+              <span
+                class="prb-bar__fill"
+                style="width: 80%"></span>
+            </div>
+            <p class="prb-cap-strong prb-center">4 of 5 trips</p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do use a determinate progress bar, not an indeterminate one, when indicating known and
+          measurable progress.
+        </p>
+      </div>
+      <div class="prb-dodont__item">
+        <div class="prb-stage prb-stage--dont">
+          <div class="prb-card prb-card--center">
+            <div class="prb-bar prb-bar--indeterminate"><span class="prb-bar__pulse"></span></div>
+            <p class="prb-cap-strong prb-center">70% complete...</p>
+            <div class="prb-bar prb-bar--indeterminate"><span class="prb-bar__pulse"></span></div>
+            <p class="prb-cap-strong prb-center">4 of 5 trips...</p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't use an indeterminate progress bar when indicating known and measurable progress.
+        </p>
+      </div>
+    </div>
+    <h3 class="bdt-subsection__title">Figma component how-to</h3>
+    <p class="bdt-section__desc">
+      The determinate progress bar can be customized without detaching the component. You can adjust
+      the indicator by changing its left padding in the Auto layout side panel.
+    </p>
+    <div
+      class="prb-stage"
+      aria-hidden="true">
+      <div class="prb-card prb-card--center">
+        <div class="prb-bar">
+          <span
+            class="prb-bar__fill"
+            style="width: 55%"></span>
+        </div>
+        <p class="prb-cap-strong prb-center">Uploading...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stepped -->
+  <section
+    class="bdt-section"
+    aria-labelledby="stepped-heading">
+    <h2
+      id="stepped-heading"
+      class="bdt-section__title">
+      Stepped
+    </h2>
+    <p class="bdt-section__desc">
+      Use a stepped bar to show progress when the task involves multiple steps or stages. The number
+      of steps can be two or more. Stepped bars can show how many steps of a task are completed and
+      how many remain, such as the stages of an order or setting up a ride.
+    </p>
+    <h3 class="bdt-subsection__title">Determinate or stepped for multi-step progress?</h3>
+    <p class="bdt-section__desc">
+      For a multi-step process, consider choosing a determinate bar over a stepped bar when the
+      number of steps is high and could overwhelm users. Or consider a determinate bar if there are
+      too many segments to fit in a given space.
+    </p>
+    <div class="prb-dodont">
+      <div class="prb-dodont__item">
+        <div class="prb-stage prb-stage--do">
+          <div class="prb-card">
+            <div class="prb-li">
+              <span class="prb-ic-circle"></span
+              ><span class="prb-grow"><strong>Drive 24 to get $50 extra</strong></span
+              ><span class="prb-muted">Starts<br />Mon<br />7 AM</span>
+            </div>
+            <div class="prb-bar">
+              <span
+                class="prb-bar__fill"
+                style="width: 18%"></span>
+            </div>
+            <p class="prb-muted">20 trips away</p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do use a determinate progress bar when there is a large number of steps and limited space.
+        </p>
+      </div>
+      <div class="prb-dodont__item">
+        <div class="prb-stage prb-stage--dont">
+          <div class="prb-card">
+            <div class="prb-li">
+              <span class="prb-ic-circle"></span
+              ><span class="prb-grow"><strong>Drive 24 to get $50 extra</strong></span
+              ><span class="prb-muted">Starts<br />Mon<br />7 AM</span>
+            </div>
+            <div class="prb-steps prb-steps--many">
+              <span class="prb-step prb-step--done"></span
+              ><span class="prb-step prb-step--done"></span
+              ><span class="prb-step prb-step--done"></span
+              ><span class="prb-step prb-step--done"></span><span class="prb-step"></span
+              ><span class="prb-step"></span><span class="prb-step"></span
+              ><span class="prb-step"></span><span class="prb-step"></span
+              ><span class="prb-step"></span><span class="prb-step"></span
+              ><span class="prb-step"></span><span class="prb-step"></span
+              ><span class="prb-step"></span><span class="prb-step"></span
+              ><span class="prb-step"></span><span class="prb-step"></span
+              ><span class="prb-step"></span><span class="prb-step"></span
+              ><span class="prb-step"></span>
+            </div>
+            <p class="prb-muted">20 trips away</p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't use a stepped progress bar when there are too many segments to fit in a small space.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use cases -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usecases-heading">
+    <h2
+      id="usecases-heading"
+      class="bdt-section__title">
+      Use cases
+    </h2>
+    <p class="bdt-section__desc">Progress bars can be used to track the following:</p>
+
+    <div
+      class="prb-twocol"
+      aria-hidden="true">
+      <div class="prb-card">
+        <p class="prb-h prb-h--sm">Add documents</p>
+        <div class="prb-li">
+          <span class="prb-thumb"></span
+          ><span class="prb-grow"
+            ><strong>Filename.jpg</strong><br /><span class="prb-ok"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check</span
+              >
+              Upload successful</span
+            ></span
+          ><span class="prb-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >delete</span
+            ></span
+          >
+        </div>
+        <div class="prb-li">
+          <span class="prb-thumb"></span
+          ><span class="prb-grow"
+            ><strong>Filename2.pdf</strong><br /><span class="prb-ok"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check</span
+              >
+              Upload successful</span
+            ></span
+          ><span class="prb-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >delete</span
+            ></span
+          >
+        </div>
+        <div class="prb-li">
+          <span class="prb-thumb"></span
+          ><span class="prb-grow"
+            ><strong>Filename3.pdf</strong>
+            <div class="prb-bar prb-bar--thin">
+              <span
+                class="prb-bar__fill"
+                style="width: 40%"></span>
+            </div>
+            <span class="prb-muted">1.1 of 3.3 MB remaining</span></span
+          ><span class="prb-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >delete</span
+            ></span
+          >
+        </div>
+      </div>
+      <div class="prb-copy">
+        <strong>Tasks</strong>
+        <p class="prb-muted">
+          Progress bars can track tasks such as downloading or uploading a file, installing an
+          update, compiling code, or running data analysis, among other possibilities.
+        </p>
+      </div>
+    </div>
+
+    <div
+      class="prb-twocol"
+      aria-hidden="true">
+      <div class="prb-card-group">
+        <div class="prb-card prb-card--inline">
+          <div class="prb-li">
+            <span class="prb-star">&#9733;</span
+            ><span class="prb-grow"
+              ><strong>$20 reward at Thai Spice</strong><br /><span class="prb-muted"
+                >Earn by Dec 29 · $15 min</span
+              ></span
+            >
+          </div>
+          <div class="prb-bar prb-bar--thin">
+            <span
+              class="prb-bar__fill"
+              style="width: 30%"></span>
+          </div>
+          <p class="prb-muted">5 orders away</p>
+        </div>
+        <div class="prb-card prb-card--inline">
+          <p class="prb-h prb-h--sm">Green advocate</p>
+          <p class="prb-muted">
+            Earn this badge when you drive a EV/Hybrid vehicle and save 1,000lbs of CO² each period.
+          </p>
+          <div class="prb-bar prb-bar--thin prb-bar--green">
+            <span
+              class="prb-bar__fill prb-bar__fill--green"
+              style="width: 70%"></span>
+          </div>
+          <p class="prb-muted">700 of 1,000 lbs</p>
+        </div>
+        <div class="prb-card prb-card--inline">
+          <p class="prb-h prb-h--sm">$200 away from your vacation goal</p>
+          <div class="prb-bar prb-bar--thin">
+            <span
+              class="prb-bar__fill"
+              style="width: 75%"></span>
+          </div>
+          <p class="prb-muted">R8621 of R8800 saved so far</p>
+          <span class="prb-btn prb-btn--ghost">Save with your next trip</span>
+        </div>
+      </div>
+      <div class="prb-copy">
+        <strong>Goals</strong>
+        <p class="prb-muted">
+          Progress bars can visualize progress toward achieving a goal. This could be tracking how
+          many purchases are left until a promotion or reward is earned. The bar could track trips,
+          purchases, points, dollar amounts, etc.
+        </p>
+      </div>
+    </div>
+
+    <div
+      class="prb-twocol"
+      aria-hidden="true">
+      <div class="prb-card prb-card--dark">
+        <span class="prb-chip prb-chip--gold"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >diamond</span
+          >
+          Gold</span
+        >
+        <p class="prb-muted-inv">Aug 1 — Oct 31</p>
+        <p class="prb-h prb-h--lg prb-inv">1220 points</p>
+        <div class="prb-bar prb-bar--thin prb-bar--onnight">
+          <span
+            class="prb-bar__fill prb-bar__fill--gold"
+            style="width: 55%"></span>
+        </div>
+        <div class="prb-row">
+          <span class="prb-muted-inv prb-grow">0</span><span class="prb-muted-inv">600</span>
+        </div>
+        <p class="prb-muted-inv">
+          <strong class="prb-inv">To unlock Platinum</strong>, earn 380 more points and maintain a
+          driver score of above 70 by Oct 31.
+        </p>
+        <span class="prb-btn prb-btn--ghost-inv">What's my driver score?</span>
+      </div>
+      <div class="prb-copy">
+        <strong>Reward programs</strong>
+        <p class="prb-muted">
+          Use progress bars to track reward programs and show users their current status toward
+          accumulating points.
+        </p>
+      </div>
+    </div>
+
+    <div
+      class="prb-twocol"
+      aria-hidden="true">
+      <div class="prb-card">
+        <p class="prb-h prb-h--sm">Preparing your order</p>
+        <p class="prb-muted">Arriving at 12:36 PM</p>
+        <div class="prb-steps">
+          <span class="prb-step prb-step--done prb-step--green"></span
+          ><span class="prb-step prb-step--active prb-step--green"></span
+          ><span class="prb-step"></span><span class="prb-step"></span>
+        </div>
+        <div class="prb-row">
+          <span class="prb-chip"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >circle</span
+            >
+            Sushi &amp; Bento</span
+          ><span class="prb-chip"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >arrow_upward</span
+            >
+            Upgrade to priority</span
+          >
+        </div>
+      </div>
+      <div class="prb-copy">
+        <strong>Orders</strong>
+        <p class="prb-muted">
+          Progress bars can give customers a visual representation of their order or purchase
+          progress, from the initial order placement to the final stages.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best practices -->
+  <section
+    class="bdt-section"
+    aria-labelledby="best-heading">
+    <h2
+      id="best-heading"
+      class="bdt-section__title">
+      Best practices
+    </h2>
+    <h3 class="bdt-subsection__title">Placement dictates scope</h3>
+    <p class="bdt-section__desc">
+      The location and placement communicate the scope. For example, a bar at the top of the page
+      indicates the entire page loading. A bar on the edge of a sheet header indicates sheet content
+      loading. And a bar on the edge of an image communicates a single image loading.
+    </p>
+    <h3 class="bdt-subsection__title">Indicate the whole, not every part</h3>
+    <p class="bdt-section__desc">
+      In general, show progress on the whole group versus every piece of granular activity.
+    </p>
+    <h3 class="bdt-subsection__title">Pick one shape and stick to it</h3>
+    <p class="bdt-section__desc">
+      Don't alternate between a progress circle and a bar. Use consistent progress components for
+      the same concepts in different places across an app.
+    </p>
+    <h3 class="bdt-subsection__title">Indeterminate to determinate</h3>
+    <p class="bdt-section__desc">
+      For longer processes that need to initialize to calculate wait time, consider switching from
+      an indeterminate to a determinate progress bar once the wait time becomes available.
+    </p>
+    <h3 class="bdt-subsection__title">Keep indicators moving</h3>
+    <p class="bdt-section__desc">
+      Keep the indicators moving, so the app doesn't feel frozen. Consider evening out the pace of
+      advancement for long wait times, so people don't question if the app is still working.
+    </p>
+    <h3 class="bdt-subsection__title">Explain why</h3>
+    <p class="bdt-section__desc">
+      Progress bars can support a contextual label, but it's best to explain why the user is waiting
+      and what is happening instead of a vague "Loading…" message. For example, "Matching with a
+      driver."
+    </p>
+    <h3 class="bdt-subsection__title">Give feedback</h3>
+    <p class="bdt-section__desc">
+      Show feedback to users during the process and then once the progress is complete. This can be
+      in the form of new content, a success message, or an error message.
+    </p>
+  </section>
+
+  <!-- Progress bar versus progress circle -->
+  <section
+    class="bdt-section"
+    aria-labelledby="vs-heading">
+    <h2
+      id="vs-heading"
+      class="bdt-section__title">
+      Progress bar versus progress circle?
+    </h2>
+    <p class="bdt-section__desc">
+      Progress bars and circles can be used interchangeably. However, consider these factors when
+      choosing between them.
+    </p>
+    <h3 class="bdt-subsection__title">Single versus multi-step</h3>
+    <p class="bdt-section__desc">
+      Progress circles are typically used to indicate the completion of a single task or process,
+      while progress bars are more commonly leveraged to indicate longer, multi-step processes (but
+      not always).
+    </p>
+    <h3 class="bdt-subsection__title">Linear versus continuous</h3>
+    <p class="bdt-section__desc">
+      The linear shape of a progress bar has a distinct starting and ending point, while circles are
+      a continuous shape with no obvious start or finish. Therefore, bars are usually associated
+      with determinate tasks that have a definite conclusion, while circles are generally linked to
+      continuous, indeterminate progress without a definite endpoint (although this isn't always the
+      case).
+    </p>
+    <h3 class="bdt-subsection__title">Bars on the edges, circles in the center</h3>
+    <p class="bdt-section__desc">
+      Because of their shape, progress bars are better suited on the edges of components, while
+      circles fit better centered in the container they occupy.
+    </p>
+    <h3 class="bdt-subsection__title">Space limitations</h3>
+    <p class="bdt-section__desc">
+      For vertically challenged spaces, a bar is more suited. A circle or pill is more suited for
+      spaces with limited horizontal space.
+    </p>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      Progress bars show when an action is taking place and disappear once the action is complete.
+    </p>
+    <p class="bdt-section__desc">
+      If the operation is successful, new content can show, or a success state may appear. If the
+      activity fails, an error state can show. Various components can communicate success and error
+      states depending on the context.
+    </p>
+    <h3 class="bdt-subsection__title">States</h3>
+    <p class="bdt-section__desc">
+      When the loading is complete, content, a success message, an empty state message, or an error
+      message fades in to replace the progress bar.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="States timing">
+      <thead>
+        <tr>
+          <th>Duration</th>
+          <th>Delay</th>
+          <th>Enter/exit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>500ms</td>
+          <td>0ms</td>
+          <td>Linear</td>
+        </tr>
+      </tbody>
+    </table>
+    <div
+      class="prb-transition"
+      aria-hidden="true">
+      <div class="prb-card prb-card--center prb-card--demo">
+        <div class="prb-bar">
+          <span
+            class="prb-bar__fill"
+            style="width: 45%"></span>
+        </div>
+        <p class="prb-cap-strong prb-center">Translating reviews</p>
+        <p class="prb-muted prb-center">5 sec remaining</p>
+      </div>
+      <span class="prb-arrow">&#8594;</span>
+      <div class="prb-card prb-card--demo">
+        <div class="prb-row">
+          <span class="prb-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        </div>
+        <p><strong>Gary D.</strong></p>
+        <p class="prb-muted">
+          To, co uważam za tak wspaniałe w Uberze, to wygoda. Bez problemu docieram tam, gdzie chcę.
+        </p>
+        <span class="prb-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+      </div>
+    </div>
+    <p class="prb-cap">Loading &#8594; content loaded</p>
+    <div
+      class="prb-transition"
+      aria-hidden="true">
+      <div class="prb-card prb-card--center prb-card--demo">
+        <div class="prb-bar">
+          <span
+            class="prb-bar__fill"
+            style="width: 65%"></span>
+        </div>
+        <p class="prb-cap-strong prb-center">Translating reviews</p>
+        <p class="prb-muted prb-center">3 sec remaining</p>
+      </div>
+      <span class="prb-arrow">&#8594;</span>
+      <div class="prb-card prb-card--center prb-card--demo">
+        <span class="prb-error">&#33;</span>
+        <p class="prb-cap-strong">Something went wrong</p>
+        <p class="prb-muted prb-center">We seem to have encountered an issue.</p>
+        <span class="prb-btn prb-btn--ghost"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >refresh</span
+          >
+          Try again</span
+        >
+      </div>
+    </div>
+    <p class="prb-cap">Loading &#8594; failure</p>
+  </section>
+
+  <!-- Motion and timing -->
+  <section
+    class="bdt-section"
+    aria-labelledby="motion-heading">
+    <h2
+      id="motion-heading"
+      class="bdt-section__title">
+      Motion and timing
+    </h2>
+    <h3 class="bdt-subsection__title">Indeterminate</h3>
+    <p class="bdt-section__desc">
+      Indeterminate progress bars pulse back and forth to show activity until the process is
+      complete.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Indeterminate timing">
+      <thead>
+        <tr>
+          <th>Enter/Exit</th>
+          <th>Duration</th>
+          <th>Delay</th>
+          <th>Ease</th>
+          <th>Opaque color position</th>
+          <th>Transparent color position</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Enter</td>
+          <td>500ms</td>
+          <td>0ms</td>
+          <td>quintic ease-in-and-out</td>
+          <td>Center (0.5) &#8594; Sides (0.0, 1.0)</td>
+          <td>Sides (0.0, 1.0)</td>
+        </tr>
+        <tr>
+          <td>Exit</td>
+          <td>500ms</td>
+          <td>0ms</td>
+          <td>quintic ease-in-and-out</td>
+          <td>Sides (0.0, 1.0)</td>
+          <td>Center (0.5) &#8594; Sides (0.0, 1.0)</td>
+        </tr>
+      </tbody>
+    </table>
+    <h3 class="bdt-subsection__title">Determinate</h3>
+    <p class="bdt-section__desc">
+      Determinate progress bars contain a linear track that fills with an indicator as the task
+      progresses. The indicator moves from the leading edge to the trailing edge, and its length is
+      proportional to the task's progress. The speed of the indicator moving from beginning to end
+      equals the speed of the activity. The animation may be paused when using the bar as a tracker,
+      such as tracking how many purchases are left until you earn a reward. In these cases, progress
+      usually happens between sessions.
+    </p>
+    <h3 class="bdt-subsection__title">Stepped</h3>
+    <p class="bdt-section__desc">
+      Stepped progress bars are segmented into smaller segments, each functioning as a waiting
+      indicator for that particular step in the process. Each progress step is filled when the task
+      is complete. The active step loops a fill from left to right and fades back to the background
+      color.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Stepped timing">
+      <thead>
+        <tr>
+          <th>Enter/Exit</th>
+          <th>Duration</th>
+          <th>Delay</th>
+          <th>Ease</th>
+          <th>Opaque color position</th>
+          <th>Color transparency</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Enter</td>
+          <td>500ms</td>
+          <td>0ms</td>
+          <td>quintic ease-out</td>
+          <td>Left (0.0) &#8594; Right(1.0)</td>
+          <td>100%</td>
+        </tr>
+        <tr>
+          <td>Exit</td>
+          <td>500ms</td>
+          <td>0ms</td>
+          <td>quintic ease-out</td>
+          <td>Filled (1.0)</td>
+          <td>100% &#8594; 0%</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      Labels for progress bars should be less than three words but can be longer in specific
+      contexts.
+    </p>
+    <p class="bdt-section__desc">
+      Long labels wrap to the next line. The text should stretch to the full width of the container
+      minus gutters until it begins to wrap.
+    </p>
+    <div
+      class="prb-stage"
+      aria-hidden="true">
+      <div class="prb-card prb-card--center">
+        <div class="prb-bar">
+          <span
+            class="prb-bar__fill"
+            style="width: 30%"></span>
+        </div>
+        <p class="prb-cap-strong prb-center">Please wait while we fetch the details of your ride</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <p class="bdt-section__desc">
+      Progress bars stretch to fill the container they occupy for all breakpoints.
+    </p>
+    <div
+      class="prb-bp"
+      aria-hidden="true">
+      <span class="prb-bp__dim">Container width</span>
+      <div class="prb-bp__box">
+        <div class="prb-bar prb-bar--thin">
+          <span
+            class="prb-bar__fill"
+            style="width: 40%"></span>
+        </div>
+        <p class="prb-cap-strong prb-center">Pickup at 11:00 AM PST</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="prb-ex-grid"
+      aria-hidden="true">
+      <figure class="prb-ex">
+        <div class="prb-phone">
+          <div class="prb-phone__body">
+            <div class="prb-row">
+              <span class="prb-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >menu</span
+                ></span
+              ><span class="prb-grow"></span
+              ><span class="prb-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >more_horiz</span
+                ></span
+              >
+            </div>
+            <p class="prb-h prb-h--sm">Payment</p>
+            <div class="prb-card prb-card--inline">
+              <div class="prb-row">
+                <span class="prb-grow prb-muted">Total amount due</span
+                ><span class="prb-muted">Credit limit</span>
+              </div>
+              <div class="prb-row">
+                <strong class="prb-grow">$10,306.00</strong><strong>$15,000.00</strong>
+              </div>
+              <div class="prb-bar">
+                <span
+                  class="prb-bar__fill"
+                  style="width: 62%"></span>
+              </div>
+              <span class="prb-btn prb-btn--ghost">Make payment</span>
+            </div>
+            <p class="prb-h prb-h--sm">Payment settings</p>
+            <div class="prb-li">
+              <span class="prb-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >credit_card</span
+                ></span
+              ><span class="prb-grow"
+                ><strong>Payment method</strong><br /><span class="prb-muted"
+                  >Mastercard ····3667</span
+                ></span
+              ><span class="prb-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <figcaption class="prb-ex__cap">Billing and payment</figcaption>
+      </figure>
+      <figure class="prb-ex">
+        <div class="prb-phone">
+          <div class="prb-map prb-map--lg"></div>
+          <div class="prb-phone__body">
+            <p class="prb-cap-strong prb-center">Confirming your ride...</p>
+            <div class="prb-bar prb-bar--thin">
+              <span
+                class="prb-bar__fill"
+                style="width: 35%"></span>
+            </div>
+            <span class="prb-circle-art"></span>
+            <p class="prb-muted prb-center">8:15 am dropoff</p>
+          </div>
+        </div>
+        <figcaption class="prb-ex__cap">Enroute</figcaption>
+      </figure>
+      <figure class="prb-ex">
+        <div class="prb-phone">
+          <div class="prb-phone__body">
+            <div class="prb-row">
+              <span class="prb-back">&#8592;</span><strong class="prb-grow">Promotions</strong
+              ><span class="prb-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >info</span
+                ></span
+              >
+            </div>
+            <div class="prb-li">
+              <span class="prb-ic-circle"></span
+              ><span class="prb-grow"><strong>Drive 20 to get $50 extra</strong></span
+              ><span class="prb-muted">Starts<br />Mon</span>
+            </div>
+            <div class="prb-bar prb-bar--thin">
+              <span
+                class="prb-bar__fill"
+                style="width: 20%"></span>
+            </div>
+            <div class="prb-li">
+              <span class="prb-ic-circle"></span
+              ><span class="prb-grow"><strong>Boost your earnings by 1.2x-1.9x</strong></span
+              ><span class="prb-muted">Now</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="prb-ex__cap">Promotions</figcaption>
+      </figure>
+      <figure class="prb-ex">
+        <div class="prb-phone">
+          <div class="prb-photo prb-photo--sushi">
+            <span class="prb-steps prb-steps--story"
+              ><span class="prb-step prb-step--done prb-step--inv"></span
+              ><span class="prb-step prb-step--active prb-step--inv"></span
+              ><span class="prb-step prb-step--inv"></span
+            ></span>
+            <p class="prb-h prb-h--lg prb-inv prb-photo__title">Nozawa-style sushi</p>
+            <span class="prb-btn prb-btn--white">Order now &#8594;</span>
+          </div>
+        </div>
+        <figcaption class="prb-ex__cap">Stories</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="prb-ex-grid prb-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="prb-ex">
+        <div class="prb-dash">
+          <div class="prb-dash__top">
+            <span class="prb-dash__brand">Uber Health</span><span class="prb-grow"></span
+            ><span class="prb-muted"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >info</span
+              >
+              Help</span
+            ><span class="prb-avatar"></span>
+          </div>
+          <div class="prb-dash__body">
+            <div class="prb-dash__nav">
+              <span class="prb-dash__nav--on"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >home</span
+                >
+                Today's activity</span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >warning</span
+                >
+                Needs attention</span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >schedule</span
+                >
+                Awaiting pickup</span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >play_arrow</span
+                >
+                In-progress</span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >check</span
+                >
+                Completed</span
+              >
+            </div>
+            <div class="prb-dash__main">
+              <div class="prb-banner">
+                <span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >warning</span
+                >
+                There is future activity scheduled for 3 inactive members.
+                <span class="prb-link">Review activity</span>
+              </div>
+              <p class="prb-h prb-h--sm">Today's activity</p>
+              <p class="prb-card__label">Awaiting pickup</p>
+              <div class="prb-li prb-li--line">
+                <span class="prb-grow"
+                  ><strong>Anton Chu</strong><br /><span class="prb-muted"
+                    >555-734-3447 · Plan ID 01239567-PB</span
+                  >
+                  <div class="prb-bar prb-bar--thin">
+                    <span
+                      class="prb-bar__fill prb-bar__fill--green"
+                      style="width: 50%"></span>
+                  </div>
+                  <span class="prb-muted">Pickup at 11:00 AM PST</span></span
+                ><span class="prb-muted">Blue Ford Bronco Sport</span
+                ><span class="prb-chip">Contact driver</span>
+              </div>
+              <div class="prb-li prb-li--line">
+                <span class="prb-grow"
+                  ><strong>Conn Nelson</strong><br /><span class="prb-muted"
+                    >555-736-3447 · Plan ID 01239567-PB</span
+                  >
+                  <div class="prb-bar prb-bar--thin">
+                    <span
+                      class="prb-bar__fill prb-bar__fill--green"
+                      style="width: 35%"></span>
+                  </div>
+                  <span class="prb-muted">Pickup at 11:00 AM PST</span></span
+                ><span class="prb-muted">White Toyota Prius</span
+                ><span class="prb-chip">Contact driver</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="prb-ex__cap">Uber Health</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="prb-related">
+      <a
+        class="prb-related__item"
+        routerLink="/bdl/document/data-display/placeholder"
+        >Placeholder</a
+      >
+      <a
+        class="prb-related__item"
+        routerLink="/bdl/document/data-display/progress-circle"
+        >Progress circle</a
+      >
+      <a
+        class="prb-related__item"
+        routerLink="/bdl/document/data-display/progress-steps"
+        >Progress steps</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/popover"
+      >&#8592; Popover</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/progress-circle"
+      >Progress circle &#8594;</a
+    >
+  </nav>
+</article>

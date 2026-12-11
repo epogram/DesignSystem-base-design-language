@@ -1,0 +1,147 @@
+/* Switch — clone de baseui/switch styled-components. */
+.bdl-switch {
+  flex-direction: row;
+  display: inline-flex;
+  vertical-align: middle;
+  align-items: flex-start;
+  cursor: pointer;
+  user-select: none;
+}
+.bdl-switch--disabled {
+  cursor: not-allowed;
+}
+.bdl-switch--left {
+  flex-direction: row-reverse;
+}
+@media (pointer: coarse) {
+  .bdl-switch--default {
+    padding: var(--bdl-sizing-scale300);
+  }
+  .bdl-switch--small {
+    padding: var(--bdl-sizing-scale500);
+  }
+}
+
+/* Trilho */
+.bdl-switch__track {
+  align-items: center;
+  border-radius: 999px;
+  border-style: solid;
+  border-width: var(--bdl-sizing-scale0); /* 2px */
+  border-color: var(--bdl-content-tertiary);
+  display: flex;
+  flex: 0 0 auto;
+  padding: var(--bdl-sizing-scale100); /* 4px */
+  box-sizing: border-box;
+  background-color: var(--bdl-background-tertiary);
+}
+.bdl-switch--default .bdl-switch__track {
+  width: 52px;
+  height: var(--bdl-sizing-scale900); /* 32 */
+}
+.bdl-switch--small .bdl-switch__track {
+  width: var(--bdl-sizing-scale1000); /* 40 */
+  height: var(--bdl-sizing-scale800); /* 24 */
+}
+.bdl-switch--checked .bdl-switch__track {
+  background-color: var(--bdl-background-inverse-primary);
+  border-style: none;
+  border-width: 0;
+}
+/* disabled vence checked (vem depois): bg + borda state-disabled */
+.bdl-switch--disabled .bdl-switch__track {
+  background-color: var(--bdl-background-state-disabled);
+  border-style: solid;
+  border-width: var(--bdl-sizing-scale0);
+  border-color: var(--bdl-border-state-disabled);
+}
+
+/* Knob */
+.bdl-switch__toggle {
+  border-radius: 50%;
+  background-color: var(--bdl-content-tertiary);
+  transition: transform 350ms cubic-bezier(0.27, 1.06, 0.18, 1);
+  background-repeat: no-repeat;
+  background-position: center;
+  outline: none;
+}
+.bdl-switch--default .bdl-switch__toggle {
+  width: var(--bdl-sizing-scale600); /* 16 */
+  height: var(--bdl-sizing-scale600);
+}
+.bdl-switch--default.bdl-switch--checked .bdl-switch__toggle {
+  width: var(--bdl-sizing-scale800); /* 24 */
+  height: var(--bdl-sizing-scale800);
+  transform: translateX(var(--bdl-sizing-scale700)); /* 20 */
+}
+.bdl-switch--small .bdl-switch__toggle {
+  width: var(--bdl-sizing-scale500); /* 12 */
+  height: var(--bdl-sizing-scale500);
+}
+.bdl-switch--small.bdl-switch--checked .bdl-switch__toggle {
+  width: var(--bdl-sizing-scale600); /* 16 */
+  height: var(--bdl-sizing-scale600);
+  transform: translateX(var(--bdl-sizing-scale600)); /* 16 */
+}
+.bdl-switch--checked .bdl-switch__toggle {
+  background-color: var(--bdl-content-inverse-primary);
+}
+.bdl-switch--disabled .bdl-switch__toggle {
+  background-color: var(--bdl-content-state-disabled);
+}
+
+/* Label */
+.bdl-switch__label {
+  vertical-align: middle;
+  color: var(--bdl-content-primary);
+  padding-left: var(--bdl-sizing-scale300); /* placement right */
+  padding-top: var(--bdl-sizing-scale100);
+}
+.bdl-switch__label:empty {
+  display: none;
+}
+.bdl-switch--default .bdl-switch__label {
+  font: var(--bdl-font-ParagraphMedium);
+}
+.bdl-switch--small .bdl-switch__label {
+  padding-top: var(--bdl-sizing-scale0);
+  font: var(--bdl-font-ParagraphSmall);
+}
+.bdl-switch--left .bdl-switch__label {
+  padding-left: 0;
+  padding-right: var(--bdl-sizing-scale300);
+}
+.bdl-switch--disabled .bdl-switch__label {
+  color: var(--bdl-content-state-disabled);
+}
+
+/* Input visualmente oculto (mantém foco/teclado) */
+.bdl-switch__input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+}
+
+/* Hover (replica isHovered via CSS) — trilho e knob usam overlays opostos */
+.bdl-switch:not(.bdl-switch--disabled):hover .bdl-switch__track {
+  box-shadow: inset 0 0 0 999px var(--bdl-overlay-hover);
+}
+.bdl-switch--checked:not(.bdl-switch--disabled):hover .bdl-switch__track {
+  box-shadow: inset 0 0 0 999px var(--bdl-overlay-inverse-hover);
+}
+.bdl-switch:not(.bdl-switch--disabled):hover .bdl-switch__toggle {
+  box-shadow: inset 0 0 0 999px var(--bdl-overlay-inverse-hover);
+}
+.bdl-switch--checked:not(.bdl-switch--disabled):hover .bdl-switch__toggle {
+  box-shadow: inset 0 0 0 999px var(--bdl-overlay-hover);
+}
+
+/* Foco visível por teclado → outline no trilho (brandBorderAccessible) */
+.bdl-switch:has(.bdl-switch__input:focus-visible) .bdl-switch__track {
+  outline: var(--bdl-sizing-scale0) solid var(--bdl-blue-600);
+  outline-offset: var(--bdl-sizing-scale0);
+}

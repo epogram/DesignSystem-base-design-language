@@ -1,0 +1,110 @@
+// Table Semantic (P4.24) — <table> HTML semantics, clone fiel do baseui/table-semantic.
+// Estilos migrados para tokens reais `--bdl-*` (bdl-tokens.scss). Antes usavam tokens
+// fantasma com fallback hardcoded (#fff/#000/#e2e2e2/#276ef1) que não adaptavam ao dark mode.
+
+/* ── Root container ── */
+.bdl-ts__root {
+  position: relative;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  background-color: var(--bdl-background-primary);
+  transform: scale(1);
+
+  &--bordered {
+    border: 1px solid var(--bdl-border-transparent);
+  }
+
+  &--border-bottom {
+    border-bottom: 1px solid var(--bdl-border-transparent);
+  }
+}
+
+/* ── Table ── */
+.bdl-ts__table {
+  border-spacing: 0;
+  box-sizing: border-box;
+  min-width: 100%;
+}
+
+/* ── Head ── */
+.bdl-ts__thead,
+.bdl-ts__thead-row {
+  // No extra styling needed
+}
+
+/* ── Head cell ── */
+.bdl-ts__th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: var(--bdl-sizing-scale600);
+  background-color: var(--bdl-background-primary);
+  color: var(--bdl-content-primary);
+  font: var(--bdl-font-LabelSmall);
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--bdl-border-transparent);
+
+  &--clean {
+    border-bottom: none;
+  }
+
+  &--sortable {
+    cursor: pointer;
+
+    &:hover {
+      background-color: var(--bdl-background-secondary);
+    }
+
+    &:focus {
+      outline: 3px solid var(--bdl-border-accent);
+      outline-offset: -3px;
+    }
+  }
+}
+
+/* Vertical and grid divider: right border on non-last th */
+.bdl-ts__root--bordered .bdl-ts__th:not(:last-child) {
+  border-right: 1px solid var(--bdl-border-transparent);
+}
+
+/* ── Sort icon ── */
+.bdl-ts__sort-icon {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+}
+
+/* ── Body ── */
+.bdl-ts__tbody-row {
+  &:hover {
+    background-color: var(--bdl-background-secondary);
+  }
+}
+
+/* ── Body cell ── */
+.bdl-ts__td {
+  padding: var(--bdl-sizing-scale600);
+  color: var(--bdl-content-primary);
+  font: var(--bdl-font-ParagraphXSmall);
+  vertical-align: top;
+
+  &--border-bottom {
+    border-bottom: 1px solid var(--bdl-border-transparent);
+  }
+}
+
+/* Vertical divider: right border on non-last td */
+.bdl-ts__root--bordered .bdl-ts__td:not(:last-child) {
+  border-right: 1px solid var(--bdl-border-transparent);
+}
+
+/* ── Loading/empty message ── */
+.bdl-ts__msg {
+  padding: var(--bdl-sizing-scale600);
+  color: var(--bdl-content-primary);
+  font: var(--bdl-font-ParagraphSmall);
+}

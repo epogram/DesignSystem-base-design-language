@@ -1,0 +1,431 @@
+<article class="bdt-page asb">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Action</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Sliding button</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Sliding buttons are a variation of our known and loved primary rectangular buttons. Leveraging a different gesture to
+      confirm an action, they help reduce accidental actions and reinforce intent.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="asb-hero" aria-hidden="true">
+    <div class="asb-hero__pattern"></div>
+    <div class="asb-card asb-hero__card">
+      <p class="asb-card__bar"><span class="asb-ic material-symbols-rounded" aria-hidden="true">expand_more</span> Drive closer to pickup <span class="asb-ic material-symbols-rounded" aria-hidden="true">menu</span></p>
+      <p class="asb-pill asb-pill--center">1:23</p>
+      <div class="asb-rider">
+        <span class="asb-btn asb-btn--icon asb-btn--secondary"><span class="material-symbols-rounded" aria-hidden="true">call</span></span>
+        <span class="asb-rider__info"><strong>Jenny</strong><span>1 seat&nbsp;&bull;</span></span>
+        <span class="asb-btn asb-btn--icon asb-btn--secondary"><span class="material-symbols-rounded" aria-hidden="true">person</span></span>
+      </div>
+      <div class="asb-slide asb-slide--positive">
+        <span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span>
+        <span class="asb-slide__label">Start UberX</span>
+      </div>
+      <span class="asb-grabber"></span>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Swipe button, draggable button</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      A sliding button includes a button with a predefined icon and a base with a customizable label. All of the elements
+      below are required.
+    </p>
+
+    <div class="asb-anatomy" aria-hidden="true">
+      <div class="asb-anatomy__labels asb-anatomy__labels--top">
+        <span class="asb-anno asb-anno--accent asb-anatomy__pin-icon">Icon<br /><em>(Required)</em></span>
+        <span class="asb-anno asb-anno--accent asb-anatomy__pin-label">Label<br /><em>(Required)</em></span>
+      </div>
+      <div class="asb-slide asb-anatomy__slide">
+        <span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span>
+        <span class="asb-slide__label">Slide to &#123;action&#125;</span>
+      </div>
+      <div class="asb-anatomy__labels asb-anatomy__labels--bottom">
+        <span class="asb-anno asb-anno--accent asb-anatomy__pin-slide">Sliding button<br /><em>(Required)</em></span>
+        <span class="asb-anno asb-anno--accent asb-anatomy__pin-base">Base<br /><em>(Required)</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Iconography -->
+  <section class="bdt-section" aria-labelledby="iconography-heading">
+    <h2 id="iconography-heading" class="bdt-section__title">Iconography</h2>
+    <p class="bdt-section__desc">
+      Sliding buttons leverage a <strong>single arrow icon</strong> to convey a clear interaction affordance and maintain
+      consistency across experiences. The component does not support any other icons.
+    </p>
+    <div class="asb-iconstage" aria-hidden="true">
+      <span class="asb-slide__knob asb-slide__knob--lg"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Use sliding buttons to let users take important actions. They should be used as the last step in a multi-step flow
+      (like requesting or completing a trip) or to introduce friction to confirm a user's intent and prevent button mashing
+      (like calling 911).
+    </p>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <div class="asb-cols">
+      <div class="asb-col">
+        <div class="asb-stage" aria-hidden="true">
+          <div class="asb-card asb-card--inline">
+            <p class="asb-card__h asb-card__h--center">Confirm request</p>
+            <p class="asb-field"><span><span class="asb-ic"><span class="material-symbols-rounded" aria-hidden="true">directions_car</span></span> <strong>UberX</strong> 4+<br />8:30am - 9 min away</span><strong>$9.80</strong></p>
+            <p class="asb-field"><span><span class="material-symbols-rounded" aria-hidden="true">directions_car</span> Vehicle</span><span class="asb-tag">Edit</span></p>
+            <p class="asb-field"><span><span class="material-symbols-rounded" aria-hidden="true">place</span> Pickup<br />1217 Jason St.</span><span class="asb-tag">Edit</span></p>
+            <p class="asb-field"><span><span class="material-symbols-rounded" aria-hidden="true">place</span> Destination<br />1396 Haight St</span><span class="asb-tag">Edit</span></p>
+            <p class="asb-field"><span><span class="material-symbols-rounded" aria-hidden="true">credit_card</span> Visa — 1059</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></p>
+            <div class="asb-slide"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Confirm UberX</span></div>
+          </div>
+        </div>
+        <h4 class="asb-h4">Prevent accidental action</h4>
+        <p class="bdt-section__desc">
+          Sliding buttons can bring intentional friction to long flows with continuous primary action placement. The
+          differentiation in interaction patterns can help prevent button mashing.
+        </p>
+      </div>
+
+      <div class="asb-col">
+        <div class="asb-stage" aria-hidden="true">
+          <div class="asb-card asb-card--inline">
+            <p class="asb-card__h asb-card__h--center">Emergency assistance</p>
+            <p class="asb-prose">When you call or text 911, your trip details will be automatically shared.</p>
+            <p class="asb-phone__sub">Android's vehicle information</p>
+            <p class="asb-field"><span>Grey Toyota Prius - 1234XYZ</span></p>
+            <p class="asb-phone__sub">Location will be updated every 4 seconds</p>
+            <p class="asb-field"><span>1562 Main St, San Francisco</span></p>
+            <div class="asb-slide asb-slide--negative"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to text 911</span></div>
+            <div class="asb-slide asb-slide--negative"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to call 911</span></div>
+          </div>
+        </div>
+        <h4 class="asb-h4">Confirm intent on costly/non-reversible actions</h4>
+        <p class="bdt-section__desc">
+          Users are required to take deliberate and intentional steps to confirm their intent before taking a costly and
+          non-reversible action like calling 911 or completing a payment.
+        </p>
+      </div>
+    </div>
+
+    <div class="asb-stage asb-stage--caution-bg" aria-hidden="true">
+      <div class="asb-slide"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to continue</span></div>
+    </div>
+    <div class="asb-callout asb-callout--caution">
+      <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+      <p>If the action is not critical, a sliding button may be unnecessary and may add unnecessary complexity to the interface.</p>
+    </div>
+
+    <h3 class="bdt-subsection__title">Mobile environments only</h3>
+    <p class="bdt-section__desc">Using a swipe interaction as an action gesture feels natural in a mobile environment.</p>
+    <div class="bdt-callout">
+      We discourage using sliding buttons in a desktop environment. Trying to complete the task with a mouse or trackpad
+      feels unnatural and is not a widely spread pattern.
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">
+      Users can drag on the arrow affordance. Once the arrow reaches a threshold, the Sliding button's action will be
+      triggered.
+    </p>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <div class="asb-states" aria-hidden="true">
+      <div class="asb-states__row">
+        <div class="asb-slide asb-slide--ghost"></div>
+        <div class="asb-states__copy"><strong>Preloading</strong><p>Placeholder component</p></div>
+      </div>
+      <div class="asb-states__row">
+        <div class="asb-slide"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Enabled</span></div>
+        <div class="asb-states__copy"><strong>Enabled</strong><p>Text <code class="asb-code">contentPrimary</code><br />Icon <code class="asb-code">contentInversePrimary</code><br />Container: <code class="asb-code">backgroundInversePrimary</code></p></div>
+      </div>
+      <div class="asb-states__row">
+        <div class="asb-slide asb-slide--focus"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Focus</span></div>
+        <div class="asb-states__copy"><strong>Focus</strong><p>Text <code class="asb-code">contentPrimary</code><br />Icon <code class="asb-code">contentInversePrimary</code><br />Container: <code class="asb-code">backgroundInversePrimary</code><br />Outline: <code class="asb-code">3px borderAccent</code></p></div>
+      </div>
+      <div class="asb-states__row">
+        <div class="asb-slide asb-slide--drag"><span class="asb-slide__knob asb-slide__knob--right"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label asb-slide__label--dim">On drag &amp; on text</span></div>
+        <div class="asb-states__copy"><strong>On drag</strong><p>While a sliding button is being dragged, the button text has a <code class="asb-code">contentStateDisabled</code> fill.</p></div>
+      </div>
+      <div class="asb-states__row">
+        <div class="asb-slide asb-slide--filled asb-slide--loading"><span class="asb-spinner"></span></div>
+        <div class="asb-states__copy"><strong>Loading</strong><p>Spinner replaces the content and arrow affordance is removed</p></div>
+      </div>
+      <div class="asb-states__row">
+        <div class="asb-slide asb-slide--disabled"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Disabled</span></div>
+        <div class="asb-states__copy"><strong>Disabled</strong><p>Text and icons: <code class="asb-code">contentStateDisabled</code><br />Container: <code class="asb-code">backgroundStateDisabled</code></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide affordance -->
+  <section class="bdt-section" aria-labelledby="affordance-heading">
+    <h2 id="affordance-heading" class="bdt-section__title">Slide affordance</h2>
+    <div class="asb-affordance" aria-hidden="true">
+      <div class="asb-affordance__item">
+        <span class="asb-anno asb-anno--accent">Enabled</span>
+        <div class="asb-slide"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+      </div>
+      <div class="asb-affordance__item">
+        <span class="asb-anno asb-anno--accent asb-affordance__mono">On tap</span>
+        <span class="asb-anno asb-anno--accent">16</span>
+        <div class="asb-slide"><span class="asb-slide__knob asb-slide__knob--tap"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Auto-complete thresholds -->
+  <section class="bdt-section" aria-labelledby="thresholds-heading">
+    <h2 id="thresholds-heading" class="bdt-section__title">Auto-complete thresholds</h2>
+    <p class="bdt-section__desc">
+      Users can slide the button to complete an action upon passing a threshold. We currently provide two threshold levels to
+      support different user types.
+    </p>
+    <div class="bdt-callout">
+      Demanding a high degree of interaction precision to complete an action proves difficult to users with physical and
+      motor disabilities, as well as seniors. When choosing which threshold to use, think about who your users are and
+      whether they'd find it difficult to interact with the component in the "Hard" slide mode.
+    </div>
+    <bdl-semantic-table
+      [columns]="thresholdCols"
+      [data]="thresholdRows"
+      aria-label="Thresholds"
+    />
+
+    <h3 class="bdt-subsection__title">Low threshold (Easy)</h3>
+    <div class="asb-threshold" aria-hidden="true">
+      <p class="asb-mono-cap">On drag, slidingButton.x &lt;= 0.2 * base.width</p>
+      <div class="asb-slide"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+    </div>
+    <div class="asb-threshold" aria-hidden="true">
+      <p class="asb-mono-cap">On drag, slidingButton.x &gt; 0.2 * base.width</p>
+      <div class="asb-slide asb-slide--filled"><span class="asb-slide__label">Slide to &#123;action&#125;</span><span class="asb-slide__knob asb-slide__knob--right"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span></div>
+    </div>
+
+    <h3 class="bdt-subsection__title">High threshold (Hard)</h3>
+    <div class="asb-threshold" aria-hidden="true">
+      <p class="asb-mono-cap">On drag, slidingButton.x &lt;= 0.8 * base.width</p>
+      <div class="asb-slide"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+    </div>
+    <div class="asb-threshold" aria-hidden="true">
+      <p class="asb-mono-cap">On drag, slidingButton.x &gt; base.width</p>
+      <div class="asb-slide asb-slide--filled"><span class="asb-slide__label">Slide to &#123;action&#125;</span><span class="asb-slide__knob asb-slide__knob--right"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span></div>
+    </div>
+  </section>
+
+  <!-- Haptics -->
+  <section class="bdt-section" aria-labelledby="haptics-heading">
+    <h2 id="haptics-heading" class="bdt-section__title">Haptics</h2>
+    <p class="asb-mini">(iOS)</p>
+    <div class="asb-haptics" aria-hidden="true">
+      <div class="asb-haptics__row">
+        <div class="asb-wave asb-wave--negative"><span></span><span></span><span class="asb-wave--tall"></span><span class="asb-wave--dot"></span></div>
+        <div class="asb-states__copy"><strong>Failure</strong><p>On failure, play a Failure haptic pattern (native to iOS) after restarting the state of the button.</p></div>
+      </div>
+      <div class="asb-haptics__row">
+        <div class="asb-wave asb-wave--accent"><span class="asb-wave--single"></span></div>
+        <div class="asb-states__copy"><strong>On touch down</strong><p>On touch down, play a single haptic nudge to confirm the affordance has been engaged.</p></div>
+      </div>
+      <div class="asb-haptics__row">
+        <div class="asb-wave asb-wave--positive"><span class="asb-wave--tall"></span><span></span></div>
+        <div class="asb-states__copy"><strong>Success</strong><p>On success, play a Success haptic pattern (native to iOS) to reinforce the request has been successfully submitted.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <p class="bdt-section__desc">
+      Sliding buttons should follow the same <a class="asb-link" href="#">Button breakpoints rules</a> defined in our buttons
+      documentation.
+    </p>
+  </section>
+
+  <!-- Overrides -->
+  <section class="bdt-section" aria-labelledby="overrides-heading">
+    <h2 id="overrides-heading" class="bdt-section__title">Overrides</h2>
+
+    <h3 class="bdt-subsection__title">Color</h3>
+    <div class="asb-override">
+      <div class="asb-override__demos" aria-hidden="true">
+        <div class="asb-slide asb-slide--positive"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+        <div class="asb-slide asb-slide--negative"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+        <div class="asb-slide asb-slide--accent"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+      </div>
+      <div class="asb-override__copy">
+        <h4 class="asb-h4">Background color</h4>
+        <p class="bdt-section__desc">
+          Background color customizations of the sliding button are supported but stick to using primary, high-contrast colors
+          like: <code class="asb-code">InverseBackgroundPrimary</code>, <code class="asb-code">backgroundAccent</code>,
+          <code class="asb-code">backgroundNegative</code>, and <code class="asb-code">backgroundPositive</code>. Ensure your
+          text and icon colors work on top of your chosen background. Ensure your custom background color is tokenized so it
+          flips to dark mode.
+        </p>
+      </div>
+    </div>
+
+    <div class="asb-dodont">
+      <div class="asb-dodont__item">
+        <div class="asb-stage asb-stage--do">
+          <div class="asb-slide"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Distinguish the swipe affordance from the surrounding UI by using a primary, high-contrast background.</p>
+      </div>
+      <div class="asb-dodont__item">
+        <div class="asb-stage asb-stage--dont">
+          <div class="asb-slide asb-slide--inverse"><span class="asb-slide__knob asb-slide__knob--inverse"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not inverse the button styles or use secondary styling on the swipe affordance. For more guidance on color, check out the Colors section of this documentation.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Size</h3>
+    <p class="bdt-section__desc">
+      Avoid resizing elements inside the button, like the icon or sliding button affordance. Trying up or down in size for the
+      entire button instead.
+    </p>
+    <div class="asb-dodont">
+      <div class="asb-dodont__item">
+        <div class="asb-stage asb-stage--do">
+          <div class="asb-slide"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Keep the sliding button height and the base button height the same.</p>
+      </div>
+      <div class="asb-dodont__item">
+        <div class="asb-stage asb-stage--dont">
+          <div class="asb-slide asb-slide--bigknob"><span class="asb-slide__knob asb-slide__knob--big"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to &#123;action&#125;</span></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not enlarge or shrink either part of the sliding button.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <div class="asb-ex-grid" aria-hidden="true">
+      <figure class="asb-ex">
+        <div class="asb-phone asb-phone--inline">
+          <div class="asb-phone__bar"><span class="asb-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="asb-map"><span class="asb-map__pin">Uber HQ</span></div>
+          <div class="asb-phone__sheet">
+            <p class="asb-card__h asb-card__h--center">Confirm request</p>
+            <p class="asb-field"><span><span class="asb-ic"><span class="material-symbols-rounded" aria-hidden="true">directions_car</span></span> <strong>UberX</strong> 4+<br />8:30am - 6 min away</span><strong>$9.80</strong></p>
+            <p class="asb-field"><span><span class="material-symbols-rounded" aria-hidden="true">directions_car</span> Vehicle<br />UberX</span><span class="asb-tag">Edit</span></p>
+            <p class="asb-field"><span><span class="material-symbols-rounded" aria-hidden="true">place</span> Pickup<br />1217 Jason St.</span><span class="asb-tag">Edit</span></p>
+            <p class="asb-field"><span><span class="material-symbols-rounded" aria-hidden="true">place</span> Destination<br />1396 Haight St</span><span class="asb-tag">Edit</span></p>
+            <p class="asb-field"><span><span class="material-symbols-rounded" aria-hidden="true">credit_card</span> Visa — 1059</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></p>
+            <div class="asb-slide"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Confirm UberX</span></div>
+          </div>
+        </div>
+        <figcaption class="asb-ex__cap">Rides confirmation page</figcaption>
+      </figure>
+
+      <figure class="asb-ex">
+        <div class="asb-phone asb-phone--inline">
+          <div class="asb-phone__bar"><span class="asb-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="asb-map asb-map--dark"><span class="asb-map__pin asb-map__pin--dark">Destination</span></div>
+          <div class="asb-phone__sheet">
+            <p class="asb-card__h asb-card__h--center">Emergency assistance</p>
+            <p class="asb-prose">When you call or text 911, your trip details will be automatically shared.</p>
+            <div class="asb-slide asb-slide--negative"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to text 911</span></div>
+            <div class="asb-slide asb-slide--negative"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to call 911</span></div>
+          </div>
+        </div>
+        <figcaption class="asb-ex__cap">Emergency assistance</figcaption>
+      </figure>
+
+      <figure class="asb-ex">
+        <div class="asb-phone asb-phone--inline">
+          <div class="asb-phone__bar"><span class="asb-phone__back material-symbols-rounded" aria-hidden="true">close</span><span class="asb-phone__title">Payment</span></div>
+          <div class="asb-phone__body">
+            <p class="asb-phone__sub">Payment amount</p>
+            <p class="asb-phone__display asb-mono">$80.00</p>
+            <div class="asb-seg"><span class="asb-seg__on">Minimum</span><span class="asb-seg__off">Total</span><span class="asb-seg__off">Custom <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div>
+            <p class="asb-phone__sub">Pay the minimum and you'll keep your access to cash trips</p>
+            <p class="asb-field"><span>Amount owed <span class="material-symbols-rounded" aria-hidden="true">info</span></span><strong>$100.00</strong></p>
+            <p class="asb-field"><span>Pay before<br />Access to cash trips will be deactivated if fees aren't paid</span><strong>March 28</strong></p>
+          </div>
+        </div>
+        <figcaption class="asb-ex__cap">Cash trips payment</figcaption>
+      </figure>
+
+      <figure class="asb-ex">
+        <div class="asb-phone asb-phone--inline">
+          <div class="asb-map asb-map--sm"><span class="asb-map__pin asb-map__pin--positive">&#9679;</span></div>
+          <div class="asb-phone__sheet">
+            <p class="asb-card__bar"><span class="asb-ic material-symbols-rounded" aria-hidden="true">expand_more</span> Waiting for rider <span class="asb-ic material-symbols-rounded" aria-hidden="true">menu</span></p>
+            <p class="asb-pill asb-pill--center">1:30</p>
+            <div class="asb-rider">
+              <span class="asb-btn asb-btn--icon asb-btn--secondary"><span class="material-symbols-rounded" aria-hidden="true">call</span></span>
+              <span class="asb-rider__info"><strong>Jenny</strong><span>2 seats</span></span>
+              <span class="asb-btn asb-btn--icon asb-btn--secondary"><span class="material-symbols-rounded" aria-hidden="true">more_vert</span></span>
+            </div>
+            <div class="asb-slide asb-slide--positive"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Start Pool</span></div>
+          </div>
+        </div>
+        <figcaption class="asb-ex__cap">Start Pool</figcaption>
+      </figure>
+
+      <figure class="asb-ex">
+        <div class="asb-phone asb-phone--inline">
+          <div class="asb-phone__body">
+            <p class="asb-field"><span><span class="asb-cc material-symbols-rounded" aria-hidden="true">credit_card</span> Mastercard ••••1234</span><span class="asb-tag">Change</span></p>
+            <div class="asb-slide"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Confirm payment</span></div>
+            <span class="asb-grabber"></span>
+          </div>
+        </div>
+        <figcaption class="asb-ex__cap">Retriever</figcaption>
+      </figure>
+
+      <figure class="asb-ex">
+        <div class="asb-phone asb-phone--inline">
+          <div class="asb-phone__body asb-phone__body--fill">
+            <div class="asb-slide asb-slide--positive"><span class="asb-slide__knob"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span><span class="asb-slide__label">Slide to confirm</span></div>
+          </div>
+          <div class="asb-androidbar"><span>&#9665;</span><span>&#9711;</span><span>&#9633;</span></div>
+        </div>
+        <figcaption class="asb-ex__cap">Driver CoreEx</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="asb-related">
+      <a class="asb-related__item" routerLink="/bdl/document/action/button">Button</a>
+      <a class="asb-related__item" routerLink="/bdl/document/action/button-group">Button group</a>
+      <a class="asb-related__item" routerLink="/bdl/document/action/button-dock">Button dock</a>
+      <a class="asb-related__item" routerLink="/bdl/document/action/timed-button">Timed button</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/action/link">&#8592; Link</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/action/tile">Tile &#8594;</a>
+  </nav>
+
+</article>

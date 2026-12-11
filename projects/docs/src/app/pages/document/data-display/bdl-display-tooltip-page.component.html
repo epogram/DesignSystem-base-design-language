@@ -1,0 +1,1380 @@
+<article class="bdt-page ttp">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Tooltip</h1>
+    </div>
+    <p class="bdt-lead">
+      Tooltips are brief, informative messages used to introduce new content and features or provide
+      brief step-by-step guidance.
+    </p>
+    <p class="bdt-lead bdt-lead--cont">
+      Tooltips usually appear for a short amount of time or in some cases, until the user dismisses
+      them.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="ttp-hero"
+    aria-hidden="true">
+    <div class="ttp-phone">
+      <div class="ttp-photo ttp-photo--map">
+        <span
+          class="tt-tip tt-tip--down ttp-abs"
+          style="top: 18%; left: 38%"
+          >200 ft away</span
+        >
+        <span
+          class="tt-tip tt-tip--up ttp-abs"
+          style="top: 55%; left: 46%"
+          >Share live location</span
+        >
+      </div>
+      <div class="ttp-phone__body">
+        <strong class="ttp-h ttp-h--sm">Meet at your pickup spot on Mission St</strong>
+        <span class="ttp-muted">&#128694; 2 min</span>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Tooltip, info tip, hint, annotation</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="ttp-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      The tooltip component, at minimum, has a container, a pointer arrow, and a message. A trailing
+      icon button can also be added.
+    </p>
+    <div
+      class="ttp-stage ttp-stage--tall ttp-anatomy"
+      aria-hidden="true">
+      <span class="ttp-pin ttp-pin--pointer">Pointer<br /><span>Required</span></span>
+      <span class="ttp-pin ttp-pin--message">Message<br /><span>Required</span></span>
+      <span class="ttp-pin ttp-pin--action"
+        >Action<br /><span>Icon button<br />(optional)</span></span
+      >
+      <span class="tt-tip tt-tip--up ttp-anatomy__tip"
+        >Something happened<span class="tt-tip__x">&#10005;</span></span
+      >
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use tooltips sparingly to provide moments of clarity for the user (friendly nudges and
+      additional information).
+    </p>
+    <p class="bdt-section__desc">
+      Always allow a user to continue their tasks with minimal interruption. Tooltips should not
+      block experiences.
+    </p>
+    <div class="ttp-callout ttp-callout--warn">
+      While driving, tooltips should never pop up for users, as this could obscure critical
+      information and pose a safety risk.
+    </div>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <table
+      class="bdt-table"
+      aria-label="Tooltip use cases">
+      <thead>
+        <tr>
+          <th>Use case</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <a
+              class="ttp-link"
+              href="#upsells"
+              >Upsells</a
+            >
+          </td>
+          <td>Subtly guide the user's attention to a new experience or element upsell.</td>
+        </tr>
+        <tr>
+          <td>
+            <a
+              class="ttp-link"
+              href="#education"
+              >Education</a
+            >
+          </td>
+          <td>Educate users on new product functionality.</td>
+        </tr>
+        <tr>
+          <td>Disclosure</td>
+          <td>Provide users access to supplementary information about an element.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3
+      id="upsells"
+      class="bdt-subsection__title">
+      Upsells
+    </h3>
+    <p class="bdt-section__desc">
+      Use tooltips to nudge the user's attention to new offerings and products without being
+      overwhelming.
+    </p>
+    <div class="ttp-callout">
+      If tooltips are overly promotional or disruptive, they may be perceived as bothersome to users
+      and decrease user engagement.
+    </div>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <div class="ttp-card ttp-mock">
+        <div class="ttp-row">
+          <span class="ttp-ic">&#8592;</span
+          ><strong class="ttp-grow ttp-center">Plan your ride</strong>
+        </div>
+        <div class="ttp-row">
+          <span class="tag-pill">&#128339; Pickup now &#8964;</span
+          ><span class="tag-pill">&#128100; Ride for Me &#8964;</span>
+        </div>
+        <div class="ttp-field ttp-field--row">
+          <span class="ttp-ic">&#9679;</span><span class="ttp-grow">Home</span>
+        </div>
+        <div class="ttp-field ttp-field--row ttp-field--focus">
+          <span class="ttp-ic">&#9632;</span><span class="ttp-grow ttp-muted">Enter destnation</span
+          ><span class="ttp-ic">&#8853;</span>
+        </div>
+        <div class="ttp-tipwrap">
+          <span class="tt-tip tt-tip--up tt-tip--end">Add up to 3 stops</span>
+        </div>
+        <div class="ttp-row">
+          <span class="tag-pill">&#128188; Work</span><span class="tag-pill">&#43; Favorite</span>
+        </div>
+      </div>
+    </div>
+    <div class="ttp-dodont">
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--dont">
+          <div class="ttp-card ttp-mock">
+            <div class="ttp-row">
+              <span class="ttp-grow">Delivery fee</span><strong>$6.99</strong>
+            </div>
+            <div class="ttp-row">
+              <span class="ttp-grow">Fees &amp; estimated tax</span><strong>$3.46</strong>
+            </div>
+            <div class="ttp-row">
+              <span class="ttp-grow">Tip your courier</span><strong>$4.51</strong>
+            </div>
+            <div class="ttp-seg">
+              <span class="ttp-seg__opt ttp-seg__opt--on">15%</span
+              ><span class="ttp-seg__opt">20%</span><span class="ttp-seg__opt">30%</span>
+            </div>
+            <div class="ttp-tipwrap"><span class="tt-tip tt-tip--up">Add a tip</span></div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Avoid using tooltips that point out the obvious and don't provide value or new
+          information.
+        </p>
+      </div>
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--dont">
+          <div class="ttp-card ttp-mock">
+            <span class="ttp-photo ttp-photo--food"></span>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--down"
+                ><span
+                  ><strong class="ttp-inv">A menu of all Uber services</strong><br />Find rides,
+                  delivery and more.</span
+                ><span class="tt-tip__x">&#10005;</span></span
+              >
+            </div>
+            <div class="ttp-tabbar">
+              <span>Home</span><span class="ttp-tabbar--on">Services</span><span>Activity</span
+              ><span>Account</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Tooltips aren't meant to be used for first-time user experience. Consider using a popover
+          to guide onboarding patterns.
+        </p>
+      </div>
+    </div>
+
+    <h3
+      id="education"
+      class="bdt-subsection__title">
+      Education
+    </h3>
+    <p class="bdt-section__desc">
+      Use a tooltip for highlighting key product features or differentiators or feature education.
+      Keep it short and simple in order to give an affordance for discovery.
+    </p>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <div class="ttp-card ttp-mock">
+        <div class="ttp-promo">
+          <strong class="ttp-h">Try Uber One for free</strong
+          ><span class="ttp-link">Learn more &#8594;</span>
+        </div>
+        <div class="ttp-tipwrap ttp-tipwrap--end">
+          <span class="tt-tip tt-tip--down">Press and hold to switch accounts</span>
+        </div>
+        <div class="ttp-tabbar">
+          <span>Home</span><span>Services</span><span>Activity</span
+          ><span class="ttp-tabbar--on">Account</span>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="ttp-h4">Educational interactions</h4>
+    <p class="bdt-section__desc">
+      A tooltip can help users understand uncommon functionality and interaction of an element.
+    </p>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <div class="ttp-card ttp-mock">
+        <div class="ttp-row ttp-tablehead">
+          <span class="ttp-grow">Make</span><span class="ttp-grow">Model</span
+          ><span class="ttp-grow">User</span><span>Trips</span>
+        </div>
+        <div class="ttp-tipwrap">
+          <span class="tt-tip tt-tip--up tt-tip--start">Double click any column to filter</span>
+        </div>
+        <div class="ttp-row ttp-li--line">
+          <span class="ttp-grow">LS400</span><span class="ttp-grow">Lexus</span
+          ><span class="ttp-grow">MCLewis</span><span>$60.78</span>
+        </div>
+      </div>
+    </div>
+    <div class="ttp-callout ttp-callout--caution">
+      Be mindful of whether an interaction needs to be learned or not. Concepts like scrolling or
+      tapping a button are common patterns that likely do not need additional guidance.
+    </div>
+
+    <h3 class="bdt-subsection__title">Disclosure</h3>
+    <p class="bdt-section__desc">
+      A tooltip can display additional information or clarification about an element to help users
+      better understand the context and usage.
+    </p>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <div class="ttp-card ttp-mock">
+        <strong class="ttp-h ttp-h--sm">uMetric</strong>
+        <p class="ttp-muted">Discover metrics &#8250; rider_response_id_demand_job_join_even...</p>
+        <div class="ttp-tipwrap">
+          <span class="tt-tip tt-tip--up tt-tip--start ttp-mono"
+            >rider_response_id_demand_job_join_app_even_rider_join_app_event_join_app_rider</span
+          >
+        </div>
+        <strong>rider_response_id_demand_job_join...</strong>
+      </div>
+    </div>
+    <div class="ttp-dodont">
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--dont">
+          <div class="ttp-card ttp-mock">
+            <div class="ttp-li">
+              <span class="ttp-thumb"></span
+              ><span class="ttp-grow"><strong>Mastercard ····1234</strong></span>
+            </div>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up">Payment method expired</span>
+            </div>
+            <div class="ttp-li">
+              <span class="ttp-thumb"></span
+              ><span class="ttp-grow"><strong>Visa ····3627</strong></span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't use a tooltip to convey critical information or complex states.
+        </p>
+      </div>
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--dont">
+          <div class="ttp-card ttp-mock">
+            <span class="ttp-photo ttp-photo--hands"></span
+            ><strong class="ttp-h">Give $20, Get $10</strong>
+            <p class="ttp-muted">
+              Earn every time a friend uses your code on their first Uber Eats order of $25 or more.
+            </p>
+            <span class="tag-pill">&#128203; EATS-ALEX-19U10A22</span>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up">Successfully copied code</span>
+            </div>
+            <div class="ttp-row">
+              <span class="tag-pill">&#128172; Text/SMS</span><span class="tag-pill">WhatsApp</span
+              ><span class="tag-pill">&#9993; Email</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't use tooltips for feedback messaging. Consider using other elements like a snackbar
+          or toast.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Label icon-only buttons (web)</h3>
+    <p class="bdt-section__desc">
+      When the purpose or meaning of an icon is not immediately obvious or universally recognized
+      across all cultures, using a tooltip as a hint or clarification allows user to understand the
+      action they will take without requiring additional navigation to understand the context.
+    </p>
+    <div class="ttp-callout">
+      <strong>This is a pattern only applicable to the web.</strong> If you want to achieve this on
+      Mobile, we recommend using a <em>Labeled Button</em> instead.
+    </div>
+    <div class="ttp-grid2">
+      <figure class="ttp-fig">
+        <div class="ttp-stage">
+          <div class="ttp-iconbtn-wrap">
+            <span class="ttp-iconbtn">&#43;</span
+            ><span class="tt-tip tt-tip--up">Add new request</span>
+          </div>
+        </div>
+        <figcaption class="ttp-fig__cap">Web</figcaption>
+      </figure>
+      <figure class="ttp-fig">
+        <div class="ttp-stage">
+          <div class="ttp-iconbtn-wrap">
+            <span class="ttp-iconbtn">&#43;</span><strong class="ttp-h--sm">Add new request</strong>
+          </div>
+        </div>
+        <figcaption class="ttp-fig__cap">Mobile</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Show overflow text / secondary information (web)</h3>
+    <p class="bdt-section__desc">
+      Tooltips can provide access to information on demand when there is limited space available or
+      when text is lengthy and disrupt the flow of a screen. It allows users to view information
+      when needed rather than being bombarded with too much information at once.
+    </p>
+    <div class="ttp-callout">
+      <strong>This is a pattern only applicable to the web.</strong> Suppose you want to achieve
+      this on mobile. In that case, we recommend using an explicit
+      <em>tappable affordance (ex: "See/Learn more"</em> button) to expand the element or open up an
+      additional sheet.
+    </div>
+    <div class="ttp-grid2">
+      <figure class="ttp-fig">
+        <div class="ttp-stage">
+          <div class="ttp-card ttp-mock">
+            <p class="ttp-muted">Select vehicle type</p>
+            <div class="ttp-li">
+              <span class="ttp-thumb"></span
+              ><span class="ttp-grow"
+                ><strong>UberX · $17.08</strong><br /><span class="ttp-muted"
+                  >Affordable rides, all to yourself</span
+                ></span
+              >
+            </div>
+            <div class="ttp-tipwrap ttp-tipwrap--end">
+              <span class="tt-tip tt-tip--up tt-tip--start ttp-tip--multi"
+                >Trip completion confidence indicators:<br />Limited availability: 70-90%<br />Low
+                availability: Less than 70%<br />Unknown: Predictions not available</span
+              >
+            </div>
+          </div>
+        </div>
+        <figcaption class="ttp-fig__cap">Web</figcaption>
+      </figure>
+      <figure class="ttp-fig">
+        <div class="ttp-stage">
+          <div class="ttp-card ttp-mock">
+            <p class="ttp-muted">Select vehicle type</p>
+            <div class="ttp-li">
+              <span class="ttp-thumb"></span
+              ><span class="ttp-grow"><strong>UberX · $17.08</strong></span>
+            </div>
+            <strong class="ttp-h--sm">Trip completion indicators</strong>
+            <div class="ttp-row ttp-li--line">
+              <span class="ttp-grow">Limited availability</span><span>70-90%</span>
+            </div>
+            <div class="ttp-row ttp-li--line">
+              <span class="ttp-grow">Low availability</span><span>&lt;70%</span>
+            </div>
+            <span class="ttp-btn ttp-btn--dark">Done</span>
+          </div>
+        </div>
+        <figcaption class="ttp-fig__cap">Mobile</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">One tooltip at a time</h3>
+    <p class="bdt-section__desc">
+      Remember that your feature might not be the only one on the screen with a tooltip. When
+      introducing a new tooltip, first check if the experience consist of existing ones. If you need
+      to show more than one, display the second after the first is dismissed.
+    </p>
+    <div class="ttp-dodont">
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--do">
+          <div class="ttp-phone ttp-phone--sm">
+            <div class="ttp-photo ttp-photo--map">
+              <span
+                class="tt-tip tt-tip--down ttp-abs"
+                style="top: 30%; left: 40%"
+                >200 ft away</span
+              ><span
+                class="tt-tip tt-tip--up ttp-abs"
+                style="top: 62%; left: 48%"
+                >Share live location</span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">Do display a tooltip one at a time and sparingly</p>
+      </div>
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--dont">
+          <div class="ttp-phone ttp-phone--sm">
+            <div class="ttp-photo ttp-photo--map">
+              <span
+                class="tt-tip tt-tip--up ttp-abs"
+                style="top: 14%; left: 50%"
+                >Center map</span
+              ><span
+                class="tt-tip tt-tip--down ttp-abs"
+                style="top: 40%; left: 38%"
+                >200 ft away</span
+              ><span
+                class="tt-tip tt-tip--up ttp-abs"
+                style="top: 58%; left: 30%"
+                >Share live location</span
+              ><span
+                class="tt-tip tt-tip--up ttp-abs"
+                style="top: 78%; left: 52%"
+                >Safety toolkit</span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't use multiple unprompted tooltips in any environment. Avoid overloading the user with
+          information. If everything is important, nothing is.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Buttons usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="buttons-heading">
+    <h2
+      id="buttons-heading"
+      class="bdt-section__title">
+      Buttons usage
+    </h2>
+    <p class="bdt-section__desc">
+      Tooltips can also offer the ability to perform a single action through an icon button. It can
+      be used to navigate somewhere new, but dismissing an unprompted tooltip is the most common use
+      case.
+    </p>
+
+    <h3 class="bdt-subsection__title">Navigation</h3>
+    <p class="bdt-section__desc">
+      Use a button in an unprompted tooltip to navigate somewhere new.
+    </p>
+    <p class="bdt-section__desc">
+      Providing a direct link or navigation option within the tooltip enables users to easily access
+      the new location without navigating away from the current page. This can be especially useful
+      when the new content is related to the current page, as it allows access the information
+      without having to backtrack or switch between multiple pages or sections.
+    </p>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <div class="ttp-iconbtn-wrap">
+        <span class="ttp-iconbtn ttp-iconbtn--white">&#128209;</span
+        ><span class="tt-tip tt-tip--up"
+          >Your new statement is available today<span class="tt-tip__x">&#8250;</span></span
+        >
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Dismissal</h3>
+    <p class="bdt-section__desc">
+      Use a "Close" button affordance to dismiss an unprompted tooltip.
+    </p>
+    <p class="bdt-section__desc">
+      A close button can be beneficial when the tooltip appears in a way that obstructs other parts
+      of the screen, as the user can dismiss it and regain control of the screen.
+    </p>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <div class="ttp-iconbtn-wrap">
+        <span class="ttp-iconbtn ttp-iconbtn--white">&#128209;</span
+        ><span class="tt-tip tt-tip--up"
+          >Check the Billing page for invoices, balances, and payment info<span class="tt-tip__x"
+            >&#10005;</span
+          ></span
+        >
+      </div>
+    </div>
+    <div class="ttp-dodont">
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--dont">
+          <div class="ttp-card ttp-mock">
+            <strong class="ttp-h">sweetgreen</strong>
+            <p class="ttp-muted">&#9733; 4.6 (208 ratings) · Salads · $$</p>
+            <div class="ttp-row">
+              <span class="tag-pill">Delivery</span><span class="tag-pill">Pickup</span>
+            </div>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up"
+                >Add items from another store. One delivery. No extra fees.<span class="tt-tip__x"
+                  >&#10003;</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't use other icons for dismissal like a check icon. An "X" icon is universally
+          understood.
+        </p>
+      </div>
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--dont">
+          <div class="ttp-card ttp-mock">
+            <strong class="ttp-h">Monica Hall</strong>
+            <p class="ttp-muted">&#9733; 4.90 · UberOne</p>
+            <div class="ttp-row">
+              <span class="ttp-grow ttp-center">Help</span
+              ><span class="ttp-grow ttp-center">Wallet</span
+              ><span class="ttp-grow ttp-center">Activity</span>
+            </div>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up"
+                >Payments is now "Wallet"<span class="ttp-tip-btn">Got it</span></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't use a text button in a tooltip, it takes up too much space in the component.
+        </p>
+      </div>
+    </div>
+    <div class="ttp-dodont">
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--dont">
+          <div class="ttp-card ttp-mock">
+            <strong>Eater</strong>
+            <div class="ttp-li">
+              <span class="ttp-grow"
+                ><strong>Alexandria Cortez</strong><br /><span class="ttp-muted"
+                  >emailone&#64;example.com · +0 123-456-7890 / Eats</span
+                ></span
+              ><span class="tag-pill">&#128203; UUID</span>
+            </div>
+            <div class="ttp-tipwrap ttp-tipwrap--end">
+              <span class="tt-tip tt-tip--up"
+                >Copy to clipboard<span class="tt-tip__x">&#10005;</span></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't use buttons to dismiss prompts, on hover tooltips. Dismiss them on mouse leave
+          instead.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Button hierarchy</h3>
+    <p class="bdt-section__desc">
+      Tooltips are used to introduce new content and features or provide step-by-step guidance. Use
+      a <strong>tertiary</strong> button for the right amount of emphasis.
+    </p>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <span class="tt-tip tt-tip--up"
+        >Something happened<span class="tt-tip__x">&#10005;</span></span
+      >
+    </div>
+  </section>
+
+  <!-- Figma component usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="figma-heading">
+    <h2
+      id="figma-heading"
+      class="bdt-section__title">
+      Figma component usage
+    </h2>
+    <h3 class="bdt-subsection__title">Pointer positions in Figma</h3>
+    <p class="bdt-section__desc">
+      The "pointer" or "beak" is a visual link between the parent element and the tooltip. Depending
+      on the tooltip dimensions, pointers can have different positioning.
+    </p>
+    <p class="bdt-section__desc">
+      You can control the pointer positioning through Figma's auto-layout alignment feature.
+    </p>
+    <div class="ttp-callout">
+      The Figma component provides the basic positioning options. More precise positioning is
+      available when using the component in code. Work with your engineering partners to test out
+      what works best for your use case.
+    </div>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <div class="ttp-panel">
+        <div class="ttp-panel__head">
+          <strong>Auto Layout</strong><span class="ttp-ic">&#8212;</span>
+        </div>
+        <div class="ttp-panel__row">
+          <span class="ttp-ic">&#8595;</span><span class="ttp-ic">&#8594;</span
+          ><span class="ttp-ic">&#8801;</span><span>0</span><span class="ttp-ic">&#9744;</span
+          ><span>0</span><span class="ttp-panel__hot">&#9776;</span>
+        </div>
+      </div>
+    </div>
+    <p class="ttp-cap">Auto layout property panel</p>
+
+    <h3 class="bdt-subsection__title">Vertical</h3>
+    <div class="ttp-grid3">
+      <figure class="ttp-fig">
+        <div class="ttp-stage ttp-stage--demo">
+          <span class="ttp-redline ttp-redline--start">Leading</span
+          ><span class="tt-tip tt-tip--up tt-tip--start">Something happened</span
+          ><span class="ttp-target ttp-target--start"></span>
+        </div>
+        <figcaption class="ttp-fig__cap">Leading</figcaption>
+      </figure>
+      <figure class="ttp-fig">
+        <div class="ttp-stage ttp-stage--demo">
+          <span class="ttp-redline">Center</span
+          ><span class="tt-tip tt-tip--up">Something happened</span><span class="ttp-target"></span>
+        </div>
+        <figcaption class="ttp-fig__cap">Center</figcaption>
+      </figure>
+      <figure class="ttp-fig">
+        <div class="ttp-stage ttp-stage--demo">
+          <span class="ttp-redline ttp-redline--end">Trailing</span
+          ><span class="tt-tip tt-tip--up tt-tip--end">Something happened</span
+          ><span class="ttp-target ttp-target--end"></span>
+        </div>
+        <figcaption class="ttp-fig__cap">Trailing</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Horizontal</h3>
+    <div class="ttp-grid3">
+      <figure class="ttp-fig">
+        <div class="ttp-stage ttp-stage--demo">
+          <span class="tt-tip tt-tip--right tt-tip--v-bottom ttp-tip--multi"
+            >Something happened on two lines</span
+          ><span class="ttp-target ttp-target--lo"></span>
+        </div>
+        <figcaption class="ttp-fig__cap">Bottom</figcaption>
+      </figure>
+      <figure class="ttp-fig">
+        <div class="ttp-stage ttp-stage--demo">
+          <span class="tt-tip tt-tip--right tt-tip--v-mid">Something happened</span
+          ><span class="ttp-target"></span>
+        </div>
+        <figcaption class="ttp-fig__cap">Middle</figcaption>
+      </figure>
+      <figure class="ttp-fig">
+        <div class="ttp-stage ttp-stage--demo">
+          <span class="tt-tip tt-tip--right tt-tip--v-top ttp-tip--multi"
+            >Something happened on two lines</span
+          ><span class="ttp-target ttp-target--hi"></span>
+        </div>
+        <figcaption class="ttp-fig__cap">Top</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <h3 class="bdt-subsection__title">Display</h3>
+    <p class="bdt-section__desc">
+      Based on how they are triggered and their permanence on screen, tooltips can fall into two
+      categories: <strong>unprompted</strong> and <strong>prompted</strong>.
+    </p>
+
+    <h4 class="ttp-h4">Unprompted</h4>
+    <p class="bdt-section__desc">
+      Unprompted tooltips are most helpful when creating lightweight upsells. It is more disruptive
+      than prompted tooltips, directing the user's attention to specific information or areas of
+      interest, and potentially disturb a user's task flow.
+    </p>
+    <div class="ttp-callout">
+      Be aware of how many times unprompted tooltips appear – users don't need to see them every
+      time they open the app.
+    </div>
+    <div class="ttp-dodont">
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--dont">
+          <div class="ttp-card ttp-mock">
+            <span class="ttp-photo ttp-photo--map"></span>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up"
+                >Reserve trips to go online<span class="tt-tip__x">&#10005;</span></span
+              >
+            </div>
+            <span class="ttp-btn ttp-btn--dark">Unable to go online</span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Avoid putting critical information on an unprompted tooltip – after it times out or a user
+          dismisses it, there is no way to trigger it again.
+        </p>
+      </div>
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--caution">
+          <div class="ttp-card ttp-mock">
+            <div class="ttp-li">
+              <span class="ttp-check"></span
+              ><span class="ttp-grow ttp-muted"
+                >I agree to the
+                <a
+                  class="ttp-link"
+                  href="#"
+                  >terms and conditions</a
+                >
+                and
+                <a
+                  class="ttp-link"
+                  href="#"
+                  >privacy</a
+                >.</span
+              >
+            </div>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up ttp-tip--multi"
+                >We don't use your info for any purpose other than verifying your identity. Please
+                agree to the Terms &amp; Conditions, Privacy, Uber Cash, and Uber Cash Mexico
+                statements<span class="tt-tip__x">&#10005;</span></span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution">&#33; Caution</span>
+        <p class="bdt-dodont__caption">
+          Don't use unprompted tooltips with a wall of text/information. They're intended to read
+          quickly and convey only words essential to the experience
+        </p>
+      </div>
+    </div>
+
+    <h4 class="ttp-h4">Prompted</h4>
+    <p class="bdt-section__desc">
+      Prompted tooltips put user in control of when to see them and how long. They are great to use
+      in displaying secondary information related to a given element.
+    </p>
+    <p class="bdt-section__desc">
+      Prompted tooltips are more prominent in web environments but can be used in mobile.
+    </p>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <div class="ttp-card ttp-mock">
+        <div class="ttp-row"><span class="ttp-grow">Subtotal</span><strong>$9.52</strong></div>
+        <div class="ttp-row">
+          <span class="ttp-grow">Small order fee <span class="ttp-ic">&#9432;</span></span
+          ><strong>$2.00</strong>
+        </div>
+        <div class="ttp-tipwrap">
+          <span class="tt-tip tt-tip--up tt-tip--start"
+            >A $2.00 fee is applied for orders below $10.00</span
+          >
+        </div>
+        <div class="ttp-row ttp-li--line">
+          <span class="ttp-grow">Total</span><strong>$15.51</strong>
+        </div>
+      </div>
+    </div>
+    <div class="ttp-dodont">
+      <div class="ttp-dodont__item">
+        <div class="ttp-stage ttp-stage--dont">
+          <div class="ttp-card ttp-mock">
+            <strong>First name</strong>
+            <div class="ttp-field ttp-field--row ttp-field--error">
+              <span class="ttp-grow">Maria &#127820;</span><span class="ttp-ic">&#10006;</span>
+            </div>
+            <span class="ttp-err">&#9888; Error</span>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up tt-tip--start ttp-tip--multi"
+                >First name cannot contain emojis or special characters.</span
+              >
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Do not use prompted tooltips for information that should be displayed at all times without
+          hovering or clicking.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Dismissal</h3>
+    <div class="ttp-callout">
+      Accessibility tip: In a web environment, to accommodate screen readers and pass
+      <a
+        class="ttp-link"
+        href="#"
+        >WCAG success criterion 1.4.13: Content on hover or focus</a
+      >, it is recommended to provide both a keyboard (Esc key) and pointer method of dismissal.
+      Read more in the
+      <a
+        class="ttp-link"
+        href="#"
+        >Specs</a
+      >
+      section of the documentation.
+    </div>
+
+    <h4 class="ttp-h4">Unprompted</h4>
+    <p class="bdt-section__desc">
+      Users should always be able to dismiss a tooltip (even before they automatically dismiss it on
+      their own) either by engaging with a dedicated "Close" button or tapping the entire tooltip to
+      dismiss it.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Unprompted dismissal patterns">
+      <thead>
+        <tr>
+          <th>Dismissal pattern</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Timeout</td>
+          <td>
+            Automatically disappear from the screen after a minimum of 5 seconds and a maximum of 7
+            seconds.
+          </td>
+        </tr>
+        <tr>
+          <td>Proactive</td>
+          <td>Interact with the Close (X) button or the entire tooltip.</td>
+        </tr>
+        <tr>
+          <td>Esc key</td>
+          <td>Use the keyboard to close a tooltip</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h4 class="ttp-h4">Prompted</h4>
+    <table
+      class="bdt-table"
+      aria-label="Prompted dismissal patterns">
+      <thead>
+        <tr>
+          <th>Dismissal pattern</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>On mouse leave</td>
+          <td>Dismissed when the user hovers away.</td>
+        </tr>
+        <tr>
+          <td>On click/tap</td>
+          <td>
+            Interact with the Close (X) button or or the item they engaged with to trigger it.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <div
+      class="ttp-grid3 ttp-dismiss"
+      aria-hidden="true">
+      <figure class="ttp-fig">
+        <div class="ttp-stage ttp-stage--demo">
+          <span class="ttp-redline">Close button</span
+          ><span class="ttp-iconbtn ttp-iconbtn--white">&#9829;</span
+          ><span class="tt-tip tt-tip--up"
+            ><span>I am tooltip</span><span class="tt-tip__x ttp-hl">&#10005;</span></span
+          >
+        </div>
+        <figcaption class="ttp-fig__cap">Mobile / Web</figcaption>
+      </figure>
+      <figure class="ttp-fig">
+        <div class="ttp-stage ttp-stage--demo">
+          <span class="ttp-redline">Entire tooltip</span
+          ><span class="ttp-iconbtn ttp-iconbtn--white">&#9829;</span
+          ><span class="tt-tip tt-tip--up ttp-hl-box">I am tooltip</span>
+        </div>
+        <figcaption class="ttp-fig__cap">Entire tooltip</figcaption>
+      </figure>
+      <figure class="ttp-fig">
+        <div class="ttp-stage ttp-stage--demo">
+          <span class="ttp-redline">The trigger</span
+          ><span class="ttp-iconbtn ttp-iconbtn--white ttp-hl-box">&#9829;</span
+          ><span class="tt-tip tt-tip--up">I am tooltip</span>
+        </div>
+        <figcaption class="ttp-fig__cap">The trigger</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      A tooltip can be configured to wrap or truncate* depending on the context.
+    </p>
+    <p class="bdt-section__desc">
+      It is recommended that content in a tooltip can take up to no more than 2 lines (3 in longer
+      languages).
+    </p>
+    <p class="bdt-section__desc">
+      <em
+        >*Truncation is not recommended for most use cases because users with text enlarged from
+        accessibility features may not be able to read the message. However, there may be cases
+        where truncation is necessary for views with limited real estate.</em
+      >
+    </p>
+    <div class="ttp-grid2">
+      <figure class="ttp-fig">
+        <div class="ttp-stage">
+          <span class="tt-tip tt-tip--up ttp-tip--multi">I want you to know something long</span
+          ><span class="tt-tip tt-tip--up ttp-tip--multi"
+            >I want you to know something long...<span class="tt-tip__x">&#10005;</span></span
+          >
+        </div>
+        <figcaption class="ttp-fig__cap">2 line truncation (recommended)</figcaption>
+      </figure>
+      <figure class="ttp-fig">
+        <div class="ttp-stage">
+          <span class="tt-tip tt-tip--up ttp-tip--multi"
+            >Ich möchte, dass du etwas noch länger weißt</span
+          ><span class="tt-tip tt-tip--up ttp-tip--multi"
+            >Ich möchte, dass du etwas noch länger weißt...<span class="tt-tip__x"
+              >&#10005;</span
+            ></span
+          >
+        </div>
+        <figcaption class="ttp-fig__cap">3 line truncation (localization)</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Attributed or spannable strings</h3>
+    <p class="bdt-section__desc">
+      Attributed/spannable strings are supported but use them with care.
+    </p>
+    <ul class="bdt-list">
+      <li>Type style (size, line height, and font family)</li>
+      <li>Text underline</li>
+      <li>Links</li>
+    </ul>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <span class="tt-tip tt-tip--down"
+        >I want you to know something?<span class="tt-tip__x">&#10005;</span></span
+      >
+      <span class="tt-tip tt-tip--right ttp-tip--multi"
+        >Look at me! I'm cool<span class="tt-tip__x">&#10005;</span></span
+      >
+    </div>
+
+    <h3 class="bdt-subsection__title">Colors</h3>
+    <p class="bdt-section__desc">
+      Background color overrides are supported. You may change the background of your tooltip, but
+      be sure text and icon colors work on top of the chosen background.
+    </p>
+    <p class="bdt-section__desc">
+      Ensure custom background color is using a semantic token to correctly flip to dark mode.
+    </p>
+    <div
+      class="ttp-stage"
+      aria-hidden="true">
+      <span class="tt-tip tt-tip--right tt-tip--green">I'm a green tooltip</span>
+      <span class="tt-tip tt-tip--right tt-tip--white"
+        >I'm a white one<span class="tt-tip__x">&#10005;</span></span
+      >
+    </div>
+  </section>
+
+  <!-- Formas de uso -->
+  <section
+    class="bdt-section"
+    aria-labelledby="forms-heading">
+    <h2
+      id="forms-heading"
+      class="bdt-section__title">
+      Duas formas de aplicar
+    </h2>
+    <p class="bdt-section__desc">
+      O tooltip existe em duas formas, que rendem exatamente o mesmo
+      <code>bdl-tooltip-panel</code> e compartilham o mesmo posicionamento. Escolha pela
+      relação com o elemento que dispara a dica.
+    </p>
+
+    <h3 class="bdt-subsection__title">Componente — envolve o gatilho</h3>
+    <p class="bdt-section__desc">
+      É o padrão. Use quando o template pode envolver o elemento.
+    </p>
+    <pre class="ttp-code"><code>&lt;bdl-tooltip content="Explica o botão" placement="top"&gt;
+  &lt;bdl-button&gt;Publicar&lt;/bdl-button&gt;
+&lt;/bdl-tooltip&gt;</code></pre>
+
+    <h3 class="bdt-subsection__title">Diretiva — aplica no próprio elemento</h3>
+    <p class="bdt-section__desc">
+      Use quando envolver não é possível. O caso que a motivou: uma
+      <strong>diretiva</strong> precisa explicar o elemento em que ela mesma está — e
+      diretiva não envolve o próprio host. Também serve quando o envelope atrapalharia o
+      layout, já que ele insere um <code>span</code> na árvore.
+    </p>
+    <pre class="ttp-code"><code>&lt;bdl-button [bdlTooltip]="'Explica o botão'" bdlTooltipPlacement="top"&gt;
+  Publicar
+&lt;/bdl-button&gt;</code></pre>
+    <p class="bdt-section__desc">
+      Para compor em outra diretiva, use <code>hostDirectives</code> e escreva em
+      <code>contentOverride</code> — assim o texto vem de quem conhece o motivo, e o
+      template do consumidor não precisa repeti-lo.
+    </p>
+
+    <h3 class="bdt-subsection__title">Controles desabilitados</h3>
+    <p class="bdt-section__desc">
+      Elemento <code>disabled</code> não recebe hover nem foco: um tooltip aplicado nele
+      nunca apareceria. Aplique no <strong>envelope</strong> — no componente host
+      (<code>bdl-button</code>), não no <code>&lt;button&gt;</code> interno. É o que permite
+      explicar justamente o que mais precisa de explicação: por que a ação está bloqueada.
+    </p>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="ttp-ex-grid"
+      aria-hidden="true">
+      <figure class="ttp-ex">
+        <div class="ttp-phone">
+          <div class="ttp-phone__body">
+            <p class="ttp-muted">Now &#8226; 321 Langton</p>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up">You're a little far away</span>
+            </div>
+            <div class="ttp-row">
+              <span class="ttp-thumb"></span><span class="ttp-thumb"></span>
+            </div>
+            <strong class="ttp-h--sm">Your favorites</strong>
+          </div>
+        </div>
+        <figcaption class="ttp-ex__cap">Address too far away</figcaption>
+      </figure>
+      <figure class="ttp-ex">
+        <div class="ttp-phone">
+          <div class="ttp-phone__body">
+            <div class="ttp-seg">
+              <span class="ttp-seg__opt ttp-seg__opt--on">Rides</span
+              ><span class="ttp-seg__opt">Delivery</span>
+            </div>
+            <div class="ttp-tipwrap ttp-tipwrap--end">
+              <span class="tt-tip tt-tip--up">Schedule a ride</span>
+            </div>
+            <strong class="ttp-h--sm">Plan your trip</strong>
+            <div class="ttp-row">
+              <span class="ttp-thumb"></span><span class="ttp-thumb"></span>
+            </div>
+            <div class="ttp-promo">
+              <strong>Try Uber One for free</strong><span class="ttp-link">Learn more &#8594;</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ttp-ex__cap">Schedule a ride</figcaption>
+      </figure>
+      <figure class="ttp-ex">
+        <div class="ttp-phone">
+          <div class="ttp-phone__body">
+            <div class="ttp-row">
+              <span class="ttp-ic">&#8592;</span
+              ><strong class="ttp-grow ttp-center">Plan your ride</strong>
+            </div>
+            <div class="ttp-field ttp-field--row ttp-field--focus">
+              <span class="ttp-ic">&#9632;</span
+              ><span class="ttp-grow ttp-muted">Enter destination</span
+              ><span class="ttp-ic">&#8853;</span>
+            </div>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up tt-tip--end">Add up to 3 stops</span>
+            </div>
+            <div class="ttp-keyboard"></div>
+          </div>
+        </div>
+        <figcaption class="ttp-ex__cap">Multi-stop (location editor)</figcaption>
+      </figure>
+      <figure class="ttp-ex">
+        <div class="ttp-phone">
+          <div class="ttp-photo ttp-photo--map">
+            <span
+              class="tt-tip tt-tip--down ttp-abs"
+              style="top: 30%; left: 40%"
+              >Pickup spot</span
+            >
+          </div>
+          <div class="ttp-phone__body">
+            <strong class="ttp-h--sm">3M53AF2</strong>
+            <p class="ttp-muted">Silver Honda Civic</p>
+            <div class="ttp-field ttp-field--row">
+              <span class="ttp-grow ttp-muted">Send a message</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ttp-ex__cap">Share live location (trip experience)</figcaption>
+      </figure>
+      <figure class="ttp-ex">
+        <div class="ttp-phone">
+          <div class="ttp-phone__body">
+            <div class="ttp-row">
+              <span class="ttp-ic">&#8592;</span><strong class="ttp-grow">Shopping list</strong>
+            </div>
+            <div class="ttp-row">
+              <span class="tag-pill">&#10003; Completed (3)</span
+              ><span class="tag-pill">&#9711; Pending (2)</span>
+            </div>
+            <strong class="ttp-h--sm">Canned goods</strong>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up tt-tip--start"
+                >Tap to add a substitution<span class="tt-tip__x">&#10005;</span></span
+              >
+            </div>
+            <div class="ttp-li">
+              <span class="ttp-thumb"></span
+              ><span class="ttp-grow"
+                ><strong>1 × Bionaturæ Organic Tomato Paste, 7 oz</strong><br /><span
+                  class="ttp-muted"
+                  >$2.99</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <figcaption class="ttp-ex__cap">Substitution entry point (shopper)</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="ttp-ex-grid ttp-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="ttp-ex">
+        <div class="ttp-dash">
+          <div class="ttp-dash__top">
+            <span class="ttp-dash__brand">Uber Eats</span><span class="ttp-grow"></span
+            ><span class="ttp-muted">Help</span>
+          </div>
+          <div class="ttp-dash__cols">
+            <div class="ttp-dash__nav">
+              <span>Home</span><span>Payments</span><span class="ttp-dash__nav--on">Feedback</span
+              ><span>Menu</span><span>Marketing</span>
+            </div>
+            <div class="ttp-dash__main">
+              <strong class="ttp-h">Delivery Staff</strong>
+              <p class="ttp-muted">
+                Customers give your delivery staff a thumbs-up or thumbs-down rating after delivery.
+              </p>
+              <strong class="ttp-h--sm">Customer Reviews</strong>
+              <div class="ttp-tipwrap">
+                <span class="tt-tip tt-tip--up ttp-tip--multi"
+                  >Some data isn't available. Check back in a few days.</span
+                >
+              </div>
+              <div class="ttp-li ttp-li--line">
+                <span class="ttp-grow"
+                  ><strong>Ordered at 10:53pm</strong><br /><span class="ttp-muted"
+                    >Fulfillment type: not available</span
+                  ></span
+                ><span class="ttp-btn">View order</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ttp-ex__cap">Eats restaurant manager</figcaption>
+      </figure>
+
+      <figure class="ttp-ex">
+        <div class="ttp-dash">
+          <div class="ttp-dash__top">
+            <span class="ttp-dash__brand">Uber Freight</span
+            ><span class="ttp-muted">for Bev's Beverage Co</span><span class="ttp-grow"></span
+            ><span class="ttp-muted">Create Shipment</span>
+          </div>
+          <div class="ttp-dash__main ttp-dash__main--full">
+            <strong class="ttp-h--sm">Select shipment dates</strong>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--down ttp-tip--multi"
+                >This rate includes a Last-minute Booking fee of $76. Schedule before 3pm
+                today</span
+              >
+            </div>
+            <div class="ttp-row ttp-dates">
+              <span class="ttp-date">17<br /><span class="ttp-muted">$2,231</span></span
+              ><span class="ttp-date ttp-date--sel">21<br /><span>$2,111</span></span
+              ><span class="ttp-date">22<br /><span class="ttp-muted">$1,732</span></span
+              ><span class="ttp-date">23<br /><span class="ttp-muted">$1,742</span></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ttp-ex__cap">Freight</figcaption>
+      </figure>
+
+      <figure class="ttp-ex">
+        <div class="ttp-dash">
+          <div class="ttp-dash__top">
+            <span class="ttp-dash__brand">Bliss</span><span class="ttp-muted">Contact</span
+            ><span class="ttp-grow"></span><span class="tag-pill">&#9679; Online</span>
+          </div>
+          <div class="ttp-dash__main ttp-dash__main--full">
+            <div class="ttp-row">
+              <span class="tag-pill tag-pill--neg">&#9650; Urgent</span
+              ><span class="tag-pill">&#128722; Groceries</span
+              ><span class="tag-pill">&#128275; Open</span
+              ><span class="tag-pill">&#128226; Case</span>
+            </div>
+            <div class="ttp-row"><strong>Phone call options</strong></div>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--down">Phone call options</span>
+            </div>
+            <div class="ttp-row ttp-callbar">
+              <span class="ttp-btn ttp-btn--green">In-app</span
+              ><span class="ttp-btn ttp-btn--green">&#128222;</span
+              ><span class="ttp-muted">2:42 · Mute</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ttp-ex__cap">Bliss</figcaption>
+      </figure>
+
+      <figure class="ttp-ex">
+        <div class="ttp-dash">
+          <div class="ttp-dash__top">
+            <span class="ttp-dash__brand">uMetric</span><span class="ttp-grow"></span
+            ><span class="ttp-muted">Help</span>
+          </div>
+          <div class="ttp-dash__main ttp-dash__main--full">
+            <p class="ttp-muted">Discover metrics &#8250; fact_trip</p>
+            <strong class="ttp-h">fact_trip</strong>
+            <div class="ttp-tipwrap">
+              <span class="tt-tip tt-tip--up tt-tip--start"
+                >View all owning groups for this metric family</span
+              >
+            </div>
+            <div class="ttp-row ttp-tablehead">
+              <span class="ttp-grow">Metric name</span><span>Tier</span><span>Usage</span
+              ><span>Status</span>
+            </div>
+            <div class="ttp-row ttp-li--line">
+              <span class="ttp-grow">total_completed_trips</span
+              ><span class="tag-pill tag-pill--xs">Tier 1</span><span>10,000</span
+              ><span class="tag-pill tag-pill--pos">Active</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ttp-ex__cap">uMetric</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="ttp-related">
+      <a
+        class="ttp-related__item"
+        routerLink="/bdl/document/data-display/popover"
+        >Popover</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/tag"
+      >&#8592; Tag</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/feedback-status/banner"
+      >Feedback &amp; status &#8594;</a
+    >
+  </nav>
+</article>

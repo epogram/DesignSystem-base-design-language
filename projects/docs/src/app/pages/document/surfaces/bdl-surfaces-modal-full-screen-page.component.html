@@ -1,0 +1,685 @@
+<article class="bdt-page mfs">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Surfaces</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Modal full screen</h1>
+    </div>
+    <p class="bdt-lead">
+      Modal full screens are blocking experiences that take over the entire screen. They can be used
+      to deliver a message or help a user complete a task.
+    </p>
+  </header>
+
+  <!-- Hero — Community Guidelines modal on a dark surface -->
+  <div
+    class="mfs-hero"
+    aria-hidden="true">
+    <div class="mfs-phone mfs-phone--hero">
+      <div class="mfs-phone__status">9:41</div>
+      <div class="mfs-modal">
+        <div class="mfs-modal__bar">
+          <span class="mfs-x">&#10005;</span
+          ><span class="mfs-modal__title">Community Guidelines</span>
+        </div>
+        <span class="mfs-illu"></span>
+        <strong class="mfs-modal__h">Safety and respect</strong>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Stacked sheet modal, stacked card modal, interstitial, view controller, iOS 13 Presentation
+    style (card)
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="mfs-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <h3 class="bdt-subsection__title">Stacked sheet</h3>
+    <p class="bdt-section__desc">
+      This presentation style appears as a stacked sheet. The top edge of the parent view or
+      previous context is visible behind the current one to help people remember the interrupted
+      flow.
+    </p>
+
+    <div class="mfs-figure mfs-anatomy">
+      <div
+        class="mfs-anatomy-grid"
+        aria-hidden="true">
+        <!-- Status bar -->
+        <span class="mfs-anno mfs-anno--l"></span>
+        <div class="mfs-mid mfs-mid--status">
+          <span class="mfs-sb-time">9:41</span
+          ><span class="mfs-sb-icons">&#9646;&#9646;&#9679;</span>
+        </div>
+        <span class="mfs-anno mfs-anno--r">Status bar</span>
+        <!-- Previous context -->
+        <span class="mfs-anno mfs-anno--l"></span>
+        <div class="mfs-mid mfs-mid--prev"></div>
+        <span class="mfs-anno mfs-anno--r">Previous context</span>
+        <!-- Sheet header (X + title) -->
+        <span class="mfs-anno mfs-anno--l">Dismiss button (recommended)</span>
+        <div class="mfs-mid mfs-mid--header">
+          <span class="mfs-x">&#10005;</span><span class="mfs-mid__title">Title</span>
+        </div>
+        <span class="mfs-anno mfs-anno--r">Title (required)</span>
+        <!-- Scrollable content -->
+        <span class="mfs-anno mfs-anno--l"></span>
+        <div class="mfs-mid mfs-mid--scroll">
+          <span class="mfs-scroll">Scrollable content</span>
+        </div>
+        <span class="mfs-anno mfs-anno--r">Scrollable Content</span>
+        <!-- Docked final action -->
+        <span class="mfs-anno mfs-anno--l">Final action (optional, but highly recommended)</span>
+        <div class="mfs-mid mfs-mid--dock"><span class="mfs-btn mfs-btn--dark">Save</span></div>
+        <span class="mfs-anno mfs-anno--r">Docked button component</span>
+      </div>
+    </div>
+    <p class="bdt-section__desc mfs-cap">
+      <strong>Sheet header</strong> — This is using a collapsed version of the Header component. See
+      related documentation about its supported configurations.
+    </p>
+
+    <div class="bdt-callout">
+      <strong>A note on this Figma component.</strong> Modal full screens contain multiple Figma
+      components. You need to layer these on top of one another to get the right z-index, so we keep
+      them separate. Stack the Modal header inside an auto-layout group and add a white background;
+      stack your Button docked on top and you're set.
+    </div>
+  </section>
+
+  <!-- ── Presentation types ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="present-heading">
+    <h2
+      id="present-heading"
+      class="bdt-section__title">
+      Presentation types
+    </h2>
+    <p class="bdt-section__desc">
+      There are two types of full screen modals – a <strong>stacked sheet</strong> and an
+      <strong>immersive</strong> one. What differs about them is their headers and transitions. iOS
+      supports both types, and Android only supports the immersive type.
+    </p>
+
+    <h3 class="bdt-subsection__title">Stacked sheet and immersive</h3>
+    <div class="mfs-platform">
+      <div class="mfs-platform__row">
+        <span class="mfs-platform__os mfs-platform__os--ios">iOS</span>
+        <div class="mfs-phone mfs-phone--mini">
+          <div class="mfs-modal mfs-modal--sheet">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span
+              ><span class="mfs-modal__title">iOS Stacked sheet</span>
+            </div>
+            <span class="mfs-skel"></span><span class="mfs-skel mfs-skel--70"></span>
+          </div>
+        </div>
+        <div class="mfs-phone mfs-phone--mini">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Title</span>
+            </div>
+            <span class="mfs-skel"></span><span class="mfs-skel mfs-skel--70"></span>
+          </div>
+        </div>
+      </div>
+      <div class="mfs-platform__row">
+        <span class="mfs-platform__os mfs-platform__os--android">Android</span>
+        <div class="mfs-phone mfs-phone--mini mfs-phone--na">
+          Stacked sheet not available on Android
+        </div>
+        <div class="mfs-phone mfs-phone--mini">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Title</span>
+            </div>
+            <span class="mfs-skel"></span><span class="mfs-skel mfs-skel--70"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Stacked sheet vs. immersive (on iOS)</h3>
+    <div class="mfs-twoup mfs-figure">
+      <figure class="mfs-compare">
+        <figcaption>Stacked sheet</figcaption>
+        <div class="mfs-phone mfs-phone--wide">
+          <div class="mfs-phone__status">9:41</div>
+          <div class="mfs-modal mfs-modal--sheet">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span
+              ><span class="mfs-modal__title">iOS Stacked sheet</span>
+            </div>
+            <span class="mfs-skel"></span>
+          </div>
+        </div>
+      </figure>
+      <figure class="mfs-compare">
+        <figcaption>Immersive</figcaption>
+        <div class="mfs-phone mfs-phone--wide">
+          <div class="mfs-phone__status">9:41 PM</div>
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Title</span>
+            </div>
+            <span class="mfs-skel"></span><span class="mfs-skel mfs-skel--70"></span>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <div class="bdt-callout bdt-callout--warn">
+      Base tends to favor the <strong>stacked sheet</strong> presentation on iOS because the sheet
+      behind helps people remember the interrupted flow.
+    </div>
+    <p class="bdt-section__desc">
+      But in general, you may consider an immersive presentation over the stacked sheet when you
+      have:
+    </p>
+    <ul class="bdt-list mfs-list">
+      <li>Immersive content like viewing a video, taking a photo, or scanning a barcode</li>
+      <li>Complex tasks that benefit from a full-screen presentation</li>
+    </ul>
+  </section>
+
+  <!-- ── Usage ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use full-screen modals for <strong>self-contained tasks or messages</strong> that return to
+      the previous context when completed. Full-screen modals can be single or multi-step and are
+      best for branches in an information structure that are not part of the main flow.
+    </p>
+
+    <div class="mfs-patterncard">
+      <strong>Modality</strong>
+      <span class="mfs-muted">Patterns</span>
+    </div>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <ul class="bdt-list mfs-list">
+      <li>Signup or onboarding</li>
+      <li>Forms</li>
+      <li>Terms and conditions</li>
+      <li>Messages</li>
+      <li>Contact pickers</li>
+      <li>Configurations or tasks</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Best practices</h3>
+    <p class="bdt-section__desc">
+      Below are best practices for all modal full screens (stacked sheet and immersive).
+    </p>
+
+    <h4 class="mfs-h4">Always show a dismissive button</h4>
+    <p class="bdt-section__desc">Always provide an explicit button to dismiss the modal.</p>
+
+    <h4 class="mfs-h4">Always provide a title</h4>
+    <p class="bdt-section__desc">
+      Provide a title to set the context. When people enter a modal task, they switch away from
+      their previous context, so it's a good idea to make the new context clear. This is crucial for
+      screenreader users who can't see the modal appear on top of the previous context.
+    </p>
+    <div class="mfs-dodont">
+      <div class="mfs-dodont__item">
+        <p class="mfs-dodont__tag mfs-dodont__tag--do">&#10003; Do</p>
+        <div
+          class="mfs-phone mfs-phone--mini"
+          aria-hidden="true">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span
+              ><span class="mfs-modal__title">Community Guidelines</span>
+            </div>
+            <span class="mfs-illu"></span>
+          </div>
+        </div>
+        <p class="bdt-section__desc">Do always provide a title to set the context.</p>
+      </div>
+      <div class="mfs-dodont__item">
+        <p class="mfs-dodont__tag mfs-dodont__tag--dont">&#10005; Don't</p>
+        <div
+          class="mfs-phone mfs-phone--mini"
+          aria-hidden="true">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar"><span class="mfs-x">&#10005;</span></div>
+            <span class="mfs-illu"></span>
+          </div>
+        </div>
+        <p class="bdt-section__desc">
+          Don't leave off the title. When people enter a modal task, they switch away from their
+          previous context, so it's a good idea to make the new context clear.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="mfs-h4">Get confirmation before closing a full screen modal</h4>
+    <p class="bdt-section__desc">
+      Get confirmation before closing a modal when people could lose their work. If people dismiss a
+      view that could result in losing their work, present a dialog that explains the situation and
+      gives people ways to address it.
+    </p>
+
+    <div
+      class="mfs-figure mfs-confirmfig"
+      aria-hidden="true">
+      <div class="mfs-phone mfs-phone--mini">
+        <div class="mfs-modal mfs-modal--full">
+          <div class="mfs-modal__bar">
+            <span class="mfs-x mfs-x--alert">&#10005;</span
+            ><span class="mfs-modal__title">Sign up</span>
+          </div>
+          <span class="mfs-field"><span>First name</span><i>&#10003;</i></span>
+          <span class="mfs-field"><span>Last name</span><i>&#10003;</i></span>
+          <span class="mfs-field"><span>Company</span><i>&#10003;</i></span>
+          <span class="mfs-field"><span>Phone</span><i>&#10003;</i></span>
+          <div class="mfs-dock"><span class="mfs-btn mfs-btn--dark">Next</span></div>
+        </div>
+      </div>
+      <span class="mfs-arrow"
+        ><span
+          class="material-symbols-rounded"
+          aria-hidden="true"
+          >arrow_forward</span
+        ></span
+      >
+      <div class="mfs-phone mfs-phone--mini">
+        <div class="mfs-modal mfs-modal--full mfs-modal--dim">
+          <div class="mfs-modal__bar">
+            <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Sign up</span>
+          </div>
+          <span class="mfs-field"><span>First name</span><i>&#10003;</i></span>
+          <span class="mfs-field"><span>Last name</span><i>&#10003;</i></span>
+          <span class="mfs-field"><span>Company</span><i>&#10003;</i></span>
+        </div>
+        <div class="mfs-confirm">
+          <strong>Exit signup?</strong>
+          <span class="mfs-muted"
+            >Your account is not yet created. Your information will not be saved if you exit
+            now.</span
+          >
+          <span class="mfs-btn mfs-btn--dark">Exit without saving</span>
+          <span class="mfs-btn">Keep editing</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Final action placement</h3>
+    <p class="bdt-section__desc">
+      Use a fixed floating button placement at the bottom of the screen or inline at the end of the
+      page for final actions.
+    </p>
+    <div class="bdt-callout bdt-callout--warn">
+      Final actions buttons on both iOS and Android are often placed on the top right side of the
+      navigation bar by default. However, this placement is easy to miss and out of reach on larger
+      devices. Therefore, a docked floating placement at the bottom of the screen or inline at the
+      end of the page is the placement that Base recommends.
+    </div>
+    <div class="mfs-dodont">
+      <div class="mfs-dodont__item">
+        <p class="mfs-dodont__tag mfs-dodont__tag--do">&#10003; Do</p>
+        <div
+          class="mfs-phone mfs-phone--mini"
+          aria-hidden="true">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Share trip</span>
+            </div>
+            <span class="mfs-skel"></span>
+            <div class="mfs-dock"><span class="mfs-btn mfs-btn--dark">Send (1)</span></div>
+          </div>
+        </div>
+        <p class="bdt-section__desc">
+          Do use a docked placement at the bottom of the screen or inline at the end of the page for
+          final actions.
+        </p>
+      </div>
+      <div class="mfs-dodont__item">
+        <p class="mfs-dodont__tag mfs-dodont__tag--dont">&#10005; Don't</p>
+        <div
+          class="mfs-phone mfs-phone--mini"
+          aria-hidden="true">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Share trip</span
+              ><span class="mfs-btn mfs-btn--sm">Send (1)</span>
+            </div>
+            <span class="mfs-skel"></span>
+          </div>
+        </div>
+        <p class="bdt-section__desc">
+          Don't use an action in the header for final actions. This placement is easy to miss and
+          out of reach on larger devices.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Behavior ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <h3 class="bdt-subsection__title">Stacked sheet</h3>
+    <p class="bdt-section__desc">
+      Stacked modal sheets take a snapshot of the previous context that was suspended and then layer
+      on top.
+    </p>
+    <div
+      class="mfs-figure mfs-transition"
+      aria-hidden="true">
+      <div class="mfs-phone mfs-phone--mini">
+        <span class="mfs-thumb mfs-thumb--map"></span>
+        <div class="mfs-sheet-peek">
+          <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Title</span>
+        </div>
+      </div>
+      <span class="mfs-arrow"
+        ><span
+          class="material-symbols-rounded"
+          aria-hidden="true"
+          >arrow_forward</span
+        ></span
+      >
+      <div class="mfs-phone mfs-phone--mini">
+        <div class="mfs-anno-strip"></div>
+        <div class="mfs-modal mfs-modal--sheet">
+          <div class="mfs-modal__bar">
+            <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Title</span>
+          </div>
+          <span class="mfs-skel"></span>
+          <div class="mfs-dock"><span class="mfs-btn mfs-btn--dark">Save</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      For example, launching a fullscreen modal from Rides product selection would transition like
+      this until reaching the final placement at the top.
+    </p>
+
+    <h4 class="mfs-h4">Dismissing</h4>
+    <p class="bdt-section__desc">Stacked sheet modals are dismissed by:</p>
+    <ul class="bdt-list mfs-list">
+      <li>Swiping down from the top of the screen</li>
+      <li>Swiping down from anywhere on the screen when the sheet is scrolled to the top</li>
+      <li>Tapping a button</li>
+    </ul>
+
+    <h4 class="mfs-h4">Immersive modals</h4>
+    <p class="bdt-section__desc">Immersive modals can be dismissed by:</p>
+    <ul class="bdt-list mfs-list">
+      <li>Tapping a final action</li>
+      <li>Tapping the cancel button, "X"</li>
+    </ul>
+  </section>
+
+  <!-- ── Examples ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <p class="bdt-section__desc">
+      Full-screen modals in product — Add to your meal, Choose contacts, Community guidelines, Share
+      trip, code scanning, and contact / address forms.
+    </p>
+    <div
+      class="mfs-examples"
+      aria-hidden="true">
+      <figure class="mfs-ex">
+        <div class="mfs-phone mfs-phone--mini">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >arrow_back</span
+                ></span
+              >
+            </div>
+            <strong class="mfs-ex__h">Add to your meal</strong>
+            <span class="mfs-row"
+              ><span class="mfs-thumb mfs-thumb--food"></span
+              ><span class="mfs-row__t"><b>Patty Melt</b><i>Add</i></span></span
+            >
+            <span class="mfs-row"
+              ><span class="mfs-thumb mfs-thumb--food"></span
+              ><span class="mfs-row__t"><b>Side Caesar Salad</b><i>Add</i></span></span
+            >
+            <span class="mfs-row"
+              ><span class="mfs-thumb mfs-thumb--food"></span
+              ><span class="mfs-row__t"><b>Meltburger</b><i>Customize</i></span></span
+            >
+            <div class="mfs-dock"><span class="mfs-btn mfs-btn--dark">Not now</span></div>
+          </div>
+        </div>
+        <figcaption>Add to your meal</figcaption>
+      </figure>
+
+      <figure class="mfs-ex">
+        <div class="mfs-phone mfs-phone--mini">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span
+              ><span class="mfs-modal__title">Choose contacts</span>
+            </div>
+            <span class="mfs-search">Aa</span>
+            <span class="mfs-contact"
+              ><span class="mfs-av"></span
+              ><span class="mfs-contact__t"
+                ><b>Ashlee Bennett</b><i>+1 (123) 345-6789</i></span
+              ></span
+            >
+            <span class="mfs-contact"
+              ><span class="mfs-av"></span
+              ><span class="mfs-contact__t"
+                ><b>Ashley Hummel</b><i>+1 (123) 345-6789</i></span
+              ></span
+            >
+            <span class="mfs-contact"
+              ><span class="mfs-av"></span
+              ><span class="mfs-contact__t"><b>Avery Jean</b><i>+1 (123) 345-6789</i></span></span
+            >
+            <div class="mfs-dock">
+              <span class="mfs-btn mfs-btn--dark">Set emergency contacts (2)</span>
+            </div>
+          </div>
+        </div>
+        <figcaption>Choose contacts</figcaption>
+      </figure>
+
+      <figure class="mfs-ex">
+        <div class="mfs-phone mfs-phone--mini">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span
+              ><span class="mfs-modal__title">Community Guidelines</span>
+            </div>
+            <span class="mfs-illu"></span>
+            <strong class="mfs-ex__h">Safety and respect for all</strong>
+            <span class="mfs-check"
+              ><span class="mfs-tick">&#10003;</span><span class="mfs-skel mfs-skel--70"></span
+            ></span>
+            <span class="mfs-check"
+              ><span class="mfs-tick">&#10003;</span><span class="mfs-skel mfs-skel--70"></span
+            ></span>
+            <span class="mfs-check"
+              ><span class="mfs-tick">&#10003;</span><span class="mfs-skel mfs-skel--70"></span
+            ></span>
+            <div class="mfs-dock"><span class="mfs-btn mfs-btn--dark">I understand</span></div>
+          </div>
+        </div>
+        <figcaption>Community guidelines</figcaption>
+      </figure>
+
+      <figure class="mfs-ex">
+        <div class="mfs-phone mfs-phone--mini">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Share trip</span>
+            </div>
+            <span class="mfs-contact"
+              ><span class="mfs-av"></span
+              ><span class="mfs-contact__t"><b>Ashlee Bennett</b><i>+1 (123) 345-6789</i></span
+              ><span class="mfs-cb mfs-cb--on">&#10003;</span></span
+            >
+            <span class="mfs-contact"
+              ><span class="mfs-av"></span
+              ><span class="mfs-contact__t"><b>Ashley Hummel</b><i>+1 (123) 345-6789</i></span
+              ><span class="mfs-cb mfs-cb--on">&#10003;</span></span
+            >
+            <span class="mfs-contact"
+              ><span class="mfs-av"></span
+              ><span class="mfs-contact__t"><b>Avery Jean</b><i>+1 (123) 345-6789</i></span
+              ><span class="mfs-cb"></span
+            ></span>
+            <span class="mfs-contact"
+              ><span class="mfs-av"></span
+              ><span class="mfs-contact__t"><b>Bev Vejeck</b><i>+1 (123) 345-6789</i></span
+              ><span class="mfs-cb"></span
+            ></span>
+            <div class="mfs-dock"><span class="mfs-btn mfs-btn--dark">Send (1)</span></div>
+          </div>
+        </div>
+        <figcaption>Share trip</figcaption>
+      </figure>
+
+      <figure class="mfs-ex">
+        <div class="mfs-phone mfs-phone--mini mfs-phone--dark">
+          <div class="mfs-modal mfs-modal--full mfs-modal--cam">
+            <div class="mfs-modal__bar mfs-modal__bar--onmedia">
+              <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Scan QR</span>
+            </div>
+            <span class="mfs-cam"><span class="mfs-viewfinder"></span></span>
+            <span class="mfs-chip">Enter ID instead</span>
+          </div>
+        </div>
+        <figcaption>Scan a code</figcaption>
+      </figure>
+
+      <figure class="mfs-ex">
+        <div class="mfs-phone mfs-phone--mini">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x">&#10005;</span><span class="mfs-modal__title">Contact info</span>
+            </div>
+            <span class="mfs-input"
+              ><i>First name</i><span class="mfs-skel mfs-skel--70"></span
+            ></span>
+            <span class="mfs-input"
+              ><i>Last name</i><span class="mfs-skel mfs-skel--70"></span
+            ></span>
+            <span class="mfs-input"
+              ><i>Mobile phone</i><span class="mfs-skel mfs-skel--70"></span
+            ></span>
+            <span class="mfs-input"><i>Email</i><span class="mfs-skel mfs-skel--70"></span></span>
+            <div class="mfs-dock"><span class="mfs-btn mfs-btn--dark">Continue</span></div>
+          </div>
+        </div>
+        <figcaption>Contact info</figcaption>
+      </figure>
+
+      <figure class="mfs-ex">
+        <div class="mfs-phone mfs-phone--mini">
+          <div class="mfs-modal mfs-modal--full">
+            <div class="mfs-modal__bar">
+              <span class="mfs-x"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >arrow_back</span
+                ></span
+              ><span class="mfs-modal__title">Address</span>
+            </div>
+            <span class="mfs-input"
+              ><i>Full name</i><span class="mfs-skel mfs-skel--70"></span
+            ></span>
+            <span class="mfs-input"
+              ><i>Address line 1</i><span class="mfs-skel mfs-skel--70"></span
+            ></span>
+            <span class="mfs-input"><i>City</i><span class="mfs-skel mfs-skel--70"></span></span>
+            <span class="mfs-input"><i>Country</i><span class="mfs-skel mfs-skel--70"></span></span>
+            <div class="mfs-dock"><span class="mfs-btn mfs-btn--dark">Save</span></div>
+          </div>
+        </div>
+        <figcaption>Address</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="mfs-related">
+      <a
+        class="mfs-related__item"
+        routerLink="/bdl/document/surfaces/sheet"
+        >Bottom sheet</a
+      >
+      <a
+        class="mfs-related__item"
+        routerLink="/bdl/document/surfaces/sheet"
+        >Modal sheet</a
+      >
+      <a
+        class="mfs-related__item"
+        routerLink="/bdl/document/feedback-status/dialog"
+        >Dialog</a
+      >
+      <span class="mfs-related__item mfs-related__item--inert">Modality</span>
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/surfaces/card"
+      >&#8592; Card</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/surfaces/sheet"
+      >Sheet &#8594;</a
+    >
+  </nav>
+</article>

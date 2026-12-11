@@ -1,0 +1,1719 @@
+<article class="bdt-page ava">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Avatar</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      An avatar is a visual way to represent a person or business in a user interface. In the Uber
+      ecosystem, using avatars encourages empathy and builds trust between earners, merchants, and
+      consumers.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="ava-hero"
+    aria-hidden="true">
+    <div class="ava-hero__pattern"></div>
+    <div class="ava-card ava-hero__card">
+      <p class="ava-card__h ava-card__h--sm">Meet on Mission St</p>
+      <p class="ava-muted ava-center">(Driver is 4 min away)</p>
+      <div class="ava-car"></div>
+      <div class="ava-circle ava-circle--48 ava-circle--photo ava-center-self"></div>
+      <p class="ava-card__h ava-center">3M53AF2</p>
+      <p class="ava-muted ava-center">White Honda Civic</p>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Profile photo, actor, persona, face</p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      At a minimum, an avatar contains a circle container and content inside —either a user added
+      artwork or fallback items.
+    </p>
+    <p class="bdt-section__desc">
+      When the user still needs to add an asset, the avatar has a background color with letters, an
+      icon, or a vector background as a fallback.
+    </p>
+    <p class="bdt-section__desc">The component supports optional badging.*</p>
+
+    <div
+      class="ava-stage"
+      aria-hidden="true">
+      <div class="ava-anatomy">
+        <p class="ava-anatomy__group ava-anatomy__group--left">Asset added</p>
+        <p class="ava-anatomy__group ava-anatomy__group--right">No asset added (fallback)</p>
+        <figure class="ava-anatomy__item">
+          <figcaption class="ava-anno">Circle container<br /><span>(Required)</span></figcaption>
+          <span class="ava-circle ava-circle--48 ava-circle--photo ava-circle--ring"></span>
+          <figcaption class="ava-anno ava-anno--b">
+            Photo<br /><span>(Recommended)</span>
+          </figcaption>
+        </figure>
+        <figure class="ava-anatomy__item">
+          <figcaption class="ava-anno">Background fill<br /><span>(Required)</span></figcaption>
+          <span class="ava-circle ava-circle--48 ava-c-blue">AB</span>
+          <figcaption class="ava-anno ava-anno--b">
+            Letters<br /><span>(Recommended)</span>
+          </figcaption>
+        </figure>
+        <figure class="ava-anatomy__item">
+          <span class="ava-circle ava-circle--48 ava-circle--vector"
+            ><span class="ava-vec">Uber</span></span
+          >
+          <figcaption class="ava-anno ava-anno--b">Vector<br /><span>(Optional)</span></figcaption>
+        </figure>
+        <figure class="ava-anatomy__item">
+          <figcaption class="ava-anno">Badge<br /><span>(Optional)</span></figcaption>
+          <span class="ava-circle ava-circle--48 ava-c-blue ava-circle--icon"
+            ><span class="ava-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >person</span
+              ></span
+            ><span class="ava-badge ava-badge--tl"></span
+            ><span class="ava-badge ava-badge--br ava-badge--ring"></span
+          ></span>
+          <figcaption class="ava-anno ava-anno--b">Icon<br /><span>(Optional)</span></figcaption>
+        </figure>
+      </div>
+    </div>
+    <p class="ava-note">*Note: Badging is not yet supported, but coming soon.</p>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use avatars to credit an action to a user or to anchor a user's profile information.
+    </p>
+    <p class="bdt-section__desc">
+      In a chat context, use avatars to build trust and help users understand who is speaking in a
+      conversation.
+    </p>
+
+    <h3 class="bdt-subsection__title">When to use the initials, a vector, or an icon fallback?</h3>
+    <p class="bdt-section__desc">
+      <a
+        class="ava-link"
+        href="#"
+        >Studies</a
+      >
+      show that an abstract 'person' symbol is more likely to be implicitly interpreted as "male"
+      rather than "female" and may promote androcentric thinking. As a result, we often recommend
+      using initials or a vector background instead.
+    </p>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <h4 class="ava-h4">Account entry points</h4>
+    <p class="bdt-section__desc">Avatars can be entry points to account pages or user profiles.</p>
+    <div
+      class="ava-stage"
+      aria-hidden="true">
+      <div class="ava-dash">
+        <div class="ava-dash__top">
+          <span class="ava-search"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >search</span
+            >
+            Search projects</span
+          ><span class="ava-dash__icons"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >light_mode</span
+            >
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >mail</span
+            >
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >info</span
+            >
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >apps</span
+            ></span
+          ><span class="ava-circle ava-circle--24 ava-circle--photo"></span>
+        </div>
+        <div class="ava-menu">
+          <div class="ava-menu__head">
+            <span class="ava-circle ava-circle--36 ava-circle--photo"></span
+            ><span
+              ><strong>Saanvi</strong><br /><span class="ava-muted"
+                >4.90
+                <span
+                  class="material-symbols-rounded filled"
+                  aria-hidden="true"
+                  >star</span
+                ></span
+              ><br /><span class="ava-muted">Premium rewards member</span></span
+            >
+          </div>
+          <div class="ava-menu__row">
+            <span class="ava-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >person</span
+              ></span
+            >
+            Account
+          </div>
+          <div class="ava-menu__row">
+            <span class="ava-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >settings</span
+              ></span
+            >
+            Settings
+          </div>
+          <div class="ava-menu__row">
+            <span class="ava-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >logout</span
+              ></span
+            >
+            Sign out
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="ava-twocol"
+      aria-hidden="true">
+      <div class="ava-card">
+        <div class="ava-row">
+          <span class="ava-close"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            ></span
+          >
+        </div>
+        <div class="ava-row">
+          <p class="ava-card__h">Funmi Nwaneri</p>
+          <span class="ava-circle ava-circle--48 ava-circle--photo"></span>
+        </div>
+        <span class="ava-chip">4.90</span>
+        <div class="ava-trio">
+          <span class="ava-tile"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >help</span
+            >
+            Help</span
+          ><span class="ava-tile"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >account_balance_wallet</span
+            >
+            Wallet</span
+          ><span class="ava-tile"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >schedule</span
+            >
+            Activity</span
+          >
+        </div>
+        <div class="ava-row ava-row--line"><span>Uber Cash</span><strong>$42.25</strong></div>
+        <div class="ava-row ava-row--line"><span>Uber Rewards</span><strong>80 pts</strong></div>
+      </div>
+      <div class="ava-card">
+        <div class="ava-row">
+          <span class="ava-close"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            ></span
+          >
+          <p class="ava-card__h ava-card__h--sm">Account details</p>
+        </div>
+        <span class="ava-circle ava-circle--80 ava-circle--photo ava-center-self"></span>
+        <span class="ava-chip ava-center-self"
+          >4.90
+          <span
+            class="material-symbols-rounded filled"
+            aria-hidden="true"
+            >star</span
+          ></span
+        >
+        <p class="ava-muted">First name<br /><strong>Funmi</strong></p>
+        <p class="ava-muted">Last Name<br /><strong>Nwaneri</strong></p>
+      </div>
+    </div>
+
+    <h4 class="ava-h4">Conversations</h4>
+    <p class="bdt-section__desc">
+      Avatars can represent people and businesses in conversations like chats, phone calls, video
+      chats, or forums and threads.
+    </p>
+    <div
+      class="ava-twocol"
+      aria-hidden="true">
+      <div class="ava-phone ava-phone--ex">
+        <div class="ava-phone__status">
+          <span>9:41</span
+          ><span class="ava-status-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >signal_cellular_alt</span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >wifi</span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >battery_full</span
+            ></span
+          >
+        </div>
+        <div class="ava-phone__body">
+          <div class="ava-row">
+            <span
+              class="ava-back material-symbols-rounded"
+              aria-hidden="true"
+              >arrow_back</span
+            ><span class="ava-center-self"
+              ><strong>Linda</strong><br /><span class="ava-muted"
+                >Toyota Prius &middot; EZ910X</span
+              ></span
+            ><span class="ava-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >call</span
+              ></span
+            >
+          </div>
+          <p class="ava-muted ava-center">Wed, Feb 27, 9:38am</p>
+          <div class="ava-msg">
+            <span class="ava-circle ava-circle--24 ava-circle--photo"></span
+            ><span class="ava-bubble">Where are you standing at?</span>
+          </div>
+          <div class="ava-msg ava-msg--me">
+            <span class="ava-bubble ava-bubble--dark">I am standing by the Starbucks</span>
+          </div>
+          <div class="ava-msg ava-msg--me">
+            <span class="ava-bubble ava-bubble--dark"
+              >Can't see you, are you on the opposite side of the road?</span
+            >
+          </div>
+          <div class="ava-msg">
+            <span class="ava-circle ava-circle--24 ava-circle--photo"></span
+            ><span class="ava-bubble">I'm on the Starbucks side parked behind an Amazon truck</span>
+          </div>
+          <div class="ava-chips">
+            <span class="ava-chip">Be right there</span><span class="ava-chip">I am here</span
+            ><span class="ava-chip">On my way</span>
+          </div>
+        </div>
+      </div>
+      <div class="ava-phone ava-phone--ex">
+        <div class="ava-phone__status">
+          <span>9:41</span
+          ><span class="ava-status-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >signal_cellular_alt</span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >wifi</span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >battery_full</span
+            ></span
+          >
+        </div>
+        <div class="ava-phone__body ava-center">
+          <span
+            class="ava-back material-symbols-rounded"
+            aria-hidden="true"
+            >arrow_back</span
+          >
+          <p class="ava-card__h ava-center">Linda</p>
+          <p class="ava-muted ava-center">Toyota Prius &middot; EZ910X</p>
+          <span class="ava-circle ava-circle--112 ava-circle--photo ava-center-self"></span>
+          <div class="ava-trio ava-trio--2">
+            <span class="ava-act ava-act--ok"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check</span
+              ><br /><span class="ava-muted">Accept</span></span
+            >
+            <span class="ava-act ava-act--err"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ><br /><span class="ava-muted">Decline</span></span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="ava-h4">Lists and tables</h4>
+    <p class="bdt-section__desc">
+      Avatars are often used to distinguish users in a list or data table.
+    </p>
+    <div
+      class="ava-twocol"
+      aria-hidden="true">
+      <div class="ava-card">
+        <div class="ava-row">
+          <span class="ava-close"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            ></span
+          >
+          <p class="ava-card__h ava-card__h--sm">Share trip</p>
+        </div>
+        <div class="ava-row ava-row--line">
+          <span class="ava-circle ava-circle--24 ava-c-blue">SA</span
+          ><span class="ava-grow"
+            ><strong>Stephen A.</strong><br /><span class="ava-muted">+1 (123) 345-6789</span></span
+          ><span class="ava-check"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >check</span
+            ></span
+          >
+        </div>
+        <div class="ava-row ava-row--line">
+          <span class="ava-circle ava-circle--24 ava-c-purple">AC</span
+          ><span class="ava-grow"
+            ><strong>Jorge A.</strong><br /><span class="ava-muted">+1 (123) 345-6789</span></span
+          ><span class="ava-check"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >check</span
+            ></span
+          >
+        </div>
+        <div class="ava-row ava-row--line">
+          <span class="ava-circle ava-circle--24 ava-circle--photo"></span
+          ><span class="ava-grow"
+            ><strong>Susan W.</strong><br /><span class="ava-muted">+1 (123) 345-6789</span></span
+          ><span class="ava-box"></span>
+        </div>
+        <div class="ava-row ava-row--line">
+          <span class="ava-circle ava-circle--24 ava-circle--photo"></span
+          ><span class="ava-grow"
+            ><strong>Oliver L.</strong><br /><span class="ava-muted">+1 (123) 345-6789</span></span
+          ><span class="ava-box"></span>
+        </div>
+        <div class="ava-row ava-row--line">
+          <span class="ava-circle ava-circle--24 ava-circle--photo"></span
+          ><span class="ava-grow"
+            ><strong>Sylvia K.</strong><br /><span class="ava-muted">+1 (123) 345-6789</span></span
+          ><span class="ava-box"></span>
+        </div>
+      </div>
+      <div class="ava-card">
+        <p class="ava-card__h ava-card__h--sm">Orders</p>
+        <div class="ava-tbl">
+          <div class="ava-tbl__row">
+            <span class="ava-circle ava-circle--24 ava-c-green">G</span
+            ><span class="ava-grow ava-muted">Grace C. &middot; 20620 &middot; Delivery</span
+            ><span class="ava-muted">$87.14</span>
+          </div>
+          <div class="ava-tbl__row">
+            <span class="ava-circle ava-circle--24 ava-c-red">A</span
+            ><span class="ava-grow ava-muted">Aurora A. &middot; 20620 &middot; Delivery</span
+            ><span class="ava-muted">$15.38</span>
+          </div>
+          <div class="ava-tbl__row">
+            <span class="ava-circle ava-circle--24 ava-circle--photo"></span
+            ><span class="ava-grow ava-muted">Kyle G. &middot; 20620 &middot; Pickup</span
+            ><span class="ava-muted">$9.12</span>
+          </div>
+          <div class="ava-tbl__row">
+            <span class="ava-circle ava-circle--24 ava-c-orange">F</span
+            ><span class="ava-grow ava-muted">Frances J. &middot; 20620 &middot; Delivery</span
+            ><span class="ava-muted">$47.36</span>
+          </div>
+          <div class="ava-tbl__row">
+            <span class="ava-circle ava-circle--24 ava-circle--photo"></span
+            ><span class="ava-grow ava-muted">Jan K. &middot; 20620 &middot; Delivery</span
+            ><span class="ava-muted">$13.45</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Common surfaces</h3>
+    <ul class="bdt-list ava-links">
+      <li>
+        <a
+          class="ava-link"
+          href="#"
+          >Navigation header</a
+        >
+      </li>
+      <li>
+        <a
+          class="ava-link"
+          href="#"
+          >List item</a
+        >
+      </li>
+      <li>
+        <a
+          class="ava-link"
+          href="#"
+          >Top navigation</a
+        >
+      </li>
+      <li>
+        <a
+          class="ava-link"
+          href="#"
+          >Table</a
+        >
+      </li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Best practices</h3>
+    <h4 class="ava-h4">Diversify colors</h4>
+    <p class="bdt-section__desc">
+      Diversify the background color palette when many actors are involved so that users can
+      distinguish each other.
+    </p>
+    <div class="ava-dodont">
+      <div class="ava-dodont__item">
+        <div class="ava-stage ava-stage--do">
+          <div class="ava-phone ava-phone--ex">
+            <div class="ava-phone__body">
+              <p class="ava-card__h ava-card__h--sm">Inbox</p>
+              <p class="ava-muted">You have 2 unread messages</p>
+              <div class="ava-row ava-row--line">
+                <span class="ava-circle ava-circle--36 ava-c-blue">AB</span
+                ><span class="ava-grow"
+                  ><strong>Trip to Sonoma</strong><br /><span class="ava-muted"
+                    >Departure from the Mission</span
+                  ></span
+                >
+              </div>
+              <div class="ava-row ava-row--line">
+                <span class="ava-circle ava-circle--36 ava-c-orange">JE</span
+                ><span class="ava-grow"
+                  ><strong>Price for weekend trip?</strong><br /><span class="ava-muted"
+                    >Departing in early APRIL</span
+                  ></span
+                >
+              </div>
+              <div class="ava-row ava-row--line">
+                <span class="ava-circle ava-circle--36 ava-c-green">LA</span
+                ><span class="ava-grow"
+                  ><strong>Meta campus</strong><br /><span class="ava-muted"
+                    >There's a shortage of buses</span
+                  ></span
+                >
+              </div>
+              <div class="ava-row ava-row--line">
+                <span class="ava-circle ava-circle--36 ava-c-purple">CN</span
+                ><span class="ava-grow"
+                  ><strong>SFO to Marin</strong><br /><span class="ava-muted"
+                    >Please go ahead and purchase</span
+                  ></span
+                >
+              </div>
+              <div class="ava-row ava-row--line">
+                <span class="ava-circle ava-circle--36 ava-c-magenta">AN</span
+                ><span class="ava-grow"
+                  ><strong>South Bay tour</strong><br /><span class="ava-muted"
+                    >Sorry we're looking for a someone</span
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do alternate the background colors so users can distinguish each other.
+        </p>
+      </div>
+      <div class="ava-dodont__item">
+        <div class="ava-stage ava-stage--dont">
+          <div class="ava-phone ava-phone--ex">
+            <div class="ava-phone__body">
+              <p class="ava-card__h ava-card__h--sm">Inbox</p>
+              <p class="ava-muted">You have 2 unread messages</p>
+              <div class="ava-row ava-row--line">
+                <span class="ava-circle ava-circle--36 ava-c-blue">AB</span
+                ><span class="ava-grow"
+                  ><strong>Trip to Sonoma</strong><br /><span class="ava-muted"
+                    >Departure from the Mission</span
+                  ></span
+                >
+              </div>
+              <div class="ava-row ava-row--line">
+                <span class="ava-circle ava-circle--36 ava-c-blue">JE</span
+                ><span class="ava-grow"
+                  ><strong>Price for weekend trip?</strong><br /><span class="ava-muted"
+                    >Departing in early APRIL</span
+                  ></span
+                >
+              </div>
+              <div class="ava-row ava-row--line">
+                <span class="ava-circle ava-circle--36 ava-c-blue">LA</span
+                ><span class="ava-grow"
+                  ><strong>Meta campus</strong><br /><span class="ava-muted"
+                    >There's a shortage of buses</span
+                  ></span
+                >
+              </div>
+              <div class="ava-row ava-row--line">
+                <span class="ava-circle ava-circle--36 ava-c-blue">CN</span
+                ><span class="ava-grow"
+                  ><strong>SFO to Marin</strong><br /><span class="ava-muted"
+                    >Please go ahead and purchase</span
+                  ></span
+                >
+              </div>
+              <div class="ava-row ava-row--line">
+                <span class="ava-circle ava-circle--36 ava-c-blue">AN</span
+                ><span class="ava-grow"
+                  ><strong>South Bay tour</strong><br /><span class="ava-muted"
+                    >Sorry we're looking for a someone</span
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't use the same color for all avatars. This visual treatment makes it challenging to
+          tell different users apart.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="ava-h4">Single or double initials</h4>
+    <p class="bdt-section__desc">
+      Use single or double letters to represent a person, not a full name. Initials pertain to the
+      first letter in a user's first name or first and last name.
+    </p>
+    <div class="ava-dodont">
+      <div class="ava-dodont__item">
+        <div class="ava-stage ava-stage--do">
+          <span class="ava-circle ava-circle--64 ava-c-blue">SK</span
+          ><span class="ava-circle ava-circle--64 ava-c-blue">S</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Use initials for avatars representing a person when an asset hasn't been added yet. The
+          letters match the beginning letter in a user's first name or first and last name.
+        </p>
+      </div>
+      <div class="ava-dodont__item">
+        <div class="ava-stage ava-stage--dont">
+          <span class="ava-circle ava-circle--64 ava-c-blue">Sam</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't spell out names for avatars. Any text should be 2 initials max.
+        </p>
+      </div>
+    </div>
+
+    <h4 class="ava-h4">No scaling or reshaping</h4>
+    <p class="bdt-section__desc">
+      Do not scale or change the shape of the Avatar, use the available Avatar sizes and shapes
+      instead.
+    </p>
+    <div class="ava-dodont">
+      <div class="ava-dodont__item">
+        <div class="ava-stage ava-stage--do">
+          <span class="ava-circle ava-circle--64 ava-circle--photo"></span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">Do use a circle shape and the standard sizes available.</p>
+      </div>
+      <div class="ava-dodont__item">
+        <div class="ava-stage ava-stage--dont">
+          <span class="ava-circle ava-circle--64 ava-circle--photo ava-circle--squish"></span
+          ><span class="ava-circle ava-circle--64 ava-circle--photo ava-circle--square"></span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Do not scale or change the shape of the Avatar, use the available Avatar sizes and shapes
+          instead.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      When the user still needs to add an asset, the avatar has a background color with letters, an
+      icon, or a vector background as a fallback. Once users upload an asset, it replaces the
+      background color and fallback items.
+    </p>
+    <p class="bdt-section__desc">
+      Depending on the context, an avatar may be actionable. In those cases, avatars behave like
+      links or buttons. They can navigate to a profile page or reveal more information about a user
+      or business.
+    </p>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <div class="ava-states">
+      <div class="ava-states__row">
+        <div class="ava-states__demo">
+          <span class="ava-circle ava-circle--48 ava-circle--skel"></span>
+        </div>
+        <div class="ava-states__copy">
+          <strong>Preloading</strong>
+          <p>Placeholder for entire circle container</p>
+        </div>
+      </div>
+      <div class="ava-states__row">
+        <div class="ava-states__demo">
+          <span class="ava-circle ava-circle--48 ava-c-blue">AB</span>
+        </div>
+        <div class="ava-states__copy">
+          <strong>Enabled</strong>
+          <p>
+            Background of <code class="ava-code">blue600</code><br />Text
+            <code class="ava-code">contentOnColor</code>
+          </p>
+        </div>
+      </div>
+      <div class="ava-states__row">
+        <div class="ava-states__demo">
+          <span class="ava-circle ava-circle--48 ava-c-blue ava-st--hover">AB</span>
+        </div>
+        <div class="ava-states__copy">
+          <strong>Hover</strong>
+          <p>Background of <code class="ava-code">blue600</code> with a 4% black overlay</p>
+        </div>
+      </div>
+      <div class="ava-states__row">
+        <div class="ava-states__demo">
+          <span class="ava-circle ava-circle--48 ava-c-blue ava-st--pressed">AB</span>
+        </div>
+        <div class="ava-states__copy">
+          <strong>Pressed</strong>
+          <p>Background of <code class="ava-code">blue600</code> with an 8% black overlay</p>
+        </div>
+      </div>
+      <div class="ava-states__row">
+        <div class="ava-states__demo">
+          <span class="ava-circle ava-circle--48 ava-c-blue ava-st--focus">AB</span>
+        </div>
+        <div class="ava-states__copy">
+          <strong>Focus</strong>
+          <p>
+            Background of <code class="ava-code">blue600</code><br />Outlined in 3px border
+            <code class="ava-code">borderAccent</code>
+          </p>
+        </div>
+      </div>
+      <div class="ava-states__row">
+        <div class="ava-states__demo">
+          <span class="ava-circle ava-circle--48 ava-circle--skel ava-circle--na"></span>
+        </div>
+        <div class="ava-states__copy">
+          <strong>Active (Selected)</strong>
+          <p>
+            A selection state is not available for avatars. If selection is needed, place an avatar
+            in a list item or table cell paired with a control like a check or radio.
+          </p>
+        </div>
+      </div>
+      <div class="ava-states__row">
+        <div class="ava-states__demo">
+          <span class="ava-circle ava-circle--48 ava-st--disabled">AB</span
+          ><span class="ava-circle ava-circle--48 ava-circle--photo ava-st--disabled"></span>
+        </div>
+        <div class="ava-states__copy">
+          <strong>Disabled</strong>
+          <p>
+            Background of <code class="ava-code">backgroundStateDisabled</code><br />Text and icons
+            use the color token <code class="ava-code">contentStateDisabled</code> and images get
+            dimmed to 40% opacity.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Badging -->
+  <section
+    class="bdt-section"
+    aria-labelledby="badging-heading">
+    <h2
+      id="badging-heading"
+      class="bdt-section__title">
+      Badging
+    </h2>
+    <p class="bdt-section__desc">
+      Badges are additional elements that pair with avatars. Depending on the context, they are used
+      to notify users of new items or indicate the status or role of a person or business.
+    </p>
+
+    <h3 class="bdt-subsection__title">Top to notify, bottom to indicate</h3>
+    <p class="bdt-section__desc">
+      When badges notify users of new items, they usually appear on the top of the avatar.
+      Notification badges are most common on avatars that are entry points.
+    </p>
+    <div
+      class="ava-stage"
+      aria-hidden="true">
+      <div class="ava-badgemap">
+        <p class="ava-anno ava-badgemap__notify">Notify<br /><span>New items</span></p>
+        <div class="ava-badgerow">
+          <span class="ava-circle ava-circle--36 ava-circle--photo"
+            ><span class="ava-badge ava-badge--tr ava-badge--num">3</span></span
+          >
+          <span class="ava-circle ava-circle--36 ava-circle--photo"
+            ><span class="ava-badge ava-badge--tr ava-badge--dot"></span
+          ></span>
+          <span class="ava-circle ava-circle--36 ava-circle--photo"
+            ><span class="ava-badge ava-badge--br ava-badge--ring"></span
+          ></span>
+          <span class="ava-circle ava-circle--36 ava-circle--photo"
+            ><span class="ava-badge ava-badge--br ava-badge--star"
+              ><span
+                class="material-symbols-rounded filled"
+                aria-hidden="true"
+                >star</span
+              ></span
+            ></span
+          >
+        </div>
+        <p class="ava-anno ava-badgemap__indicate">Indicate<br /><span>Status / role</span></p>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      When badges indicate a status or role, they typically display on the bottom of the avatar.
+      Status badges are most common in conversation contexts.
+    </p>
+
+    <h3 class="bdt-subsection__title">Leading and trailing</h3>
+    <p class="bdt-section__desc">
+      Badges appear on an avatar's leading or trailing edges, facing the center, depending on what
+      half of the screen they occupy.
+    </p>
+    <div
+      class="ava-stage"
+      aria-hidden="true">
+      <div class="ava-edgemap">
+        <span class="ava-anno ava-edgemap__se ava-edgemap__se--l">Screen edge</span>
+        <span class="ava-anno ava-edgemap__se ava-edgemap__se--r">Screen edge</span>
+        <span class="ava-anno ava-edgemap__t">Trailing badge</span>
+        <span class="ava-anno ava-edgemap__l">Leading badge</span>
+        <div class="ava-card ava-edgemap__chat">
+          <div class="ava-msg">
+            <span class="ava-circle ava-circle--24 ava-circle--photo"
+              ><span class="ava-badge ava-badge--br ava-badge--ring"></span></span
+            ><span class="ava-bubble"
+              >I sent it last night. I'll follow up with you when I get back from my flight.</span
+            >
+          </div>
+          <div class="ava-msg ava-msg--me">
+            <span class="ava-bubble ava-bubble--dark">Okay, got it</span
+            ><span class="ava-circle ava-circle--24 ava-circle--photo"
+              ><span class="ava-badge ava-badge--bl ava-badge--ring"></span
+            ></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="ava-twocol"
+      aria-hidden="true">
+      <div>
+        <div class="ava-card ava-card--inline ava-mb">
+          <div class="ava-row">
+            <span class="ava-circle ava-circle--36 ava-c-orange"
+              ><span class="ava-badge ava-badge--tr ava-badge--num">3</span></span
+            ><span class="ava-grow"
+              ><span class="ava-muted">Help</span><br /><strong>Settings</strong></span
+            >
+          </div>
+        </div>
+        <div class="ava-card ava-card--inline">
+          <div class="ava-row">
+            <span class="ava-circle ava-circle--36 ava-c-orange"
+              ><span class="ava-badge ava-badge--br ava-badge--ring"></span></span
+            ><span class="ava-grow"
+              ><span class="ava-muted">Help</span><br /><strong>Settings</strong></span
+            >
+          </div>
+        </div>
+        <p class="ava-cap-strong">Trailing badge</p>
+        <p class="bdt-section__desc">
+          Avatars placed on the leading edge of a viewport show badges on the trailing edge of the
+          avatar.
+        </p>
+      </div>
+      <div>
+        <div class="ava-card ava-card--inline ava-mb">
+          <div class="ava-row">
+            <span class="ava-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >menu</span
+              ></span
+            ><span class="ava-grow"><strong>Rides</strong></span
+            ><span class="ava-circle ava-circle--36 ava-c-orange"
+              ><span class="ava-badge ava-badge--tl ava-badge--num">3</span></span
+            >
+          </div>
+        </div>
+        <div class="ava-card ava-card--inline">
+          <div class="ava-row">
+            <span class="ava-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >menu</span
+              ></span
+            ><span class="ava-grow"><strong>Rides</strong></span
+            ><span class="ava-circle ava-circle--36 ava-c-orange"
+              ><span class="ava-badge ava-badge--bl ava-badge--ring"></span
+            ></span>
+          </div>
+        </div>
+        <p class="ava-cap-strong">Leading badge</p>
+        <p class="bdt-section__desc">
+          Likewise, avatars on the trailing edge of a screen display badges on the leading edge of
+          the avatar.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Number of badges</h3>
+    <div class="ava-dodont">
+      <div class="ava-dodont__item">
+        <div class="ava-stage ava-stage--do">
+          <span class="ava-circle ava-circle--48 ava-circle--photo"
+            ><span class="ava-badge ava-badge--tr ava-badge--ring"></span
+            ><span class="ava-badge ava-badge--br ava-badge--num">3</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">Do use one or two badges max.</p>
+      </div>
+      <div class="ava-dodont__item">
+        <div class="ava-stage ava-stage--caution">
+          <span class="ava-circle ava-circle--48 ava-circle--photo"
+            ><span class="ava-badge ava-badge--tr ava-badge--num">3</span
+            ><span class="ava-badge ava-badge--tl ava-badge--ring"></span
+            ><span class="ava-badge ava-badge--br ava-badge--star"
+              ><span
+                class="material-symbols-rounded filled"
+                aria-hidden="true"
+                >star</span
+              ></span
+            ><span class="ava-badge ava-badge--bl ava-badge--dot"></span
+          ></span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >warning</span
+          >
+          Caution</span
+        >
+        <p class="bdt-dodont__caption">
+          Avoid overloading an avatar with too many badges. Stick to one, max two. Maria will throw
+          potatoes at you if you do this.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sizes -->
+  <section
+    class="bdt-section"
+    aria-labelledby="sizes-heading">
+    <h2
+      id="sizes-heading"
+      class="bdt-section__title">
+      Sizes
+    </h2>
+    <p class="bdt-section__desc">Supported sizes are 24, 36, 48, 64, 80, and 112.</p>
+    <div
+      class="ava-sizes"
+      aria-hidden="true">
+      <figure>
+        <span class="ava-circle ava-circle--24 ava-c-blue">A</span>
+        <figcaption><strong>Xsmall 24</strong><br />Label Xsmall</figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--36 ava-c-blue">AB</span>
+        <figcaption><strong>Small 36</strong><br />Label medium</figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--48 ava-c-blue">AB</span>
+        <figcaption><strong>Medium 48</strong><br />Heading Xsmall</figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--64 ava-c-blue">AB</span>
+        <figcaption><strong>Large 64</strong><br />Heading medium</figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--80 ava-c-blue">AB</span>
+        <figcaption><strong>XLarge 80</strong><br />Heading Xlarge</figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--112 ava-c-blue">AB</span>
+        <figcaption><strong>XXlarge 112</strong><br />Display medium</figcaption>
+      </figure>
+    </div>
+
+    <h4 class="ava-h4">Icon fallback sizes cap at 64</h4>
+    <p class="bdt-section__desc">
+      When using the icon fallback variant, the icons are not available in larger sizes to avoid
+      over-scaling our icons. For avatars sizes 80 and above, consider initials or vector
+      illustration fallbacks instead of icons. See also,
+      <a
+        class="ava-link"
+        href="#"
+        >No page hero icons</a
+      >.
+    </p>
+    <div
+      class="ava-sizes"
+      aria-hidden="true">
+      <figure>
+        <span class="ava-circle ava-circle--24 ava-c-blue ava-circle--icon"
+          ><span class="ava-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >person</span
+            ></span
+          ></span
+        >
+        <figcaption><strong>Xsmall 24</strong><br />Icon size 12</figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--36 ava-c-blue ava-circle--icon"
+          ><span class="ava-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >person</span
+            ></span
+          ></span
+        >
+        <figcaption><strong>Small 36</strong><br />Icon size 16</figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--48 ava-c-blue ava-circle--icon"
+          ><span class="ava-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >person</span
+            ></span
+          ></span
+        >
+        <figcaption><strong>Medium 48</strong><br />Icon size 20</figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--64 ava-c-blue ava-circle--icon"
+          ><span class="ava-ic"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >person</span
+            ></span
+          ></span
+        >
+        <figcaption><strong>Large 64</strong><br />Icon size 26</figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--80 ava-circle--na2">n/a</span>
+        <figcaption><strong>XLarge 80</strong><br />Not available</figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--112 ava-circle--na2">n/a</span>
+        <figcaption><strong>XXlarge 112</strong><br />Not available</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Color -->
+  <section
+    class="bdt-section"
+    aria-labelledby="color-heading">
+    <h2
+      id="color-heading"
+      class="bdt-section__title">
+      Color
+    </h2>
+    <p class="bdt-section__desc">
+      Avatars use the same color resolver as our tag component. They support the following primitive
+      colors in the 500 range. Text and icons are <code class="ava-code">contentOnColor</code>.
+      Yellow is a special pony, though, with the background
+      <code class="ava-code">yellow300</code> and content
+      <code class="ava-code">contentOnColorInverse</code>.
+    </p>
+    <div
+      class="ava-colorgrid"
+      aria-hidden="true">
+      <figure>
+        <span class="ava-circle ava-circle--48 ava-c-magenta">M</span>
+        <figcaption>
+          <strong>Magenta600</strong><br /><code class="ava-code">contentOnColor</code>
+        </figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--48 ava-c-red">R</span>
+        <figcaption>
+          <strong>Red600</strong><br /><code class="ava-code">contentOnColor</code>
+        </figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--48 ava-c-orange">O</span>
+        <figcaption>
+          <strong>Orange600</strong><br /><code class="ava-code">contentOnColor</code>
+        </figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--48 ava-c-yellow">Y</span>
+        <figcaption>
+          <strong>Yellow300</strong><br /><code class="ava-code">contentOnColorInverse</code>
+        </figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--48 ava-c-green">G</span>
+        <figcaption>
+          <strong>Green600</strong><br /><code class="ava-code">contentOnColor</code>
+        </figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--48 ava-c-blue">B</span>
+        <figcaption>
+          <strong>Blue600</strong><br /><code class="ava-code">contentOnColor</code>
+        </figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--48 ava-c-purple">P</span>
+        <figcaption>
+          <strong>Purple600</strong><br /><code class="ava-code">contentOnColor</code>
+        </figcaption>
+      </figure>
+      <figure>
+        <span class="ava-circle ava-circle--48 ava-c-gray">G</span>
+        <figcaption>
+          <strong>Gray600</strong><br /><code class="ava-code">contentOnColor</code>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h4 class="ava-h4">Diversify logic</h4>
+    <div
+      class="ava-stage"
+      aria-hidden="true">
+      <div class="ava-diversify">
+        <span class="ava-dot ava-c-blue"></span><span class="ava-dot ava-c-red"></span
+        ><span class="ava-dot ava-c-yellow"></span><span class="ava-dot ava-c-purple"></span
+        ><span class="ava-dot ava-c-orange"></span><span class="ava-dot ava-c-green"></span
+        ><span class="ava-dot ava-c-magenta"></span><span class="ava-dot ava-c-gray"></span>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      The default color logic alternates in the following order when multiple avatars are present.
+      The color logic is customizable.*
+    </p>
+    <ol class="bdt-list">
+      <li>Blue600</li>
+      <li>Red600</li>
+      <li>Yellow300</li>
+      <li>Purple600</li>
+      <li>Green600</li>
+      <li>Magenta600</li>
+      <li>Gray600</li>
+      <li>Orange600</li>
+    </ol>
+    <p class="ava-note">*Diversify logic is not yet supported in code.</p>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">For sizes 36 and above, Avatars support up to 2 characters.</p>
+    <p class="bdt-section__desc">
+      Once avatars reach the Xsmall 24 size, the component drops the second letter to adjust to the
+      smaller space.
+    </p>
+    <div
+      class="ava-stage"
+      aria-hidden="true">
+      <div class="ava-wrap">
+        <p class="ava-anno ava-wrap__l">Single character</p>
+        <p class="ava-anno ava-wrap__r">Two characters</p>
+        <span class="ava-circle ava-circle--24 ava-c-blue">A</span>
+        <span class="ava-circle ava-circle--24 ava-c-blue">A</span>
+        <span class="ava-wrap__div"></span>
+        <span class="ava-circle ava-circle--36 ava-c-blue">AB</span>
+        <span class="ava-circle ava-circle--48 ava-c-blue">AB</span>
+        <span class="ava-circle ava-circle--64 ava-c-blue">AB</span>
+        <span class="ava-circle ava-circle--80 ava-c-blue">AB</span>
+        <span class="ava-circle ava-circle--112 ava-c-blue">AB</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <p class="bdt-section__desc">Avatars behave the same in both narrow and wide viewports.</p>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+
+    <h3 class="bdt-subsection__title">Mobile</h3>
+    <div
+      class="ava-ex-grid"
+      aria-hidden="true">
+      <figure class="ava-ex">
+        <div class="ava-phone ava-phone--ex">
+          <div class="ava-phone__body">
+            <div class="ava-row">
+              <span class="ava-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >menu</span
+                ></span
+              ><span class="ava-grow"></span
+              ><span class="ava-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >help</span
+                >
+                Help</span
+              ><span class="ava-circle ava-circle--24 ava-c-blue">A</span>
+            </div>
+            <p class="ava-card__h ava-card__h--sm">Sustainability</p>
+            <p class="ava-muted">
+              This is overview of your carbon footprint. Date shown over the past 6 months.
+            </p>
+            <span class="ava-chip"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >share</span
+              >
+              Share</span
+            >
+            <div class="ava-card ava-card--inline">
+              <div class="ava-row ava-row--line">
+                <span class="ava-muted">Total Emission</span><strong>781K</strong>
+              </div>
+              <div class="ava-row ava-row--line">
+                <span class="ava-muted">Avg (gCO2 / Mile)</span><strong>136.11</strong>
+              </div>
+              <div class="ava-row ava-row--line">
+                <span class="ava-muted">Total Green Trips</span><strong>1431</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ava-ex__cap">Insights</figcaption>
+      </figure>
+      <figure class="ava-ex">
+        <div class="ava-phone ava-phone--ex">
+          <div class="ava-phone__status">
+            <span>9:41</span
+            ><span class="ava-status-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >signal_cellular_alt</span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >wifi</span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >battery_full</span
+              ></span
+            >
+          </div>
+          <div class="ava-map ava-map--sm"></div>
+          <div class="ava-phone__body">
+            <div class="ava-row">
+              <span class="ava-circle ava-circle--36 ava-circle--photo"></span
+              ><span class="ava-grow"
+                ><strong>Your order</strong><br /><span class="ava-muted"
+                  >Hi, I'm Syrainn. I'm delivering your food today!</span
+                ></span
+              >
+            </div>
+            <span class="ava-btn ava-btn--ok">The restaurant says it will be&#8230;</span>
+          </div>
+        </div>
+        <figcaption class="ava-ex__cap">Rider Earner chat</figcaption>
+      </figure>
+      <figure class="ava-ex">
+        <div class="ava-phone ava-phone--ex">
+          <div class="ava-phone__body">
+            <div class="ava-row">
+              <span class="ava-back"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >close</span
+                ></span
+              ><span class="ava-grow ava-center"
+                ><strong>Beverly T.</strong><br /><span class="ava-muted"
+                  >4.90
+                  <span
+                    class="material-symbols-rounded filled"
+                    aria-hidden="true"
+                    >star</span
+                  ></span
+                ></span
+              ><span class="ava-circle ava-circle--36 ava-circle--photo"></span>
+            </div>
+            <div class="ava-trio">
+              <span class="ava-tile"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >help</span
+                >
+                Help</span
+              ><span class="ava-tile"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >account_balance_wallet</span
+                >
+                Wallet</span
+              ><span class="ava-tile"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >schedule</span
+                >
+                Activity</span
+              >
+            </div>
+            <div class="ava-row ava-row--line"><span>Uber Cash</span><strong>$42.25</strong></div>
+            <div class="ava-row ava-row--line">
+              <span>Uber Rewards</span><strong class="ava-gold">1,923 pts</strong>
+            </div>
+            <div class="ava-row ava-row--line">
+              <span class="ava-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >mail</span
+                ></span
+              ><span class="ava-grow">Messages</span>
+            </div>
+            <div class="ava-row ava-row--line">
+              <span class="ava-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >restaurant</span
+                ></span
+              ><span class="ava-grow">Eats Pass</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ava-ex__cap">Rides account</figcaption>
+      </figure>
+      <figure class="ava-ex">
+        <div class="ava-phone ava-phone--ex">
+          <div class="ava-phone__body">
+            <div class="ava-row">
+              <span class="ava-back"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >close</span
+                ></span
+              ><span class="ava-grow ava-center"><strong>Share trip</strong></span
+              ><span class="ava-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >share</span
+                ></span
+              >
+            </div>
+            <div class="ava-row ava-row--line">
+              <span class="ava-circle ava-circle--36 ava-c-blue">AB</span
+              ><span class="ava-grow"
+                ><strong>Ashlee Bennett</strong><br /><span class="ava-muted"
+                  >+1 (123) 345-6789</span
+                ></span
+              ><span class="ava-check"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >check</span
+                ></span
+              >
+            </div>
+            <div class="ava-row ava-row--line">
+              <span class="ava-circle ava-circle--36 ava-c-purple">AH</span
+              ><span class="ava-grow"
+                ><strong>Amber Hummel</strong><br /><span class="ava-muted"
+                  >+1 (123) 345-6789</span
+                ></span
+              ><span class="ava-check"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >check</span
+                ></span
+              >
+            </div>
+            <div class="ava-row ava-row--line">
+              <span class="ava-circle ava-circle--36 ava-c-magenta">AJ</span
+              ><span class="ava-grow"
+                ><strong>Avery Jean</strong><br /><span class="ava-muted"
+                  >+1 (123) 345-6789</span
+                ></span
+              ><span class="ava-box"></span>
+            </div>
+            <span class="ava-btn ava-btn--primary">Send (1)</span>
+          </div>
+        </div>
+        <figcaption class="ava-ex__cap">Share trip</figcaption>
+      </figure>
+      <figure class="ava-ex">
+        <div class="ava-phone ava-phone--ex">
+          <div class="ava-phone__body">
+            <div class="ava-row">
+              <span
+                class="ava-back material-symbols-rounded"
+                aria-hidden="true"
+                >arrow_back</span
+              ><span class="ava-grow ava-center"><strong>Upcoming rental</strong></span
+              ><span class="ava-muted">All rentals</span>
+            </div>
+            <div class="ava-car"></div>
+            <div class="ava-row ava-row--line">
+              <span class="ava-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >directions_car</span
+                ></span
+              ><span class="ava-grow"
+                ><strong>Reservation #362729KLM</strong><br /><span class="ava-muted"
+                  >Economy &middot; Ford Fiesta or similar</span
+                ></span
+              >
+            </div>
+            <div class="ava-row ava-row--line">
+              <span class="ava-circle ava-circle--36 ava-circle--photo"></span
+              ><span class="ava-grow"
+                ><strong>Delivery driver</strong><br /><span class="ava-muted"
+                  >Jose &middot; 4.9
+                  <span
+                    class="material-symbols-rounded filled"
+                    aria-hidden="true"
+                    >star</span
+                  ></span
+                ></span
+              >
+            </div>
+            <span class="ava-btn ava-btn--primary">Check in</span>
+          </div>
+        </div>
+        <figcaption class="ava-ex__cap">Upcoming rental</figcaption>
+      </figure>
+      <figure class="ava-ex">
+        <div class="ava-phone ava-phone--ex">
+          <div class="ava-map ava-map--sm"></div>
+          <div class="ava-phone__body">
+            <p class="ava-card__h ava-card__h--sm ava-center">Removing this driver</p>
+            <span class="ava-circle ava-circle--64 ava-circle--photo ava-center-self"></span>
+            <p class="ava-card__h ava-card__h--sm">Heading</p>
+            <p class="ava-muted">
+              Removing this driver from your favorites means we won't try to match you for future
+              trips.
+            </p>
+            <span class="ava-btn ava-btn--primary">Yes, remove</span>
+            <span class="ava-btn ava-btn--ghost">No, Keep</span>
+          </div>
+        </div>
+        <figcaption class="ava-ex__cap">Favorites</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Web</h3>
+    <div
+      class="ava-ex-grid ava-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="ava-ex">
+        <div class="ava-dash">
+          <div class="ava-dash__top">
+            <span class="ava-dash__brand">Uber Eats Manager</span
+            ><span class="ava-muted"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >info</span
+              >
+              Help</span
+            ><span class="ava-circle ava-circle--24 ava-circle--photo"></span>
+          </div>
+          <div class="ava-dash__body">
+            <div class="ava-dash__nav">
+              <span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >home</span
+                >
+                Home</span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >storefront</span
+                >
+                Stores</span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >bar_chart</span
+                >
+                Analytics</span
+              ><span class="ava-dash__nav--on"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >shopping_cart</span
+                >
+                Orders</span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >receipt</span
+                >
+                Reports</span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >settings</span
+                >
+                Menu</span
+              >
+            </div>
+            <div class="ava-dash__main">
+              <p class="ava-card__h ava-card__h--sm">Orders</p>
+              <div class="ava-tbl">
+                <div class="ava-tbl__row">
+                  <span class="ava-circle ava-circle--24 ava-c-green">G</span
+                  ><span class="ava-grow ava-muted"
+                    >Grace C. &middot; 20620 &middot; Delivery - Uber Eats</span
+                  ><span class="ava-muted">$87.14</span>
+                </div>
+                <div class="ava-tbl__row">
+                  <span class="ava-circle ava-circle--24 ava-c-red">A</span
+                  ><span class="ava-grow ava-muted"
+                    >Aurora A. &middot; 20620 &middot; Delivery - Uber Eats</span
+                  ><span class="ava-muted">$15.38</span>
+                </div>
+                <div class="ava-tbl__row">
+                  <span class="ava-circle ava-circle--24 ava-circle--photo"></span
+                  ><span class="ava-grow ava-muted"
+                    >Kyle G. &middot; 20620 &middot; Pickup - Uber Eats Web</span
+                  ><span class="ava-muted">$9.12</span>
+                </div>
+                <div class="ava-tbl__row">
+                  <span class="ava-circle ava-circle--24 ava-c-orange">F</span
+                  ><span class="ava-grow ava-muted"
+                    >Frances J. &middot; 20620 &middot; Delivery - Postmates</span
+                  ><span class="ava-muted">$47.36</span>
+                </div>
+                <div class="ava-tbl__row">
+                  <span class="ava-circle ava-circle--24 ava-circle--photo"></span
+                  ><span class="ava-grow ava-muted"
+                    >Jan K. &middot; 20620 &middot; Delivery - Uber Eats App</span
+                  ><span class="ava-muted">$13.45</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ava-ex__cap">Orders</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="ava-related">
+      <a
+        class="ava-related__item"
+        routerLink="/bdl/document/data-display/list-item"
+        >List item</a
+      >
+      <a
+        class="ava-related__item"
+        routerLink="/bdl/document/navigation/navigation-header"
+        >Navigation header</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/accordion"
+      >&#8592; Accordion</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/badge"
+      >Badge &#8594;</a
+    >
+  </nav>
+</article>

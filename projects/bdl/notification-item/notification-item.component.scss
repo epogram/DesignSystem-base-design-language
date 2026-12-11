@@ -1,0 +1,122 @@
+// NotificationItem — estilos via tokens --bdl-*; marca em --bdl-destaque.
+bdl-notification-item {
+  .notif-item {
+    display: flex;
+    align-items: center;
+    gap: var(--bdl-sizing-scale500); // 12px
+    padding: var(--bdl-sizing-scale500);
+    border-radius: var(--bdl-radius-500); // 16px
+    cursor: pointer;
+    transition: background-color var(--bdl-timing-150) var(--bdl-ease-out);
+    position: relative;
+
+    &:hover {
+      background: var(--bdl-background-secondary);
+    }
+
+    &--unread {
+      background: var(--bdl-destaque-bg-subtle);
+
+      .notif-item__text {
+        color: var(--bdl-content-primary);
+      }
+    }
+
+    &__avatar-wrap {
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    &__avatar {
+      width: var(--bdl-sizing-scale1200); // 48px
+      height: var(--bdl-sizing-scale1200);
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    &__icon-avatar {
+      width: var(--bdl-sizing-scale1200);
+      height: var(--bdl-sizing-scale1200);
+      border-radius: 50%;
+      background: var(--bdl-background-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .material-symbols-rounded {
+        font-size: 1.5rem;
+        color: var(--bdl-content-secondary);
+      }
+    }
+
+    &__type-badge {
+      position: absolute;
+      bottom: -2px;
+      right: -4px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--bdl-destaque);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--bdl-background-primary);
+
+      .material-symbols-rounded {
+        font-size: 0.75rem;
+        color: var(--bdl-content-inverse-primary);
+      }
+    }
+
+    &__content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    &__text {
+      font-size: 0.9rem;
+      color: var(--bdl-content-secondary);
+      line-height: 1.4;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+
+      strong {
+        color: var(--bdl-content-primary);
+        font-weight: var(--bdl-font-weight-bold);
+      }
+    }
+
+    &__time {
+      font-size: 0.8rem;
+      color: var(--bdl-content-tertiary);
+      margin-top: 2px;
+      display: block;
+    }
+
+    &__thumb {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--bdl-radius-400); // 12px
+      overflow: hidden;
+      flex-shrink: 0;
+      display: block;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    &__unread-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--bdl-destaque);
+      flex-shrink: 0;
+    }
+  }
+}

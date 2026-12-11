@@ -1,0 +1,767 @@
+<article class="bdt-page est">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Empty state</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Empty states occur when there's no data or content to show. They can appear when it's the
+      first time a user encounters an app feature, after successfully clearing a queue of items,
+      when there's an error, or when a search returns no results. The purpose of an empty state
+      message is to keep the user moving confidently forward, often with a fuller understanding of
+      how the app works.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="est-hero"
+    aria-hidden="true">
+    <div class="est-hero__art"></div>
+    <div class="est-card est-hero__card">
+      <div class="est-empty">
+        <span class="est-badge est-badge--custom"></span>
+        <p class="est-empty__h">We didn't find a match</p>
+        <p class="est-empty__p">Try searching for something else instead.</p>
+        <span class="est-btn">Start new search</span>
+      </div>
+    </div>
+    <div class="est-hero__art"></div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Zero-data state, zero state, first-use state, blank state, cleared state, missing state, loading
+    state
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack
+    <a
+      class="est-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      At its smallest unit, an empty state contains a heading and paragraph. An illustration and
+      button can also be added.
+    </p>
+    <div
+      class="est-stage"
+      aria-hidden="true">
+      <div class="est-anatomy">
+        <span class="est-anno est-anno--badge"
+          >Badge illustration<br /><span>(optional)</span></span
+        >
+        <span class="est-anno est-anno--headline">Headline <span>(required)</span></span>
+        <span class="est-anno est-anno--para">Paragraph <span>(optional)</span></span>
+        <span class="est-anno est-anno--btn">Button <span>(optional)</span></span>
+        <span class="est-badge est-badge--question est-outline"></span>
+        <span class="est-empty__h est-outline">Headline</span>
+        <span class="est-empty__p est-outline"
+          >Proin ut dui sed metus pharetra hend rerit vel non mi. Nulla ornare faucibus.</span
+        >
+        <span class="est-btn est-outline">Button label</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Illustrations -->
+  <section
+    class="bdt-section"
+    aria-labelledby="illustrations-heading">
+    <h2
+      id="illustrations-heading"
+      class="bdt-section__title">
+      Illustrations
+    </h2>
+    <p class="bdt-section__desc">
+      The empty state uses badge illustrations available in our
+      <span
+        class="material-symbols-rounded"
+        aria-hidden="true"
+        >palette</span
+      >
+      Assets Library at a default size of 64 px. Custom illustrations may be used, and the image
+      size may be customized.
+    </p>
+
+    <h3 class="bdt-subsection__title">Colors</h3>
+    <p class="bdt-section__desc">
+      Any badge in the asset library can be used, but stick to these color classes for the everyday
+      use cases of this pattern. You can find these colors for most badges as variants.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Illustration colors">
+      <thead>
+        <tr>
+          <th>Usecase</th>
+          <th>Illustration color</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>First-time use &amp; onboarding</td>
+          <td>Black</td>
+        </tr>
+        <tr>
+          <td>Success</td>
+          <td>Green</td>
+        </tr>
+        <tr>
+          <td>Warning</td>
+          <td>Yellow</td>
+        </tr>
+        <tr>
+          <td>Failure</td>
+          <td>Red</td>
+        </tr>
+      </tbody>
+    </table>
+    <div
+      class="est-illusgrid"
+      aria-hidden="true">
+      <figure>
+        <span class="est-badge est-badge--failure"></span>
+        <figcaption><strong>Failure</strong><br />question/black</figcaption>
+      </figure>
+      <figure>
+        <span class="est-badge est-badge--question"></span>
+        <figcaption><strong>First-time use</strong><br />circle_check/green</figcaption>
+      </figure>
+      <figure>
+        <span class="est-badge est-badge--success"></span>
+        <figcaption><strong>Success</strong><br />warning/yellow</figcaption>
+      </figure>
+      <figure>
+        <span class="est-badge est-badge--warning"></span>
+        <figcaption><strong>Warning</strong><br />warning/yellow</figcaption>
+      </figure>
+      <figure>
+        <span class="est-badge est-badge--custom"></span>
+        <figcaption><strong>Custom</strong></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">Empty states can be used for 3 primary use cases.</p>
+    <table
+      class="bdt-table"
+      aria-label="Use for versus don't use for">
+      <thead>
+        <tr>
+          <th>Use for</th>
+          <th>Don't use for</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <ul class="est-tlist">
+              <li>Educational messages</li>
+              <li>Success states and cleared states</li>
+              <li>Failure states</li>
+            </ul>
+          </td>
+          <td>
+            <ul class="est-tlist">
+              <li>System messaging (e.g. System maintenance coming up)</li>
+              <li>Feedback messaging (e.g. Your address was saved to Favorites)</li>
+            </ul>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <h4 class="est-h4">On-boarding and first-time use</h4>
+    <p class="bdt-section__desc">
+      When a user encounters an app or feature for the first time. (e.g., no scheduled rides or no
+      current Eats orders). Messages can also guide a user through a specific workflow or aid in
+      steps missed in onboarding.
+    </p>
+    <div
+      class="est-twocol"
+      aria-hidden="true">
+      <figure class="est-ex">
+        <div class="est-phone">
+          <div class="est-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+          <div class="est-phone__body">
+            <div class="est-seg">
+              <span class="est-seg__off">Past</span><span class="est-seg__on">Upcoming</span>
+            </div>
+            <div class="est-empty est-empty--fill">
+              <span class="est-badge est-badge--gray"></span>
+              <p class="est-empty__h">No upcoming orders</p>
+              <span class="est-btn">Discover restaurants</span>
+            </div>
+            <div class="est-tabbar">
+              <span>&#8962;<br />Home</span><span>&#128269;<br />Search</span
+              ><span>&#128722;<br />Orders</span><span>&#128100;<br />Account</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">Eats - Empty orders</figcaption>
+      </figure>
+      <figure class="est-ex">
+        <div class="est-phone">
+          <div class="est-phone__body est-phone__body--tall">
+            <span class="est-back">&#8592;</span>
+            <p class="est-phone__h">Applications</p>
+            <div class="est-empty est-empty--fill">
+              <span class="est-badge est-badge--gray"></span>
+              <p class="est-empty__h">No applications yet</p>
+              <p class="est-empty__p">
+                Apply to jobs and track your applications and interviews here.
+              </p>
+              <span class="est-btn">Discover jobs</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">Work - First-time use</figcaption>
+      </figure>
+    </div>
+
+    <h4 class="est-h4">Success states and cleared states</h4>
+    <p class="bdt-section__desc">
+      When a screen is empty because the user has successfully completed tasks or reached a
+      milestone (e.g., a cleared out all new messages in an inbox or successfully submitting a
+      form).
+    </p>
+    <div
+      class="est-twocol"
+      aria-hidden="true">
+      <figure class="est-ex">
+        <div class="est-phone">
+          <div class="est-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+          <div class="est-phone__body">
+            <div class="est-row">
+              <span class="est-back">&#8592;</span>
+              <p class="est-phone__h est-grow">Inbox</p>
+              <span class="est-ic">&#9432;</span>
+            </div>
+            <div class="est-chips">
+              <span class="est-chip">&#128269;</span><span class="est-chip">All</span
+              ><span class="est-chip est-chip--on">New</span><span class="est-chip">Priority</span
+              ><span class="est-chip">Updates</span>
+            </div>
+            <div class="est-empty est-empty--fill">
+              <span class="est-badge est-badge--success-sm"></span>
+              <p class="est-empty__h">All caught up</p>
+              <p class="est-empty__p">Check back for new messages.</p>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">A cleared inbox</figcaption>
+      </figure>
+      <figure class="est-ex">
+        <div class="est-phone">
+          <div class="est-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+          <div class="est-phone__body est-phone__body--tall">
+            <span class="est-back">&#8592;</span>
+            <p class="est-phone__h">Payments</p>
+            <div class="est-empty est-empty--fill">
+              <span class="est-badge est-badge--success"></span>
+              <p class="est-empty__h">You're all cashed out</p>
+              <p class="est-empty__p">Check back later for more payments.</p>
+              <span class="est-btn">Go back</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">Cashed in all payments</figcaption>
+      </figure>
+    </div>
+
+    <h4 class="est-h4">Failure states</h4>
+    <p class="bdt-section__desc">
+      When a user can't complete an action (e.g., due to a system failure or a 404 error) or an
+      action isn't fruitful (e.g., a search or filter returns no results).
+    </p>
+    <div
+      class="est-twocol"
+      aria-hidden="true">
+      <figure class="est-ex">
+        <div class="est-phone">
+          <div class="est-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+          <div class="est-phone__body">
+            <div class="est-row">
+              <span class="est-back">&#8592;</span>
+              <p class="est-phone__h est-grow est-center">Search</p>
+            </div>
+            <span class="est-search">&#128269; Search food or restaurants</span>
+            <div class="est-chips">
+              <span class="est-chip">&#9783;</span><span class="est-chip">$$$ &#9662;</span
+              ><span class="est-chip">Now &#9662;</span
+              ><span class="est-chip">Popular &#9662;</span>
+            </div>
+            <div class="est-empty est-empty--fill">
+              <span class="est-badge est-badge--failure"></span>
+              <p class="est-empty__h">No matches</p>
+              <p class="est-empty__p">Try broadening your search with fewer filters.</p>
+              <span class="est-btn">Clear filters</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">No search results</figcaption>
+      </figure>
+      <figure class="est-ex">
+        <div class="est-phone">
+          <div class="est-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+          <div class="est-phone__body est-phone__body--tall">
+            <div class="est-row">
+              <span class="est-back">&#8592;</span>
+              <p class="est-phone__h est-phone__h--sm est-grow est-center">
+                Asap &#8594; 300 Guerro St
+              </p>
+            </div>
+            <div class="est-empty est-empty--fill">
+              <span class="est-badge est-badge--failure"></span>
+              <p class="est-empty__h">There was a technical issue</p>
+              <p class="est-empty__p">We couldn't connect with the bank.</p>
+              <span class="est-btn">&#8635; Try again</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">Server failure</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      A loading state may briefly appear on the screen before an empty state message appears. When
+      the loading is complete, content, a success message, an empty state message, or an error
+      message fades in to replace the progress circle. Empty state messages sit centered in their
+      container and transition smoothly from loading states.
+    </p>
+    <h3 class="bdt-subsection__title">States</h3>
+    <p class="bdt-section__desc">Empty states transition seamlessly from</p>
+    <ul class="bdt-list">
+      <li>Progress &#8594; empty</li>
+      <li>Progress &#8594; failure</li>
+      <li>Progress &#8594; success</li>
+    </ul>
+    <div
+      class="est-transition"
+      aria-hidden="true">
+      <div class="est-phone est-phone--mini">
+        <div class="est-phone__body est-phone__body--mid">
+          <div class="est-empty est-empty--fill">
+            <span class="est-spinner"></span>
+            <p class="est-empty__p">Loading...</p>
+          </div>
+        </div>
+      </div>
+      <span class="est-arrow">&#8594;</span>
+      <div class="est-phone est-phone--mini">
+        <div class="est-phone__body est-phone__body--mid">
+          <div class="est-empty est-empty--fill">
+            <span class="est-badge est-badge--gray-sm"></span>
+            <p class="est-empty__h est-empty__h--sm">No documents yet</p>
+            <p class="est-empty__p">Once you add your documents, they will appear here.</p>
+            <span class="est-btn est-btn--sm">+ Add a new document</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="est-cap">Loading &#8594; Empty</p>
+    <div
+      class="est-transition"
+      aria-hidden="true">
+      <div class="est-phone est-phone--mini">
+        <div class="est-phone__body est-phone__body--mid">
+          <div class="est-empty est-empty--fill">
+            <span class="est-spinner"></span>
+            <p class="est-empty__p">Loading...</p>
+          </div>
+        </div>
+      </div>
+      <span class="est-arrow">&#8594;</span>
+      <div class="est-phone est-phone--mini">
+        <div class="est-phone__body est-phone__body--mid">
+          <div class="est-empty est-empty--fill">
+            <span class="est-badge est-badge--failure-sm"></span>
+            <p class="est-empty__h est-empty__h--sm">There was a technical issue</p>
+            <p class="est-empty__p">We couldn't connect with the bank.</p>
+            <span class="est-btn est-btn--sm">&#8635; Try again</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="est-cap">Loading &#8594; Failure</p>
+    <div
+      class="est-transition"
+      aria-hidden="true">
+      <div class="est-phone est-phone--mini">
+        <div class="est-phone__body est-phone__body--mid">
+          <div class="est-empty est-empty--fill">
+            <span class="est-spinner"></span>
+            <p class="est-empty__p">Loading...</p>
+          </div>
+        </div>
+      </div>
+      <span class="est-arrow">&#8594;</span>
+      <div class="est-phone est-phone--mini">
+        <div class="est-phone__body est-phone__body--mid">
+          <div class="est-empty est-empty--fill">
+            <span class="est-badge est-badge--success-sm"></span>
+            <p class="est-empty__h est-empty__h--sm">Your application is submitted</p>
+            <p class="est-empty__p">We'll notify you when everything is ready.</p>
+            <span class="est-btn est-btn--sm">Close</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="est-cap">Loading &#8594; Success</p>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      Labels inside empty states are set to wrap to the next line by default but can be customized
+      to truncate a specified number of lines if desired.
+    </p>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <p class="bdt-section__desc">
+      Empty states sit centered in their container for all sizes of viewports.
+    </p>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="bdt-section__desc">
+      For narrow viewports smaller than 600 on native mobile and mobile web, the empty state
+      component width equals the device width minus the 36 spacing on either side.
+    </p>
+    <div
+      class="est-bp est-bp--magenta"
+      aria-hidden="true">
+      <span class="est-bp__badge est-bp__badge--magenta">Compact / Small (320-599)</span>
+      <div class="est-bp__phone">
+        <div class="est-empty est-empty--fill">
+          <span class="est-badge est-badge--custom"></span>
+          <p class="est-empty__h">No orders found</p>
+          <p class="est-empty__p">
+            We couldn't find an order between these dates. Please try searching with a different
+            location or date.
+          </p>
+          <span class="est-btn">Start a new search</span>
+        </div>
+      </div>
+      <span class="est-bp__dim">Device width - 12</span>
+    </div>
+
+    <h3 class="bdt-subsection__title">Medium grids 600-1135</h3>
+    <p class="bdt-section__desc">
+      For wide viewports 600-1135 on desktop and tablet, the empty state component width equals 472
+      with 36 spacing inside.
+    </p>
+    <ul class="bdt-list">
+      <li>The headline bumps up to size <code class="est-code">headingSmall</code></li>
+      <li>The paragraph bumps up to size <code class="est-code">paragraphMedium</code></li>
+    </ul>
+    <div
+      class="est-bp est-bp--green"
+      aria-hidden="true">
+      <span class="est-bp__badge est-bp__badge--green"
+        >Compact / Medium / Margin off (600-1135)</span
+      >
+      <div class="est-bp__panel">
+        <div class="est-empty est-empty--fill">
+          <span class="est-badge est-badge--custom"></span>
+          <p class="est-empty__h">No orders found</p>
+          <p class="est-empty__p">
+            We couldn't find an order between these dates. Try searching with a different location
+            or date.
+          </p>
+          <span class="est-btn">Start a new search</span>
+        </div>
+      </div>
+      <span class="est-bp__dim">472 quan</span>
+    </div>
+
+    <h3 class="bdt-subsection__title">Large grids 1136 and larger</h3>
+    <p class="bdt-section__desc">
+      For wide viewports 1136 and large on desktop, the empty state component width equals 536 with
+      36 spacing inside.
+    </p>
+    <ul class="bdt-list">
+      <li>The headline bumps up to size <code class="est-code">headingMedium</code></li>
+      <li>The paragraph bumps up to size <code class="est-code">paragraphLarge</code></li>
+      <li>The button bumps up to medium size.</li>
+    </ul>
+    <div
+      class="est-bp est-bp--blue"
+      aria-hidden="true">
+      <span class="est-bp__badge est-bp__badge--blue"
+        >Compact / Large / Margin off (1136 to up)</span
+      >
+      <div class="est-bp__panel est-bp__panel--wide">
+        <div class="est-empty est-empty--fill">
+          <span class="est-badge est-badge--custom"></span>
+          <p class="est-empty__h est-empty__h--lg">No orders found</p>
+          <p class="est-empty__p">
+            We couldn't find an order between these dates. Please try searching with a different
+            location or date.
+          </p>
+          <span class="est-btn">Start a new search</span>
+        </div>
+      </div>
+      <span class="est-bp__dim">536 width</span>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="est-ex-grid"
+      aria-hidden="true">
+      <figure class="est-ex">
+        <div class="est-phone">
+          <div class="est-map est-map--sm"></div>
+          <div class="est-phone__body">
+            <p class="est-phone__h est-phone__h--sm">Paddington Station</p>
+            <div class="est-chips">
+              <span class="est-chip est-chip--on">&#9829;</span
+              ><span class="est-chip">Bakerloo</span><span class="est-chip">Line A</span
+              ><span class="est-chip">Line B</span><span class="est-chip">Green</span>
+            </div>
+            <div class="est-empty est-empty--fill">
+              <span class="est-badge est-badge--gray"></span>
+              <p class="est-empty__h">No saved lines yet</p>
+              <p class="est-empty__p">
+                Add transit lines you ride most often to check departures times faster.
+              </p>
+              <span class="est-btn">Discover lines</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">Transit - First-time use</figcaption>
+      </figure>
+      <figure class="est-ex">
+        <div class="est-phone">
+          <div class="est-phone__body est-phone__body--tall">
+            <div class="est-row">
+              <span class="est-muted">&#10697; uber.com</span><span class="est-grow"></span
+              ><span class="est-muted">&#8635;</span>
+            </div>
+            <div class="est-row">
+              <span class="est-ic">&#9776;</span><strong>Uber Something</strong>
+            </div>
+            <div class="est-row">
+              <span class="est-search est-grow">&#128269; Search something</span
+              ><span class="est-rbtn">&#8594;</span>
+            </div>
+            <div class="est-empty est-empty--fill">
+              <span class="est-badge est-badge--failure"></span>
+              <p class="est-empty__h">No results found</p>
+              <p class="est-empty__p">Try limiting your search to a few keywords.</p>
+              <span class="est-btn">Clear search</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">Search with no results</figcaption>
+      </figure>
+      <figure class="est-ex">
+        <div class="est-phone">
+          <div class="est-phone__body est-phone__body--tall">
+            <div class="est-empty est-empty--fill">
+              <span class="est-badge est-badge--custom"></span>
+              <p class="est-empty__h">No results</p>
+              <p class="est-empty__p">Adjust your filters to see more orders.</p>
+              <span class="est-btn">Clear Filters</span>
+            </div>
+            <div class="est-row est-browserbar">
+              <span class="est-muted">aA</span
+              ><span class="est-grow est-center">&#10697; restaurant.uber.com</span
+              ><span class="est-muted">&#8635;</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">Eats restaurants - no results</figcaption>
+      </figure>
+      <figure class="est-ex">
+        <div class="est-phone">
+          <div class="est-phone__body est-phone__body--tall">
+            <div class="est-empty est-empty--fill">
+              <span class="est-badge est-badge--custom"></span>
+              <p class="est-empty__h">We didn't find a match</p>
+              <p class="est-empty__p">Try searching for something else instead.</p>
+              <span class="est-btn">Start new search</span>
+            </div>
+            <div class="est-tabbar">
+              <span>&#8962;<br />Home</span><span>&#127869;<br />Food</span
+              ><span>&#128722;<br />Groceries</span><span>&#128717;<br />Carts</span
+              ><span>&#128100;<br />Account</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">Eats search</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="est-ex-grid est-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="est-ex">
+        <div class="est-dash">
+          <div class="est-dash__top">
+            <span class="est-dash__brand">Uber</span><span class="est-grow"></span
+            ><span class="est-avatar"></span>
+          </div>
+          <div class="est-dash__canvas">
+            <div class="est-empty">
+              <span class="est-badge est-badge--failure"></span>
+              <p class="est-empty__h">We couldn't find that page</p>
+              <p class="est-empty__p">
+                We have shifted a few things around, and your page must have gotten lost.
+              </p>
+              <span class="est-btn">Go back</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">404 example</figcaption>
+      </figure>
+      <figure class="est-ex">
+        <div class="est-dash">
+          <div class="est-dash__body">
+            <div class="est-dash__nav">
+              <span class="est-dash__brand">Uber Central</span
+              ><span class="est-btn est-btn--dark">Create new &#9662;</span
+              ><span>Today's rides</span><span>&nbsp;&nbsp;Awaiting pickup</span
+              ><span>&nbsp;&nbsp;In progress</span><span>&nbsp;&nbsp;Completed</span
+              ><span>&nbsp;&nbsp;Upcoming</span><span>Future rides</span><span>Drafts</span
+              ><span>Past rides</span>
+            </div>
+            <div class="est-dash__canvas">
+              <div class="est-empty">
+                <span class="est-badge est-badge--gray"></span>
+                <p class="est-empty__h">No rides for today</p>
+                <p class="est-empty__p">Rides happening today will appear here once created.</p>
+                <span class="est-btn">Create new &#9662;</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">Uber Central</figcaption>
+      </figure>
+      <figure class="est-ex">
+        <div class="est-dash">
+          <div class="est-dash__top">
+            <span class="est-dash__brand">Uber Eats Manager</span><span class="est-grow"></span
+            ><span class="est-muted">&#9432; Help</span><span class="est-avatar"></span>
+          </div>
+          <div class="est-dash__body">
+            <div class="est-dash__nav">
+              <span>All stores</span><span>&#8962; Home</span><span>&#127970; Stores</span
+              ><span>&#128202; Analytics</span
+              ><span class="est-dash__nav--on">&#128722; Orders</span><span>&#129534; Reports</span>
+            </div>
+            <div class="est-dash__main">
+              <p class="est-dash__h">Orders</p>
+              <div class="est-empty">
+                <span class="est-badge est-badge--custom"></span>
+                <p class="est-empty__h">No orders found</p>
+                <p class="est-empty__p">
+                  We couldn't find an order between these dates. Please try searching with a
+                  different location or date.
+                </p>
+                <span class="est-btn">Start a new search</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="est-ex__cap">Orders</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="est-related">
+      <a
+        class="est-related__item"
+        routerLink="/bdl/document/data-display/progress-circle"
+        >Progress circle</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/drawer"
+      >&#8592; Drawer</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/list-item"
+      >List item &#8594;</a
+    >
+  </nav>
+</article>

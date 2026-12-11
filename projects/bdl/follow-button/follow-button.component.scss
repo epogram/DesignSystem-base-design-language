@@ -1,0 +1,27 @@
+// FollowButton — estilos via tokens --bdl-*; cor de marca em --bdl-destaque.
+// Escopado sob o seletor bdl-follow-button (ViewEncapsulation.None) para não vazar.
+bdl-follow-button {
+  .follow-btn {
+    height: 40px;
+    padding: 0 20px;
+    border-radius: var(--bdl-tag-border-radius);
+    border: 2px solid transparent;
+    font: var(--bdl-font-LabelSmall);
+    font-weight: var(--bdl-font-weight-bold);
+    cursor: pointer;
+    transition: all var(--bdl-timing-150) var(--bdl-ease-out);
+    background: var(--bdl-destaque);
+    color: var(--bdl-destaque-text);
+
+    &.following {
+      background: var(--bdl-background-secondary);
+      color: var(--bdl-content-primary);
+      border-color: var(--bdl-border-transparent);
+
+      &:hover {
+        background: var(--bdl-background-secondary);
+        border-color: var(--bdl-content-secondary);
+      }
+    }
+  }
+}

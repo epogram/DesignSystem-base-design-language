@@ -1,0 +1,123 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Content design</p>
+    <h1 class="bdt-title">Dates</h1>
+    <p class="bdt-lead">
+      Dates are everywhere in product copy and often occur multiple times on a single screen, sometimes in different
+      formats depending on the context. Because the information they convey is so important, it's critical to follow our
+      style guidelines for dates consistently, so users can understand them at a glance.
+    </p>
+  </header>
+
+  <!-- TL;DR -->
+  <section class="bdt-section" aria-labelledby="tldr-heading">
+    <h2 id="tldr-heading" class="bdt-section__title">TL;DR</h2>
+    <div class="dt-tldr">
+      <ul class="bdt-list">
+        <li>Use 3-letter abbreviations for days of the week and months</li>
+        <li>In most cases, abbreviate months and days of the week, even in body text</li>
+        <li>When you're short on space, it's OK to use numeric dates with slashes</li>
+        <li>Don't use ordinal numbers as dates (<em>Nov 1st, Jun 2nd</em>)</li>
+        <li>Use a comma to separate days of the week and years from a numeric date</li>
+        <li>Use an en dash ( – ) with spaces around it to separate the dates in any type of range</li>
+        <li>If both dates are in the same year, include the year only at the end of the range</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Months, days, and years -->
+  <section class="bdt-section" aria-labelledby="mdy-heading">
+    <h2 id="mdy-heading" class="bdt-section__title">Months, days, and years</h2>
+
+    <p class="dt-rule">Abbreviate days and months using the first 3 letters and no period.</p>
+    <table class="dd dd--single">
+      <thead><tr><th>Do</th></tr></thead>
+      <tbody>
+        <tr><td>Mon, Tue, Wed, Thu, Fri, Sat, Sun</td></tr>
+        <tr><td>Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec</td></tr>
+      </tbody>
+    </table>
+
+    <p class="dt-rule">Abbreviate months and days of the week, even in body text, unless doing so sacrifices clarity.</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>On Dec 25, Uber is offering discounted rides.</td>
+          <td>&#10005; Rides to the airport are discounted on Apr 3.<span class="dd-note">("Apr" looks unusual in this context and could appear to be a mistake.)</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="dt-rule">Avoid mixing abbreviated and non-abbreviated months and days.</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>On Tue, Dec 25, you earned $100.54.</td><td>On Tue, December 25, you earned $100.54.</td></tr>
+      </tbody>
+    </table>
+
+    <p class="dt-rule">When space is tight, it's OK to use numeric dates with slashes. Use the full 4-digit year when possible, but omit zeros in the days and months.</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>3/25/2018</td><td>03/05/2016</td></tr>
+        <tr><td>25/3/18</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <p class="dt-rule">Avoid using ordinal numbers like <strong>1st</strong>, <strong>2nd</strong>, and <strong>3rd</strong>.</p>
+    <p class="dt-note"><strong>Exception:</strong> It's OK to use ordinal numbers when the month isn't included.</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>Jan 7</td><td>Jan 7th</td></tr>
+        <tr><td>Nov 22</td><td>Nov 22nd</td></tr>
+        <tr><td>You'll get an update on the 1st and 15th of each month.</td><td>You'll get an update on February 1st and 15th.</td></tr>
+      </tbody>
+    </table>
+
+    <p class="dt-rule">Use a comma to separate days of the week and years from a numeric date.</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>Thu, July 21</td><td>Thu Jul 21</td></tr>
+        <tr><td>Jul 15, 2020</td><td>Jul 15 2020</td></tr>
+        <tr><td>Nov 2020</td><td>Nov, 2020</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Date ranges -->
+  <section class="bdt-section" aria-labelledby="ranges-heading">
+    <h2 id="ranges-heading" class="bdt-section__title">Date ranges</h2>
+
+    <p class="dt-rule">Use an en dash ( – ) with no spaces around it to separate the dates, days, or months in any type of range.</p>
+    <p class="dt-note">To insert the en dash symbol on a Mac, <strong>press Option + hyphen</strong>.</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>Jul 3–4</td><td>Jul 3 – 4</td></tr>
+        <tr><td>Jul 3–Feb 8, 2020</td><td>Jul 3 – Feb 8, 2020</td></tr>
+        <tr><td>Aug 15–18, 2021</td><td>Aug 15 – 18, 2021</td></tr>
+        <tr><td>Mon–Fri</td><td>Jun–Aug 2019</td></tr>
+        <tr><td>Jun–Aug 2019</td><td>Jun – Aug 2019</td></tr>
+      </tbody>
+    </table>
+
+    <p class="dt-rule">If both dates are in the same year, include the year only once, at the end of the range.</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>Feb 3–Jul 8, 2022</td><td>Feb 3, 2022–Jul 8, 2022</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/content-design/contractions">&#8592; Contractions</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/content-design/emojis">Emojis &#8594;</a>
+  </nav>
+
+</article>

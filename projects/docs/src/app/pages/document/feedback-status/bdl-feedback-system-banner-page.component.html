@@ -1,0 +1,1306 @@
+<article class="bdt-page syp">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Feedback &amp; status</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">System banner</h1>
+    </div>
+    <p class="bdt-lead">
+      System banners communicate a global, high-priority state that affects an entire system or app,
+      not just a feature or page. They appear without the user taking an action and follow users
+      from screen to screen. System banners remain until dismissed, or until the state that caused
+      the banner is resolved.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="syp-hero"
+    aria-hidden="true">
+    <div class="syp-phone">
+      <div class="sysb sysb--negative">
+        <div class="sysb__status">
+          <span>9:41</span><span class="syp-grow"></span
+          ><span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >volume_up</span
+            ></span
+          >
+        </div>
+        <div class="sysb__bar">
+          <span class="sysb__icon"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >volume_up</span
+            ></span
+          ><span class="sysb__msg"
+            >We can't reach our network right now. Please check your connection</span
+          ><span class="sysb__action"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            ></span
+          >
+        </div>
+      </div>
+      <div class="syp-phone__body">
+        <span class="syp-back"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >arrow_back</span
+          ></span
+        >
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common Alternative names</h3>
+  <p class="bdt-section__desc">
+    System notification, system alert, system maintenance, global message
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="syp-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      A system banner is made up of a message and a container. An optional leading icon and trailing
+      tertiary icon button can also be added.
+    </p>
+    <p class="bdt-section__desc">
+      On mobile, they also take over the background color of the status bar.
+    </p>
+    <div
+      class="syp-stage syp-stage--tall syp-anatomy"
+      aria-hidden="true">
+      <span class="syp-pin syp-pin--statusbar">Status bar</span>
+      <span class="syp-pin syp-pin--banner">Banner</span>
+      <span class="syp-pin syp-pin--action">Tertiary icon button<br /><span>(Optional)</span></span>
+      <span class="syp-pin syp-pin--leading">Leading icon<br /><span>(Optional)</span></span>
+      <span class="syp-pin syp-pin--label">Label<br /><span>(Required)</span></span>
+      <span class="syp-pin syp-pin--container">Container<br /><span>(Required)</span></span>
+      <div class="sysb sysb--warning syp-anatomy__sysb">
+        <div class="sysb__status">
+          <span>9:41</span><span class="syp-grow"></span
+          ><span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >volume_up</span
+            ></span
+          >
+        </div>
+        <div class="sysb__bar">
+          <span class="sysb__icon"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >warning</span
+            ></span
+          ><span class="sysb__msg">Message here</span
+          ><span class="sysb__action"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            ></span
+          >
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Leading artwork</h3>
+    <p class="bdt-section__desc">
+      Leading artwork can be customized to support any icon in the
+      <a
+        class="syp-link"
+        href="#"
+        >Base icons library</a
+      >
+      at a 24 size.
+    </p>
+    <p class="bdt-section__desc">
+      Badge-sized assets are not supported as the real estate available is too small.
+    </p>
+    <div
+      class="syp-stage"
+      aria-hidden="true">
+      <div class="syp-phone">
+        <div class="sysb sysb--warning">
+          <div class="sysb__status">
+            <span>12:30</span><span class="syp-grow"></span><span>100%</span>
+          </div>
+          <div class="sysb__bar">
+            <span class="sysb__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >flight</span
+              ></span
+            ><span class="sysb__msg">Trouble connecting. Retrying in 3.</span
+            ><span class="sysb__action"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            >
+          </div>
+        </div>
+        <div class="syp-photo syp-photo--map"></div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Buttons</h3>
+    <p class="bdt-section__desc">System banners can support up to 2 actions.</p>
+    <div class="syp-twocol">
+      <div class="syp-stage syp-stage--plain">
+        <div class="syp-phone syp-phone--sm">
+          <div class="sysb sysb--warning">
+            <div class="sysb__status">
+              <span>12:30</span><span class="syp-grow"></span><span>100%</span>
+            </div>
+            <div class="sysb__bar">
+              <span class="sysb__icon"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >warning</span
+                ></span
+              ><span class="sysb__msg">Scheduled maintenance 03/15/20, 1- 3 AM CST</span
+              ><span class="sysb__action"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+          </div>
+          <div class="syp-phone__nav">
+            <span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >arrow_back</span
+              ></span
+            ><strong class="syp-grow syp-center">Settings</strong>
+          </div>
+        </div>
+      </div>
+      <div class="syp-copy">
+        <strong>Single action</strong>
+        <p class="syp-muted">With a single action, the entire banner is the tap target.</p>
+      </div>
+    </div>
+    <div class="syp-twocol">
+      <div class="syp-stage syp-stage--plain">
+        <div class="syp-phone syp-phone--sm">
+          <div class="sysb sysb--warning">
+            <div class="sysb__status">
+              <span>12:30</span><span class="syp-grow"></span><span>100%</span>
+            </div>
+            <div class="sysb__bar">
+              <span class="sysb__icon"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >warning</span
+                ></span
+              ><span class="sysb__msg"
+                >Scheduled maintenance 03/15/20, 1- 3 AM CST.
+                <span class="sysb__cta">Details</span></span
+              ><span class="sysb__action sysb__action--btn"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+          </div>
+          <div class="syp-phone__nav">
+            <span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >arrow_back</span
+              ></span
+            ><strong class="syp-grow syp-center">Settings</strong>
+          </div>
+        </div>
+      </div>
+      <div class="syp-copy">
+        <strong>2 actions</strong>
+        <p class="syp-muted">
+          With 2 actions, the CTA text within the message is underlined and the entire content block
+          + icon is the tap target.
+        </p>
+        <p class="syp-muted">
+          Avoid multiple hyperlinks in a single message when possible because the tap targets are
+          too small. Some users with disabilities need larger tap targets to interact with a screen.
+          Hyperlinks may not provide a large enough area. See
+          <a
+            class="syp-link"
+            href="#"
+            >WCAG Success criterion 2.5.5 Target size</a
+          >.
+        </p>
+      </div>
+    </div>
+    <div class="syp-callout">
+      Be mindful of hyperlinks to ensure tap targets pass accessibility standards with a minimum of
+      48.
+    </div>
+    <div
+      class="syp-stage"
+      aria-hidden="true">
+      <div class="syp-browser">
+        <div class="syp-browser__bar">
+          <span class="syp-dot"></span><span class="syp-dot"></span><span class="syp-dot"></span
+          ><span class="syp-url">https://www.uber.com</span>
+        </div>
+        <div class="sysb sysb--warning sysb--web">
+          <span class="sysb__icon"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >warning</span
+            ></span
+          ><span class="sysb__msg"
+            >Scheduled maintenance 03/15/20, 1- 3 AM CST.
+            <span class="sysb__cta">Details</span></span
+          ><span class="sysb__action"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            ></span
+          >
+        </div>
+        <div class="syp-browser__nav">
+          <strong>Uber</strong><span class="syp-grow"></span><span class="syp-nav--on">Ride</span
+          ><span>Drive</span><span>Eat</span>
+        </div>
+      </div>
+    </div>
+    <p class="syp-cap">Actions on web</p>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use system Banners for global, high-priority messages that affect the functionality of an
+      entire system, not just those local to a feature or a page. This component should rarely be
+      used. Please use sparingly only for specific use cases outlined below.
+    </p>
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <table
+      class="bdt-table"
+      aria-label="When to use a system banner">
+      <thead>
+        <tr>
+          <th>Do use for</th>
+          <th>Don't use for</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <ul class="syp-list">
+              <li>
+                A global condition required for the app to function
+                <ul class="syp-list syp-list--sub">
+                  <li>Connection issues</li>
+                  <li>System maintenance</li>
+                  <li>Upgrade required</li>
+                </ul>
+              </li>
+              <li>Support chat status</li>
+              <li>Order status</li>
+            </ul>
+          </td>
+          <td>
+            <ul class="syp-list">
+              <li>Engagement messaging (e.g. "Your promotion is applied")</li>
+              <li>Upselling a new feature (e.g. "Introducing Uber Grocery")</li>
+              <li>
+                Ephemeral feedback messaging - a message used to follow up an action (e.g. "Copied
+                to the clipboard" or "Your address was saved"). Use a
+                <a
+                  class="syp-link"
+                  href="#"
+                  >snackbar</a
+                >
+                instead
+              </li>
+            </ul>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="syp-dodont">
+      <div class="syp-dodont__item">
+        <div class="syp-stage syp-stage--do syp-stage--grid">
+          <div class="syp-mini sysb--warning">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >warning</span
+            >
+            Connection is unstable...
+          </div>
+          <div class="syp-mini sysb--positive">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >check</span
+            >
+            Connected to wifi
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            >
+          </div>
+          <div class="syp-mini sysb--negative">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >warning</span
+            >
+            No wifi connection
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            >
+          </div>
+          <div class="syp-mini sysb--warning">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >warning</span
+            >
+            Turn off airplane mode to use most features
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            >
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Do use for a global condition required for the app to function, for example connection
+          issues.
+        </p>
+      </div>
+      <div class="syp-dodont__item">
+        <div class="syp-stage syp-stage--do syp-stage--grid">
+          <div class="syp-mini sysb--accent">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >headset_mic</span
+            >
+            Active support chat
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            >
+          </div>
+          <div class="syp-mini sysb--positive">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >radio_button_checked</span
+            >
+            Preparing your order at Humphry Slocombe
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            >
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Do use for a global status critical to the core app functionality like an order status or
+          an active support chat.
+        </p>
+      </div>
+    </div>
+    <div class="syp-dodont">
+      <div class="syp-dodont__item">
+        <div class="syp-stage syp-stage--dont syp-stage--grid">
+          <div class="syp-mini sysb--positive">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >check</span
+            >
+            Your credit card was saved
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            >
+          </div>
+          <div class="syp-mini sysb--accent">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >content_paste</span
+            >
+            Copied to clipboard
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            >
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't use for quick confirmation messages. Pushing down all page content for these is
+          overkill. Use a snackbar component instead because they appear and disappear on their own
+          with little disruption.
+        </p>
+      </div>
+      <div class="syp-dodont__item">
+        <div class="syp-stage syp-stage--dont syp-stage--grid">
+          <div class="syp-mini sysb--purple">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >info</span
+            >
+            Your 20% off promotion is applied
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            >
+          </div>
+          <div class="syp-mini sysb--inverse">
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >info</span
+            >
+            Introducing Uber Pass
+            <span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            >
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't use for engagement messaging to show a state of a promotion or to upsell a new
+          feature. This type of message doesn't need to follow a user throughout their journey and
+          take over their status bar. These examples would be better as a banner component or
+          message card that sits inline with page content.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hierarchy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="hierarchy-heading">
+    <h2
+      id="hierarchy-heading"
+      class="bdt-section__title">
+      Hierarchy
+    </h2>
+    <p class="bdt-section__desc">
+      Because system banners communicate a global, high-priority message, they should only use the
+      highest contrast colors.
+    </p>
+    <div class="syp-twocol">
+      <div class="syp-stage syp-stage--plain">
+        <div class="syp-mini sysb--accent">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >headset_mic</span
+          >
+          New support message
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >chevron_right</span
+          >
+        </div>
+      </div>
+      <div class="syp-copy"><strong>Accent</strong></div>
+    </div>
+    <div class="syp-twocol">
+      <div class="syp-stage syp-stage--plain">
+        <div class="syp-mini sysb--warning">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >warning</span
+          >
+          Scheduled maintenance coming up on 03/15/20 at 1:00-3:00 AM CST.
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >chevron_right</span
+          >
+        </div>
+      </div>
+      <div class="syp-copy"><strong>Warning</strong></div>
+    </div>
+    <div class="syp-twocol">
+      <div class="syp-stage syp-stage--plain">
+        <div class="syp-mini sysb--negative">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >volume_up</span
+          >
+          No wifi connection
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+        </div>
+      </div>
+      <div class="syp-copy"><strong>Negative</strong></div>
+    </div>
+    <div class="syp-twocol">
+      <div class="syp-stage syp-stage--plain">
+        <div class="syp-mini sysb--positive">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Connected to wifi
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+        </div>
+      </div>
+      <div class="syp-copy"><strong>Positive</strong></div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      A system banner occupies a global spot in the app and follows you as you navigate from page to
+      page.
+    </p>
+    <div
+      class="syp-stage syp-stage--anatomy2"
+      aria-hidden="true">
+      <span class="syp-pin syp-pin--b-status">Status bar</span>
+      <span class="syp-pin syp-pin--b-banner">System banner</span>
+      <span class="syp-pin syp-pin--b-header">Header</span>
+      <span class="syp-pin syp-pin--b-pushed"
+        >Screen content is pushed down vertically when banner appears</span
+      >
+      <div class="syp-phone syp-phone--sm">
+        <div class="sysb sysb--warning">
+          <div class="sysb__status">
+            <span>12:30</span><span class="syp-grow"></span><span>100%</span>
+          </div>
+          <div class="sysb__bar">
+            <span class="sysb__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >warning</span
+              ></span
+            ><span class="sysb__msg"
+              >Your app is out of date. Newer features may not work.
+              <span class="sysb__cta">Update</span></span
+            ><span class="sysb__action"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            >
+          </div>
+        </div>
+        <div class="syp-phone__nav">
+          <span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >arrow_back</span
+            ></span
+          ><strong class="syp-grow syp-center">Cashout</strong><span>Help</span>
+        </div>
+        <div class="syp-phone__body">
+          <span class="syp-muted">Current balance</span><strong class="syp-h">$100.00</strong>
+          <div class="syp-li">
+            <span class="syp-grow"
+              ><strong>Instant - $0.67 fee</strong><br /><span class="syp-muted"
+                >Funds transferred in minutes</span
+              ></span
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="syp-callout">
+      Be mindful to not push docked components like buttons and sheets off screen.
+    </div>
+    <div class="syp-callout syp-callout--warn">
+      Any docked elements need to be considered to ensure they don't float off-screen.
+    </div>
+
+    <h3 class="bdt-subsection__title">Motion and timing</h3>
+    <table
+      class="bdt-table"
+      aria-label="System banner timing">
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Duration</th>
+          <th>Curve</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Entrance</td>
+          <td>300ms</td>
+          <td>quintic ease-out</td>
+        </tr>
+        <tr>
+          <td>Exit</td>
+          <td>300ms</td>
+          <td>quintic ease-out</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      A system banner can be configured to wrap or truncate* depending on the context.
+    </p>
+    <p class="bdt-section__desc">
+      It's recommended that content in a banner take up no more than 2 lines (3 in longer
+      languages).
+    </p>
+    <p class="bdt-section__desc">
+      <em
+        >*Truncation is usually not recommended for most use cases because users with text enlarged
+        from accessibility features may not be able to read the message in its entirety. Truncation
+        can also be problematic for localization, especially in languages with longer character
+        lengths. However, it can be okay for some content when the view has limited real estate.</em
+      >
+    </p>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="bdt-section__desc">
+      In narrow viewports, leading and trailing elements in the banner are positioned to align
+      center in a column of 64. This is to align with other components in Base, like the navigation
+      header, top navigation, and list item.
+    </p>
+    <div class="syp-twocol">
+      <div class="syp-stage syp-stage--plain">
+        <div class="syp-phone syp-phone--sm">
+          <div class="sysb sysb--warning">
+            <div class="sysb__status">
+              <span>12:30</span><span class="syp-grow"></span><span>100%</span>
+            </div>
+            <div class="sysb__bar">
+              <span class="sysb__icon"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >warning</span
+                ></span
+              ><span class="sysb__msg"
+                >Scheduled maintenance, next week 03/15/20, 1-3 AM CST.
+                <span class="sysb__cta">Details</span></span
+              ><span class="sysb__action"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >close</span
+                ></span
+              >
+            </div>
+          </div>
+          <div class="syp-phone__nav">
+            <span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >arrow_back</span
+              ></span
+            ><strong class="syp-grow">Saved Places</strong>
+          </div>
+          <div class="syp-phone__body">
+            <strong class="syp-h--sm">Favorites</strong>
+            <div class="syp-li">
+              <span class="syp-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >my_location</span
+                ></span
+              ><span class="syp-grow"
+                ><strong>Home</strong><br /><span class="syp-muted">321 Fake St</span></span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="syp-copy">
+        <strong>Native mobile</strong>
+        <p class="syp-muted">
+          On native mobile experiences. System banners occupy a spot between the status bar and the
+          header and span the whole width of the viewport.
+        </p>
+      </div>
+    </div>
+    <div class="syp-twocol">
+      <div class="syp-stage syp-stage--plain">
+        <div class="syp-phone syp-phone--sm">
+          <div class="syp-browser__bar syp-browser__bar--sm">
+            <span class="syp-url">wallet.uber.com</span>
+          </div>
+          <div class="sysb sysb--warning sysb--web">
+            <span class="sysb__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >warning</span
+              ></span
+            ><span class="sysb__msg"
+              >Scheduled maintenance, next week 03/15/20, 1-3 AM CST.
+              <span class="sysb__cta">Details</span></span
+            ><span class="sysb__action"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            >
+          </div>
+          <div class="syp-phone__nav">
+            <strong class="syp-grow">Uber Wallet</strong
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >menu</span
+              ></span
+            >
+          </div>
+          <div class="syp-phone__body">
+            <span class="syp-muted">Balance</span><strong class="syp-h">$0.00</strong>
+          </div>
+        </div>
+      </div>
+      <div class="syp-copy">
+        <strong>Mobile web</strong>
+        <p class="syp-muted">
+          On mobile web, system banners sit between the browser and the navigation and span the
+          whole viewport width.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <p class="bdt-section__desc">
+      For screens larger than 600px, the system banner is positioned between the browser and the
+      main navigation. A system banner's leading and trailing content has 64 padding on either side.
+      It's positioned to sit flush with the left and right edges of the logo and navigation elements
+      in our primary navigation components.
+    </p>
+    <div
+      class="syp-stage"
+      aria-hidden="true">
+      <div class="syp-browser">
+        <div class="syp-browser__bar">
+          <span class="syp-dot"></span><span class="syp-dot"></span><span class="syp-dot"></span
+          ><span class="syp-url">https://wallet.uber.com</span>
+        </div>
+        <div class="sysb sysb--warning sysb--web">
+          <span class="sysb__icon"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >warning</span
+            ></span
+          ><span class="sysb__msg"
+            >Scheduled maintenance Sun 03/15/20, 1- 3 AM CST.
+            <span class="sysb__cta">Details</span></span
+          ><span class="sysb__action"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            ></span
+          >
+        </div>
+        <div class="syp-browser__nav">
+          <strong>Uber Wallet</strong><span class="syp-grow"></span
+          ><span class="syp-nav--on">Ride</span><span>Drive</span><span>Eat</span>
+        </div>
+        <div class="syp-browser__body">
+          <span class="syp-muted">Balance</span><strong class="syp-h">$0.00</strong
+          ><span class="syp-btn syp-btn--dark">Add bank account</span>
+          <div class="syp-mini sysb--negative">
+            &#33; Your payment to Uber is due by &#123;date&#125;.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Modals</h3>
+    <p class="bdt-section__desc">
+      Modals sit underneath the banner. (Pending engineering investigation)
+    </p>
+    <div class="syp-grid2">
+      <figure class="syp-fig">
+        <div class="syp-phone syp-phone--sm">
+          <div class="sysb sysb--accent sysb--web">
+            <span class="sysb__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >info</span
+              ></span
+            ><span class="sysb__msg"
+              >Test the lastest Beta app. <span class="sysb__cta">Download</span></span
+            ><span class="sysb__action"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            >
+          </div>
+          <div class="syp-phone__body syp-phone__body--dim">
+            <span class="syp-back"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >menu</span
+              ></span
+            >
+          </div>
+          <div class="syp-sheet">
+            <strong class="syp-center">Title</strong>
+            <p class="syp-muted">
+              After confirming, money will be transferred to your account immediately.
+            </p>
+          </div>
+        </div>
+        <figcaption class="syp-fig__cap">Half sheet modals</figcaption>
+      </figure>
+      <figure class="syp-fig">
+        <div class="syp-phone syp-phone--sm">
+          <div class="sysb sysb--accent sysb--web">
+            <span class="sysb__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >info</span
+              ></span
+            ><span class="sysb__msg"
+              >Test the lastest Beta app. <span class="sysb__cta">Download</span></span
+            ><span class="sysb__action"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            >
+          </div>
+          <div class="syp-phone__nav">
+            <span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            ><strong class="syp-grow syp-center">Cashout</strong>
+          </div>
+          <div class="syp-phone__body">
+            <span class="syp-muted">Current balance</span><strong class="syp-h">$100.00</strong
+            ><span class="syp-btn syp-btn--ghost">&#8594; Swipe to confirm</span>
+          </div>
+        </div>
+        <figcaption class="syp-fig__cap">Full screen modals</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="syp-ex-grid"
+      aria-hidden="true">
+      <figure class="syp-ex">
+        <div class="syp-phone">
+          <div class="sysb sysb--negative sysb--web">
+            <span class="sysb__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >warning</span
+              ></span
+            ><span class="sysb__msg"
+              >Your app is out of date. Update to get the latest features.</span
+            >
+          </div>
+          <div class="syp-phone__nav">
+            <span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >arrow_back</span
+              ></span
+            ><strong class="syp-grow syp-center">Cashout</strong><span>Help</span>
+          </div>
+          <div class="syp-phone__body">
+            <span class="syp-muted">Current balance</span><strong class="syp-h">$100.00</strong>
+            <div class="syp-li">
+              <span class="syp-grow"><strong>Instant - $0.67 fee</strong></span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <figcaption class="syp-ex__cap">Money</figcaption>
+      </figure>
+      <figure class="syp-ex">
+        <div class="syp-phone">
+          <div class="sysb sysb--accent">
+            <div class="sysb__status">
+              <span>9:41</span><span class="syp-grow"></span
+              ><span
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >volume_up</span
+                ></span
+              >
+            </div>
+            <div class="sysb__bar">
+              <span class="sysb__icon"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >info</span
+                ></span
+              ><span class="sysb__msg"
+                >Test the lastest Beta app. <span class="sysb__cta">Download</span></span
+              ><span class="sysb__action"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >chevron_right</span
+                ></span
+              >
+            </div>
+          </div>
+          <div class="syp-phone__body">
+            <div class="syp-search">
+              <span class="syp-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >search</span
+                ></span
+              ><span class="syp-grow syp-muted">Where to?</span>
+            </div>
+            <div class="syp-li">
+              <span class="syp-ic"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >work</span
+                ></span
+              ><span class="syp-grow"
+                ><strong>Work</strong><br /><span class="syp-muted"
+                  >1455 3rd St, San Francisco, CA</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <figcaption class="syp-ex__cap">Rides home</figcaption>
+      </figure>
+      <figure class="syp-ex">
+        <div class="syp-phone">
+          <div class="syp-browser__bar syp-browser__bar--sm">
+            <span class="syp-url">wallet.uber.com</span>
+          </div>
+          <div class="sysb sysb--warning sysb--web">
+            <span class="sysb__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >warning</span
+              ></span
+            ><span class="sysb__msg"
+              >Scheduled maintenance, next week 03/15/20, 1- 3 AM CST.
+              <span class="sysb__cta">Details</span></span
+            ><span class="sysb__action"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            >
+          </div>
+          <div class="syp-phone__nav">
+            <strong class="syp-grow">Uber Wallet</strong
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >menu</span
+              ></span
+            >
+          </div>
+          <div class="syp-phone__body">
+            <span class="syp-muted">Balance</span><strong class="syp-h">$0.00</strong>
+          </div>
+        </div>
+        <figcaption class="syp-ex__cap">Money</figcaption>
+      </figure>
+      <figure class="syp-ex">
+        <div class="syp-phone">
+          <div class="syp-browser__bar syp-browser__bar--sm">
+            <span class="syp-url">wallet.uber.com</span>
+          </div>
+          <div class="sysb sysb--negative sysb--web">
+            <span class="sysb__icon">&#33;</span
+            ><span class="sysb__msg"
+              >Active maintenance: transactions will resume at 3 AM CST today.
+              <span class="sysb__cta">Details</span></span
+            >
+          </div>
+          <div class="syp-phone__nav">
+            <strong class="syp-grow">Uber Wallet</strong
+            ><span
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >menu</span
+              ></span
+            >
+          </div>
+          <div class="syp-phone__body">
+            <span class="syp-muted">Balance</span><strong class="syp-h">$0.00</strong>
+          </div>
+        </div>
+        <figcaption class="syp-ex__cap">Money</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="syp-ex-grid syp-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="syp-ex">
+        <div class="syp-browser">
+          <div class="sysb sysb--warning sysb--web">
+            <span class="sysb__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >warning</span
+              ></span
+            ><span class="sysb__msg"
+              >It looks like you're offline. Some features may not support offline mode.
+              <span class="sysb__cta">See details</span></span
+            ><span class="sysb__action"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            >
+          </div>
+          <div class="syp-browser__nav">
+            <strong>Uber Wallet</strong><span class="syp-grow"></span
+            ><span class="syp-avatar"></span>
+          </div>
+          <div class="syp-browser__body syp-browser__body--center">
+            <span class="syp-hex">?</span><strong class="syp-h--sm">Something went wrong</strong>
+            <p class="syp-muted">We seem to have encountered an issue.</p>
+            <span class="syp-btn"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >refresh</span
+              >
+              Try again</span
+            >
+          </div>
+        </div>
+        <figcaption class="syp-ex__cap">Money example web</figcaption>
+      </figure>
+      <figure class="syp-ex">
+        <div class="syp-browser">
+          <div class="sysb sysb--negative sysb--web">
+            <span class="sysb__icon">&#33;</span
+            ><span class="sysb__msg"
+              >Your browser is not supported. Some feature may not work. Open safari</span
+            ><span class="sysb__action"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >chevron_right</span
+              ></span
+            >
+          </div>
+          <div class="syp-browser__nav">
+            <strong>Uber Something</strong><span class="syp-grow"></span
+            ><span class="syp-nav--on">Primary alpha</span><span>Primary alpha</span
+            ><span>Primary beta</span>
+          </div>
+          <div class="syp-browser__body syp-browser__body--center">
+            <span class="syp-hex">?</span><strong class="syp-h--sm">Something went wrong</strong>
+            <p class="syp-muted">We seem to have encountered an issue.</p>
+            <span class="syp-btn"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >refresh</span
+              >
+              Try again</span
+            >
+          </div>
+        </div>
+        <figcaption class="syp-ex__cap">Money example web</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="syp-related">
+      <a
+        class="syp-related__item"
+        routerLink="/bdl/document/feedback-status/banner"
+        >Banner</a
+      >
+      <a
+        class="syp-related__item"
+        routerLink="/bdl/document/data-display/message-card"
+        >Message card</a
+      >
+      <a
+        class="syp-related__item"
+        routerLink="/bdl/document/feedback-status/snackbar"
+        >Snackbar</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/feedback-status/snackbar"
+      >&#8592; Snackbar</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/feedback-status/toast"
+      >Toast &#8594;</a
+    >
+  </nav>
+</article>

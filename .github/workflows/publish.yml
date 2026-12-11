@@ -1,0 +1,30 @@
+name: Publish @epogram/bdl
+
+on:
+  push:
+    tags: ['bdl-v*']
+
+permissions:
+  contents: read
+  id-token: write # proveniência (npm provenance)
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.21.0
+          registry-url: https://registry.npmjs.org
+      - run: npm ci
+      - name: Versão da tag confere com o package.json
+        run: |
+          TAG="${GITHUB_REF_NAME#bdl-v}"
+          PKG=$(node -p "require('./projects/bdl/package.json').version")
+          test "$TAG" = "$PKG" || { echo "tag $TAG != package.json $PKG"; exit 1; }
+      - run: npm run build
+      - run: npm publish --access public --provenance
+        working-directory: dist/bdl
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

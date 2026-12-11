@@ -1,0 +1,361 @@
+<article class="bdt-page asw">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Switch</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">A switch is a control that toggles between two states, on and off.</p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="asw-hero" aria-hidden="true">
+    <div class="asw-hero__pattern"></div>
+    <div class="asw-card asw-hero__card">
+      <p class="asw-field"><span><strong>Offers</strong><br />Discounts, offers, and promotions for inviting friends</span><span class="asw-switch asw-switch--on"></span></p>
+      <p class="asw-field"><span><strong>Uber rewards</strong><br />Our program to earn status as you order</span><span class="asw-switch asw-switch--on"></span></p>
+      <p class="asw-field"><span><strong>Eats pass</strong><br />Updates and benefits for our monthly pass to exclusive deals</span><span class="asw-switch asw-switch--on"></span></p>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common Alternative names</h3>
+  <p class="bdt-section__desc">Toggle, light switch, toggle button, toggle, toggle round</p>
+
+  <!-- Principles -->
+  <section class="bdt-section" aria-labelledby="principles-heading">
+    <h2 id="principles-heading" class="bdt-section__title">Principles</h2>
+    <h3 class="bdt-subsection__title">Binary</h3>
+    <p class="bdt-section__desc">A switch presents binary options like yes or no and true or false.</p>
+    <h3 class="bdt-subsection__title">Immediate</h3>
+    <p class="bdt-section__desc">Toggling a switch takes effect immediately.</p>
+    <h3 class="bdt-subsection__title">States, not actions</h3>
+    <p class="bdt-section__desc">Switches immediately activate a state, not perform a single action.</p>
+    <h3 class="bdt-subsection__title">Independent</h3>
+    <p class="bdt-section__desc">Switches work independently from other switches.</p>
+  </section>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">A switch control contains a knob that slides along a track. All parts are required to make a switch.</p>
+    <div class="asw-stage asw-stage--diagram" aria-hidden="true">
+      <div class="asw-anat-item">
+        <span class="asw-anno asw-anno--accent asw-pin-knob">Knob<br /><em>(Required)</em></span>
+        <span class="asw-switch asw-switch--lg asw-switch--on"></span>
+        <span class="asw-anno asw-anno--accent asw-pin-track">Track<br /><em>(Required)</em></span>
+      </div>
+      <div class="asw-anat-item">
+        <span class="asw-anno asw-anno--accent asw-pin-knob">Knob<br /><em>(Required)</em></span>
+        <span class="asw-switch asw-switch--lg"></span>
+        <span class="asw-anno asw-anno--accent asw-pin-track">Track<br /><em>(Required)</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Use a switch to toggle a single item on or off when it takes immediate effect. Don't use a switch to select a single
+      item from a list of options.
+    </p>
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <p class="bdt-section__desc">Switches can update settings, preferences, items in a control center, and more.</p>
+
+    <h3 class="bdt-subsection__title">Best practices</h3>
+    <h4 class="asw-h4">Use for binary, yes or no options</h4>
+    <p class="bdt-section__desc">
+      Switches are modeled after a physical light switch that immediately turns a light on or off. From this mental model,
+      users expect the options to be binary options like yes or no and true or false. Options that aren't yes or no should be
+      presented as a segmented control or group of radio buttons.
+    </p>
+    <div class="asw-dodont">
+      <div class="asw-dodont__item">
+        <div class="asw-stage asw-stage--do">
+          <div class="asw-card asw-card--inline"><p class="asw-card__h">Payments</p><div class="asw-seg"><span class="asw-seg__on">Personal<br /><small>Visa —1234</small></span><span class="asw-seg__off">Business<br /><small>Cocacola</small></span></div></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use a Segmented control, instead of a Switch, for options that aren't yes or no.</p>
+      </div>
+      <div class="asw-dodont__item">
+        <div class="asw-stage asw-stage--dont">
+          <div class="asw-card asw-card--inline"><p class="asw-card__h">Payments</p><p class="asw-field"><span>Personal<br /><small>Visa —1234</small></span><span class="asw-switch"></span><span>Business<br /><small>Cocacola</small></span></p></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use a Switch for options that aren't yes or no.</p>
+      </div>
+    </div>
+
+    <h4 class="asw-h4">Employ for states, not actions</h4>
+    <p class="bdt-section__desc">
+      Switches immediately activate a state, not perform a single action. Don't use a switch to take an action like
+      downloading an app, since turning off the switch wouldn't uninstall the app. Consider a button for that instead.
+    </p>
+    <div class="asw-dodont">
+      <div class="asw-dodont__item">
+        <div class="asw-stage asw-stage--do">
+          <div class="asw-card asw-card--inline"><p class="asw-card__h asw-card__h--sm">Beta is better</p><p class="asw-card__label">Download the Uber &beta; app</p><p class="asw-sub">Access the newest features, see the latest design, help us improve the user experience.</p><span class="asw-btn asw-btn--secondary asw-btn--end">Download</span></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use a button, instead of a switch, for single actions.</p>
+      </div>
+      <div class="asw-dodont__item">
+        <div class="asw-stage asw-stage--dont">
+          <div class="asw-card asw-card--inline"><p class="asw-card__h asw-card__h--sm">Beta is better</p><p class="asw-field"><span><strong>Download the Uber &beta; app</strong><br />Access the newest design, help us improve the user experience.</span><span class="asw-switch"></span></p></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use a switch for taking an action like downloading an app, since turning off the switch wouldn't uninstall it. Consider a button for that instead.</p>
+      </div>
+    </div>
+
+    <h4 class="asw-h4">Note independent functionality</h4>
+    <p class="bdt-section__desc">
+      Switches work independently. If you have a set of switches, toggling one switch should not control other switches.
+    </p>
+    <p class="bdt-section__desc">
+      Consider using a check control with a <a class="asw-link" href="#">parent-child relationship</a> if you need a 'select
+      all' pattern.
+    </p>
+    <div class="asw-dodont">
+      <div class="asw-dodont__item">
+        <div class="asw-stage asw-stage--do">
+          <div class="asw-card asw-card--inline">
+            <p class="asw-card__h asw-card__h--sm">Toppings</p>
+            <label class="asw-row"><span class="asw-check asw-check--on"><span class="material-symbols-rounded" aria-hidden="true">check</span></span> Select all</label>
+            <label class="asw-row asw-row--indent"><span class="asw-check"></span> Ketchup</label>
+            <label class="asw-row asw-row--indent"><span class="asw-check asw-check--on"><span class="material-symbols-rounded" aria-hidden="true">check</span></span> Pickles</label>
+            <label class="asw-row asw-row--indent"><span class="asw-check"></span> Lettuce</label>
+            <label class="asw-row asw-row--indent"><span class="asw-check asw-check--on"><span class="material-symbols-rounded" aria-hidden="true">check</span></span> Cheese</label>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use checkboxes with a parent-child relationship, instead of switches, if you need a 'select all' pattern.</p>
+      </div>
+      <div class="asw-dodont__item">
+        <div class="asw-stage asw-stage--dont">
+          <div class="asw-card asw-card--inline">
+            <p class="asw-card__h asw-card__h--sm">Toppings</p>
+            <p class="asw-row"><span class="asw-switch"></span> Select all</p>
+            <p class="asw-row asw-row--indent"><span class="asw-switch"></span> Ketchup</p>
+            <p class="asw-row asw-row--indent"><span class="asw-switch asw-switch--on"></span> Pickles</p>
+            <p class="asw-row asw-row--indent"><span class="asw-switch"></span> Lettuce</p>
+            <p class="asw-row asw-row--indent"><span class="asw-switch asw-switch--on"></span> Cheese</p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use switches to control other switches.</p>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      Consider <a class="asw-link" href="#">Radio buttons</a> or a <a class="asw-link" href="#">single select Button group</a>
+      if you want the control to turn off others when chosen.
+    </p>
+  </section>
+
+  <!-- Switch versus check -->
+  <section class="bdt-section" aria-labelledby="vs-check-heading">
+    <h2 id="vs-check-heading" class="bdt-section__title">Switch versus check?</h2>
+    <p class="bdt-section__desc">
+      In some cases, switches and checks can be used interchangeably, but generally, toggling a switch shows immediate
+      results, whereas checking a checkbox doesn't until a final button is tapped.
+    </p>
+    <div class="bdt-callout bdt-callout--warning">A switch is immediate, and a check takes effect after a button tap.*</div>
+    <p class="bdt-section__desc">
+      *There may be exceptions to this. For example, in a web shopping context, it's common to see Checks for filtering that
+      immediately update search results.
+    </p>
+    <bdl-semantic-table
+      [columns]="vsCheckCols"
+      [data]="vsCheckRows"
+      aria-label="Switch versus check"
+    />
+    <p class="bdt-section__desc">
+      For example, if a user checks "I agree to the terms and conditions" in a form, nothing should happen until a final
+      button tap submits the form.
+    </p>
+    <div class="asw-dodont">
+      <div class="asw-dodont__item">
+        <div class="asw-stage asw-stage--do">
+          <div class="asw-phone asw-phone--inline">
+            <div class="asw-phone__bar"><span class="asw-phone__back"><span class="material-symbols-rounded" aria-hidden="true">close</span></span><span class="asw-phone__title">Masks are required</span></div>
+            <div class="asw-phone__art"></div>
+            <div class="asw-phone__body">
+              <label class="asw-row asw-row--compact"><span class="asw-check asw-check--on"><span class="material-symbols-rounded" aria-hidden="true">check</span></span> I am wearing a face cover or mask</label>
+              <span class="asw-btn asw-btn--primary">Confirm</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use a check, instead of a switch paired with a button for agreeing to terms and conditions.</p>
+      </div>
+      <div class="asw-dodont__item">
+        <div class="asw-stage asw-stage--dont">
+          <div class="asw-phone asw-phone--inline">
+            <div class="asw-phone__bar"><span class="asw-phone__back"><span class="material-symbols-rounded" aria-hidden="true">close</span></span><span class="asw-phone__title">Masks are required</span></div>
+            <div class="asw-phone__art"></div>
+            <div class="asw-phone__body">
+              <p class="asw-row asw-row--compact"><span>I am wearing a face cover or mask</span><span class="asw-switch asw-switch--on"></span></p>
+              <span class="asw-btn asw-btn--primary">Confirm</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use a switch and a button for agreeing to terms and conditions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">Tapping a switch turns it on or off. It's a two-step action: selection and execution.</p>
+    <p class="bdt-section__desc">Tapping or clicking the label next to the switch should activate the control.</p>
+    <div class="asw-flow" aria-hidden="true">
+      <div class="asw-card asw-card--inline"><p class="asw-field asw-field--center"><span class="asw-ic material-symbols-rounded" aria-hidden="true">favorite</span> Label <span class="asw-switch asw-switch--tap"></span></p></div>
+      <p class="asw-flow__arrow material-symbols-rounded" aria-hidden="true">arrow_downward</p>
+      <p class="asw-flow__cap">Tapping on the label activates the switch</p>
+      <div class="asw-card asw-card--inline"><p class="asw-field asw-field--center"><span class="asw-ic material-symbols-rounded" aria-hidden="true">favorite</span> Label <span class="asw-switch asw-switch--on"></span></p></div>
+    </div>
+    <p class="bdt-section__desc">Switches work independently and don't control other switches.</p>
+
+    <h3 class="bdt-subsection__title">Prototype</h3>
+    <div class="asw-figma-embed" aria-hidden="true">
+      <span class="asw-switch asw-switch--lg asw-switch--on"></span>
+      <span class="asw-switch asw-switch--lg"></span>
+    </div>
+  </section>
+
+  <!-- States -->
+  <section class="bdt-section" aria-labelledby="states-heading">
+    <h2 id="states-heading" class="bdt-section__title">States</h2>
+    <div class="asw-states">
+      <div class="asw-states__row">
+        <div class="asw-states__demo" aria-hidden="true"><span class="asw-skel-track"></span><span class="asw-skel-track"></span></div>
+        <div class="asw-states__copy"><strong>Preloading</strong><p>Placeholder for the track</p></div>
+      </div>
+      <div class="asw-states__row">
+        <div class="asw-states__demo" aria-hidden="true"><span class="asw-switch asw-switch--lg asw-switch--on"></span><span class="asw-switch asw-switch--lg asw-switch--on asw-switch--aw"></span></div>
+        <div class="asw-states__copy"><strong>Enabled – On</strong><p><strong>iOS</strong> Track: <code class="asw-code">backgroundInversePrimary</code> · Knob: <code class="asw-code">contentInversePrimary</code> · No shadow</p><p><strong>Android and web</strong> Track: <code class="asw-code">backgroundTertiary</code> · Knob: <code class="asw-code">contentPrimary</code> · Knob shadow: <code class="asw-code">rgb(0 0 0 / 16%) 0px 1px 4px;</code></p></div>
+      </div>
+      <div class="asw-states__row">
+        <div class="asw-states__demo" aria-hidden="true"><span class="asw-switch asw-switch--lg"></span><span class="asw-switch asw-switch--lg"></span></div>
+        <div class="asw-states__copy"><strong>Enabled – Off</strong><p><strong>iOS</strong> Track: <code class="asw-code">backgroundTertiary</code> · Knob: <code class="asw-code">contentInversePrimary</code> · Knob shadow: Native iOS style</p><p><strong>Android and web</strong> Track: <code class="asw-code">backgroundTertiary</code> · Knob: <code class="asw-code">contentInversePrimary</code> · Knob shadow: <code class="asw-code">rgb(0 0 0 / 16%) 0px 1px 4px;</code></p></div>
+      </div>
+      <div class="asw-states__row">
+        <div class="asw-states__demo" aria-hidden="true"><span class="asw-switch asw-switch--lg asw-switch--on"></span><span class="asw-switch asw-switch--lg"></span></div>
+        <div class="asw-states__copy"><strong>Hover</strong><p><strong>On and off</strong> Knob shadow: <code class="asw-code">rgb(0 0 0 / 16%) 0px 2px 8px;</code> · Transition: <code class="asw-code">transform 200ms ease 0s;</code></p></div>
+      </div>
+      <div class="asw-states__row">
+        <div class="asw-states__demo" aria-hidden="true"><span class="asw-switch asw-switch--lg asw-switch--on asw-st--focus"></span><span class="asw-switch asw-switch--lg asw-st--focus"></span></div>
+        <div class="asw-states__copy"><strong>Focus</strong><p>On and off — Outlined in 3px border <code class="asw-code">borderAccent</code></p></div>
+      </div>
+      <div class="asw-states__row">
+        <div class="asw-states__demo" aria-hidden="true"><span class="asw-switch asw-switch--lg asw-switch--on asw-switch--disabled"></span><span class="asw-switch asw-switch--lg asw-switch--disabled"></span></div>
+        <div class="asw-states__copy"><strong>Disabled</strong><p>On and off all platforms — Track: <code class="asw-code">backgroundStateDisabled</code> · Knob: <code class="asw-code">contentStateDisabled</code> · No shadows</p></div>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      For mobile web experiences, switches use the <code class="asw-code">Android + web</code> variant, even if they're
+      displayed on an iOS device.
+    </p>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div class="asw-ex-grid" aria-hidden="true">
+      <figure class="asw-ex">
+        <div class="asw-phone asw-phone--inline">
+          <div class="asw-phone__bar"><span class="asw-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="asw-phone__body">
+            <p class="asw-phone__h">Preferences</p>
+            <p class="asw-card__label asw-card__label--row">Services <span class="asw-tag">See more</span></p>
+            <div class="asw-grid2">
+              <div class="asw-tile asw-tile--on"><span class="asw-ic material-symbols-rounded" aria-hidden="true">person</span> UberX <span class="asw-switch asw-switch--on"></span></div>
+              <div class="asw-tile"><span class="asw-ic material-symbols-rounded" aria-hidden="true">schedule</span> Hourly <span class="asw-switch"></span></div>
+              <div class="asw-tile asw-tile--on"><span class="asw-ic material-symbols-rounded" aria-hidden="true">restaurant</span> Eats <span class="asw-switch asw-switch--on"></span></div>
+              <div class="asw-tile"><span class="asw-ic material-symbols-rounded" aria-hidden="true">explore</span> Try Intercity</div>
+            </div>
+            <p class="asw-field"><span><span class="material-symbols-rounded" aria-hidden="true">autorenew</span> Auto-accept</span><span class="asw-switch asw-switch--on"></span></p>
+            <p class="asw-card__label">Trip filters</p>
+            <p class="asw-field"><span><strong>Area preferences</strong><br />Anywhere</span><span class="asw-switch"></span></p>
+            <p class="asw-field"><span><strong>Auto-pricing</strong><br />On</span><span class="asw-chev material-symbols-rounded" aria-hidden="true">chevron_right</span></p>
+            <p class="asw-field"><span><strong>Low-demand pricing</strong><br />Off</span><span class="asw-switch"></span></p>
+          </div>
+        </div>
+        <figcaption class="asw-ex__cap">Earner settings</figcaption>
+      </figure>
+      <figure class="asw-ex">
+        <div class="asw-phone asw-phone--inline">
+          <div class="asw-phone__bar"><span class="asw-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="asw-phone__body">
+            <p class="asw-phone__h">Payment options</p>
+            <div class="asw-seg"><span class="asw-seg__on"><span class="material-symbols-rounded" aria-hidden="true">person</span> Personal</span><span class="asw-seg__off"><span class="material-symbols-rounded" aria-hidden="true">work</span> Business</span></div>
+            <p class="asw-card__label">Uber Cash</p>
+            <p class="asw-field"><span><span class="material-symbols-rounded" aria-hidden="true">credit_card</span> Uber Cash<br /><small>$34.34</small></span><span class="asw-switch asw-switch--on"></span></p>
+            <p class="asw-card__label">Payment methods</p>
+            <p class="asw-field"><span>PayPal - sam@mail.com<br /><small>Default payment</small></span><span class="asw-chev material-symbols-rounded" aria-hidden="true">chevron_right</span></p>
+            <p class="asw-card__label asw-card__label--row">Vouchers <span class="asw-tag">See details</span></p>
+            <p class="asw-field"><span><span class="material-symbols-rounded" aria-hidden="true">local_offer</span> Acme Holiday Event<br /><small>$30.00 credits</small></span><span class="asw-switch asw-switch--on"></span></p>
+          </div>
+        </div>
+        <figcaption class="asw-ex__cap">Payments</figcaption>
+      </figure>
+    </div>
+    <div class="asw-ex-grid" aria-hidden="true">
+      <figure class="asw-ex">
+        <div class="asw-phone asw-phone--inline">
+          <div class="asw-phone__bar"><span class="asw-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="asw-phone__body">
+            <p class="asw-phone__h">Notifications</p>
+            <p class="asw-card__label">Push notifications</p>
+            <p class="asw-sub">To turn on/off notifications about your order, go to the app settings on your phone.</p>
+            <p class="asw-field"><span><strong>Offers</strong><br />Discounts, offers, and promotions for inviting friends</span><span class="asw-switch asw-switch--on"></span></p>
+            <p class="asw-field"><span><strong>Uber rewards</strong><br />Our program to earn status as you order</span><span class="asw-switch asw-switch--on"></span></p>
+            <p class="asw-field"><span><strong>Eats pass</strong><br />Updates and benefits for our monthly pass</span><span class="asw-switch asw-switch--on"></span></p>
+            <p class="asw-field"><span><strong>Other</strong><br />Events, recommendations, and other messages</span><span class="asw-switch asw-switch--on"></span></p>
+          </div>
+        </div>
+        <figcaption class="asw-ex__cap">Notifications</figcaption>
+      </figure>
+      <figure class="asw-ex">
+        <div class="asw-phone asw-phone--inline">
+          <div class="asw-phone__bar"><span class="asw-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="asw-phone__body">
+            <p class="asw-phone__h">Location</p>
+            <p class="asw-card__label">Your device settings</p>
+            <p class="asw-sub">Uber uses your device's location services for more reliable rides.</p>
+            <p class="asw-field"><span>Access device location</span><span>While using <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></p>
+            <p class="asw-card__label">Sharing with drivers</p>
+            <p class="asw-sub">When this is on, your driver can see your live location from 3 minutes before pickup until your trip starts.</p>
+            <p class="asw-field"><span>Share location with your driver</span><span class="asw-switch asw-switch--on"></span></p>
+          </div>
+        </div>
+        <figcaption class="asw-ex__cap">Location</figcaption>
+      </figure>
+    </div>
+    <p class="bdt-section__desc">
+      For mobile web experiences, switches use the <code class="asw-code">Android + web</code> variant, even if they're
+      displayed on an iOS device.
+    </p>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="asw-related">
+      <a class="asw-related__item" routerLink="/bdl/document/input-control/check">Check</a>
+      <a class="asw-related__item" routerLink="/bdl/document/input-control/radio">Radio</a>
+      <a class="asw-related__item" routerLink="/bdl/document/action/button-group">Button group</a>
+      <a class="asw-related__item" routerLink="/bdl/document/action/tile">Tile</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/stepper">&#8592; Stepper</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/text-field">Text field &#8594;</a>
+  </nav>
+
+</article>

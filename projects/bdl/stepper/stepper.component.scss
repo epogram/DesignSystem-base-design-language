@@ -1,0 +1,38 @@
+/* Stepper — clone de baseui/stepper styled-components (StyledRoot). */
+.bdl-stepper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  max-width: 139px;
+  height: 48px;
+  padding: var(--bdl-sizing-scale550); /* 14px */
+}
+
+/* Input central (overrides do Stepper: 36×36, sem borda, centrado, LabelLarge, bg primary). */
+.bdl-stepper__input {
+  max-width: 36px;
+}
+.bdl-stepper__input .bdl-input__root {
+  border: none;
+  background-color: var(--bdl-background-primary);
+  max-width: 36px;
+  height: 36px;
+  overflow: hidden;
+}
+/* Use higher specificity (.bdl-stepper host + .bdl-stepper__input) to beat the size-based
+   input rule (.bdl-input--default .bdl-input__field) which ships in a separate stylesheet. */
+.bdl-stepper .bdl-stepper__input .bdl-input__field {
+  text-align: center;
+  padding: 0;
+  font: var(--bdl-font-LabelLarge);
+  background-color: var(--bdl-background-primary);
+}
+/* Preserve bg-primary even when input is in disabled state */
+.bdl-stepper .bdl-stepper__input.bdl-input--disabled .bdl-input__root {
+  background-color: var(--bdl-background-primary);
+  border: none;
+}
+.bdl-stepper .bdl-stepper__input.bdl-input--disabled .bdl-input__field {
+  background-color: var(--bdl-background-primary);
+}

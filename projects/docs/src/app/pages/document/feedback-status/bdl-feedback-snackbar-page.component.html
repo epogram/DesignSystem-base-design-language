@@ -1,0 +1,1151 @@
+<article class="bdt-page snp">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Feedback &amp; status</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Snackbar</h1>
+    </div>
+    <p class="bdt-lead">
+      A snackbar is an ephemeral message used to give users feedback after taking an action.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="snp-hero"
+    aria-hidden="true">
+    <div class="snp-phone">
+      <div class="snp-photo snp-photo--map">
+        <span class="snk snp-abs"
+          ><span class="snk__icon snk__icon--check"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >check_circle</span
+            ></span
+          ><span class="snk__msg">Your bid has been submitted</span></span
+        >
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Toast, notify, notification, toast message</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="snp-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      The snackbar component consists, at minimum, of a container and a message. It also supports
+      leading content such as an icon, photo, or progress spinner, as well as a trailing tertiary
+      button.
+    </p>
+    <div
+      class="snp-stage snp-stage--tall snp-anatomy"
+      aria-hidden="true">
+      <span class="snp-pin snp-pin--container">Container<br /><span>(Required)</span></span>
+      <span class="snp-pin snp-pin--leading"
+        >Icon, photo, or<br />progress spinner<br /><span>(Optional)</span></span
+      >
+      <span class="snp-pin snp-pin--message">Message<br /><span>(Required)</span></span>
+      <span class="snp-pin snp-pin--button"
+        >Medium tertiary<br />button<br /><span>(Optional)</span></span
+      >
+      <span class="snk snp-anatomy__snk"
+        ><span class="snk__icon snk__icon--check"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check_circle</span
+          ></span
+        ><span class="snk__msg">A thing happened</span><span class="snk__btn">Undo</span></span
+      >
+    </div>
+
+    <h3 class="bdt-subsection__title">Leading content</h3>
+    <p class="bdt-section__desc">
+      Leading content supports an icon or progress spinner at a size of 24 or a photo at a size of
+      48.
+    </p>
+    <div class="snp-twocol">
+      <div class="snp-stage snp-stage--plain">
+        <span class="snk"
+          ><span class="snk__icon"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >content_paste</span
+            ></span
+          ><span class="snk__msg">Copied to clipboard</span></span
+        >
+      </div>
+      <div class="snp-copy">
+        <strong>Custom icon</strong>
+        <p class="snp-muted">Size: 24</p>
+        <p class="snp-muted">Any icon in the Base icon library can be used.</p>
+      </div>
+    </div>
+    <div class="snp-twocol">
+      <div class="snp-stage snp-stage--plain">
+        <span class="snk"
+          ><span class="snk__icon snk__icon--spinner"></span
+          ><span class="snk__msg">Adding to list</span></span
+        >
+      </div>
+      <div class="snp-copy">
+        <strong>Progress circle</strong>
+        <p class="snp-muted">Size: 24</p>
+        <p class="snp-muted">A progress circle component is used.</p>
+      </div>
+    </div>
+    <div class="snp-twocol">
+      <div class="snp-stage snp-stage--plain">
+        <span class="snk"
+          ><span class="snk__photo"></span><span class="snk__msg">A thing happened</span></span
+        >
+      </div>
+      <div class="snp-copy">
+        <strong>Custom photo</strong>
+        <p class="snp-muted">Size: 48</p>
+        <p class="snp-muted">Any photo can be used.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Trailing button</h3>
+    <p class="bdt-section__desc">
+      The trailing content can be configured to support a single tertiary-style text button or icon
+      button.
+    </p>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use snackbars when you need a quick, lightweight way of providing feedback. Snackbars should
+      not be prompted by the system and should only follow a user action.
+    </p>
+    <p class="bdt-section__desc">
+      Snackbars are great for confirming that an event has occurred or a task has been completed
+      successfully. Think of them as a subtle nod to acknowledge an action taken in real life. They
+      allow the user to continue their journey with minimal interruption.
+    </p>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <table
+      class="bdt-table"
+      aria-label="When to use a snackbar">
+      <thead>
+        <tr>
+          <th>Do use for</th>
+          <th>Don't use for</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <ul class="snp-list">
+              <li>Feedback</li>
+              <li>Acknowledgments</li>
+              <li>Follow-ups</li>
+            </ul>
+          </td>
+          <td>
+            <ul class="snp-list">
+              <li>Global system messaging</li>
+              <li>Engagement messaging</li>
+              <li>
+                Critical or emergency messaging<br /><span class="snp-muted"
+                  >Some users with disabilities need more time to read or interact with messages and
+                  timed snackbars may not provide sufficient time.
+                  <a
+                    class="snp-link"
+                    href="#"
+                    >WCAG Guideline 2.2: Enough Time</a
+                  ></span
+                >
+              </li>
+            </ul>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="snp-dodont">
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--do snp-stage--col">
+          <span class="snk snk--multi"
+            ><span class="snk__msg"
+              >Your survey was submitted. Thank you for helping us improve our product</span
+            ></span
+          >
+          <span class="snk"
+            ><span class="snk__msg">Your item was removed from the trash</span></span
+          >
+          <span class="snk"
+            ><span class="snk__msg">The address was added to your saved places</span
+            ><span class="snk__btn">Undo</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">Do use for feedback, acknowledgements, follow-ups.</p>
+      </div>
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--dont snp-stage--col">
+          <span class="snk"
+            ><span class="snk__msg">Get 20% off all rides</span
+            ><span class="snk__btn">Details</span></span
+          >
+          <span class="snk snk--multi"
+            ><span class="snk__msg">Rides are not available in an evacuation zone</span
+            ><span class="snk__btn">Details</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't use for engagement messages. They shouldn't be prompted by the system and should
+          only follow a user action. Don't use for critical or emergency messages — some users with
+          disabilities need more time and timed snackbars may not provide sufficient time.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best practices -->
+  <section
+    class="bdt-section"
+    aria-labelledby="best-heading">
+    <h2
+      id="best-heading"
+      class="bdt-section__title">
+      Best practices
+    </h2>
+    <h3 class="bdt-subsection__title">One at a time</h3>
+    <p class="bdt-section__desc">
+      Only one snackbar may be displayed at a time. If you need to show more than one, display the
+      second after the first is dismissed.
+    </p>
+
+    <h3 class="bdt-subsection__title">Follow up with a follow-up</h3>
+    <div
+      class="snp-stage snp-stage--col snp-stage--center"
+      aria-hidden="true">
+      <span class="snk"
+        ><span class="snk__msg">Your address was deleted</span
+        ><span class="snk__btn">Label</span></span
+      >
+      <span class="snp-arrow">&#8595;</span>
+      <span class="snk"><span class="snk__msg">Your address was restored</span></span>
+    </div>
+
+    <h3 class="bdt-subsection__title">Follow up with another snackbar</h3>
+    <p class="bdt-section__desc">
+      If your action is "undo" or "retry", it's a good practice to follow up with another snackbar
+      that confirms the action took place.
+    </p>
+    <div class="snp-dodont">
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--do snp-stage--col">
+          <span class="snk"
+            ><span class="snk__icon snk__icon--spinner"></span
+            ><span class="snk__msg">Downloading your file</span
+            ><span class="snk__btn">Cancel</span></span
+          >
+          <span class="snk snk--multi"
+            ><span class="snk__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >delete</span
+              ></span
+            ><span class="snk__msg">The address was deleted from your saved places</span
+            ><span class="snk__btn">Undo</span></span
+          >
+          <span class="snk snk--multi"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">The address was added to your saved places</span
+            ><span class="snk__btn">See list</span></span
+          >
+          <span class="snk"
+            ><span class="snk__icon snk__icon--x"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            ><span class="snk__msg">You address wasn't added</span
+            ><span class="snk__btn">Try again</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Do use the actions for canceling a loading state, undoing an action that was just taken,
+          retrying an action that failed, or linking to a full list.
+        </p>
+      </div>
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--dont snp-stage--col">
+          <span class="snk snk--multi"
+            ><span class="snk__msg">The address was added to your saved places</span
+            ><span class="snk__btn">Dismiss</span></span
+          >
+          <span class="snk snk--multi"
+            ><span class="snk__msg">The address was added to your saved places</span
+            ><span class="snk__btn">Close</span></span
+          >
+          <span class="snk snk--multi"
+            ><span class="snk__msg">The address was added to your saved places</span
+            ><span class="snk__btn">OK</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Avoid using the button to close a snackbar because they time out on their own. Leave off
+          the button in this case.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Button usage</h3>
+    <p class="bdt-section__desc">
+      Snackbars can also offer the ability to perform a single action. Appropriate use cases for
+      this button may include:
+    </p>
+    <ul class="bdt-list">
+      <li>Canceling a loading state</li>
+      <li>Undoing an action that was just taken</li>
+      <li>Retrying an action that failed</li>
+      <li>Linking to a full list to something where they can edit or manage that list</li>
+    </ul>
+    <p class="bdt-section__desc">
+      Since snackbars passively acknowledge something that has already happened, they use
+      tertiary-style buttons for the right amount of emphasis.
+    </p>
+    <div class="snp-dodont">
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--do">
+          <span class="snk snk--multi"
+            ><span class="snk__msg">The address was added to your saved places</span
+            ><span class="snk__btn">Undo</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">Do use tertiary buttons for the right amount of emphasis.</p>
+      </div>
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--dont">
+          <span class="snk snk--multi"
+            ><span class="snk__msg">The address was added to your saved places</span
+            ><span class="snk__btn snk__btn--secondary">Label</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't place secondary buttons in a snackbar. They draw too much attention to a component
+          that is for passive acknowledgment.
+        </p>
+      </div>
+    </div>
+    <div class="snp-dodont">
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--do">
+          <span class="snk"
+            ><span class="snk__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >content_paste</span
+              ></span
+            ><span class="snk__msg">Copied to clipboard</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">Do display a single snackbar at a time.</p>
+      </div>
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--dont snp-stage--col snp-stage--stack">
+          <span class="snk"
+            ><span class="snk__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >content_paste</span
+              ></span
+            ><span class="snk__msg">Copied to clipboard</span></span
+          ><span class="snk"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Address saved</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't stack snackbars. If you need to show more than one, display the second after the
+          first is dismissed.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      Snackbars layer on top of content on the screen. They remain on screen until they time out or
+      are dismissed by a user. Snackbars follow users if they navigate forward or back in the
+      navigation stack.
+    </p>
+    <p class="bdt-section__desc">They can be dismissed by:</p>
+    <ul class="bdt-list">
+      <li>Swiping them away (on mobile)</li>
+      <li>Tapping a button within</li>
+      <li>Doing nothing – they time out on their own and automatically disappear</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <p class="bdt-section__desc">
+      Common states for snackbars include loading, success, warning, and failure.
+    </p>
+    <div class="snp-twocol">
+      <div class="snp-stage snp-stage--plain">
+        <span class="snk"
+          ><span class="snk__icon snk__icon--spinner"></span
+          ><span class="snk__msg">Exporting your CSV file</span
+          ><span class="snk__btn">Cancel</span></span
+        >
+      </div>
+      <div class="snp-copy">
+        <strong>Loading</strong>
+        <p class="snp-muted">Progress spinner component small</p>
+      </div>
+    </div>
+    <div class="snp-twocol">
+      <div class="snp-stage snp-stage--plain">
+        <span class="snk"
+          ><span class="snk__icon snk__icon--check"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >check_circle</span
+            ></span
+          ><span class="snk__msg">Your application was successfully submitted</span></span
+        >
+      </div>
+      <div class="snp-copy">
+        <strong>Success</strong>
+        <p class="snp-muted">Icon name: <code>circle_check</code></p>
+      </div>
+    </div>
+    <div class="snp-twocol">
+      <div class="snp-stage snp-stage--plain">
+        <span class="snk snk--multi"
+          ><span class="snk__icon snk__icon--warn"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >warning</span
+            ></span
+          ><span class="snk__msg">This item is locked. Contact support to update</span
+          ><span class="snk__btn">Contact</span></span
+        >
+      </div>
+      <div class="snp-copy">
+        <strong>Warning</strong>
+        <p class="snp-muted">Icon name: <code>alert</code></p>
+      </div>
+    </div>
+    <div class="snp-twocol">
+      <div class="snp-stage snp-stage--plain">
+        <span class="snk"
+          ><span class="snk__icon snk__icon--x"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            ></span
+          ><span class="snk__msg">This lane just expired</span></span
+        >
+      </div>
+      <div class="snp-copy">
+        <strong>Failure</strong>
+        <p class="snp-muted">Icon name: <code>circle_x</code></p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Progress</h3>
+    <p class="bdt-section__desc">
+      Progress snackbars stay on the screen until an action has finished loading and are quickly
+      followed by a confirmation snackbar.
+    </p>
+    <div
+      class="snp-transition"
+      aria-hidden="true">
+      <div class="snp-card snp-card--wallet">
+        <strong class="snp-h">Uber Wallet</strong>
+        <div class="snp-card__body">
+          <span class="snk"
+            ><span class="snk__icon snk__icon--spinner"></span
+            ><span class="snk__msg">Exporting your file</span
+            ><span class="snk__btn">Cancel</span></span
+          >
+        </div>
+      </div>
+      <span class="snp-arrow">&#8595;</span>
+      <div class="snp-card snp-card--wallet">
+        <strong class="snp-h">Uber Wallet</strong>
+        <div class="snp-card__body">
+          <span class="snk"
+            ><span class="snk__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >cloud_done</span
+              ></span
+            ><span class="snk__msg">export_08-2020.csv file was exported</span
+            ><span class="snk__btn">Show in Finder</span></span
+          >
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Motion and timing</h3>
+    <p class="bdt-section__desc">
+      Snackbars automatically disappear from the screen after a minimum of 3 seconds, and a maximum
+      of 7 seconds. Tailor the timing of your snackbar by the number of lines in your message.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Snackbar timing">
+      <thead>
+        <tr>
+          <th>Message length</th>
+          <th>Duration</th>
+          <th>Delay</th>
+          <th>Enter/Exit ease</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1 line</td>
+          <td>1000ms</td>
+          <td>3000ms</td>
+          <td>quintic ease-out</td>
+        </tr>
+        <tr>
+          <td>2 line</td>
+          <td>1000ms</td>
+          <td>5000ms</td>
+          <td>quintic ease-out</td>
+        </tr>
+        <tr>
+          <td>3 line</td>
+          <td>1000ms</td>
+          <td>7000ms</td>
+          <td>quintic ease-out</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <div class="snp-twocol">
+      <div class="snp-stage snp-stage--plain">
+        <span class="snk snk--multi snp-wrapdemo"
+          ><span class="snk__msg"
+            >Nulla ornare lacus vel erat ullamcorper, quis sollicitudin diam ultrices.</span
+          ><span class="snk__btn">Undo</span></span
+        >
+      </div>
+      <div class="snp-copy">
+        <strong>Default wrap</strong>
+        <p class="snp-muted">
+          By default, the paragraph in the snackbar is configured to wrap to the next line.
+        </p>
+      </div>
+    </div>
+    <div class="snp-twocol">
+      <div class="snp-stage snp-stage--plain">
+        <span class="snk"
+          ><span class="snk__msg snp-trunc">Nulla ornare lacus vel erat...</span
+          ><span class="snk__btn">Undo</span></span
+        >
+      </div>
+      <div class="snp-copy">
+        <strong>Truncation optional</strong>
+        <p class="snp-muted">
+          However, it can be set to truncate to a desired number of lines. It is not recommended to
+          use truncation in most cases because users with text enlarged from accessibility features
+          may not be able to read the message in its entirety.
+        </p>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      Buttons with long labels set to their intrinsic width have the potential to disrupt the
+      layout, particularly when users increase the text size on their device. This is more likely to
+      occur in narrow viewports. Therefore, it is recommended to keep button labels for snackbars
+      brief and concise.
+    </p>
+    <div class="snp-dodont">
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--do">
+          <span class="snk snk--multi snp-wrapdemo"
+            ><span class="snk__msg"
+              >Nulla ornare lacus vel erat ullamcorper, quis sollicitudin diam ultrices.</span
+            ><span class="snk__btn">Undo</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+      </div>
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--dont">
+          <span class="snk snk--multi snp-wrapdemo"
+            ><span class="snk__msg snp-trunc-narrow"
+              >Nulla ornare lacus vel erat ullamcorper, quis sollicitudin diam ultrices.</span
+            ><span class="snk__btn">Lorem ipsum dolor sit amet</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="bdt-section__desc">
+      On narrow devices 600 and below, snackbars are positioned top center and sit flush to the
+      bottom of the status bar. They take up 100% width of the screen minus the gutters on either
+      side. They have size 8 gutters to ensure proper alignment with the
+      <a
+        class="snp-link"
+        href="#"
+        >navigation header</a
+      >
+      component when background protection is turned on.
+    </p>
+    <div class="snp-grid2">
+      <figure class="snp-fig">
+        <div class="snp-phone">
+          <div class="snp-phone__status">
+            <span>9:41</span><span class="snp-grow"></span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >smartphone</span
+            >
+          </div>
+          <span class="snk snk--full"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Travel distance updated</span></span
+          >
+          <div class="snp-phone__body">
+            <strong class="snp-h">Preferences</strong>
+            <div class="snp-li">
+              <span class="snp-grow"
+                ><strong>Hours per week</strong><br /><span class="snp-muted">31-40</span></span
+              ><span class="snp-pill">Edit</span>
+            </div>
+            <div class="snp-li">
+              <span class="snp-grow"
+                ><strong>Lifting</strong><br /><span class="snp-muted">50+ lbs.</span></span
+              ><span class="snp-pill">Edit</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="snp-fig__cap">Native mobile</figcaption>
+      </figure>
+      <figure class="snp-fig">
+        <div class="snp-phone">
+          <div class="snp-phone__status">
+            <span>9:41</span><span class="snp-grow"></span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >smartphone</span
+            >
+          </div>
+          <span class="snk snk--full"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Changes saved</span></span
+          >
+          <div class="snp-tabbar snp-tabbar--top">
+            <span class="snp-tabbar--on">Eat</span><span>Ride</span><span>Earn</span
+            ><span>Freig</span>
+          </div>
+          <div class="snp-phone__body">
+            <strong class="snp-h">Discover delicious eats</strong>
+            <p class="snp-muted">Order delivery from restaurants you love.</p>
+            <span class="snp-btn snp-btn--dark">Order now</span>
+          </div>
+        </div>
+        <figcaption class="snp-fig__cap">Web mobile</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <p class="bdt-section__desc">
+      For wider screens larger than 600, the default position of the snackbar is top and center.
+      Given the larger real estate in this context, the snackbar sits 16 below the top navigation
+      (instead of overlapping on mobile and mobile web). If there is no top navigation, the snackbar
+      sits 16 from the top of the browser.
+    </p>
+    <div
+      class="snp-stage"
+      aria-hidden="true">
+      <div class="snp-dash">
+        <div class="snp-dash__top">
+          <span class="snp-dash__brand">Uber Wallet</span><span class="snp-grow"></span
+          ><span class="snp-avatar"></span>
+        </div>
+        <div class="snp-dash__body snp-dash__body--center">
+          <span class="snk"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Something</span></span
+          >
+        </div>
+      </div>
+    </div>
+    <p class="snp-cap">Desktop web top center</p>
+
+    <h4 class="snp-h4">Min/max width</h4>
+    <p class="bdt-section__desc">
+      A snackbar on wide viewports web can grow to accommodate strings until it reaches its maximum
+      width at 540. Likewise, the snackbar can shrink to accommodate shorter strings until it
+      reaches its minimum width of 320.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Min and max width">
+      <thead>
+        <tr>
+          <th>Min width</th>
+          <th>Max width</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>320</td>
+          <td>540</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h4 class="snp-h4">Positioning overrides (desktop web only)</h4>
+    <p class="bdt-section__desc">
+      There may be circumstances when the placement of the snackbar needs to be more flexible, so
+      additional placements are supported, such as bottom center, top left, top right, and bottom
+      left and bottom right. They sit 16 from the horizontal navigation bar or screen edge in all
+      positions.
+    </p>
+    <p class="bdt-section__desc">
+      Try to always position the snackbar in the same position across an app whenever possible.
+    </p>
+    <div
+      class="snp-pos-grid"
+      aria-hidden="true">
+      <figure class="snp-fig">
+        <div class="snp-posbox snp-posbox--bottom-center">
+          <span class="snk"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Bottom centered position</span></span
+          >
+        </div>
+        <figcaption class="snp-fig__cap">Bottom center</figcaption>
+      </figure>
+      <figure class="snp-fig">
+        <div class="snp-posbox snp-posbox--top-left">
+          <span class="snk"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Top left position</span></span
+          >
+        </div>
+        <figcaption class="snp-fig__cap">Top left</figcaption>
+      </figure>
+      <figure class="snp-fig">
+        <div class="snp-posbox snp-posbox--bottom-left">
+          <span class="snk"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Bottom left position</span></span
+          >
+        </div>
+        <figcaption class="snp-fig__cap">Bottom left</figcaption>
+      </figure>
+      <figure class="snp-fig">
+        <div class="snp-posbox snp-posbox--top-right">
+          <span class="snk"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Top right position</span></span
+          >
+        </div>
+        <figcaption class="snp-fig__cap">Top right</figcaption>
+      </figure>
+      <figure class="snp-fig">
+        <div class="snp-posbox snp-posbox--bottom-right">
+          <span class="snk"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Bottom right position</span></span
+          >
+        </div>
+        <figcaption class="snp-fig__cap">Bottom right</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Color -->
+  <section
+    class="bdt-section"
+    aria-labelledby="color-heading">
+    <h2
+      id="color-heading"
+      class="bdt-section__title">
+      Color
+    </h2>
+    <p class="bdt-section__desc">
+      Since snackbars are used for passive acknowledgment, they use gray colors for the right amount
+      of emphasis and contrast. Snackbars should not be customized to other colors beyond the
+      default color. If you desire more colors, consider using the
+      <a
+        class="snp-link"
+        href="#"
+        >Banner</a
+      >
+      component.
+    </p>
+    <div class="snp-dodont">
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--do">
+          <span class="snk"
+            ><span class="snk__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >content_paste</span
+              ></span
+            ><span class="snk__msg">Copied to clipboard</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+      </div>
+      <div class="snp-dodont__item">
+        <div class="snp-stage snp-stage--dont">
+          <span class="snk snk--green"
+            ><span class="snk__icon"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >content_paste</span
+              ></span
+            ><span class="snk__msg">Copied to clipboard</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="snp-ex-grid"
+      aria-hidden="true">
+      <figure class="snp-ex">
+        <div class="snp-phone">
+          <div class="snp-phone__status">
+            <span>9:41</span><span class="snp-grow"></span
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >smartphone</span
+            >
+          </div>
+          <span class="snk snk--full"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Order verified</span></span
+          >
+          <div class="snp-phone__body">
+            <strong class="snp-h--sm">Pickup note</strong>
+            <p class="snp-muted">
+              We're located in the basement of a mall. Use the entrance on 5th and walk down the
+              stairs.
+            </p>
+            <strong class="snp-h--sm">Pickup 1 order</strong>
+            <div class="snp-card snp-card--inline">
+              <strong>U9610</strong><span class="snp-muted">Joséfina B.</span>
+            </div>
+            <span class="snp-btn snp-btn--dark">Complete pickup</span>
+          </div>
+        </div>
+        <figcaption class="snp-ex__cap">Earner complete pickup</figcaption>
+      </figure>
+      <figure class="snp-ex">
+        <div class="snp-phone">
+          <span class="snk snk--full"
+            ><span class="snk__photo"></span
+            ><span class="snk__msg">Your quantity of Shroomami was updated</span></span
+          >
+          <div class="snp-phone__body">
+            <div class="snp-li">
+              <span class="snp-thumb"></span
+              ><span class="snp-grow"
+                ><strong>Shroomami</strong><br /><span class="snp-muted">$12.95</span></span
+              >
+            </div>
+            <div class="snp-li">
+              <span class="snp-thumb"></span
+              ><span class="snp-grow"
+                ><strong>Chicken pesto parm</strong><br /><span class="snp-muted"
+                  >$12.95</span
+                ></span
+              >
+            </div>
+            <span class="snp-btn snp-btn--dark">Go to checkout</span>
+          </div>
+        </div>
+        <figcaption class="snp-ex__cap">Eats checkout</figcaption>
+      </figure>
+      <figure class="snp-ex">
+        <div class="snp-phone">
+          <span class="snk snk--full"
+            ><span class="snk__icon snk__icon--check"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >check_circle</span
+              ></span
+            ><span class="snk__msg">Payout setup complete. Start booking loads</span></span
+          >
+          <div class="snp-phone__body">
+            <div class="snp-tabbar snp-tabbar--top">
+              <span class="snp-tabbar--on">Loads</span><span>Dedicated lanes</span>
+            </div>
+            <div class="snp-li">
+              <span class="snp-grow"
+                ><strong>$662</strong><br /><span class="snp-muted"
+                  >San Francisco, CA → Los Angeles, CA</span
+                ></span
+              >
+            </div>
+            <div class="snp-li">
+              <span class="snp-grow"
+                ><strong>$1,775</strong><br /><span class="snp-muted"
+                  >San Francisco, CA → Austin, TX</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+        <figcaption class="snp-ex__cap">Freight</figcaption>
+      </figure>
+      <figure class="snp-ex">
+        <div class="snp-phone">
+          <div class="snp-photo snp-photo--map">
+            <span class="snk snp-abs"
+              ><span class="snk__icon snk__icon--check"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >check_circle</span
+                ></span
+              ><span class="snk__msg">Your bid has been submitted</span></span
+            >
+          </div>
+          <div class="snp-phone__body">
+            <strong class="snp-h">San Francisco, CA → Austin, TX</strong>
+            <p class="snp-muted">1,768 miles · Van · 40k lbs · Minimum of 8 trailers required</p>
+            <span class="snp-pill snp-pill--pos">Bid submitted</span>
+          </div>
+        </div>
+        <figcaption class="snp-ex__cap">Freight</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="snp-ex-grid snp-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="snp-ex">
+        <div class="snp-dash">
+          <div class="snp-dash__top">
+            <span class="snp-dash__brand">Uber One</span
+            ><span class="snp-tabbar--on">Partnerships</span><span class="snp-grow"></span
+            ><span class="snk snp-dash__snk"
+              ><span class="snk__icon snk__icon--check"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >check_circle</span
+                ></span
+              ><span class="snk__msg">Changes have been saved</span></span
+            >
+          </div>
+          <div class="snp-dash__body">
+            <p class="snp-muted">Partnerships &#8250; Amazon Prime</p>
+            <strong class="snp-h"
+              >Amazon Prime <span class="snp-pill snp-pill--accent">Draft</span></strong
+            ><strong class="snp-h--sm">Info</strong>
+            <div class="snp-row">
+              <span class="snp-fieldcol"
+                ><span class="snp-field-label">Partner</span
+                ><span class="snp-field">Amazon &#8964;</span></span
+              ><span class="snp-fieldcol"
+                ><span class="snp-field-label">Campaign name</span
+                ><span class="snp-field">Amazon Prime</span></span
+              >
+            </div>
+            <div class="snp-row">
+              <span class="snp-fieldcol"
+                ><span class="snp-field-label">Launch date</span
+                ><span class="snp-field">04/01/2022</span></span
+              ><span class="snp-fieldcol"
+                ><span class="snp-field-label">End date</span
+                ><span class="snp-field">12/31/2022</span></span
+              >
+            </div>
+          </div>
+        </div>
+        <figcaption class="snp-ex__cap">Uber One</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="snp-related">
+      <a
+        class="snp-related__item"
+        routerLink="/bdl/document/feedback-status/toast"
+        >Toast</a
+      >
+      <a
+        class="snp-related__item"
+        routerLink="/bdl/document/feedback-status/banner"
+        >Banner</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/feedback-status/dialog"
+      >&#8592; Dialog</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/feedback-status/system-banner"
+      >System banner &#8594;</a
+    >
+  </nav>
+</article>

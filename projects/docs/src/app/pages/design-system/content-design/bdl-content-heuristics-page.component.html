@@ -1,0 +1,39 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Content design</p>
+    <h1 class="bdt-title">Content heuristics</h1>
+    <p class="bdt-lead">
+      Heuristics are tools we use to evaluate product language within experiences. They are quick and practical
+      criteria that help us assess content quality and improve usability.
+    </p>
+  </header>
+
+  <section class="bdt-section" aria-labelledby="lenses-heading">
+    <h2 id="lenses-heading" class="bdt-section__title">Lenses</h2>
+    <p class="bdt-section__desc">Our system of content heuristics is organized into <strong>4 lenses</strong>:</p>
+    <ul class="bdt-list">
+      @for (n of lensNames; track n) {
+        <li>{{ n }}</li>
+      }
+    </ul>
+  </section>
+
+  @for (lens of lenses; track lens.title) {
+    <section class="bdt-section" [attr.aria-labelledby]="lens.title + '-heading'">
+      <h2 [id]="lens.title + '-heading'" class="bdt-section__title">{{ lens.title }}</h2>
+      <p class="bdt-section__desc">The <strong>{{ lens.name }} lens</strong> focuses on {{ lens.focus }}:</p>
+      <ul class="bdt-list">
+        @for (item of lens.items; track item.term) {
+          <li><strong>{{ item.term }}</strong> &#183; {{ item.desc }}</li>
+        }
+      </ul>
+    </section>
+  }
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/content-design/global-writing">&#8592; Global writing</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/content-design/acronyms">Acronyms &#8594;</a>
+  </nav>
+
+</article>

@@ -1,0 +1,45 @@
+@if (href(); as link) {
+  <a
+    data-baseweb="button"
+    [class]="classes()"
+    [class.bdl-button--loading]="isLoading()"
+    [class.bdl-button--selected]="grpIsSelected()"
+    [class.bdl-button--disabled]="grpDisabled()"
+    [attr.href]="grpDisabled() ? null : link"
+    [attr.aria-disabled]="grpDisabled() ? 'true' : null"
+    [attr.aria-pressed]="grpIsSelected() ? 'true' : null"
+    [attr.aria-label]="resolvedAriaLabel()"
+    [attr.aria-busy]="isLoading() ? 'true' : null"
+    [style.background-color]="colors()?.backgroundColor || null"
+    [style.color]="colors()?.color || null"
+    (click)="onClick($event)"
+  >
+    <ng-container [ngTemplateOutlet]="content" />
+  </a>
+} @else {
+  <button
+    data-baseweb="button"
+    [class]="classes()"
+    [class.bdl-button--loading]="isLoading()"
+    [class.bdl-button--selected]="grpIsSelected()"
+    [attr.type]="type()"
+    [disabled]="grpDisabled()"
+    [attr.aria-busy]="isLoading() ? 'true' : null"
+    [attr.aria-pressed]="grpIsSelected() ? 'true' : null"
+    [attr.aria-label]="resolvedAriaLabel()"
+    [style.background-color]="colors()?.backgroundColor || null"
+    [style.color]="colors()?.color || null"
+    (click)="onClick($event)"
+  >
+    <ng-container [ngTemplateOutlet]="content" />
+  </button>
+}
+
+<ng-template #content>
+  @if (isLoading()) {
+    <span class="bdl-button__spinner" aria-hidden="true"></span>
+  }
+  <span class="bdl-button__start"><ng-content select="[bdlStartEnhancer]" /></span>
+  <span class="bdl-button__label"><ng-content /></span>
+  <span class="bdl-button__end"><ng-content select="[bdlEndEnhancer]" /></span>
+</ng-template>

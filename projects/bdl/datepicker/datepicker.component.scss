@@ -1,0 +1,407 @@
+// Datepicker (P3.22) — clone fiel do baseui/datepicker
+
+/* ── Root calendar container ── */
+.bdl-dp__calendar {
+  display: inline-block;
+}
+
+.bdl-dp__root {
+  background: var(--bdl-colors-calendarBackground, #fff);
+  color: var(--bdl-colors-calendarForeground, #000);
+  border-radius: var(--bdl-borders-radius400, 8px);
+  display: inline-block;
+  padding: var(--bdl-sizing-scale500, 12px);
+  font-size: 14px;
+  font-family: inherit;
+  box-shadow: var(--bdl-lighting-shadow600, 0 8px 17px 2px rgba(0,0,0,.14), 0 3px 14px 2px rgba(0,0,0,.12), 0 5px 5px -3px rgba(0,0,0,.2));
+}
+
+/* ── Overlay panel ── */
+.bdl-dp__calendar-overlay {
+  display: block;
+}
+
+/* ── Months flex container ── */
+.bdl-dp__months {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+
+  &--vertical {
+    flex-direction: column;
+  }
+}
+
+.bdl-dp__month-wrap {
+  display: inline-block;
+}
+
+/* ── Calendar header ── */
+.bdl-dp__header {
+  display: grid;
+  grid-template-columns: 48px 1fr 1fr 48px;
+  align-items: center;
+  background: var(--bdl-colors-calendarHeaderBackground, #fff);
+  color: var(--bdl-colors-calendarHeaderForeground, #000);
+  min-height: var(--bdl-sizing-scale950, 56px);
+  width: 392px;
+  box-sizing: border-box;
+  font-size: 16px;
+  font-weight: 500;
+  border-top-left-radius: var(--bdl-borders-surfaceBorderRadius, 8px);
+  border-top-right-radius: var(--bdl-borders-surfaceBorderRadius, 8px);
+
+  &--dense {
+    min-height: calc(var(--bdl-sizing-scale800, 32px) + var(--bdl-sizing-scale0, 2px));
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+.bdl-dp__nav-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--bdl-colors-calendarHeaderForeground, #000);
+  padding: 0;
+
+  &--prev { justify-self: start; }
+  &--next { justify-self: end; }
+
+  &:disabled {
+    color: var(--bdl-colors-calendarHeaderForegroundDisabled, #ccc);
+    cursor: default;
+  }
+
+  &:focus-visible {
+    box-shadow: 0 0 0 3px var(--bdl-colors-borderAccent, #276ef1);
+    outline: none;
+  }
+}
+
+.bdl-dp__month-year-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale500, 12px);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--bdl-colors-calendarHeaderForeground, #000);
+  font-size: inherit;
+  font-weight: inherit;
+  font-family: inherit;
+  padding: var(--bdl-sizing-scale550, 14px) var(--bdl-sizing-scale600, 16px);
+  height: 56px;
+
+  &:focus-visible {
+    box-shadow: 0 0 0 3px var(--bdl-colors-borderAccent, #276ef1);
+    outline: none;
+  }
+
+  .bdl-dp__header--dense & {
+    height: 48px;
+    padding: var(--bdl-sizing-scale400, 8px) var(--bdl-sizing-scale500, 12px);
+  }
+}
+
+/* ── Month weekday header ── */
+.bdl-dp__month-header {
+  display: flex;
+  justify-content: space-around;
+  color: var(--bdl-colors-calendarHeaderForeground, #000);
+  background: var(--bdl-colors-calendarHeaderBackground, #fff);
+  white-space: nowrap;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.bdl-dp__weekday {
+  display: inline-block;
+  flex: 1;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 0;
+  min-width: 48px;
+  max-width: 56px;
+  color: var(--bdl-colors-calendarHeaderForeground, #000);
+}
+
+/* ── Weeks / Day grid ── */
+.bdl-dp__weeks {
+  display: block;
+  width: 100%;
+}
+
+.bdl-dp__week {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: var(--bdl-sizing-scale0, 2px);
+  width: 100%;
+}
+
+/* ── Day cell ── */
+.bdl-dp__day {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 48px;
+  max-width: 56px;
+  height: 48px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--bdl-colors-calendarForeground, #000);
+  position: relative;
+  padding: 0;
+
+  &:focus {
+    outline: none;
+  }
+  &:focus-visible {
+    box-shadow: 0 0 0 3px var(--bdl-colors-borderAccent, #276ef1) inset;
+  }
+
+  /* ::before = background band (range fill) */
+  &::before {
+    content: '';
+    position: absolute;
+    top: 50%; left: 0; right: 0;
+    transform: translateY(-50%);
+    height: 48px;
+    z-index: 0;
+  }
+
+  /* ::after = circle/pill for selected day */
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    z-index: 1;
+    background: transparent;
+  }
+
+  .bdl-dp__day-inner {
+    position: relative;
+    z-index: 2;
+  }
+
+  .bdl-dp__day-label {
+    position: relative;
+    z-index: 2;
+    font-size: 10px;
+    color: var(--bdl-colors-calendarForeground, #000);
+    margin-top: 2px;
+  }
+
+  /* Outside month */
+  &--outside-month {
+    color: var(--bdl-colors-calendarForegroundDisabled, #ccc);
+    cursor: default;
+
+    &::before, &::after { background: transparent; }
+  }
+
+  /* Disabled */
+  &--disabled {
+    color: var(--bdl-colors-calendarForegroundDisabled, #ccc);
+    cursor: not-allowed;
+  }
+
+  /* In range — fill band */
+  &--in-range::before {
+    background: var(--bdl-colors-calendarDayBackgroundPseudoSelected, #d3e3fd);
+  }
+
+  /* Pseudo highlighted (one end selected, hovering) */
+  &--pseudo-highlighted::before {
+    background: var(--bdl-colors-calendarDayBackgroundPseudoSelectedHighlighted, #c0d6fc);
+  }
+
+  /* Highlighted (keyboard nav / hover) */
+  &--highlighted::after {
+    background: var(--bdl-colors-calendarDayBackgroundPseudoSelected, #d3e3fd);
+  }
+
+  /* Selected day circle */
+  &--selected::after {
+    background: var(--bdl-colors-calendarDayBackgroundSelected, #276ef1);
+  }
+
+  &--selected .bdl-dp__day-inner {
+    color: var(--bdl-colors-calendarDayForegroundSelected, #fff);
+  }
+
+  /* Range start — right-half band + circle */
+  &--range-start {
+    &::before {
+      left: 50%;
+      background: var(--bdl-colors-calendarDayBackgroundPseudoSelected, #d3e3fd);
+    }
+    &::after {
+      background: var(--bdl-colors-calendarDayBackgroundSelected, #276ef1);
+    }
+    .bdl-dp__day-inner { color: var(--bdl-colors-calendarDayForegroundSelected, #fff); }
+  }
+
+  /* Range end — left-half band + circle */
+  &--range-end {
+    &::before {
+      right: 50%;
+      background: var(--bdl-colors-calendarDayBackgroundPseudoSelected, #d3e3fd);
+    }
+    &::after {
+      background: var(--bdl-colors-calendarDayBackgroundSelected, #276ef1);
+    }
+    .bdl-dp__day-inner { color: var(--bdl-colors-calendarDayForegroundSelected, #fff); }
+  }
+
+  /* When both start and end */
+  &--range-start.bdl-dp__day--range-end::before {
+    display: none;
+  }
+
+  /* start-of-month / end-of-month — don't extend band past edge */
+  &--start-of-month.bdl-dp__day--in-range::before { left: 50%; }
+  &--end-of-month.bdl-dp__day--in-range::before { right: 50%; }
+}
+
+/* ── Quick Select ── */
+.bdl-dp__quick-select {
+  padding: 0 var(--bdl-sizing-scale600, 16px) var(--bdl-sizing-scale600, 16px);
+  text-align: left;
+}
+
+.bdl-dp__qs-select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--bdl-colors-borderOpaque, #e2e2e2);
+  border-radius: var(--bdl-borders-radius200, 4px);
+  font-size: 14px;
+  font-family: inherit;
+  background: var(--bdl-colors-backgroundPrimary, #fff);
+  cursor: pointer;
+}
+
+/* ── Time pickers ── */
+.bdl-dp__time-row {
+  display: flex;
+  gap: var(--bdl-sizing-scale600, 16px);
+  padding: var(--bdl-sizing-scale600, 16px) var(--bdl-sizing-scale600, 16px) 0;
+}
+
+.bdl-dp__time-col {
+  flex: 1;
+}
+
+.bdl-dp__time-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--bdl-colors-contentSecondary, #545454);
+  margin-bottom: var(--bdl-sizing-scale200, 4px);
+}
+
+/* ── Button dock ── */
+.bdl-dp__button-dock {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--bdl-sizing-scale300, 8px);
+  padding: var(--bdl-sizing-scale600, 16px);
+  border-top: 1px solid var(--bdl-colors-borderOpaque, #e2e2e2);
+  margin-top: var(--bdl-sizing-scale600, 16px);
+}
+
+.bdl-dp__btn {
+  padding: 10px 20px;
+  border-radius: var(--bdl-borders-radius200, 4px);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+
+  &--primary {
+    background: var(--bdl-colors-buttonPrimaryFill, #276ef1);
+    color: var(--bdl-colors-buttonPrimaryText, #fff);
+    &:hover { background: var(--bdl-colors-buttonPrimaryHover, #1a5fd8); }
+  }
+
+  &--secondary {
+    background: transparent;
+    color: var(--bdl-colors-buttonTertiaryText, #276ef1);
+    &:hover { background: var(--bdl-colors-buttonTertiaryHover, #eef3fe); }
+  }
+}
+
+/* ── Datepicker input wrapper ── */
+.bdl-dp__picker {
+  display: block;
+  width: 100%;
+
+  &--separate {
+    display: flex;
+    gap: var(--bdl-sizing-scale300, 8px);
+    justify-content: center;
+  }
+}
+
+.bdl-dp__input-wrap {
+  display: block;
+  width: 100%;
+
+  &--start, &--end { flex: 1; }
+}
+
+.bdl-dp__input-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--bdl-colors-contentPrimary, #000);
+  margin-bottom: var(--bdl-sizing-scale300, 8px);
+}
+
+/* ── Month/Year dropdown panel ── */
+.bdl-dp__dropdown {
+  background: var(--bdl-colors-backgroundPrimary, #fff);
+  border: 1px solid var(--bdl-colors-borderOpaque, #e2e2e2);
+  border-radius: var(--bdl-borders-radius200, 4px);
+  box-shadow: var(--bdl-lighting-shadow600, 0 8px 17px 2px rgba(0,0,0,.14));
+  max-height: 200px;
+  overflow-y: auto;
+  min-width: 120px;
+
+  &--year {
+    max-height: 240px;
+  }
+}
+
+.bdl-dp__dropdown-item {
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--bdl-colors-contentPrimary, #000);
+
+  &:hover { background: var(--bdl-colors-backgroundSecondary, #f6f6f6); }
+
+  &--selected {
+    font-weight: 600;
+    color: var(--bdl-colors-contentAccent, #276ef1);
+  }
+
+  &--disabled {
+    color: var(--bdl-colors-contentStateDisabled, #ccc);
+    cursor: not-allowed;
+  }
+}

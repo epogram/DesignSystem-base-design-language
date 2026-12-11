@@ -1,0 +1,211 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Content design</p>
+    <h1 class="bdt-title">Map annotations</h1>
+    <p class="bdt-lead">
+      Map annotations are used to communicate trip and location information in the spatial context of a map, for tasks
+      like wayfinding, positioning, route marking, trip timing, and checking status.
+    </p>
+  </header>
+
+  <!-- TL;DR -->
+  <section class="bdt-section" aria-labelledby="tldr-heading">
+    <h2 id="tldr-heading" class="bdt-section__title">TL;DR</h2>
+    <div class="dt-tldr">
+      <ul class="bdt-list">
+        <li>Focus attention on what's essential and important to know and do <em>now</em></li>
+        <li>Keep map annotations and labels short: 1-5 words, 2 lines max</li>
+        <li>Eliminate most articles, pronouns, and punctuation</li>
+        <li>Abbreviations are OK</li>
+        <li>Be specific: use labels with anchors, addresses, and landmarks rather than generic labels</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Floating map marker example -->
+  <figure class="map-ex">
+    <div class="map-phone" aria-hidden="true">
+      <div class="map-status">
+        <span>9:41</span>
+        <span class="map-sys"><span class="map-sig"><i></i><i></i><i></i><i></i></span><span class="map-batt"></span></span>
+      </div>
+      <div class="map-canvas">
+        <span class="map-road map-road--1"></span>
+        <span class="map-road map-road--2"></span>
+        <span class="map-road map-road--3"></span>
+        <span class="map-park"></span>
+        <span class="map-route"></span>
+        <span class="map-back">&#8592;</span>
+        <span class="map-city">Dallas</span>
+        <span class="map-car map-car--a"></span>
+        <span class="map-car map-car--b"></span>
+        <span class="map-car map-car--c"></span>
+        <span class="map-anno map-anno--pickup"><span class="map-dot"></span>Cafe Brazil &#8250;</span>
+        <span class="map-badge"><strong>5</strong><small>MIN</small></span>
+        <span class="map-anno map-anno--dest">Home &#8250;</span>
+        <span class="map-pin"></span>
+      </div>
+      <div class="map-sheet">
+        <span class="map-handle"></span>
+        <p class="map-sheet__title">Choose a ride, or swipe up for more</p>
+        <div class="map-ride">
+          <span class="map-ride__car"></span>
+          <span class="map-ride__info"><strong>UberX <span class="map-seats">4</span></strong><em>8:15 AM dropoff</em></span>
+          <span class="map-ride__price">$14.87</span>
+        </div>
+        <div class="map-ride">
+          <span class="map-ride__car"></span>
+          <span class="map-ride__info"><strong>Pool</strong><em>8:15 AM dropoff</em></span>
+          <span class="map-ride__price">$9.85</span>
+        </div>
+        <div class="map-ride">
+          <span class="map-ride__car"></span>
+          <span class="map-ride__info"><strong>Comfort</strong><em>8:15 AM dropoff</em></span>
+          <span class="map-ride__price">$16.64</span>
+        </div>
+        <div class="map-pay">
+          <span class="map-pay__chip"></span>
+          <span class="map-pay__label">Mastercard &#8226;&#8226;&#8226;&#8226;1234</span>
+          <span class="map-pay__action">Message</span>
+        </div>
+      </div>
+    </div>
+    <figcaption class="map-ex__cap">Floating map marker example</figcaption>
+  </figure>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <ul class="bdt-list">
+      <li>Annotations appear and disappear automatically and can't be dismissed by the user</li>
+      <li>Annotations work with other content on the screen to give users complete information about a trip or other activity</li>
+      <li>Some annotations, like surge markers or trip markers, can be tapped to show more details</li>
+    </ul>
+  </section>
+
+  <!-- Content -->
+  <section class="bdt-section" aria-labelledby="content-heading">
+    <h2 id="content-heading" class="bdt-section__title">Content</h2>
+
+    <h3 class="bdt-subsection__title">Keep annotations short and simple</h3>
+    <p class="bdt-section__desc">If these guidelines can't be met, consider a different surface for the message.</p>
+    <ul class="bdt-list">
+      <li>Sentence case</li>
+      <li>1-5 words, 2 lines max</li>
+      <li>No punctuation (but question marks and apostrophes in business names are OK)</li>
+      <li>No articles unless they're part of the name</li>
+      <li>No pronouns</li>
+      <li>One idea or update per annotation</li>
+      <li>Variables are OK</li>
+      <li>Abbreviations are OK (but never use a period)</li>
+      <li><strong>Pickup spot</strong> is preferred over <strong>pickup location</strong></li>
+    </ul>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>Outside pickup area</td><td>Outside your pickup area</td></tr>
+        <tr><td>Office</td><td>Office at 1515 3rd St.</td></tr>
+        <tr><td>1515 3rd St</td><td>Office: 1515 3rd St.</td></tr>
+        <tr><td>Levi's Stadium</td><td>Levis Stadium</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Be as specific as possible</h3>
+    <p class="bdt-section__desc">
+      When we have specific data, use it to create more helpful annotations. Use anchors (store names, for example),
+      addresses, and landmarks rather than generic pickup labels.
+    </p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>Near Starbucks</td><td>Pickup spot</td></tr>
+        <tr><td>12 First Ave</td><td>Office bldg</td></tr>
+      </tbody>
+    </table>
+    <table class="dd dd--three">
+      <thead><tr><th>Best</th><th>OK</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>Meet by Starbucks</td><td>Meet here</td><td>Meet driver here</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">For wayfinding, use a noun phrase or simple action verb</h3>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>Pickup at Terminal 2</td><td>Find your rider at the airport's Terminal 2</td></tr>
+        <tr><td>Meet driver in 8 min</td><td>8 min</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Express estimated times in whole minutes</h3>
+    <ul class="bdt-list">
+      <li>Leave out <strong>ETA</strong> and <strong>estimate</strong></li>
+      <li>Don't include prepositions</li>
+      <li>Use abbreviations for times</li>
+    </ul>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>5 min</td><td>in 5 min</td></tr>
+        <tr><td></td><td>5 minutes</td></tr>
+        <tr><td></td><td>5 min ETA</td></tr>
+        <tr><td></td><td>4 min, 45 sec</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">A pickup spot nudge can be a question</h3>
+    <p class="bdt-section__desc">This is one of the few cases where end punctuation is required.</p>
+    <table class="dd dd--single">
+      <thead><tr><th>Do</th></tr></thead>
+      <tbody><tr><td>Change pickup?</td></tr></tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Express arrival estimates and actual arrival times as clock time</h3>
+    <p class="dt-rule">Go without <strong>AM</strong> or <strong>PM</strong> if space is tight and context is clear</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody><tr><td>11:45</td><td>11:45 AM</td></tr></tbody>
+    </table>
+    <p class="dt-rule">Express distances of feet and meters as whole numbers only</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>10 ft</td><td>10.2 ft</td></tr>
+        <tr><td>100 m</td><td>99.5 m</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Express distances of miles and kilometers to one decimal point if necessary</h3>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>2 mi</td><td>2.1 mi</td></tr>
+        <tr><td>1.1 mi</td><td>1.13 mi</td></tr>
+        <tr><td>2.6 km</td><td>2.64 km</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">For status updates, use the progressive tense when actions are in process</h3>
+    <table class="dd dd--single">
+      <thead><tr><th>Do</th></tr></thead>
+      <tbody>
+        <tr><td>Preparing your order…</td></tr>
+        <tr><td>Completing a trip…</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">For trip trackers, don't state the obvious</h3>
+    <table class="dd dd--single">
+      <thead><tr><th>Don't</th></tr></thead>
+      <tbody><tr><td>Your driver will pick you up at your pickup spot.</td></tr></tbody>
+    </table>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/content-design/emojis">&#8592; Emojis</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/content-design/error-messages">Error messages &#8594;</a>
+  </nav>
+
+</article>

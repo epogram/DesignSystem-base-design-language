@@ -1,0 +1,355 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Styles</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Layout grids</h1>
+    </div>
+    <p class="bdt-lead">
+      We use Layout grids to ensure that our content aligns properly on the page.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <figure class="bdt-lg" aria-hidden="true">
+    <div class="bdt-lg__guides">
+      @for (c of columns; track $index) {
+        <span class="bdt-lg__guide"></span>
+      }
+    </div>
+    <div class="bdt-lg__content">
+      <span class="bdt-cell" style="grid-column: span 3;"></span>
+      <span class="bdt-cell" style="grid-column: span 3;"></span>
+      <span class="bdt-cell" style="grid-column: span 3;"></span>
+      <span class="bdt-cell" style="grid-column: span 3;"></span>
+    </div>
+  </figure>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Layout grids, responsive grids, viewport grids, display grids</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">The layout grid consists of 3 elements:</p>
+
+    <h3 class="bdt-subsection__title">Columns</h3>
+    <p class="bdt-section__desc">
+      This is where the content aligns to. Column sizes change based on the size of their container.
+    </p>
+    <figure class="bdt-strip" aria-hidden="true">
+      @for (c of columns; track $index) {
+        <span class="bdt-strip__col bdt-strip__col--solid"></span>
+      }
+    </figure>
+
+    <h3 class="bdt-subsection__title">Gutter</h3>
+    <p class="bdt-section__desc">
+      The fixed space between columns. This space remains the same even if the container size changes.
+    </p>
+    <figure class="bdt-strip bdt-strip--gutter" aria-hidden="true">
+      @for (c of columns; track $index) {
+        <span class="bdt-strip__col"></span>
+      }
+    </figure>
+
+    <h3 class="bdt-subsection__title">Margin</h3>
+    <p class="bdt-section__desc">
+      Space between the outer columns and its container. This space remains the same even if the container size changes.
+    </p>
+    <figure class="bdt-strip bdt-strip--margin" aria-hidden="true">
+      <span class="bdt-strip__edge"></span>
+      @for (c of columns; track $index) {
+        <span class="bdt-strip__col"></span>
+      }
+      <span class="bdt-strip__edge"></span>
+    </figure>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+
+    <h3 class="bdt-subsection__title">Content</h3>
+    <p class="bdt-section__desc">
+      Align content to the columns on the grid. Any cells that do not fit on a single row will wrap to a new row.
+    </p>
+    <figure class="bdt-lg" aria-hidden="true">
+      <div class="bdt-lg__guides">
+        @for (c of columns; track $index) {
+          <span class="bdt-lg__guide"></span>
+        }
+      </div>
+      <div class="bdt-lg__content bdt-lg__content--wrap">
+        @for (n of [1,2,3,4,5,6,7,8,9,10,11,12,13,14]; track n) {
+          <span class="bdt-cell">{{ n }}</span>
+        }
+      </div>
+    </figure>
+
+    <h3 class="bdt-subsection__title">Span</h3>
+    <p class="bdt-section__desc">
+      Use the <code>span</code> prop to specify how many grid columns a cell should span.
+    </p>
+    <figure class="bdt-lg" aria-hidden="true">
+      <div class="bdt-lg__guides">
+        @for (c of columns; track $index) {
+          <span class="bdt-lg__guide"></span>
+        }
+      </div>
+      <div class="bdt-lg__content bdt-lg__content--wrap">
+        <span class="bdt-cell" style="grid-column: span 2;">span=&#123;2&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 2;">span=&#123;2&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 2;">span=&#123;2&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 2;">span=&#123;2&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 2;">span=&#123;2&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 2;">span=&#123;2&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 4;">span=&#123;4&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 4;">span=&#123;4&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 4;">span=&#123;4&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 6;">span=&#123;6&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 6;">span=&#123;6&#125;</span>
+      </div>
+    </figure>
+
+    <p class="bdt-section__desc">
+      If there aren't enough columns to accommodate the span, it will wrap to the next row.
+    </p>
+    <figure class="bdt-lg" aria-hidden="true">
+      <div class="bdt-lg__guides">
+        @for (c of columns; track $index) {
+          <span class="bdt-lg__guide"></span>
+        }
+      </div>
+      <div class="bdt-lg__content bdt-lg__content--wrap">
+        <span class="bdt-cell" style="grid-column: span 2;">span=&#123;2&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 4;">span=&#123;4&#125;</span>
+        <span class="bdt-cell" style="grid-column: span 8;">span=&#123;8&#125;</span>
+      </div>
+    </figure>
+
+    <p class="bdt-section__desc">
+      If the span number exceeds the current number of grid columns, the cell will simply shrink to fit the current
+      number of columns.
+    </p>
+    <figure class="bdt-lg" aria-hidden="true">
+      <div class="bdt-lg__guides">
+        @for (c of columns; track $index) {
+          <span class="bdt-lg__guide"></span>
+        }
+      </div>
+      <div class="bdt-lg__content">
+        <span class="bdt-cell" style="grid-column: span 12;">span=&#123;20&#125;</span>
+      </div>
+    </figure>
+
+    <h3 class="bdt-subsection__title">Hide</h3>
+    <p class="bdt-section__desc">
+      When the span is set to 0 the cell will be hidden. It will also be removed from the flow. This is useful for
+      responsive layouts where some sections may be hidden on a specific breakpoint. In this example we've set the first
+      cell's span to 0, hiding it, removing it from the flow, and moving other cells back to one column.
+    </p>
+    <figure class="bdt-lg" aria-hidden="true">
+      <div class="bdt-lg__guides">
+        @for (c of columns; track $index) {
+          <span class="bdt-lg__guide"></span>
+        }
+      </div>
+      <div class="bdt-lg__content bdt-lg__content--wrap">
+        @for (n of [2,3,4,5,6,7,8,9,10,11,12,13,14]; track n) {
+          <span class="bdt-cell">{{ n }}</span>
+        }
+      </div>
+    </figure>
+
+    <h3 class="bdt-subsection__title">Skip</h3>
+    <p class="bdt-section__desc">
+      Another common layout scenario is "offsetting" or "skipping" columns. In this example we use the skip property to
+      move the cells, each skipping one column.
+    </p>
+    <figure class="bdt-lg" aria-hidden="true">
+      <div class="bdt-lg__guides">
+        @for (c of columns; track $index) {
+          <span class="bdt-lg__guide"></span>
+        }
+      </div>
+      <div class="bdt-lg__content">
+        <span class="bdt-cell" style="grid-column: 2 / span 2;">skip=&#123;1&#125;</span>
+        <span class="bdt-cell" style="grid-column: 5 / span 2;">skip=&#123;1&#125;</span>
+      </div>
+    </figure>
+
+    <p class="bdt-section__desc">Align content to start with the columns, not the gutters.</p>
+    <div class="bdt-dodont">
+      <div class="bdt-dodont__item">
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span>Do</span>
+        <p class="bdt-dodont__caption">Do align content to the columns.</p>
+      </div>
+      <div class="bdt-dodont__item">
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span>Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't align content to the gutters. Gutters are reserved to provide space between content blocks.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Exceptions</h3>
+    <p class="bdt-section__desc">
+      Intrinsic width items like tags and pill buttons don't need to span all the columns in a layout. Keep them at the
+      default width.
+    </p>
+    <div class="bdt-dodont">
+      <div class="bdt-dodont__item">
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span>Do</span>
+        <p class="bdt-dodont__caption">
+          Do keep intrinsic width components at their default width even if they do not span the columns.
+        </p>
+      </div>
+      <div class="bdt-dodont__item">
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span>Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't stretch intrinsic width components to fill a grid. Not every piece of content needs to span the columns.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Fixed-width content</h3>
+    <p class="bdt-section__desc">
+      You can specify content to have a fixed arbitrary width. The space of this element and the content next to it will
+      be as wide as the gutter of its parent. The rest of the content will remain aligned to the outer grid. This is
+      useful for things like a side-nav component.
+    </p>
+    <figure class="bdt-lg" aria-hidden="true">
+      <div class="bdt-lg__guides">
+        @for (c of columns; track $index) {
+          <span class="bdt-lg__guide"></span>
+        }
+      </div>
+      <div class="bdt-lg__content">
+        <span class="bdt-cell" style="grid-column: span 3;">fixed</span>
+        <span class="bdt-cell" style="grid-column: span 9;">auto</span>
+      </div>
+    </figure>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">You can set the layout grid to behave in different ways</p>
+
+    <h3 class="bdt-subsection__title">Fluid</h3>
+    <p class="bdt-section__desc">By default, the Layout grid will take the container's full width.</p>
+    <figure class="bdt-lg bdt-lg--bordered" aria-hidden="true">
+      <div class="bdt-lg__guides">
+        @for (c of columns; track $index) {
+          <span class="bdt-lg__guide"></span>
+        }
+      </div>
+      <div class="bdt-lg__behavior"><span class="bdt-lg__measure">fluid</span></div>
+    </figure>
+
+    <h3 class="bdt-subsection__title">Fixed</h3>
+    <p class="bdt-section__desc">
+      You can give the layout grid a fixed size, which will place it either centered or left/right aligned to the
+      container
+    </p>
+    <figure class="bdt-lg bdt-lg--bordered" aria-hidden="true">
+      <div class="bdt-lg__region bdt-lg__region--center">
+        <span class="bdt-lg__measure">flexible</span>
+        <span class="bdt-lg__measure bdt-lg__measure--fixed"><span class="material-symbols-rounded" aria-hidden="true">lock</span>fixed</span>
+        <span class="bdt-lg__measure">flexible</span>
+      </div>
+    </figure>
+
+    <h3 class="bdt-subsection__title">Hybrid</h3>
+    <p class="bdt-section__desc">You can combine multiple behaviors on a single screen.</p>
+    <figure class="bdt-lg bdt-lg--bordered" aria-hidden="true">
+      <div class="bdt-lg__behavior"><span class="bdt-lg__measure">fluid</span></div>
+      <div class="bdt-lg__region bdt-lg__region--center">
+        <span class="bdt-lg__measure">flexible</span>
+        <span class="bdt-lg__measure bdt-lg__measure--fixed"><span class="material-symbols-rounded" aria-hidden="true">lock</span>fixed</span>
+        <span class="bdt-lg__measure">flexible</span>
+      </div>
+    </figure>
+
+    <h3 class="bdt-subsection__title">Breakpoints</h3>
+    <p class="bdt-section__desc">
+      A container's horizontal size defines which layout grid it should be using. When a container reaches a certain
+      different size a new layout grid will be applied. We're calling the sizes where this happens a breakpoint.
+    </p>
+    <p class="bdt-section__desc">Resizing a container past a breakpoint will update its layout grid.</p>
+    <bdl-semantic-table
+      [columns]="breakpointCols"
+      [data]="breakpointRows"
+      aria-label="Breakpoints"
+    />
+
+    <h3 class="bdt-subsection__title">Content</h3>
+    <p class="bdt-section__desc">
+      As the layout grid changes at breakpoints, the content adjusts to the new grid.
+    </p>
+  </section>
+
+  <!-- Responsive content -->
+  <section class="bdt-section" aria-labelledby="responsive-heading">
+    <h2 id="responsive-heading" class="bdt-section__title">Responsive content</h2>
+    <p class="bdt-section__desc">
+      All the properties you have available to position your content are responsive. It will accept multiple values that
+      will be executed on the different breakpoints.
+    </p>
+
+    <h3 class="bdt-subsection__title">Span</h3>
+    <p class="bdt-section__desc">
+      Multiple span values will change the number of columns a cell spans at every breakpoint. In this example, we
+      provide 3 values for the span; therefore, it will span a different number of columns at each breakpoint.
+    </p>
+    <p class="bdt-section__desc"><code>span=&#123;[2, 3, 4]&#125;</code> — Small spans 2, Medium spans 3, Large spans 4.</p>
+
+    <h3 class="bdt-subsection__title">Hide</h3>
+    <p class="bdt-section__desc">
+      Setting the span to 0 will hide the cell. For example, you can use this to show and hide a navigational element at
+      certain screen sizes.
+    </p>
+    <p class="bdt-section__desc"><code>span=&#123;[2, 0, 4]&#125;</code> — hidden at the Medium breakpoint.</p>
+
+    <h3 class="bdt-subsection__title">Skip</h3>
+    <p class="bdt-section__desc">
+      You can do the same for the skip prop. In this example, the cell has a span of 3 columns but a different skip for
+      each breakpoint.
+    </p>
+    <p class="bdt-section__desc"><code>skip=&#123;[1, 2, 3]&#125;</code> — skips 1 at Small, 2 at Medium, 3 at Large.</p>
+  </section>
+
+  <!-- Sub-grids -->
+  <section class="bdt-section" aria-labelledby="subgrids-heading">
+    <h2 id="subgrids-heading" class="bdt-section__title">Sub-grids</h2>
+    <p class="bdt-section__desc">
+      In order to sub-divide areas of the grid, you can use sub-grids — Areas on your base grid that uses a separate
+      grid.
+    </p>
+    <p class="bdt-section__desc">
+      For this, for every grid breakpoint, we've provided a version with the margins removed. Making it easier to align
+      to the rest of the content.
+    </p>
+    <p class="bdt-section__desc">Like the base layout grid, the width of these areas dictates which grid to use.</p>
+    <bdl-semantic-table
+      [columns]="subgridCols"
+      [data]="subgridRows"
+      aria-label="Sub-grids by breakpoint"
+    />
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="bdt-related">
+      <span class="bdt-related__item">Spacing</span>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/styles/dimensions">← Dimensions</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/styles/layout-grids-building">Building layouts →</a>
+  </nav>
+
+</article>

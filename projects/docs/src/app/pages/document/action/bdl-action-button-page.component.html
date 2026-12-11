@@ -1,0 +1,964 @@
+<article class="bdt-page abtn">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Action</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Button</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Buttons are controls that let people take action, confirm choices, and move forward in a flow.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="abtn-hero" aria-hidden="true">
+    <div class="abtn-hero__pattern"></div>
+    <div class="abtn-hero__card">
+      <div class="abtn-hero__row">
+        <div class="abtn-hero__info"><span class="abtn-hero__name">Cacao nibs</span><span class="abtn-hero__price">+$0.75</span></div>
+        <button type="button" class="abtn-hero__add">+</button>
+      </div>
+      <div class="abtn-hero__row">
+        <div class="abtn-hero__info"><span class="abtn-hero__name">Chocolate chips</span><span class="abtn-hero__price">+$0.75</span></div>
+        <button type="button" class="abtn-hero__add">+</button>
+      </div>
+      <div class="abtn-hero__row">
+        <div class="abtn-hero__info"><span class="abtn-hero__name">Dates</span><span class="abtn-hero__price">+$0.75</span></div>
+        <button type="button" class="abtn-hero__add">+</button>
+      </div>
+      <button type="button" class="abtn-btn abtn-btn--primary abtn-btn--block">Add to cart</button>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Action, call to action, CTA</p>
+
+  <!-- Principles -->
+  <section class="bdt-section" aria-labelledby="principles-heading">
+    <h2 id="principles-heading" class="bdt-section__title">Principles</h2>
+
+    <h3 class="bdt-subsection__title">Actionable</h3>
+    <p class="bdt-section__desc">
+      A button label indicates what happens when the user taps the button, even if it's just to acknowledge something.
+    </p>
+
+    <h3 class="bdt-subsection__title">Contextual</h3>
+    <p class="bdt-section__desc">
+      Buttons work with other elements on a screen to surface the most important actions the user wants to take in that context.
+    </p>
+
+    <h3 class="bdt-subsection__title">Inclusive</h3>
+    <p class="bdt-section__desc">
+      Buttons capture user intent concisely, distilling the action a user wants to take into an inclusive word or phrase.
+    </p>
+  </section>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      Buttons are interactive controls that let users do things, choose options, or move through an interface. They trigger
+      actions and help guide users through a flow.
+    </p>
+    <p class="bdt-section__desc">There are two button layouts:</p>
+    <ul class="bdt-list">
+      <li><strong>withLabel</strong>: buttons that include a text label</li>
+      <li><strong>IconOnly</strong>: buttons that only show artwork (no text label)</li>
+    </ul>
+
+    <div class="abtn-anatomy" aria-hidden="true">
+      <div class="abtn-anatomy__group">
+        <span class="abtn-anatomy__label abtn-anatomy__label--top">Label<br /><em>Required</em></span>
+        <span class="abtn-anatomy__stem abtn-anatomy__stem--top"></span>
+        <div class="abtn-btn abtn-btn--primary abtn-anatomy__btn">
+          <span class="abtn-ic material-symbols-rounded" aria-hidden="true">favorite</span><span>Button</span><span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span>
+        </div>
+        <span class="abtn-anatomy__stem abtn-anatomy__stem--bl"></span>
+        <span class="abtn-anatomy__stem abtn-anatomy__stem--br"></span>
+        <div class="abtn-anatomy__bottom">
+          <span class="abtn-anatomy__label abtn-anatomy__label--accent">Leading artwork<br /><em>Optional</em></span>
+          <span class="abtn-anatomy__label abtn-anatomy__label--accent">Trailing artwork<br /><em>Optional</em></span>
+        </div>
+        <p class="abtn-anatomy__caption">withLabel</p>
+      </div>
+
+      <div class="abtn-anatomy__group">
+        <div class="abtn-btn abtn-btn--primary abtn-btn--icon abtn-anatomy__btn"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">favorite</span></div>
+        <span class="abtn-anatomy__stem abtn-anatomy__stem--bl"></span>
+        <div class="abtn-anatomy__bottom abtn-anatomy__bottom--single">
+          <span class="abtn-anatomy__label abtn-anatomy__label--danger">Leading artwork<br /><em>Required</em></span>
+        </div>
+        <p class="abtn-anatomy__caption">IconOnly</p>
+      </div>
+    </div>
+
+    <p class="bdt-section__desc">A button includes a label and optional artwork.</p>
+    <ul class="bdt-list">
+      <li>Label (required)</li>
+      <li>Leading artwork (optional)</li>
+      <li>Trailing artwork (optional)</li>
+    </ul>
+    <p class="bdt-section__desc">Icon-only buttons use artwork only.</p>
+    <ul class="bdt-list">
+      <li>Artwork (required)</li>
+    </ul>
+
+    <bdl-semantic-table
+      [columns]="contentVariantCols"
+      [data]="contentVariantRows"
+      aria-label="Content variants"
+    />
+  </section>
+
+  <!-- Shape -->
+  <section class="bdt-section" aria-labelledby="shape-heading">
+    <h2 id="shape-heading" class="bdt-section__title">Shape</h2>
+    <p class="bdt-section__desc">Buttons come in two shapes: <strong>rectangular</strong> and <strong>rounded</strong>.</p>
+
+    <div class="abtn-shape">
+      <div class="abtn-shape__demo">
+        <div class="abtn-btn abtn-btn--primary">Button</div>
+        <div class="abtn-btn abtn-btn--primary abtn-btn--icon"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></div>
+      </div>
+      <div class="abtn-shape__copy">
+        <h3 class="bdt-subsection__title">Rectangular</h3>
+        <p class="bdt-section__desc">Rectangular buttons are commonly presented at full width for high-emphasis, prominent actions.</p>
+      </div>
+    </div>
+
+    <div class="abtn-shape">
+      <div class="abtn-shape__demo">
+        <div class="abtn-btn abtn-btn--primary abtn-btn--rounded">Button</div>
+        <div class="abtn-btn abtn-btn--primary abtn-btn--icon abtn-btn--rounded"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></div>
+      </div>
+      <div class="abtn-shape__copy">
+        <h3 class="bdt-subsection__title">Rounded</h3>
+        <p class="bdt-section__desc">Rounded buttons commonly align with other content and controls. It support text and icon content. Include a label when additional context is needed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Buttons represent the most actionable elements in an interface. They trigger actions, update the current state, and
+      move users forward in a flow.
+    </p>
+    <p class="bdt-section__desc">
+      Buttons support tasks such as submitting a form, saving changes, confirming an action, or opening a dialog.
+    </p>
+    <p class="bdt-section__desc">Choose between a button and a link based on intent:</p>
+    <ul class="bdt-list">
+      <li><strong>Button</strong> performs an action or triggers a system response
+        <ul class="bdt-list">
+          <li>Use concise, action-focused labels such as "Save", "Edit", or "Continue"</li>
+        </ul>
+      </li>
+      <li><strong>Link</strong> supports navigation to content or a destination
+        <ul class="bdt-list">
+          <li>Place links within or alongside text</li>
+          <li>Link to pages, screens, or external documents</li>
+          <li>Use descriptive labels that reflect the destination, such as "View trip details" or "Terms of service"</li>
+          <li>Allow longer, descriptive text when needed</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Type -->
+  <section class="bdt-section" aria-labelledby="type-heading">
+    <h2 id="type-heading" class="bdt-section__title">Type</h2>
+    <p class="bdt-section__desc">
+      Type defines a button's level of emphasis and role in the interface. Button support the following types:
+    </p>
+
+    <div class="abtn-matrix" aria-hidden="true">
+      <div class="abtn-matrix__head"></div>
+      <div class="abtn-matrix__head abtn-matrix__col-title">Default</div>
+      <div class="abtn-matrix__head abtn-matrix__col-title">Danger</div>
+
+      <div class="abtn-matrix__row-title">Primary</div>
+      <div class="abtn-matrix__cell"><span class="abtn-btn abtn-btn--primary">Button</span></div>
+      <div class="abtn-matrix__cell"><span class="abtn-btn abtn-btn--danger-primary">Button</span></div>
+
+      <div class="abtn-matrix__row-title">Secondary</div>
+      <div class="abtn-matrix__cell"><span class="abtn-btn abtn-btn--secondary">Button</span></div>
+      <div class="abtn-matrix__cell"><span class="abtn-btn abtn-btn--danger-secondary">Button</span></div>
+
+      <div class="abtn-matrix__row-title">Tertiary</div>
+      <div class="abtn-matrix__cell"><span class="abtn-btn abtn-btn--tertiary">Button</span></div>
+      <div class="abtn-matrix__cell"><span class="abtn-btn abtn-btn--danger-tertiary">Button</span></div>
+
+      <div class="abtn-matrix__row-title">Outline</div>
+      <div class="abtn-matrix__cell"><span class="abtn-btn abtn-btn--outline">Button</span></div>
+      <div class="abtn-matrix__cell abtn-matrix__cell--na">N/A</div>
+
+      <div class="abtn-matrix__row-title abtn-matrix__row-title--brand">OnBrand</div>
+      <div class="abtn-matrix__cell abtn-matrix__cell--brand"><span class="abtn-btn abtn-btn--onbrand">Button</span></div>
+      <div class="abtn-matrix__cell abtn-matrix__cell--na">N/A</div>
+    </div>
+
+    <bdl-semantic-table
+      [columns]="buttonTypeCols"
+      [data]="buttonTypeRows"
+      aria-label="Button types"
+    />
+  </section>
+
+  <!-- Variant -->
+  <section class="bdt-section" aria-labelledby="variant-heading">
+    <h2 id="variant-heading" class="bdt-section__title">Variant</h2>
+    <p class="bdt-section__desc">Variant defines the button's intent. Buttons support two variants:</p>
+    <bdl-semantic-table
+      [columns]="variantCols"
+      [data]="variantRows"
+      aria-label="Variants"
+    />
+  </section>
+
+  <!-- Sizes -->
+  <section class="bdt-section" aria-labelledby="sizes-heading">
+    <h2 id="sizes-heading" class="bdt-section__title">Sizes</h2>
+    <p class="bdt-section__desc">Button has four sizes: large, medium, small, and xSmall.</p>
+
+    <table class="bdt-table abtn-size-table" aria-label="Sizes">
+      <thead><tr><th>Preview</th><th>Sizes</th><th>Use for</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="abtn-btn abtn-btn--icon abtn-btn--lg"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span> <span class="abtn-btn abtn-btn--primary abtn-btn--lg">Button</span></td>
+          <td>Large</td><td>High-emphasis actions, dense toolbars, prominent CTAs</td>
+        </tr>
+        <tr>
+          <td><span class="abtn-btn abtn-btn--icon abtn-btn--md"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span> <span class="abtn-btn abtn-btn--primary abtn-btn--md">Button</span></td>
+          <td>Medium</td><td>Default for most size for buttons</td>
+        </tr>
+        <tr>
+          <td><span class="abtn-btn abtn-btn--icon abtn-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span> <span class="abtn-btn abtn-btn--primary abtn-btn--sm">Button</span></td>
+          <td>Small</td><td>Compact rows, secondary actions, tight layouts</td>
+        </tr>
+        <tr>
+          <td><span class="abtn-btn abtn-btn--icon abtn-btn--xs"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span> <span class="abtn-btn abtn-btn--primary abtn-btn--xs">Button</span></td>
+          <td>xSmall</td><td>Inline or supporting actions; always respect minimum touch target</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Primary buttons -->
+  <section class="bdt-section" aria-labelledby="primary-heading">
+    <h2 id="primary-heading" class="bdt-section__title">Primary buttons</h2>
+    <p class="bdt-section__desc">
+      Use one primary button per context to guide people to a single clear action, whether they are moving forward in a flow,
+      acknowledging and dismissing something, or completing a task.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>*Exceptions:</strong> In a web tool with multiple visible panels, it's OK to use more than one primary button.
+      In these cases, aim for one primary button per panel.
+    </p>
+
+    <div class="abtn-dodont">
+      <div class="abtn-dodont__item">
+        <div class="abtn-panel">
+          <span class="abtn-skel"></span><span class="abtn-skel abtn-skel--sm"></span>
+          <span class="abtn-btn abtn-btn--secondary abtn-btn--block">Secondary</span>
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Primary</span>
+          <span class="abtn-btn abtn-btn--tertiary abtn-btn--block">Tertiary</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Use one primary button per context to highlight the action the user will most likely take.</p>
+      </div>
+      <div class="abtn-dodont__item">
+        <div class="abtn-panel">
+          <span class="abtn-skel"></span><span class="abtn-skel abtn-skel--sm"></span>
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Primary</span>
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Primary</span>
+          <span class="abtn-btn abtn-btn--tertiary abtn-btn--block">Tertiary</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Avoid using multiple primary buttons on a screen.*</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Secondary buttons -->
+  <section class="bdt-section" aria-labelledby="secondary-heading">
+    <h2 id="secondary-heading" class="bdt-section__title">Secondary buttons</h2>
+    <p class="bdt-section__desc">
+      Secondary buttons handle most actions. Use them whenever possible. Their gray background increases visibility and makes
+      them more accessible than tertiary buttons.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>*Exceptions:</strong> The primary action isn't always pinned to the bottom. It can appear in a sheet with
+      scrollable content or in a top-level toolbar. In these cases, it's OK to use a primary button. See our
+      <a class="abtn-link" href="#">sheet</a> component for more examples.
+    </p>
+
+    <div class="abtn-dodont">
+      <div class="abtn-dodont__item">
+        <div class="abtn-contact">
+          <span class="abtn-avatar"></span>
+          <span class="abtn-contact__info"><span class="abtn-contact__name">Ellenore Gaston</span><span class="abtn-contact__sub">1 (415) 647-1738</span></span>
+          <span class="abtn-btn abtn-btn--secondary abtn-btn--icon abtn-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">chat_bubble</span></span>
+          <span class="abtn-btn abtn-btn--secondary abtn-btn--icon abtn-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">call</span></span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Use secondary buttons for most icon buttons since the gray background protection makes the button more visible and accessible.</p>
+      </div>
+      <div class="abtn-dodont__item">
+        <div class="abtn-contact">
+          <span class="abtn-avatar"></span>
+          <span class="abtn-contact__info"><span class="abtn-contact__name">Ellenore Gaston</span><span class="abtn-contact__sub">1 (415) 647-1738</span></span>
+          <span class="abtn-ic abtn-ic--bare"><span class="material-symbols-rounded" aria-hidden="true">chat_bubble</span></span>
+          <span class="abtn-ic abtn-ic--bare"><span class="material-symbols-rounded" aria-hidden="true">call</span></span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use icons without background protection as buttons. A single icon may be used to indicate a status (think warning icon) or to provide affordance for tapping the entire row (disclosure icon or accordion icon).</p>
+      </div>
+    </div>
+
+    <div class="abtn-dodont">
+      <div class="abtn-dodont__item">
+        <div class="abtn-listcard">
+          <div class="abtn-listcard__row"><span class="abtn-skel-line"></span><span class="abtn-btn abtn-btn--secondary abtn-btn--sm abtn-btn--rounded">Change</span></div>
+          <span class="abtn-skel-line abtn-skel-line--full"></span>
+          <span class="abtn-skel-line abtn-skel-line--full"></span>
+          <span class="abtn-btn abtn-btn--secondary abtn-btn--block">Edit</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use secondary buttons inline with list items and other elements.</p>
+      </div>
+      <div class="abtn-dodont__item">
+        <div class="abtn-listcard">
+          <div class="abtn-listcard__row"><span class="abtn-skel-line"></span><span class="abtn-btn abtn-btn--primary abtn-btn--sm abtn-btn--rounded">Change address</span></div>
+          <span class="abtn-skel-line abtn-skel-line--full"></span>
+          <span class="abtn-skel-line abtn-skel-line--full"></span>
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Edit</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">Avoid using primary buttons in the middle of the page (use secondary buttons instead). Primary actions usually should be pinned at the bottom.*</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tertiary buttons -->
+  <section class="bdt-section" aria-labelledby="tertiary-heading">
+    <h2 id="tertiary-heading" class="bdt-section__title">Tertiary buttons</h2>
+    <p class="bdt-section__desc">
+      Tertiary buttons are primarily for dismissive actions that give users a way out, dismiss, or skip.
+    </p>
+    <p class="bdt-section__desc">
+      See also how to write content for combining hierarchies in the <a class="abtn-link" href="#">Content section</a>. Key
+      concepts include <a class="abtn-link" href="#">Related actions</a> (like End ride / Unlock) and
+      <a class="abtn-link" href="#">Opposite actions</a> (like Cancel order / Continue order).
+    </p>
+
+    <div class="abtn-dodont">
+      <div class="abtn-dodont__item">
+        <div class="abtn-panel">
+          <span class="abtn-skel"></span><span class="abtn-skel abtn-skel--sm"></span>
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Save</span>
+          <span class="abtn-btn abtn-btn--tertiary abtn-btn--block">Cancel</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do treat buttons with a dismissive behavior similar to "Cancel" with the tertiary style.</p>
+      </div>
+      <div class="abtn-dodont__item">
+        <div class="abtn-panel">
+          <span class="abtn-skel"></span><span class="abtn-skel abtn-skel--sm"></span>
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Save</span>
+          <span class="abtn-btn abtn-btn--secondary abtn-btn--block">Cancel</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Avoid using secondary-style buttons for dismissive actions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Danger buttons -->
+  <section class="bdt-section" aria-labelledby="danger-heading">
+    <h2 id="danger-heading" class="bdt-section__title">Danger buttons</h2>
+    <p class="bdt-section__desc">
+      Danger buttons are commonly used for destructive actions that permanently remove data.
+    </p>
+    <p class="bdt-section__desc">Use button type to reduce risk and prevent errors.</p>
+    <ul class="bdt-list">
+      <li>Start with a <strong>secondary danger</strong> button to signal caution</li>
+      <li>Follow with a <strong>primary danger</strong> button in a confirmation step</li>
+    </ul>
+    <h3 class="bdt-subsection__title">Confirmation</h3>
+    <p class="bdt-section__desc">Provide a clear confirmation before completing a destructive action.</p>
+    <ul class="bdt-list">
+      <li>Show a confirmation dialog before the action is final</li>
+      <li>Use a primary danger button for the final action</li>
+      <li>Include clear, specific messaging about what will be removed</li>
+    </ul>
+    <p class="bdt-section__desc">Add friction to prevent accidental actions.</p>
+
+    <div class="bdt-callout">
+      To create a secondary destructive style button, use a secondary style button and set the text color to
+      <code>contentNegative</code>. For a primary destructive button, override the background color to
+      <code>backgroundNegative</code>.
+    </div>
+
+    <div class="abtn-phones" aria-hidden="true">
+      <div class="abtn-phone">
+        <div class="abtn-phone__status"><span>9:41</span><span>&#9646;&#9646;&#9646;</span></div>
+        <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="abtn-phone__title">Edit account</span></div>
+        <div class="abtn-phone__body">
+          <p class="abtn-phone__h">Account profile</p>
+          <p class="abtn-field"><span>First</span><strong>Jane</strong></p>
+          <p class="abtn-field"><span>Last name</span><strong>Laynar</strong></p>
+          <p class="abtn-field"><span>Phone number</span><strong>(273) 657-3743</strong></p>
+          <p class="abtn-field"><span>Email</span><strong>janel@uber.com</strong></p>
+          <p class="abtn-phone__h">Connected accounts</p>
+          <p class="abtn-field"><span>Eats</span></p>
+          <p class="abtn-field"><span>Drive</span></p>
+          <span class="abtn-btn abtn-btn--danger-secondary abtn-btn--block">Delete account</span>
+        </div>
+      </div>
+      <div class="abtn-phone">
+        <div class="abtn-phone__status"><span>9:41</span><span>&#9646;&#9646;&#9646;</span></div>
+        <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="abtn-phone__title">Edit account</span></div>
+        <div class="abtn-phone__body abtn-phone__body--dim">
+          <p class="abtn-phone__h">Account profile</p>
+          <p class="abtn-field"><span>First</span><strong>Jane</strong></p>
+          <p class="abtn-field"><span>Last name</span><strong>Laynar</strong></p>
+        </div>
+        <div class="abtn-dialog">
+          <span class="abtn-dialog__icon material-symbols-rounded" aria-hidden="true">warning</span>
+          <p class="abtn-dialog__title">Permanently delete your account?</p>
+          <p class="abtn-dialog__desc">This action will permanently delete your account and profile information from Uber and all your connected accounts, like Rides, Eats and Driver.</p>
+          <span class="abtn-btn abtn-btn--danger-primary abtn-btn--block">Delete account</span>
+          <span class="abtn-btn abtn-btn--tertiary abtn-btn--block">Keep account</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="abtn-dodont">
+      <div class="abtn-dodont__item">
+        <div class="abtn-panel abtn-panel--center">
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Choose from library</span>
+          <span class="abtn-btn abtn-btn--tertiary abtn-btn--block">Cancel</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Use standard buttons for actions that don't cause data loss.</p>
+      </div>
+      <div class="abtn-dodont__item">
+        <div class="abtn-panel abtn-panel--center">
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Choose from library</span>
+          <span class="abtn-btn abtn-btn--danger-tertiary abtn-btn--block">Cancel</span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use destructive actions for actions that don't cause data loss, like logging out or canceling a task.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Disabled buttons -->
+  <section class="bdt-section" aria-labelledby="disabled-heading">
+    <h2 id="disabled-heading" class="bdt-section__title">Disabled buttons</h2>
+    <p class="bdt-section__desc">Avoid disabling buttons when possible.</p>
+    <p class="bdt-section__desc">Disabled buttons can be hard to discover and do not explain what is missing.</p>
+    <ul class="bdt-list">
+      <li>Keep the button enabled and show an error when required information is missing or invalid</li>
+      <li>Provide clear guidance on how to fix the issue</li>
+    </ul>
+    <p class="bdt-section__desc">If a disabled button is required:</p>
+    <ul class="bdt-list">
+      <li>Explain why the button is disabled</li>
+      <li>Provide supporting text, an error message, or a tooltip to guide the user</li>
+    </ul>
+    <h3 class="bdt-subsection__title">Additional resources</h3>
+    <ul class="bdt-list">
+      <li><a class="abtn-link" href="#">Design patterns</a></li>
+      <li><a class="abtn-link" href="#">Disabled buttons</a></li>
+    </ul>
+
+    <div class="abtn-dodont">
+      <div class="abtn-dodont__item">
+        <div class="abtn-phone abtn-phone--inline">
+          <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">close</span><span class="abtn-phone__title">Sign up</span></div>
+          <div class="abtn-phone__body">
+            <p class="abtn-field"><span>First name</span><strong>Jane</strong></p>
+            <p class="abtn-field"><span>Company</span><strong>Uber</strong></p>
+            <p class="abtn-field abtn-field--err"><span>Phone</span><strong>(555) 123-456</strong></p>
+            <p class="abtn-err"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Phone number is invalid</p>
+            <p class="abtn-field"><span>City</span><strong>San Francisco</strong></p>
+            <span class="abtn-btn abtn-btn--primary abtn-btn--block">Next</span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Allow users to continue and show a clear error message when something is missing or incorrect, instead of disabling the button to indicate a problem.</p>
+      </div>
+      <div class="abtn-dodont__item">
+        <div class="abtn-phone abtn-phone--inline">
+          <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">close</span><span class="abtn-phone__title">Sign up</span></div>
+          <div class="abtn-phone__body">
+            <p class="abtn-field"><span>First name</span><strong>Jane</strong></p>
+            <p class="abtn-field"><span>Company</span><strong>Uber</strong></p>
+            <p class="abtn-field"><span>Phone</span><strong>(555) 123-456</strong></p>
+            <p class="abtn-field"><span>City</span><strong>San Francisco</strong></p>
+            <span class="abtn-btn abtn-btn--disabled abtn-btn--block">Next</span>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use a disabled button to indicate missing information or an error.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">Buttons respond to user input and trigger an action.</p>
+
+    <h3 class="bdt-subsection__title">Touch targets</h3>
+    <p class="bdt-section__desc">
+      Buttons use different target sizes based on the input method: tap targets and click targets. Make sure every button
+      meets the minimum target size for its input method.
+    </p>
+
+    <h3 class="bdt-subsection__title">Tap target</h3>
+    <p class="bdt-section__desc">
+      Used for touch devices such as mobile and tablet. Tap targets are <strong>48x48</strong> to support accurate touch
+      interaction. Base buttons has a minimum tap target size of 48.
+    </p>
+    <div class="abtn-targets">
+      <span class="abtn-target abtn-target--tap"><span class="abtn-btn abtn-btn--secondary abtn-btn--icon abtn-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></span>
+      <span class="abtn-target abtn-target--tap"><span class="abtn-btn abtn-btn--primary abtn-btn--icon abtn-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></span>
+      <span class="abtn-target abtn-target--tap"><span class="abtn-btn abtn-btn--secondary abtn-btn--sm">Create <span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span></span></span>
+      <span class="abtn-target abtn-target--tap"><span class="abtn-btn abtn-btn--secondary abtn-btn--sm">Edit</span></span>
+    </div>
+
+    <h3 class="bdt-subsection__title">Click target</h3>
+    <p class="bdt-section__desc">
+      Used for pointer inputs such as a mouse or stylus. Base buttons for web support <strong>28x28</strong> click target.
+    </p>
+    <div class="abtn-targets">
+      <span class="abtn-target abtn-target--click"><span class="abtn-btn abtn-btn--primary abtn-btn--icon abtn-btn--xs"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></span>
+      <span class="abtn-target abtn-target--click"><span class="abtn-btn abtn-btn--secondary abtn-btn--icon abtn-btn--xs"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></span>
+      <span class="abtn-target abtn-target--click"><span class="abtn-btn abtn-btn--secondary abtn-btn--xs">Create <span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span></span></span>
+      <span class="abtn-target abtn-target--click"><span class="abtn-btn abtn-btn--secondary abtn-btn--xs">Edit</span></span>
+    </div>
+
+    <div class="abtn-wcag">
+      <p class="abtn-wcag__title">WCAG 2.2 (Level AA)</p>
+      <p class="abtn-wcag__sub">Target size minimum</p>
+    </div>
+  </section>
+
+  <!-- Background safe -->
+  <section class="bdt-section" aria-labelledby="bg-safe-heading">
+    <h2 id="bg-safe-heading" class="bdt-section__title">Background safe</h2>
+    <p class="bdt-section__desc">
+      "Background safe" buttons sit above the page surface to create clear visual separation from the background. These
+      buttons are often called floating action buttons. Shadow is optional.
+    </p>
+
+    <div class="abtn-bgsafe">
+      <div class="abtn-bgsafe__plain">
+        <span class="abtn-btn abtn-btn--primary abtn-btn--rounded abtn-shadow">Button</span>
+        <span class="abtn-btn abtn-btn--secondary abtn-btn--rounded">Button</span>
+        <span class="abtn-btn abtn-btn--primary abtn-btn--icon abtn-btn--rounded abtn-shadow"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span>
+        <span class="abtn-btn abtn-btn--secondary abtn-btn--icon abtn-btn--rounded"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span>
+      </div>
+      <div class="abtn-bgsafe__art">
+        <span class="abtn-btn abtn-btn--primary abtn-btn--rounded abtn-shadow">Button</span>
+        <span class="abtn-btn abtn-btn--secondary abtn-btn--rounded">Button</span>
+        <span class="abtn-btn abtn-btn--primary abtn-btn--icon abtn-btn--rounded abtn-shadow"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span>
+        <span class="abtn-btn abtn-btn--secondary abtn-btn--icon abtn-btn--rounded"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- States -->
+  <section class="bdt-section" aria-labelledby="states-heading">
+    <h2 id="states-heading" class="bdt-section__title">States</h2>
+
+    <div class="abtn-states" aria-hidden="true">
+      <div class="abtn-states__row">
+        <span class="abtn-states__title">Primary</span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--primary abtn-btn--sm">Button</span><em>Enabled</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--primary abtn-btn--sm abtn-st--hover">Button</span><em>Hover</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--primary abtn-btn--sm abtn-st--pressed">Button</span><em>Pressed</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--primary abtn-btn--sm abtn-st--active">Button</span><em>Active</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--disabled abtn-btn--sm">Button</span><em>Disabled</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--primary abtn-btn--icon abtn-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">progress_activity</span></span><em>Loading</em></span>
+      </div>
+      <div class="abtn-states__row">
+        <span class="abtn-states__title">Secondary</span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--secondary abtn-btn--sm">Button</span><em>Enabled</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--secondary abtn-btn--sm abtn-st--hover">Button</span><em>Hover</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--secondary abtn-btn--sm abtn-st--pressed">Button</span><em>Pressed</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--primary abtn-btn--sm abtn-st--active">Button</span><em>Active</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--disabled abtn-btn--sm">Button</span><em>Disabled</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--secondary abtn-btn--icon abtn-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">progress_activity</span></span><em>Loading</em></span>
+      </div>
+      <div class="abtn-states__row">
+        <span class="abtn-states__title">Tertiary</span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--tertiary abtn-btn--sm">Button</span><em>Enabled</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--tertiary abtn-btn--sm abtn-st--hover">Button</span><em>Hover</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--tertiary abtn-btn--sm abtn-st--pressed">Button</span><em>Pressed</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--outline abtn-btn--sm">Button</span><em>Active</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--disabled-tertiary abtn-btn--sm">Button</span><em>Disabled</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--tertiary abtn-btn--icon abtn-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">progress_activity</span></span><em>Loading</em></span>
+      </div>
+      <div class="abtn-states__row">
+        <span class="abtn-states__title">Outline</span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--outline abtn-btn--sm">Button</span><em>Enabled</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--outline abtn-btn--sm abtn-st--hover">Button</span><em>Hover</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--outline abtn-btn--sm abtn-st--pressed">Button</span><em>Pressed</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--outline abtn-btn--sm abtn-st--active">Button</span><em>Active</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--disabled-tertiary abtn-btn--sm">Button</span><em>Disabled</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--outline abtn-btn--icon abtn-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">progress_activity</span></span><em>Loading</em></span>
+      </div>
+      <div class="abtn-states__row abtn-states__row--brand">
+        <span class="abtn-states__title">OnBrand</span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--onbrand abtn-btn--sm">Button</span><em>Enabled</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--onbrand abtn-btn--sm abtn-st--hover">Button</span><em>Hover</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--onbrand abtn-btn--sm abtn-st--pressed">Button</span><em>Pressed</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--onbrand abtn-btn--sm abtn-st--active">Button</span><em>Active</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--onbrand-disabled abtn-btn--sm">Button</span><em>Disabled</em></span>
+        <span class="abtn-states__cell"><span class="abtn-btn abtn-btn--onbrand abtn-btn--icon abtn-btn--sm"><span class="material-symbols-rounded" aria-hidden="true">progress_activity</span></span><em>Loading</em></span>
+      </div>
+    </div>
+
+    <p class="bdt-section__desc"><a class="abtn-link" href="#">View Button states details</a></p>
+  </section>
+
+  <!-- Width variants -->
+  <section class="bdt-section" aria-labelledby="width-heading">
+    <h2 id="width-heading" class="bdt-section__title">Width variants</h2>
+    <p class="bdt-section__desc">
+      There are two button versions: <strong>Fill</strong> or <strong>Hug content</strong>. Fill buttons span the container,
+      while hug content adapts to the text length. Both support leading and trailing icons, with slight variations in icon
+      behavior.
+    </p>
+
+    <div class="abtn-width-demo">
+      <div class="abtn-width-demo__item">
+        <span class="abtn-btn abtn-btn--primary abtn-btn--block">Choose Black</span>
+        <p class="abtn-mono-cap"><strong>Fill</strong><br />span the container</p>
+      </div>
+      <div class="abtn-width-demo__item abtn-width-demo__item--hug">
+        <span class="abtn-btn abtn-btn--secondary abtn-btn--rounded">Switch</span>
+        <p class="abtn-mono-cap"><strong>Hug</strong><br />hug content</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Fill - Button with label</h3>
+    <p class="bdt-section__desc">
+      The button width matches its container, filling all available space while centering the label and icon.
+    </p>
+    <ul class="bdt-list">
+      <li>The label and leading artwork stay centered within the button.</li>
+      <li>The trailing artwork is fixed to the right edge of the container and does not affect the centered alignment of the label and leading artwork.</li>
+    </ul>
+
+    <div class="abtn-fill-rows" aria-hidden="true">
+      <div class="abtn-fill-row"><span class="abtn-fill-row__size">Large</span><span class="abtn-btn abtn-btn--outline-purple abtn-btn--block abtn-btn--lg abtn-btn--fill"><span class="abtn-fill__center"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">settings</span>Label</span><span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span></span></div>
+      <div class="abtn-fill-row"><span class="abtn-fill-row__size">Medium</span><span class="abtn-btn abtn-btn--outline-purple abtn-btn--block abtn-btn--md abtn-btn--fill"><span class="abtn-fill__center"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">settings</span>Label</span><span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span></span></div>
+      <div class="abtn-fill-row"><span class="abtn-fill-row__size">Small</span><span class="abtn-btn abtn-btn--outline-purple abtn-btn--block abtn-btn--sm abtn-btn--fill"><span class="abtn-fill__center"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">settings</span>Label</span><span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span></span></div>
+      <div class="abtn-fill-row"><span class="abtn-fill-row__size">XSmall</span><span class="abtn-btn abtn-btn--outline-purple abtn-btn--block abtn-btn--xs abtn-btn--fill"><span class="abtn-fill__center"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">settings</span>Label</span><span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span></span></div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Auto - Button with label</h3>
+    <p class="bdt-section__desc">
+      The button width automatically adjusts to its content so the container hugs the label and/or icon.
+    </p>
+
+    <div class="abtn-fill-rows" aria-hidden="true">
+      <div class="abtn-fill-row"><span class="abtn-fill-row__size">Large</span><span class="abtn-btn abtn-btn--outline-purple abtn-btn--lg"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">settings</span>Label<span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span></span></div>
+      <div class="abtn-fill-row"><span class="abtn-fill-row__size">Medium</span><span class="abtn-btn abtn-btn--outline-purple abtn-btn--md"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">settings</span>Label<span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span></span></div>
+      <div class="abtn-fill-row"><span class="abtn-fill-row__size">Small</span><span class="abtn-btn abtn-btn--outline-purple abtn-btn--sm"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">settings</span>Label<span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span></span></div>
+      <div class="abtn-fill-row"><span class="abtn-fill-row__size">XSmall</span><span class="abtn-btn abtn-btn--outline-purple abtn-btn--xs"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">settings</span>Label<span class="abtn-ic abtn-ic--caret material-symbols-rounded" aria-hidden="true">expand_more</span></span></div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+
+    <div class="abtn-wrap">
+      <div class="abtn-wrap__demos">
+        <div class="abtn-wrap__demo">
+          <div class="abtn-dim abtn-dim--accent"><span class="abtn-dim__line"></span><span class="abtn-dim__label">Button stretches to fill container width</span><span class="abtn-dim__line"></span></div>
+          <div class="abtn-wrap__inner">
+            <span class="abtn-wrap__sidelabel">Button height will grow with label</span>
+            <span class="abtn-btn abtn-btn--primary abtn-btn--block abtn-btn--wrap">A button label that is longer and wraps to the next line</span>
+          </div>
+          <p class="abtn-wrap__cap abtn-wrap__cap--accent">Label will wrap to the next line</p>
+        </div>
+        <div class="abtn-wrap__demo">
+          <div class="abtn-dim abtn-dim--accent"><span class="abtn-dim__line"></span><span class="abtn-dim__label">Button stretches to fill container width</span><span class="abtn-dim__line"></span></div>
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block abtn-btn--truncate">Truncation is option too if…</span>
+          <p class="abtn-wrap__cap abtn-wrap__cap--accent">Label can truncate after a number of lines set</p>
+        </div>
+      </div>
+      <div class="abtn-wrap__copy">
+        <h3 class="bdt-subsection__title">Fixed width buttons</h3>
+        <p class="bdt-section__desc">
+          Fixed-width buttons are configured to wrap to the following line by default, but they can be set to truncate to any
+          number of lines if desired.
+        </p>
+      </div>
+    </div>
+
+    <div class="abtn-wrap">
+      <div class="abtn-wrap__demos">
+        <div class="abtn-wrap__demo">
+          <div class="abtn-dim abtn-dim--accent"><span class="abtn-dim__line"></span><span class="abtn-dim__label">container width</span><span class="abtn-dim__line"></span></div>
+          <span class="abtn-btn abtn-btn--secondary abtn-btn--rounded abtn-btn--truncate abtn-btn--auto-grow">A longer button label will keep going until…</span>
+          <p class="abtn-wrap__cap abtn-wrap__cap--accent">Width will grow with the label and truncate at the end of the container</p>
+        </div>
+      </div>
+      <div class="abtn-wrap__copy">
+        <h3 class="bdt-subsection__title">Huge contents button</h3>
+        <p class="bdt-section__desc">
+          Pill buttons hug the content inside them (intrinsic width). A pill button will keep growing with the length of the
+          label until it reaches the edge of its layout. Beyond that, the button will start to truncate.
+        </p>
+        <p class="bdt-section__desc">
+          Buttons with longer labels set to intrinsic width have the potential to take over the layout, so it's essential to
+          keep labels concise.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <p class="bdt-section__desc">For fixed-width buttons, follow these breakpoint guidelines.</p>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="bdt-section__desc">The button scales up in width until the screen reaches 600 px wide.</p>
+    <div class="abtn-phones" aria-hidden="true">
+      <div class="abtn-phone abtn-phone--bp">
+        <span class="abtn-bp-pill abtn-bp-pill--accent">575</span>
+        <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+        <div class="abtn-phone__body">
+          <p class="abtn-phone__display">About us</p>
+          <p class="abtn-phone__h2">We ignite opportunity by setting the world in motion</p>
+          <span class="abtn-skel-line abtn-skel-line--full"></span>
+          <span class="abtn-skel-line abtn-skel-line--full"></span>
+          <span class="abtn-skel-line abtn-skel-line--full"></span>
+          <span class="abtn-skel-line"></span>
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Accept</span>
+        </div>
+      </div>
+      <div class="abtn-phone abtn-phone--bp">
+        <span class="abtn-bp-pill abtn-bp-pill--accent">up to 600</span>
+        <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+        <div class="abtn-phone__body">
+          <p class="abtn-phone__display">About us</p>
+          <p class="abtn-phone__h2">We ignite opportunity by setting the world in motion</p>
+          <span class="abtn-skel-line abtn-skel-line--full"></span>
+          <span class="abtn-skel-line abtn-skel-line--full"></span>
+          <span class="abtn-skel-line"></span>
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Accept</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <p class="bdt-section__desc">
+      For screens wider than 600 px the Button will be in its original size and aligned to the leading side of the content.
+    </p>
+    <div class="abtn-wide" aria-hidden="true">
+      <span class="abtn-bp-pill abtn-bp-pill--accent">688 and wider</span>
+      <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+      <p class="abtn-phone__display">About us</p>
+      <p class="abtn-phone__h2">We ignite opportunity by setting the world in motion</p>
+      <span class="abtn-skel-line abtn-skel-line--full"></span>
+      <span class="abtn-skel-line abtn-skel-line--full"></span>
+      <span class="abtn-skel-line"></span>
+      <span class="abtn-btn abtn-btn--primary">Accept</span>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div class="abtn-ex-grid" aria-hidden="true">
+      <figure class="abtn-ex">
+        <div class="abtn-card">
+          <p class="abtn-card__title">Your ride, ready when you land</p>
+          <p class="abtn-card__row"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">directions_car</span> Driver is ready when your flight lands, even if it's delayed</p>
+          <p class="abtn-card__row"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">timer</span> 60 minutes of wait time after you land</p>
+          <p class="abtn-card__row"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">calendar_today</span> Book your ride up to 30 days in advance so you know you're set once you land</p>
+          <span class="abtn-btn abtn-btn--primary abtn-btn--block">Let's go</span>
+        </div>
+        <figcaption class="abtn-ex__cap">Flights</figcaption>
+      </figure>
+      <figure class="abtn-ex">
+        <div class="abtn-card abtn-card--map">
+          <div class="abtn-map"></div>
+          <div class="abtn-card__sheet">
+            <p class="abtn-card__title abtn-card__title--sm">Confirm your pickup spot</p>
+            <p class="abtn-card__row"><span>Near 1234 Austin Avenue</span><span class="abtn-btn abtn-btn--secondary abtn-btn--xs abtn-btn--rounded">Search</span></p>
+            <span class="abtn-btn abtn-btn--primary abtn-btn--block">Save</span>
+          </div>
+        </div>
+        <figcaption class="abtn-ex__cap">Pickup refinement</figcaption>
+      </figure>
+    </div>
+
+    <div class="abtn-ex-grid" aria-hidden="true">
+      <figure class="abtn-ex">
+        <div class="abtn-phone abtn-phone--inline">
+          <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">close</span></div>
+          <div class="abtn-phone__body abtn-phone__body--center">
+            <span class="abtn-avatar abtn-avatar--lg"></span>
+            <p class="abtn-phone__h2">How was Alex's delivery?</p>
+            <p class="abtn-card__sub">Your feedback helps improve the delivery experience.</p>
+            <p class="abtn-thumbs"><span class="abtn-btn abtn-btn--secondary abtn-btn--icon abtn-btn--rounded"><span class="material-symbols-rounded" aria-hidden="true">thumb_down</span></span><span class="abtn-btn abtn-btn--primary abtn-btn--icon abtn-btn--rounded"><span class="material-symbols-rounded" aria-hidden="true">thumb_up</span></span></p>
+            <p class="abtn-card__sub"><strong>Say thanks with a tip</strong><br />Your order was $22.39</p>
+            <p class="abtn-tip-row"><span class="abtn-tip">10%<br />$2.40</span><span class="abtn-tip">15%<br />$3.15</span><span class="abtn-tip">20%<br />$4.20</span><span class="abtn-btn abtn-btn--secondary abtn-btn--sm">Edit</span></p>
+            <span class="abtn-btn abtn-btn--primary abtn-btn--block">Submit &amp; continue</span>
+          </div>
+        </div>
+        <figcaption class="abtn-ex__cap">Courier (no selection)</figcaption>
+      </figure>
+      <figure class="abtn-ex">
+        <div class="abtn-phone abtn-phone--inline">
+          <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">close</span></div>
+          <div class="abtn-phone__body abtn-phone__body--center">
+            <p class="abtn-phone__h2">How was Alex's delivery?</p>
+            <p class="abtn-card__sub">Sorry to hear that. What happened?</p>
+            <p class="abtn-thumbs"><span class="abtn-btn abtn-btn--secondary abtn-btn--icon abtn-btn--rounded"><span class="material-symbols-rounded" aria-hidden="true">thumb_down</span></span><span class="abtn-btn abtn-btn--primary abtn-btn--icon abtn-btn--rounded"><span class="material-symbols-rounded" aria-hidden="true">thumb_up</span></span></p>
+            <p class="abtn-chips"><span class="abtn-chip">Missed instructions</span><span class="abtn-chip">Unprofessional</span><span class="abtn-chip">Poor communication</span><span class="abtn-chip">Items damaged</span><span class="abtn-chip">Wrong vehicle</span><span class="abtn-chip">Didn't match photo</span></p>
+            <p class="abtn-card__sub"><strong>Say thanks with a tip</strong><br />Your order was $22.39</p>
+            <p class="abtn-tip-row"><span class="abtn-tip">10%<br />$2.40</span><span class="abtn-tip">15%<br />$3.15</span><span class="abtn-tip">20%<br />$4.20</span><span class="abtn-btn abtn-btn--secondary abtn-btn--sm">Edit</span></p>
+            <span class="abtn-btn abtn-btn--primary abtn-btn--block">Submit</span>
+          </div>
+        </div>
+        <figcaption class="abtn-ex__cap">Courier (thumbs down)</figcaption>
+      </figure>
+    </div>
+
+    <div class="abtn-ex-grid" aria-hidden="true">
+      <figure class="abtn-ex">
+        <div class="abtn-phone abtn-phone--inline">
+          <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="abtn-phone__title">Review delivery</span></div>
+          <div class="abtn-phone__body">
+            <p class="abtn-seg"><span class="abtn-seg__on">I'm sending</span><span class="abtn-seg__off">I'm receiving</span></p>
+            <p class="abtn-phone__h">Pickup</p>
+            <p class="abtn-field"><span>1234 Austin Avenue</span></p>
+            <p class="abtn-field"><span>Matt Reynolds</span><strong>909-867-5309</strong></p>
+            <p class="abtn-phone__h">Dropoff</p>
+            <p class="abtn-field"><span>1234 Chicago Circle</span></p>
+            <p class="abtn-field"><span>Require PIN upon delivery</span></p>
+            <span class="abtn-btn abtn-btn--primary abtn-btn--block">Confirm order • $12.25</span>
+          </div>
+        </div>
+        <figcaption class="abtn-ex__cap">Order</figcaption>
+      </figure>
+      <figure class="abtn-ex">
+        <div class="abtn-phone abtn-phone--inline">
+          <div class="abtn-phone__bar"><span class="abtn-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span></div>
+          <div class="abtn-phone__art"></div>
+          <div class="abtn-phone__body">
+            <p class="abtn-phone__h2">Your ride, ready when you land</p>
+            <p class="abtn-card__row"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">timer</span> Choose your exact pickup time up to 30 days in advance</p>
+            <p class="abtn-card__row"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">hourglass_empty</span> Extra wait time included to meet your ride</p>
+            <p class="abtn-card__row"><span class="abtn-ic material-symbols-rounded" aria-hidden="true">close</span> Cancel at no charge up to 60 minutes in advance</p>
+            <span class="abtn-btn abtn-btn--primary abtn-btn--block">Reserve a ride</span>
+          </div>
+        </div>
+        <figcaption class="abtn-ex__cap">Reserve</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div class="abtn-ex-grid abtn-ex-grid--wide" aria-hidden="true">
+      <figure class="abtn-ex">
+        <div class="abtn-dash">
+          <div class="abtn-dash__top"><span class="abtn-dash__brand">Uber for Business</span><span class="abtn-avatar abtn-avatar--xs"></span></div>
+          <div class="abtn-dash__body">
+            <div class="abtn-dash__nav"><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="abtn-dash__main">
+              <p class="abtn-tabbar"><span class="abtn-tab-on">All</span><span>Rides</span><span>Uber Eats</span><span>Delivery</span></p>
+              <div class="abtn-promo-grid"><span class="abtn-promo"></span><span class="abtn-promo"></span><span class="abtn-promo"></span><span class="abtn-promo"></span></div>
+              <span class="abtn-btn abtn-btn--secondary abtn-btn--sm">Show more</span>
+            </div>
+          </div>
+          <p class="abtn-dash__footer"><span class="abtn-btn abtn-btn--primary">Explore Uber for Business</span></p>
+        </div>
+        <figcaption class="abtn-ex__cap">Uber for Business</figcaption>
+      </figure>
+      <figure class="abtn-ex">
+        <div class="abtn-card abtn-card--map">
+          <div class="abtn-map"></div>
+          <div class="abtn-promo-modal">
+            <div class="abtn-promo-modal__art"></div>
+            <p class="abtn-card__title abtn-card__title--sm">Save 20% on your next grocery order</p>
+            <p class="abtn-code">SUEATSUDEC <span class="abtn-btn abtn-btn--secondary abtn-btn--xs">Copy code</span></p>
+            <p class="abtn-card__sub">Enjoy savings on food delivery from top restaurants near you.</p>
+            <p class="abtn-modal-actions"><span class="abtn-btn abtn-btn--tertiary abtn-btn--sm">No thanks</span><span class="abtn-btn abtn-btn--primary abtn-btn--sm">Offer details</span></p>
+          </div>
+        </div>
+        <figcaption class="abtn-ex__cap">Promotions</figcaption>
+      </figure>
+    </div>
+
+    <div class="abtn-ex-grid abtn-ex-grid--wide" aria-hidden="true">
+      <figure class="abtn-ex">
+        <div class="abtn-dash">
+          <div class="abtn-dash__top"><span class="abtn-dash__brand">Gus's Community Market</span><span class="abtn-btn abtn-btn--primary abtn-btn--sm">Place order</span></div>
+          <div class="abtn-dash__cols">
+            <div class="abtn-dash__col">
+              <p class="abtn-phone__h">Delivery details</p>
+              <span class="abtn-skel-line abtn-skel-line--full"></span>
+              <p class="abtn-phone__h">Delivery estimate</p>
+              <p class="abtn-field"><span>Standard</span><strong>20–30 min</strong></p>
+            </div>
+            <div class="abtn-dash__col">
+              <p class="abtn-phone__h">Order total</p>
+              <p class="abtn-field"><span>Subtotal</span><strong>$25.35</strong></p>
+              <p class="abtn-field"><span>Delivery fee</span><strong>$3.50</strong></p>
+              <p class="abtn-field"><span>Total</span><strong>$29.85</strong></p>
+            </div>
+          </div>
+        </div>
+        <figcaption class="abtn-ex__cap">Uber Eats</figcaption>
+      </figure>
+      <figure class="abtn-ex">
+        <div class="abtn-dash">
+          <div class="abtn-dash__top"><span class="abtn-dash__brand">Uber Freight</span></div>
+          <div class="abtn-dash__body">
+            <div class="abtn-dash__nav"><span></span><span></span><span></span></div>
+            <div class="abtn-dash__main">
+              <p class="abtn-phone__h2">Your carrier performance score is <span class="abtn-accent-text">Average</span></p>
+              <p class="abtn-tabbar"><span class="abtn-tab-on">Reliability</span><span>Tracking</span><span>Volume</span></p>
+              <span class="abtn-btn abtn-btn--secondary abtn-btn--sm">Email performance report</span>
+              <div class="abtn-stat-grid"><span class="abtn-stat">7%<small>Cancellation score</small></span><span class="abtn-stat">100%<small>On-time pickups</small></span><span class="abtn-stat">98%<small>On-time deliveries</small></span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="abtn-ex__cap">Uber Freight</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="abtn-related">
+      <a class="abtn-related__item" routerLink="/bdl/document/action/button-dock">Button dock</a>
+      <a class="abtn-related__item" routerLink="/bdl/document/action/button-group">Button group</a>
+      <a class="abtn-related__item" routerLink="/bdl/document/action/sliding-button">Sliding button</a>
+      <a class="abtn-related__item" routerLink="/bdl/document/action/timed-button">Timed button</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/product-inclusion/text-resizing">&#8592; Text resizing</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/action/button-dock">Button dock &#8594;</a>
+  </nav>
+
+</article>

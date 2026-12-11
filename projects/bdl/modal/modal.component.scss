@@ -1,0 +1,149 @@
+// Root: fixed overlay, visible only when open for pointer events
+.bdl-modal__root {
+  bottom: 0;
+  left: 0;
+  overflow: auto;
+  pointer-events: none;
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: var(--bdl-z-modal, 2000);
+
+  &--open {
+    pointer-events: auto;
+  }
+}
+
+// Container: backdrop + centering flex
+.bdl-modal__container {
+  align-items: center;
+  background-color: rgba(12 12 12 / 91%);
+  backdrop-filter: blur(2px); /* Desfoca o que está por trás */
+  display: flex;
+  justify-content: center;
+  min-height: 100%;
+  opacity: 0;
+  pointer-events: auto;
+  user-select: none;
+  width: 100%;
+
+  &--open {
+    opacity: 1;
+  }
+
+  &--animate {
+    transition: opacity var(--bdl-timing-400, 400ms) var(--bdl-ease-out, cubic-bezier(0.2, 0.8, 0.4, 1));
+  }
+}
+
+// Dialog box
+.bdl-modal__dialog {
+  background-color: var(--bdl-background-primary);
+  /* No dark o fundo do dialog é igual ao da página; a borda clara o separa. */
+  border: 1px solid var(--bdl-mono-500);
+  border-radius: var(--bdl-radius-500, 16px);
+  box-sizing: border-box;
+  margin: var(--bdl-sizing-scale600);
+  max-width: 100%;
+  opacity: 0;
+  pointer-events: none;
+  position: relative;
+  transform: translateY(20px);
+  user-select: text;
+  width: 500px;
+
+  &--open {
+    opacity: 1;
+    pointer-events: all;
+    transform: translateY(0);
+  }
+
+  &--animate {
+    transition:
+      opacity var(--bdl-timing-400, 400ms) var(--bdl-ease-out, cubic-bezier(0.2, 0.8, 0.4, 1)),
+      transform var(--bdl-timing-400, 400ms) var(--bdl-ease-out, cubic-bezier(0.2, 0.8, 0.4, 1));
+  }
+
+  &--size-full {
+    align-self: stretch;
+    width: 100%;
+  }
+
+  &--size-auto {
+    width: auto;
+  }
+
+  &:focus {
+    outline: none;
+  }
+}
+
+// Close button
+.bdl-modal__close {
+  align-items: center;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--bdl-content-primary);
+  cursor: pointer;
+  display: flex;
+  height: var(--bdl-sizing-scale800);
+  justify-content: center;
+  outline: 0;
+  padding: 0;
+  position: absolute;
+  right: var(--bdl-sizing-scale500);
+  top: var(--bdl-sizing-scale500);
+  transition:
+    color var(--bdl-timing-200, 200ms),
+    border-color var(--bdl-timing-200, 200ms);
+  width: var(--bdl-sizing-scale800);
+
+  // O <path> do X não tem `fill`: sem isto ele sai preto e some no tema escuro.
+  svg {
+    fill: currentColor;
+  }
+
+  &:hover {
+    color: var(--bdl-content-primary);
+  }
+
+  &:focus-visible {
+    border-color: var(--bdl-border-accent);
+    outline: 3px solid var(--bdl-border-accent);
+  }
+}
+
+// ── Sub-components ────────────────────────────────────────────────────────────
+
+.bdl-modal-header {
+  color: var(--bdl-content-primary);
+  font: var(--bdl-font-HeadingXSmall);
+  margin-bottom: var(--bdl-sizing-scale600);
+  margin-left: var(--bdl-sizing-scale800);
+  margin-right: var(--bdl-sizing-scale900);
+  margin-top: var(--bdl-sizing-scale900);
+}
+
+.bdl-modal-body {
+  color: var(--bdl-content-secondary);
+  font: var(--bdl-font-ParagraphSmall);
+  margin-bottom: var(--bdl-sizing-scale700);
+  margin-left: var(--bdl-sizing-scale800);
+  margin-right: var(--bdl-sizing-scale800);
+  margin-top: var(--bdl-sizing-scale600);
+}
+
+.bdl-modal-footer {
+  font: var(--bdl-font-ParagraphSmall);
+  margin-bottom: 0;
+  margin-left: var(--bdl-sizing-scale800);
+  margin-right: var(--bdl-sizing-scale800);
+  margin-top: var(--bdl-sizing-scale700);
+  padding-bottom: var(--bdl-sizing-scale500);
+  padding-top: var(--bdl-sizing-scale500);
+  text-align: right;
+
+  > * + * {
+    margin-left: var(--bdl-sizing-scale200);
+  }
+}

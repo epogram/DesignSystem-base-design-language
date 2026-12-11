@@ -1,0 +1,1104 @@
+<article class="bdt-page sht">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Surfaces</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Sheet</h1>
+      <span class="bdt-badge">Partially stable</span>
+    </div>
+    <p class="bdt-lead">
+      Sheets allow users to interact with two surfaces simultaneously. In Uber apps, sheets are
+      often used to display related information, like location results, on top of a map.
+    </p>
+  </header>
+
+  <!-- Hero — Choose a ride sheet over a dark map -->
+  <div
+    class="sht-hero"
+    aria-hidden="true">
+    <span class="sht-hero__map"></span>
+    <div class="sht-sheet sht-sheet--hero">
+      <span class="sht-grabber"></span>
+      <p class="sht-sheet__title">Choose a ride</p>
+      <div class="sht-ride">
+        <span class="sht-thumb"></span
+        ><span class="sht-grow"
+          ><strong>UberX</strong> &#128100;4+<br /><span class="sht-muted">1 min away</span></span
+        ><b>$9.57</b>
+      </div>
+      <div class="sht-ride">
+        <span class="sht-thumb"></span
+        ><span class="sht-grow"
+          ><strong>UberXL</strong><br /><span class="sht-muted">5 min away</span></span
+        ><b>$11.46</b>
+      </div>
+      <div class="sht-ride">
+        <span class="sht-thumb"></span
+        ><span class="sht-grow"
+          ><strong>Comfort</strong><br /><span class="sht-muted">9 min away</span></span
+        ><b>$11.46</b>
+      </div>
+      <span class="sht-btn sht-btn--dark">Choose UberX</span>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Voice header, panel, bottom sheet, drawer</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="sht-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- ── Principles ──────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="principles-heading">
+    <h2
+      id="principles-heading"
+      class="bdt-section__title">
+      Principles
+    </h2>
+    <h3 class="bdt-subsection__title">Complementary</h3>
+    <p class="bdt-section__desc">
+      Sheets complement and modify the content behind them, allowing users to interact with two
+      related surfaces simultaneously.
+    </p>
+    <h3 class="bdt-subsection__title">Responsive</h3>
+    <p class="bdt-section__desc">
+      Sheets respond to the size of the screen they inhabit, adjusting accordingly to fit their
+      environment.
+    </p>
+    <h3 class="bdt-subsection__title">Navigable</h3>
+    <p class="bdt-section__desc">
+      The sheet header's actions allow users to navigate a flow accurately and efficiently.
+    </p>
+  </section>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      A sheet consists of two sections: a sheet header and a content container below.
+    </p>
+    <p class="bdt-section__desc">
+      The sheet header can include a title, a description, two buttons, and a progress bar. You can
+      choose to display or hide any of these elements, but we suggest that you include a title. For
+      sheets that expand and collapse, a grabber indicator will show. In narrow viewports, the
+      grabber lives at the top of the sheet, and in wide viewports, the grabber indicator lives on
+      the side of the sheet.
+    </p>
+    <p class="bdt-section__desc">The content container can contain any type of content.</p>
+    <p class="bdt-section__desc">
+      It's common for sheets to be paired with a button dock component at the bottom.
+    </p>
+
+    <div class="sht-figure sht-anatomy">
+      <div
+        class="sht-phone"
+        aria-hidden="true">
+        <span class="sht-anno-strip"></span>
+        <div class="sht-sheet">
+          <span class="sht-grabwrap"
+            ><span class="sht-grabber"></span><i class="sht-num">1</i></span
+          >
+          <div class="sht-sheet__head">
+            <span class="sht-iconbtn sht-numhost"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >arrow_back</span
+              ><i class="sht-num sht-num--tl">5</i></span
+            >
+            <span class="sht-sheet__titles"
+              ><strong class="sht-numhost">Title<i class="sht-num sht-num--tr">2</i></strong
+              ><span class="sht-muted sht-numhost"
+                >Description<i class="sht-num sht-num--tr">3</i></span
+              ></span
+            >
+            <span class="sht-iconbtn sht-numhost"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ><i class="sht-num sht-num--tr">6</i></span
+            >
+          </div>
+          <span class="sht-progress sht-numhost"><i class="sht-num sht-num--tr">4</i></span>
+          <div class="sht-body">
+            <span class="sht-skel sht-skel--70"></span><span class="sht-skel"></span
+            ><span class="sht-skel sht-skel--50"></span>
+            <span class="sht-pill"></span>
+            <span class="sht-block"></span>
+          </div>
+        </div>
+      </div>
+      <ul class="sht-legend">
+        <li><b>Sheet header</b> (Required)</li>
+        <li><b>Content</b> (Required)</li>
+      </ul>
+    </div>
+
+    <h4 class="sht-h4">Anatomy narrow breakpoints</h4>
+    <ol class="sht-numlist">
+      <li><strong>Grabber indicator</strong> (required for sheets that are expandable)</li>
+      <li><strong>Title</strong> (recommended)</li>
+      <li><strong>Description</strong> (optional)</li>
+      <li><strong>Progress bar</strong> or <strong>border</strong> (optional)</li>
+      <li><strong>Leading action</strong> (optional)</li>
+      <li><strong>Trailing action</strong> (optional)</li>
+    </ol>
+
+    <h4 class="sht-h4">Anatomy wide breakpoints <span class="sht-na">(Not yet supported)</span></h4>
+    <ol class="sht-numlist">
+      <li><strong>Grabber indicator</strong> (required for sheets that are expandable)</li>
+      <li><strong>Title</strong> (recommended)</li>
+      <li><strong>Description</strong> (optional)</li>
+      <li><strong>Progress bar</strong> or <strong>border</strong> (optional)</li>
+      <li><strong>Leading action</strong> (optional)</li>
+      <li><strong>Trailing action</strong> (optional)</li>
+    </ol>
+    <div
+      class="sht-figure"
+      aria-hidden="true">
+      <div class="sht-wide sht-wide--overlap">
+        <div class="sht-wide__main">
+          <span class="sht-skel sht-skel--50"></span><span class="sht-block"></span
+          ><span class="sht-skel"></span><span class="sht-skel sht-skel--70"></span>
+        </div>
+        <div class="sht-wide__side sht-wide__side--over sht-wide__side--anatomy">
+          <span class="sht-sidegrab"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >chevron_right</span
+            ><i class="sht-num">1</i></span
+          >
+          <div class="sht-sheet__head">
+            <span class="sht-iconbtn sht-numhost"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >arrow_back</span
+              ><i class="sht-num sht-num--tl">5</i></span
+            >
+            <span class="sht-sheet__titles"
+              ><strong class="sht-numhost">Title<i class="sht-num sht-num--tr">2</i></strong
+              ><span class="sht-muted sht-numhost"
+                >Description<i class="sht-num sht-num--tr">3</i></span
+              ></span
+            >
+            <span class="sht-iconbtn sht-numhost"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ><i class="sht-num sht-num--tr">6</i></span
+            >
+          </div>
+          <span class="sht-progress sht-numhost"><i class="sht-num sht-num--tr">4</i></span>
+          <span class="sht-skel"></span><span class="sht-skel sht-skel--70"></span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Progress bar variants</h3>
+    <p class="bdt-section__desc">
+      The sheet header's progress bar can support determinate progress or indeterminate progress
+      variants. If no progress bar is on, a border is displayed.
+    </p>
+    <div class="sht-variants">
+      <figure class="sht-variant">
+        <div class="sht-sheet sht-sheet--mini">
+          <span class="sht-grabber"></span><span class="sht-sheet__title">60% complete</span
+          ><span class="sht-progress sht-progress--60"></span>
+        </div>
+        <figcaption>Definite progress</figcaption>
+      </figure>
+      <figure class="sht-variant">
+        <div class="sht-sheet sht-sheet--mini">
+          <span class="sht-grabber"></span><span class="sht-sheet__title">Finding your ride</span
+          ><span class="sht-progress sht-progress--indeterminate"></span>
+        </div>
+        <figcaption>Indefinite progress</figcaption>
+      </figure>
+      <figure class="sht-variant">
+        <div class="sht-sheet sht-sheet--mini sht-sheet--border">
+          <span class="sht-grabber"></span><span class="sht-sheet__title">Hi, Sam</span>
+        </div>
+        <figcaption>Border</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── Usage ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use a sheet when <strong>two related surfaces</strong> need to be explored simultaneously.
+      Sheets provide users with a way to view or modify details related to the surface behind them.
+      The main content is usually placed in the background, with secondary content in the
+      foreground. However, there may be cases where this is reversed.
+    </p>
+    <p class="bdt-section__desc">Use a sheet to:</p>
+    <ul class="bdt-list">
+      <li><strong>Expand and collapse</strong> content to reference two surfaces.</li>
+      <li><strong>Navigate</strong> through multiple steps via the sheet header.</li>
+      <li>Display a <strong>high content volume</strong> with scrolling.</li>
+      <li>Support robust content likely to <strong>launch other dialogs</strong>.</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <ul class="bdt-list">
+      <li>
+        <strong>Filters or settings:</strong> Displaying a list of actions in a sheet that affect
+        the screen's main content (Eats).
+      </li>
+      <li>
+        <strong>Quick editing detail views:</strong> Modify a detail view in a sheet with a list of
+        records as the main view. (Restaurant orders).
+      </li>
+      <li>
+        <strong>Showing location details</strong> in a sheet with the <strong>map</strong> view as
+        the main surface (Rides, U4B).
+      </li>
+      <li><strong>Configurations or tasks</strong></li>
+    </ul>
+    <p class="bdt-section__desc">
+      See also,
+      <a
+        class="sht-link"
+        href="#"
+        >Dialog versus sheet?</a
+      >
+    </p>
+
+    <h3 class="bdt-subsection__title">Best practices</h3>
+    <h4 class="sht-h4">Use a title</h4>
+    <p class="bdt-section__desc">
+      Do use a title on a sheet, as it's essential for orienting all users, especially those with
+      disabilities. Our interviews with blind and low-vision users of the Rides and Eats app
+      confirmed this, and it meets WCAG accessibility criteria [2.4.2]
+      <a
+        class="sht-link"
+        href="#"
+        >Page titled</a
+      >.
+    </p>
+    <div class="sht-dodont">
+      <div class="sht-dodont__item">
+        <p class="sht-dodont__tag sht-dodont__tag--do">&#10003; Do</p>
+        <div
+          class="sht-sheet sht-sheet--mini"
+          aria-hidden="true">
+          <span class="sht-grabber"></span
+          ><span class="sht-sheet__title">Nourish Cafe (Hyde St)</span
+          ><span class="sht-skel sht-skel--70"></span>
+        </div>
+        <p class="bdt-section__desc">Do use a title to set the context.</p>
+      </div>
+      <div class="sht-dodont__item">
+        <p class="sht-dodont__tag sht-dodont__tag--dont">&#10005; Don't</p>
+        <div
+          class="sht-sheet sht-sheet--mini"
+          aria-hidden="true">
+          <span class="sht-grabber"></span><span class="sht-skel sht-skel--70"></span>
+        </div>
+        <p class="bdt-section__desc">Don't leave off title because it can disorient users.</p>
+      </div>
+    </div>
+
+    <h4 class="sht-h4">Dismiss "X" on the right</h4>
+    <p class="bdt-section__desc">
+      For sheets that require a dismiss action, position a dismissive "X" button on the right as the
+      trailing action in the sheet header so that users can quickly and consistently close them.
+    </p>
+  </section>
+
+  <!-- ── Behavior ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      Sheets slide in from the edge of the viewport and either overlap or push content over. They
+      are anchored to the viewport edges and can expand, collapse, or be dismissed.
+    </p>
+
+    <h3 class="bdt-subsection__title">Presentation</h3>
+    <p class="bdt-section__desc">All sheets can be presented non-modally and modally.</p>
+
+    <h4 class="sht-h4">Non-modal sheets</h4>
+    <p class="bdt-section__desc">
+      Non-modal sheets do not block interaction and do not use an overlay behind them. They are
+      useful when the background content needs to be referenced while interacting with content
+      inside the sheet.
+    </p>
+    <div
+      class="sht-figure sht-present"
+      aria-hidden="true">
+      <div class="sht-phone sht-phone--ex">
+        <span class="sht-thumb sht-thumb--map"></span>
+        <div class="sht-sheet sht-sheet--mini">
+          <span class="sht-grabber"></span><span class="sht-sheet__title">Non-modal sheet</span
+          ><span class="sht-skel sht-skel--70"></span><span class="sht-skel"></span>
+        </div>
+      </div>
+      <div class="sht-wide">
+        <div class="sht-wide__main">
+          <span class="sht-skel sht-skel--50"></span><span class="sht-block"></span
+          ><span class="sht-skel"></span>
+        </div>
+        <div class="sht-wide__side">
+          <span class="sht-sheet__title sht-left">Non-modal sheet</span
+          ><span class="sht-skel"></span><span class="sht-skel sht-skel--70"></span>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="sht-h4">Modal sheets</h4>
+    <p class="bdt-section__desc">
+      Modal sheets limit user interaction to the content within them by obscuring the background
+      with an overlay. These sheets require a dismiss action and are suitable when the background
+      content isn't necessary to complete the task.
+    </p>
+    <div
+      class="sht-figure sht-present"
+      aria-hidden="true">
+      <div class="sht-phone sht-phone--ex sht-phone--modal">
+        <span class="sht-thumb sht-thumb--map"></span>
+        <div class="sht-sheet sht-sheet--mini">
+          <div class="sht-sheet__head">
+            <span class="sht-grow"></span><span class="sht-sheet__title sht-grow">Modal sheet</span
+            ><span class="sht-iconbtn"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            >
+          </div>
+          <span class="sht-skel sht-skel--70"></span><span class="sht-skel"></span>
+        </div>
+      </div>
+      <div class="sht-wide sht-wide--modal">
+        <div class="sht-wide__main">
+          <span class="sht-skel sht-skel--50"></span><span class="sht-block"></span
+          ><span class="sht-skel"></span>
+        </div>
+        <div class="sht-wide__side">
+          <div class="sht-sheet__head">
+            <span class="sht-sheet__title sht-grow sht-left">Modal sheet</span
+            ><span class="sht-iconbtn"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            >
+          </div>
+          <span class="sht-skel"></span><span class="sht-skel sht-skel--70"></span>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="sht-h4">Dismissal</h4>
+    <p class="bdt-section__desc">
+      Use a dismiss action like an "X" button as the right trailing action in the sheet header or a
+      dismissive text button like "Cancel" in a button dock. See also,
+      <a
+        class="sht-link"
+        href="#"
+        >Dialogs: When to use X to dismiss?</a
+      >
+      as the same principles apply.
+    </p>
+    <p class="bdt-section__desc">Sheets can be dismissed by using the:</p>
+    <ul class="bdt-list">
+      <li>"X" icon button on the right</li>
+      <li>Primary button to submit their changes, e.g., "Save" or "Done" in a button dock</li>
+      <li>"Cancel" button in a button dock</li>
+      <li>ESC on the keyboard (supplemental)*</li>
+      <li>Overlay behind the sheet (supplemental) *</li>
+    </ul>
+    <p class="bdt-section__desc">
+      *Besides supplemental dismiss actions, an explicit "X" button or text button is required.
+      Supplemental dismiss actions should not be the primary way to dismiss the sheet, as it may not
+      be intuitive to some users.
+    </p>
+
+    <h3 class="bdt-subsection__title">Expandable sheets</h3>
+    <p class="bdt-section__desc">
+      Expandable sheets can be expanded and collapsed to different states. These sheets have a
+      grabber to indicate to users how to interact with them. Expandable sheets behave differently
+      depending on the viewport size and platform.
+    </p>
+
+    <h4 class="sht-h4">Narrow breakpoints</h4>
+    <p class="bdt-section__desc">
+      In narrow screens smaller than 600, the sheet overlaps content and anchors to the bottom of
+      the viewport, filling the entire width.
+    </p>
+
+    <h4 class="sht-h4">Mobile (iOS and Android)</h4>
+    <p class="bdt-section__desc">
+      In native mobile environments, you can swipe or drag the sheet to expand or collapse or tap
+      the grabber to cycle through its different states.
+    </p>
+    <p class="bdt-section__desc">
+      A sheet usually starts in a middle position. Swiping down from the middle will collapse it
+      while swiping up will expand it.
+    </p>
+    <p class="bdt-section__desc">
+      When the sheet header reaches its expanded snap point, it docks if the user scrolls the
+      content inside.
+    </p>
+
+    <h4 class="sht-h4">Snap point positions</h4>
+    <p class="bdt-section__desc">
+      The sheet can be swiped to three different snap point positions on the screen:
+      <strong>collapsed</strong>, <strong>middle</strong>, and <strong>expanded</strong>. When the
+      user stops dragging the sheet, it will snap to the nearest position. For example, if the sheet
+      is in the collapsed position and you drag it up past the middle, it will skip the middle and
+      snap to the expanded one.
+    </p>
+
+    <div
+      class="sht-tileset sht-tileset--3"
+      aria-hidden="true">
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile">
+          <span class="sht-thumb sht-thumb--map"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Choose a ride</span>
+          </div>
+        </div>
+        <figcaption>Collapsed</figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile">
+          <span class="sht-thumb sht-thumb--map"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Choose a ride</span>
+            <div class="sht-ride">
+              <span class="sht-thumb"></span><span class="sht-grow"><strong>UberX</strong></span
+              ><b>$9.57</b>
+            </div>
+            <div class="sht-ride">
+              <span class="sht-thumb"></span><span class="sht-grow"><strong>UberXL</strong></span
+              ><b>$11.46</b>
+            </div>
+            <span class="sht-btn sht-btn--dark">Choose UberX</span>
+          </div>
+        </div>
+        <figcaption>Middle</figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile sht-phone--fill-top">
+          <span class="sht-anno-strip"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Choose a ride</span>
+            <div class="sht-ride">
+              <span class="sht-thumb"></span><span class="sht-grow"><strong>UberX</strong></span
+              ><b>$9.57</b>
+            </div>
+            <div class="sht-ride">
+              <span class="sht-thumb"></span><span class="sht-grow"><strong>UberXL</strong></span
+              ><b>$11.46</b>
+            </div>
+            <div class="sht-ride">
+              <span class="sht-thumb"></span><span class="sht-grow"><strong>Comfort</strong></span
+              ><b>$11.46</b>
+            </div>
+            <span class="sht-btn sht-btn--dark">Choose UberX</span>
+          </div>
+        </div>
+        <figcaption>Expanded: top</figcaption>
+      </figure>
+    </div>
+
+    <div
+      class="sht-figure sht-snap"
+      aria-hidden="true">
+      <div class="sht-snapstage">
+        <div class="sht-phone sht-phone--snap">
+          <div class="sht-sheet sht-sheet--snap">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Title</span>
+            <div class="sht-scroll">Content</div>
+          </div>
+        </div>
+        <span
+          class="sht-anno-right"
+          data-n="Expanded (choose 1 of 3)"></span>
+        <span
+          class="sht-snapline sht-snapline--full"
+          data-n="Full · top of screen"></span>
+        <span
+          class="sht-snapline sht-snapline--nearfull"
+          data-n="Near Full · below status bar"></span>
+        <span
+          class="sht-snapline sht-snapline--top"
+          data-n="Top · 60 from status bar"></span>
+        <span
+          class="sht-snapline sht-snapline--mid"
+          data-n="Middle · variable y position 40–80%"></span>
+        <span
+          class="sht-snapline sht-snapline--collapsed"
+          data-n="Collapsed · variable y position 10–30%"></span>
+      </div>
+    </div>
+
+    <table
+      class="bdt-table"
+      aria-label="Snap point positions">
+      <thead>
+        <tr>
+          <th>Snap point position</th>
+          <th>Y coordinate on screen</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Collapsed</td>
+          <td>Can be configured to 10-30% of the screen height</td>
+        </tr>
+        <tr>
+          <td>Middle</td>
+          <td>Can be configured 40-80% of the screen height</td>
+        </tr>
+        <tr>
+          <td>Expanded</td>
+          <td>
+            Choose one: Top (60 from the status bar) · Near full (below the status bar) · Full (top
+            of the screen)
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h4 class="sht-h4">Snap point: Collapsed</h4>
+    <p class="bdt-section__desc">
+      When you collapse the sheet, it will appear at the bottom, positioned at 10-30% of the screen
+      height. You can adjust the snap point position to only show the sheet header or to peek more
+      content at the bottom if desired.
+    </p>
+
+    <h4 class="sht-h4">Snap point: Middle</h4>
+    <p class="bdt-section__desc">
+      The middle snap point is usually the default setup for a sheet. You can configure this
+      position at 40-80% of the screen height.
+    </p>
+
+    <h4 class="sht-h4">Snap point: Expanded</h4>
+    <p class="bdt-section__desc">
+      When expanded, the sheet component defaults to the "top" position, which is 60 pixels from the
+      status bar and leaves the background surface and navigation header component visible. It is
+      possible to achieve two additional positions, "near full" and "full," by customizing the
+      navigation header. These positions incorporate the navigation actions into the sheet header.
+      Note that these two positions are not available out-of-the-box configurations of the sheet
+      component and require custom code to achieve.
+    </p>
+
+    <div
+      class="sht-tileset sht-tileset--3"
+      aria-hidden="true">
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile sht-phone--fill-top">
+          <span class="sht-anno-strip"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Choose a ride</span
+            ><span class="sht-skel sht-skel--70"></span><span class="sht-skel"></span
+            ><span class="sht-btn sht-btn--dark">Choose UberX</span>
+          </div>
+        </div>
+        <figcaption>
+          Expanded: top <span class="sht-na">(Default out-of-the box behavior)</span>
+        </figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile sht-phone--fill-near">
+          <span class="sht-anno-strip"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Choose a ride</span
+            ><span class="sht-skel sht-skel--70"></span><span class="sht-skel"></span
+            ><span class="sht-btn sht-btn--dark">Choose UberX</span>
+          </div>
+        </div>
+        <figcaption>Expanded: near full <span class="sht-na">(Customization)</span></figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile sht-phone--fill-full">
+          <div class="sht-sheet sht-sheet--mini">
+            <div class="sht-sheet__head">
+              <span class="sht-iconbtn"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >arrow_back</span
+                ></span
+              ><span class="sht-sheet__title sht-grow">Choose a ride</span
+              ><span class="sht-iconbtn"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >close</span
+                ></span
+              >
+            </div>
+            <span class="sht-skel sht-skel--70"></span><span class="sht-skel"></span
+            ><span class="sht-btn sht-btn--dark">Choose UberX</span>
+          </div>
+        </div>
+        <figcaption>Expanded: full <span class="sht-na">(Customization)</span></figcaption>
+      </figure>
+    </div>
+
+    <table
+      class="bdt-table"
+      aria-label="Expanded position behavior">
+      <thead>
+        <tr>
+          <th>Expanded position (choose one)</th>
+          <th>Interactions with the navigation header</th>
+          <th>Collapse behavior</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Top <span class="sht-muted">(Default out-of-the-box position)</span></td>
+          <td>
+            The "top" position is 60 from the status bar leaving the background surface and
+            navigation header component visible.
+          </td>
+          <td>
+            Swiping down the content when content is scrolled to the top · Tapping on the grabber
+          </td>
+        </tr>
+        <tr>
+          <td>Near full <span class="sht-muted">(Customization)</span></td>
+          <td>
+            The "near full" position puts the sheet just below the status bar. If a floating
+            navigation header is used, the sheet header will slide on top of it. The navigation
+            header's actions, like the back navigation arrow and trailing action, can be revealed in
+            the sheet header's actions as the transition completes.
+          </td>
+          <td>
+            Swiping down the content when content is scrolled to the top · Tapping on the grabber
+          </td>
+        </tr>
+        <tr>
+          <td>Full <span class="sht-muted">(Customization)</span></td>
+          <td>
+            The "full" position puts the sheet at the top of the screen. This position creates a
+            more immersive experience. This can help users focus and take advantage of all the
+            available screen space. If a floating or collapsed navigation header is used, the sheet
+            header will overlap it, its shadows and border will fade away and a background fill will
+            show behind the status bar and sheet header. The navigation header's actions, like the
+            back navigation arrow and trailing action, can be revealed in the sheet header's actions
+            as the transition completes.
+          </td>
+          <td>
+            Swiping down the content when content is scrolled to the top · Not supported: Tapping
+            the grabber because it won't be visible
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h4 class="sht-h4">Grabber indicator</h4>
+    <p class="bdt-section__desc">
+      Tapping the grabber indicator cycles between the different snap points that have been set up.
+      One exception is when the sheet is set to the full expanded state, as the grabber won't be
+      visible.
+    </p>
+    <p class="bdt-section__desc">
+      The area around the drag indicator is big enough (at least 48 pixels high) to meet
+      accessibility requirements for minimum touch targets and make it easier to tap or focus on
+      with a screen reader.
+    </p>
+    <div
+      class="sht-figure sht-grabfig"
+      aria-hidden="true">
+      <div class="sht-dim sht-dim--v">
+        <span class="sht-dim__label">48 shifted down tap target</span>
+      </div>
+      <div class="sht-sheet sht-sheet--mini sht-sheet--grab">
+        <span class="sht-grabber sht-grabber--target"></span
+        ><span class="sht-sheet__title">Title</span><span class="sht-muted">Description</span>
+      </div>
+    </div>
+
+    <h4 class="sht-h4">Mobile web</h4>
+    <p class="bdt-section__desc">
+      In mobile web, the sheet can support a start position and then scroll off the screen as the
+      user swipes up from the bottom. The sheet header does not dock to the top of the screen in
+      this environment, nor does the grabber function as a tappable button that cycles through
+      states.
+    </p>
+
+    <h4 class="sht-h4">Wide breakpoints <span class="sht-na">(Not yet supported)</span></h4>
+    <p class="bdt-section__desc">
+      In wide screens larger than 600, the sheet anchors to the side of the viewport, left or right,
+      filling the entire height.
+    </p>
+    <p class="bdt-section__desc">
+      Instead of multiple snap points, these sheets support an expanded and collapsed state. When a
+      sheet expands from the side, there are two possible behaviors: the sheet can
+      <strong>push</strong> content aside to make room for itself, or the sheet can
+      <strong>overlap</strong> the content.
+    </p>
+
+    <h5 class="sht-h5">Push</h5>
+    <div
+      class="sht-figure"
+      aria-hidden="true">
+      <div class="sht-wide">
+        <div class="sht-wide__main">
+          <span class="sht-skel sht-skel--50"></span><span class="sht-block"></span
+          ><span class="sht-skel"></span>
+        </div>
+        <div class="sht-wide__side">
+          <span class="sht-sheet__title">Title</span><span class="sht-skel"></span
+          ><span class="sht-skel sht-skel--70"></span>
+        </div>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      <a
+        class="sht-link"
+        href="#"
+        >Prototype &#8594;</a
+      >
+    </p>
+
+    <h5 class="sht-h5">Overlap</h5>
+    <div
+      class="sht-figure"
+      aria-hidden="true">
+      <div class="sht-wide sht-wide--overlap">
+        <div class="sht-wide__main">
+          <span class="sht-skel sht-skel--50"></span><span class="sht-block"></span
+          ><span class="sht-skel"></span>
+        </div>
+        <div class="sht-wide__side sht-wide__side--over">
+          <span class="sht-sheet__title">Title</span><span class="sht-skel"></span
+          ><span class="sht-skel sht-skel--70"></span>
+        </div>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      <a
+        class="sht-link"
+        href="#"
+        >Prototype (right position) &#8594;</a
+      ><br /><a
+        class="sht-link"
+        href="#"
+        >Prototype (left position) &#8594;</a
+      >
+    </p>
+
+    <h4 class="sht-h4">Fixed sheets</h4>
+    <p class="bdt-section__desc">
+      Fixed sheets can't be expanded or collapsed do not display a grabber indicator. In narrow
+      views, the sheet hugs the content inside the sheet and doesn't scroll.
+    </p>
+
+    <h4 class="sht-h4">
+      Navigating through sheets <span class="sht-na">(Not yet supported)</span>
+    </h4>
+    <p class="bdt-section__desc">
+      Sheets facilitate moving through a flow when the sheet header actions are configured with
+      navigational buttons.
+    </p>
+
+    <h4 class="sht-h4">Motion and timing</h4>
+    <p class="bdt-section__desc">
+      Motion examples are available at:
+      <a
+        class="sht-link"
+        href="http://t.uber.com/base-sheet-motion"
+        >http://t.uber.com/base-sheet-motion</a
+      >
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Narrow breakpoints motion">
+      <tbody>
+        <tr>
+          <td>Entry easing</td>
+          <td>Quintic ease-out: cubic-bezier(0.23, 1, 0.32, 1)</td>
+        </tr>
+        <tr>
+          <td>Exit easing</td>
+          <td>Quintic ease-in-and-out: cubic-bezier(0.86, 0, 0.07, 1)</td>
+        </tr>
+        <tr>
+          <td>Duration</td>
+          <td>400ms</td>
+        </tr>
+        <tr>
+          <td>Transform</td>
+          <td>Y position from off-screen to snap point and the reverse.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h4 class="sht-h4">Sheet header animations</h4>
+    <p class="bdt-section__desc">
+      The sheet header text can animate label changes or style changes to cycle through different
+      states in the sheet. This can be helpful when showing state changes within one sheet.
+    </p>
+
+    <h4 class="sht-h4">Wrapping and truncation</h4>
+    <p class="bdt-section__desc">
+      In narrow viewports, the title and paragraph begin to truncate after 2 lines by default but
+      can be configured to go up to 3 lines.
+    </p>
+  </section>
+
+  <!-- ── Customizations ──────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="custom-heading">
+    <h2
+      id="custom-heading"
+      class="bdt-section__title">
+      Customizations
+    </h2>
+    <h3 class="bdt-subsection__title">Alignment</h3>
+    <p class="bdt-section__desc">
+      Sheet headers have a default center alignment but can be customized to be aligned left. Left
+      alignment can be useful for achieving balance, particularly when only one action is on the
+      right. It can also be effective in wide views where the placement of the sheet on the side
+      makes the left alignment feel more suitable.
+    </p>
+    <div class="sht-aligns">
+      <figure class="sht-align">
+        <div class="sht-sheet sht-sheet--mini">
+          <div class="sht-sheet__head">
+            <span class="sht-iconbtn"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >arrow_back</span
+              ></span
+            ><span class="sht-sheet__title sht-grow">Orders</span
+            ><span class="sht-iconbtn"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            >
+          </div>
+        </div>
+        <figcaption><strong>Center alignment</strong> — Default alignment is center.</figcaption>
+      </figure>
+      <figure class="sht-align">
+        <div class="sht-sheet sht-sheet--mini">
+          <div class="sht-sheet__head">
+            <span class="sht-sheet__title sht-grow sht-left">Orders</span
+            ><span class="sht-iconbtn"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            >
+          </div>
+        </div>
+        <figcaption><strong>Left alignment</strong> — Left alignment is supported.</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Text styles</h3>
+    <p class="bdt-section__desc">
+      Sheet headers come with default type styles and sizes, but they can be customized to better
+      fit your layout. However, it's important to approach this with care and caution. To avoid any
+      jarring transitions, maintain a consistent size across your entire application.
+    </p>
+    <div class="sht-variants">
+      <figure class="sht-variant">
+        <div class="sht-sheet sht-sheet--mini">
+          <span class="sht-sheet__title">5 min away</span>
+        </div>
+      </figure>
+      <figure class="sht-variant">
+        <div class="sht-sheet sht-sheet--mini">
+          <span class="sht-sheet__title sht-sheet__title--lg">5 min away</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── Examples ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <p class="bdt-section__desc">
+      Sheets in product — Waiting for a ride, Order status, On-trip, Pickup refinement, Product
+      selector, and Driver / Eats orders / Fleet performance dashboards across collapsed, middle and
+      expanded states.
+    </p>
+    <div
+      class="sht-tileset"
+      aria-hidden="true">
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile">
+          <span class="sht-thumb sht-thumb--map"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Finding your ride</span>
+          </div>
+        </div>
+        <figcaption>Waiting for a ride collapsed</figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile">
+          <span class="sht-thumb sht-thumb--map"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Finding your ride</span
+            ><span class="sht-skel sht-skel--70"></span><span class="sht-skel"></span>
+          </div>
+        </div>
+        <figcaption>Waiting for a ride middle</figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile sht-phone--fill-top">
+          <span class="sht-anno-strip"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">On the way</span
+            ><span class="sht-skel sht-skel--70"></span><span class="sht-skel"></span
+            ><span class="sht-skel sht-skel--50"></span>
+          </div>
+        </div>
+        <figcaption>Waiting for a ride expanded: top</figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile">
+          <span class="sht-thumb sht-thumb--map"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Order status</span>
+          </div>
+        </div>
+        <figcaption>Order status collapsed</figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile">
+          <span class="sht-thumb sht-thumb--map"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Order status</span
+            ><span class="sht-skel sht-skel--70"></span><span class="sht-skel"></span>
+          </div>
+        </div>
+        <figcaption>Order status middle</figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile">
+          <span class="sht-thumb sht-thumb--map"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Pickup location</span
+            ><span class="sht-skel sht-skel--70"></span>
+          </div>
+        </div>
+        <figcaption>Pickup location middle</figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile">
+          <span class="sht-thumb sht-thumb--map"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Choose a ride</span>
+          </div>
+        </div>
+        <figcaption>Product selector collapsed</figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-phone sht-phone--tile">
+          <span class="sht-thumb sht-thumb--map"></span>
+          <div class="sht-sheet sht-sheet--mini">
+            <span class="sht-grabber"></span><span class="sht-sheet__title">Choose a ride</span>
+            <div class="sht-ride">
+              <span class="sht-thumb"></span><span class="sht-grow"><strong>UberX</strong></span
+              ><b>$9.57</b>
+            </div>
+            <span class="sht-btn sht-btn--dark">Choose UberX</span>
+          </div>
+        </div>
+        <figcaption>Product selector middle</figcaption>
+      </figure>
+      <figure class="sht-tile">
+        <div class="sht-wide">
+          <div class="sht-wide__main"><span class="sht-thumb sht-thumb--map"></span></div>
+          <div class="sht-wide__side">
+            <span class="sht-sheet__title sht-left">Choose a ride</span>
+            <div class="sht-ride">
+              <span class="sht-thumb"></span><span class="sht-grow"><strong>UberX</strong></span
+              ><b>$9.57</b>
+            </div>
+            <span class="sht-btn sht-btn--dark">Choose UberX</span>
+          </div>
+        </div>
+        <figcaption>Product selector wide</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="sht-related">
+      <span class="sht-related__item sht-related__item--inert">Modal sheet</span>
+      <a
+        class="sht-related__item"
+        routerLink="/bdl/document/surfaces/modal-full-screen"
+        >Modal full screen</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/surfaces/modal-full-screen"
+      >&#8592; Modal full screen</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/navigation/bottom-navigation"
+      >Bottom navigation &#8594;</a
+    >
+  </nav>
+</article>

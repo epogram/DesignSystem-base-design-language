@@ -1,0 +1,41 @@
+/* Card — clone de baseui/card styled-components. */
+.bdl-card {
+  display: block;
+  border: 2px solid var(--bdl-border-opaque);
+  border-radius: var(--bdl-radius-400); /* 12 */
+  background-color: var(--bdl-background-primary);
+  overflow: hidden;
+}
+.bdl-card__header-image {
+  display: block;
+  border-top-left-radius: var(--bdl-surface-border-radius); /* 0 */
+  border-top-right-radius: var(--bdl-surface-border-radius);
+  object-fit: contain;
+  max-width: 100%;
+}
+.bdl-card__contents {
+  margin: var(--bdl-sizing-scale600); /* 16 */
+}
+.bdl-card__title {
+  font: var(--bdl-font-HeadingSmall);
+  color: var(--bdl-content-primary);
+  margin: 0 0 var(--bdl-sizing-scale500) 0; /* mb 12 */
+  padding: 0;
+}
+.bdl-card__body {
+  margin-bottom: var(--bdl-sizing-scale600); /* 16 */
+  color: var(--bdl-content-primary);
+  font: var(--bdl-font-ParagraphMedium);
+}
+.bdl-card__action {
+  font: var(--bdl-font-LabelMedium);
+}
+.bdl-card__thumbnail {
+  float: right;
+  width: var(--bdl-sizing-scale2400); /* 96 */
+  height: var(--bdl-sizing-scale2400);
+  object-fit: cover;
+  border-radius: var(--bdl-surface-border-radius);
+  border: 1px solid hsla(0, 0%, 0%, 0.08); /* border200 */
+  margin: 0 0 var(--bdl-sizing-scale500) var(--bdl-sizing-scale500); /* 0 0 12 12 */
+}

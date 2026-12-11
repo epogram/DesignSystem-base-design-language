@@ -1,0 +1,819 @@
+<article class="bdt-page dvd">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Divider</h1>
+    </div>
+    <p class="bdt-lead">A divider is a visual element used to separate sections of content.</p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="dvd-hero"
+    aria-hidden="true">
+    <div class="dvd-hero__art"></div>
+    <div class="dvd-card dvd-hero__card">
+      <div class="dvd-li">
+        <span class="dvd-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >handyman</span
+          ></span
+        ><span class="dvd-grow">Trip issues and adjustments</span>
+      </div>
+      <span class="dvd-cell"></span>
+      <div class="dvd-li">
+        <span class="dvd-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >info</span
+          ></span
+        ><span class="dvd-grow">Using the app</span>
+      </div>
+      <span class="dvd-cell"></span>
+      <div class="dvd-li">
+        <span class="dvd-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >edit</span
+          ></span
+        ><span class="dvd-grow">Signing up</span>
+      </div>
+      <span class="dvd-cell"></span>
+      <div class="dvd-li">
+        <span class="dvd-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >chat_bubble</span
+          ></span
+        ><span class="dvd-grow">Feedback</span>
+      </div>
+      <span class="dvd-cell"></span>
+      <div class="dvd-li">
+        <span class="dvd-ic"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >accessible</span
+          ></span
+        ><span class="dvd-grow">Accessibility</span>
+      </div>
+    </div>
+    <div class="dvd-hero__art"></div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Line, border, separator, horizontal rule</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack
+    <a
+      class="dvd-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <div class="dvd-anatomy">
+      <span class="dvd-cell dvd-anatomy__line"></span>
+      <p class="dvd-anatomy__lbl">
+        <strong>Cell divider</strong><br /><span
+          ><code class="dvd-code">1 px</code> <code class="dvd-code">borderOpaque</code></span
+        >
+      </p>
+      <span class="dvd-module dvd-anatomy__line"></span>
+      <p class="dvd-anatomy__lbl">
+        <strong>Module divider</strong><br /><span
+          ><code class="dvd-code">4 px</code> <code class="dvd-code">borderOpaque</code></span
+        >
+      </p>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use dividers to create visual hierarchy, separate different types of content, or break up a
+      long list of items.
+    </p>
+    <p class="bdt-section__desc">
+      There are two sizes of dividers: <strong>cell</strong> dividers and
+      <strong>module</strong> dividers.*
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Cell divider versus module divider">
+      <thead>
+        <tr>
+          <th>Cell divider</th>
+          <th>Module divider</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Use cell dividers between individual cells in list items.</td>
+          <td>
+            Use module dividers to group larger clusters of related sections. Use module dividers
+            can be helpful to distinguish groups within card feeds or experiences with mixed content
+            types.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="bdt-section__desc">
+      *We previously supported three divider sizes: cell, section, and module. Cell and section have
+      been consolidated into one size: cell (1px). Some code platforms still need updates. Refer to
+      <a
+        class="dvd-link"
+        href="#"
+        >Divider | Status &amp; changelog</a
+      >
+      for details on platform support for the merger.
+    </p>
+
+    <h3 class="bdt-subsection__title">Drop last dividers</h3>
+    <p class="bdt-section__desc">
+      Dividers should appear only <strong>between</strong> content, so never use one on the last
+      cell or section on a page.
+    </p>
+    <div class="dvd-dodont">
+      <div class="dvd-dodont__item">
+        <div class="dvd-stage dvd-stage--do">
+          <div class="dvd-phone">
+            <div class="dvd-phone__status">
+              <span>9:41</span><span>&#9201; &#9926; &#9737;</span>
+            </div>
+            <div class="dvd-phone__body dvd-center">
+              <span class="dvd-circle dvd-circle--photo dvd-center-self"></span>
+              <p class="dvd-h">Vikasa Soudha</p>
+              <p class="dvd-muted">Driver | Not active</p>
+              <div class="dvd-twobtn">
+                <span class="dvd-rbtn"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >call</span
+                  ></span
+                ><span class="dvd-rbtn"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >mail</span
+                  ></span
+                >
+              </div>
+              <p class="dvd-card__label dvd-left">Driver documents</p>
+              <p class="dvd-muted dvd-left">1 of 5 documents complete</p>
+              <div class="dvd-li dvd-left">
+                <span class="dvd-box"></span><span class="dvd-grow">Driver's license</span>
+              </div>
+              <span class="dvd-cell"></span>
+              <div class="dvd-li dvd-left">
+                <span class="dvd-box"></span><span class="dvd-grow">Vehicle registration</span>
+              </div>
+              <span class="dvd-cell"></span>
+              <div class="dvd-li dvd-left">
+                <span class="dvd-box"></span><span class="dvd-grow">Vehicle inspection</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Do leave off the divider on the last cell or module. Dividers should be slotted between
+          items.
+        </p>
+      </div>
+      <div class="dvd-dodont__item">
+        <div class="dvd-stage dvd-stage--dont">
+          <div class="dvd-phone">
+            <div class="dvd-phone__status">
+              <span>9:41</span><span>&#9201; &#9926; &#9737;</span>
+            </div>
+            <div class="dvd-phone__body dvd-center">
+              <span class="dvd-circle dvd-circle--photo dvd-center-self"></span>
+              <p class="dvd-h">Vikasa Soudha</p>
+              <p class="dvd-muted">Driver | Not active</p>
+              <div class="dvd-twobtn">
+                <span class="dvd-rbtn"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >call</span
+                  ></span
+                ><span class="dvd-rbtn"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >mail</span
+                  ></span
+                >
+              </div>
+              <p class="dvd-card__label dvd-left">Driver documents</p>
+              <p class="dvd-muted dvd-left">1 of 5 documents complete</p>
+              <div class="dvd-li dvd-left">
+                <span class="dvd-box"></span><span class="dvd-grow">Driver's license</span>
+              </div>
+              <span class="dvd-cell"></span>
+              <div class="dvd-li dvd-left">
+                <span class="dvd-box"></span><span class="dvd-grow">Vehicle registration</span>
+              </div>
+              <span class="dvd-cell"></span>
+              <div class="dvd-li dvd-left">
+                <span class="dvd-box"></span><span class="dvd-grow">Vehicle inspection</span>
+              </div>
+              <span class="dvd-cell dvd-cell--bad"></span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">Don't place a divider on a page's last cell or module.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Horizontal and vertical</h3>
+    <p class="bdt-section__desc">
+      Dividers come horizontally positioned by default but can be rotated 90 degrees and placed
+      vertically between two sections. Use vertical dividers between a side navigation component and
+      the main site's content or between panels in an app.
+    </p>
+    <div
+      class="dvd-stage"
+      aria-hidden="true">
+      <div class="dvd-card dvd-split">
+        <div class="dvd-side">
+          <span class="dvd-side__item"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >home</span
+            >
+            Home</span
+          >
+          <span class="dvd-side__item dvd-side__item--on"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >directions_car</span
+            >
+            Travel programs</span
+          >
+          <span class="dvd-side__item"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >restaurant</span
+            >
+            Meal programs</span
+          >
+          <span class="dvd-side__item"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >confirmation_number</span
+            >
+            Vouchers</span
+          >
+          <span class="dvd-side__item"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >public</span
+            >
+            Central</span
+          >
+        </div>
+        <span class="dvd-vline"></span>
+        <div class="dvd-split__main">
+          <p class="dvd-h">New on Uber Eats</p>
+          <p class="dvd-muted">Be one of the first to support them</p>
+          <div class="dvd-img"><span class="dvd-tag-ok">Ordered yesterday</span></div>
+          <p class="dvd-card__label">4505 Burgers and BBQ</p>
+          <p class="dvd-muted">4.8 &#9733; (900) &middot; 15-30 min &middot; $2 delivery fee</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+
+    <h3 class="bdt-subsection__title">Cell dividers</h3>
+    <p class="bdt-section__desc">
+      Cell dividers align with the leading edge of text labels and end at the edge of the screen for
+      list items.
+    </p>
+    <div
+      class="dvd-stage"
+      aria-hidden="true">
+      <div class="dvd-annobox">
+        <span class="dvd-anno dvd-anno--top">Cell dividers align with text labels</span>
+        <span class="dvd-anno dvd-anno--right">Cell dividers end with edge of the screen</span>
+        <span class="dvd-guide dvd-guide--l"></span>
+        <span class="dvd-guide dvd-guide--r"></span>
+        <div class="dvd-phone dvd-phone--bare">
+          <div class="dvd-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+          <div class="dvd-phone__body">
+            <span class="dvd-back">&#8592;</span>
+            <p class="dvd-h">Delivery details</p>
+            <div class="dvd-seg">
+              <span class="dvd-seg__on">&#127790; Delivery</span
+              ><span class="dvd-seg__off">Pickup</span>
+            </div>
+            <div class="dvd-li">
+              <span class="dvd-card__label dvd-grow">Your items</span
+              ><span class="dvd-chip">See menu</span>
+            </div>
+            <div class="dvd-li">
+              <span class="dvd-qty">1</span
+              ><span class="dvd-grow">Tacos<br /><span class="dvd-muted">Barbacoa</span></span
+              ><strong>$11.50</strong>
+            </div>
+            <span class="dvd-cell dvd-cell--inset"></span>
+            <div class="dvd-li">
+              <span class="dvd-qty">1</span
+              ><span class="dvd-grow">Nachos<br /><span class="dvd-muted">Chicken</span></span
+              ><strong>$10.50</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="dvd-dodont">
+      <div class="dvd-dodont__item">
+        <div class="dvd-stage dvd-stage--do">
+          <div class="dvd-card dvd-card--inline">
+            <div class="dvd-li">
+              <span class="dvd-qty">1</span
+              ><span class="dvd-grow">Tacos<br /><span class="dvd-muted">Barbacoa</span></span
+              ><strong>$11.50</strong>
+            </div>
+            <span class="dvd-cell dvd-cell--inset"></span>
+            <div class="dvd-li">
+              <span class="dvd-qty">1</span
+              ><span class="dvd-grow">Tacos<br /><span class="dvd-muted">Barbacoa</span></span
+              ><strong>$11.50</strong>
+            </div>
+            <span class="dvd-cell dvd-cell--inset"></span>
+            <div class="dvd-li">
+              <span class="dvd-qty">1</span
+              ><span class="dvd-grow">Salsa<br /><span class="dvd-muted">Verde</span></span
+              ><strong>$0.50</strong>
+            </div>
+            <span class="dvd-cell dvd-cell--inset"></span>
+            <div class="dvd-li">
+              <span class="dvd-qty">1</span
+              ><span class="dvd-grow">Salsa<br /><span class="dvd-muted">Roja</span></span
+              ><strong>$0.50</strong>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Do begin cell dividers with text labels and end at the screen edge.
+        </p>
+      </div>
+      <div class="dvd-dodont__item">
+        <div class="dvd-stage dvd-stage--dont">
+          <div class="dvd-card dvd-card--inline">
+            <div class="dvd-li">
+              <span class="dvd-qty">1</span
+              ><span class="dvd-grow">Tacos<br /><span class="dvd-muted">Barbacoa</span></span
+              ><strong>$11.50</strong>
+            </div>
+            <span class="dvd-cell"></span>
+            <div class="dvd-li">
+              <span class="dvd-qty">1</span
+              ><span class="dvd-grow">Nachos<br /><span class="dvd-muted">Chicken</span></span
+              ><strong>$10.50</strong>
+            </div>
+            <span class="dvd-cell"></span>
+            <div class="dvd-li">
+              <span class="dvd-qty">1</span
+              ><span class="dvd-grow">Salsa<br /><span class="dvd-muted">Verde</span></span
+              ><strong>$0.50</strong>
+            </div>
+            <span class="dvd-cell"></span>
+            <div class="dvd-li">
+              <span class="dvd-qty">1</span
+              ><span class="dvd-grow">Salsa<br /><span class="dvd-muted">Roja</span></span
+              ><strong>$0.50</strong>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">Don't align the cell dividers with screen margins.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Module dividers</h3>
+    <p class="bdt-section__desc">Module dividers stretch to fill the viewport from edge to edge.</p>
+    <div
+      class="dvd-stage"
+      aria-hidden="true">
+      <div class="dvd-annobox">
+        <span class="dvd-anno dvd-anno--mr1">&#8592; Cell divider</span>
+        <span class="dvd-anno dvd-anno--mr2">&#8592; Module divider</span>
+        <div class="dvd-phone dvd-phone--bare">
+          <div class="dvd-map dvd-map--sm"></div>
+          <div class="dvd-phone__body dvd-center">
+            <p class="dvd-h dvd-center">Your order</p>
+            <span class="dvd-circle dvd-circle--photo dvd-center-self"
+              ><span class="dvd-status-dot"></span
+            ></span>
+            <p class="dvd-muted">Hi, I'm Jade. I'm delivering your food today!</p>
+            <span class="dvd-btn dvd-btn--ok">I have arrived &#8250;</span>
+            <span class="dvd-module dvd-fullbleed"></span>
+            <p class="dvd-card__label dvd-left">Delivery details</p>
+            <p class="dvd-muted dvd-left">
+              <strong>Address</strong><br />123 Main St, San Francisco, CA
+            </p>
+            <p class="dvd-muted dvd-left"><strong>Type</strong><br />Deliver to door</p>
+            <span class="dvd-module dvd-fullbleed"></span>
+            <div class="dvd-li dvd-left">
+              <span class="dvd-card__label dvd-grow">Order summary</span
+              ><span class="dvd-chip">Receipt</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div
+      class="dvd-ex-grid"
+      aria-hidden="true">
+      <figure class="dvd-ex">
+        <div class="dvd-annobox">
+          <span class="dvd-anno dvd-anno--mr1">&#8592; Cell divider</span>
+          <span class="dvd-anno dvd-anno--mr2">&#8592; Module divider</span>
+          <div class="dvd-phone dvd-phone--bare">
+            <div class="dvd-map dvd-map--sm"></div>
+            <div class="dvd-phone__body">
+              <p class="dvd-h dvd-h--sm">
+                Locavore-friendly counter serve chain specializing in organic salads, soup &amp;
+                bowls.
+              </p>
+              <p class="dvd-muted">
+                Salads &middot; Healthy &middot; Gluten-free friendly &middot; Paleo &middot; Vegan
+                &middot; Vegetarian &middot; $$
+              </p>
+              <div class="dvd-promo">
+                &#128235; Get a $0 Delivery Fee + 10% off<br /><span class="dvd-muted"
+                  >Join Eats Pass to save at this store</span
+                >
+              </div>
+              <div class="dvd-li">
+                <span class="dvd-ic">&#9673;</span
+                ><span class="dvd-grow">321 2nd St Soma, San Francisco, CA 94105</span
+                ><span class="dvd-ic">&#10697;</span>
+              </div>
+              <span class="dvd-cell dvd-cell--inset"></span>
+              <div class="dvd-li">
+                <span class="dvd-ic"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >schedule</span
+                  ></span
+                ><span class="dvd-grow">Open until 5pm</span><span>+</span>
+              </div>
+              <span class="dvd-cell dvd-cell--inset"></span>
+              <div class="dvd-li">
+                <span class="dvd-ic">&#9733;</span
+                ><span class="dvd-grow"
+                  >4.6 (208 ratings)<br /><span class="dvd-muted"
+                    >Sustainable packaging (88)</span
+                  ></span
+                >
+              </div>
+              <span class="dvd-module dvd-fullbleed"></span>
+              <p class="dvd-card__label">Photos from Instagram</p>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dvd-ex__cap">Details</figcaption>
+      </figure>
+      <figure class="dvd-ex">
+        <div class="dvd-annobox">
+          <span class="dvd-anno dvd-anno--mr2 dvd-anno--high">&#8592; Module divider</span>
+          <span class="dvd-anno dvd-anno--mr3">&#8592; Module divider</span>
+          <div class="dvd-phone dvd-phone--bare">
+            <div class="dvd-phone__body">
+              <span class="dvd-back"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >close</span
+                ></span
+              >
+              <p class="dvd-h">Explore</p>
+              <p class="dvd-card__label">Uber Presents</p>
+              <div class="dvd-img dvd-img--tall"></div>
+              <p class="dvd-card__label">Paul Van Dyk</p>
+              <p class="dvd-muted">
+                Fri, Feb 4, 10:30PM - 11:45 PM &middot; 1015 Folsom St, San Francisco, CA, 94103
+              </p>
+              <span class="dvd-btn">Reserve tickets</span>
+              <span class="dvd-module dvd-fullbleed"></span>
+              <p class="dvd-card__label">Trending near you</p>
+              <div class="dvd-trio dvd-trio--2">
+                <span class="dvd-img dvd-img--sm"></span><span class="dvd-img dvd-img--sm"></span>
+              </div>
+              <span class="dvd-module dvd-fullbleed"></span>
+              <p class="dvd-card__label">Rediscover your city</p>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dvd-ex__cap">Explore</figcaption>
+      </figure>
+      <figure class="dvd-ex">
+        <div class="dvd-annobox">
+          <span class="dvd-anno dvd-anno--mr2 dvd-anno--mid">&#8592; Module divider</span>
+          <span class="dvd-anno dvd-anno--mr1 dvd-anno--mid2">&#8592; Cell divider</span>
+          <span class="dvd-anno dvd-anno--mr4">&#8592; No divider</span>
+          <span class="dvd-anno dvd-anno--mr5">&#8592; Cell divider</span>
+          <div class="dvd-phone dvd-phone--bare">
+            <div class="dvd-phone__body">
+              <span class="dvd-back">&#8592;</span>
+              <p class="dvd-h dvd-center">Settings</p>
+              <p class="dvd-card__label">Suggested topics</p>
+              <div class="dvd-li">
+                <span class="dvd-ic"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >chat_bubble</span
+                  ></span
+                ><span class="dvd-grow">Feedback</span>
+              </div>
+              <span class="dvd-cell dvd-cell--inset"></span>
+              <div class="dvd-li">
+                <span class="dvd-ic"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >warning</span
+                  ></span
+                ><span class="dvd-grow">Trip instance was incorrect</span>
+              </div>
+              <span class="dvd-module dvd-fullbleed"></span>
+              <p class="dvd-card__label">All topics</p>
+              <div class="dvd-li">
+                <span class="dvd-ic"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >handyman</span
+                  ></span
+                ><span class="dvd-grow">Trip issues and adjustments</span>
+              </div>
+              <span class="dvd-cell dvd-cell--inset"></span>
+              <div class="dvd-li">
+                <span class="dvd-ic"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >info</span
+                  ></span
+                ><span class="dvd-grow">Using the app</span>
+              </div>
+              <span class="dvd-cell dvd-cell--inset"></span>
+              <div class="dvd-li">
+                <span class="dvd-ic"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >edit</span
+                  ></span
+                ><span class="dvd-grow">Signing up</span>
+              </div>
+              <span class="dvd-cell dvd-cell--inset"></span>
+              <div class="dvd-li">
+                <span class="dvd-ic"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >accessible</span
+                  ></span
+                ><span class="dvd-grow">Accessibility</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dvd-ex__cap">Settings</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div
+      class="dvd-ex-grid dvd-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="dvd-ex">
+        <div class="dvd-annobox">
+          <span class="dvd-anno dvd-anno--wl">Cell divider &#8594;</span>
+          <span class="dvd-anno dvd-anno--wr">&#8592; Cell divider</span>
+          <div class="dvd-dash">
+            <div class="dvd-dash__top">
+              <span class="dvd-dash__brand">Uber for Business</span
+              ><span class="dvd-circle dvd-circle--xs dvd-circle--photo"></span>
+            </div>
+            <div class="dvd-dash__body">
+              <div class="dvd-side dvd-side--dash">
+                <span class="dvd-side__item"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >home</span
+                  >
+                  Home</span
+                ><span class="dvd-side__item dvd-side__item--on"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >directions_car</span
+                  >
+                  Travel programs</span
+                ><span class="dvd-side__item"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >restaurant</span
+                  >
+                  Meal programs</span
+                ><span class="dvd-side__item"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >confirmation_number</span
+                  >
+                  Vouchers</span
+                ><span class="dvd-side__item"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >public</span
+                  >
+                  Central</span
+                >
+              </div>
+              <span class="dvd-vline"></span>
+              <div class="dvd-split__main">
+                <div class="dvd-promo dvd-promo--lg">
+                  <div>
+                    <p class="dvd-h dvd-h--sm">Travel programs</p>
+                    <p class="dvd-muted">
+                      Make it easy for employees to expense rides directly from the Uber app.
+                    </p>
+                  </div>
+                </div>
+                <p class="dvd-card__label">FAQs</p>
+                <div class="dvd-li">
+                  <span class="dvd-grow">How do businesses use vouchers?</span
+                  ><span class="dvd-chev">&#9662;</span>
+                </div>
+                <span class="dvd-cell dvd-cell--inset"></span>
+                <div class="dvd-li">
+                  <span class="dvd-grow">What are the types of vouchers?</span
+                  ><span class="dvd-chev">&#9662;</span>
+                </div>
+                <span class="dvd-cell dvd-cell--inset"></span>
+                <div class="dvd-li">
+                  <span class="dvd-grow">How do I distribute vouchers?</span
+                  ><span class="dvd-chev">&#9662;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dvd-ex__cap">Uber for Business</figcaption>
+      </figure>
+      <figure class="dvd-ex">
+        <div class="dvd-annobox">
+          <span class="dvd-anno dvd-anno--wl2">Cell divider &#8594;</span>
+          <span class="dvd-anno dvd-anno--wl3">Module divider &#8594;</span>
+          <div class="dvd-dash">
+            <div class="dvd-dash__top">
+              <span class="dvd-dash__brand">Uber Eats</span
+              ><span class="dvd-search"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >search</span
+                >
+                Food, grocery, drinks, etc.</span
+              ><span class="dvd-circle dvd-circle--xs dvd-circle--photo"></span>
+            </div>
+            <div class="dvd-trio dvd-trio--icons">
+              <span>&#127829;</span><span>&#127828;</span><span>&#129367;</span
+              ><span>&#127857;</span><span>&#127831;</span><span>&#127844;</span>
+            </div>
+            <span class="dvd-module dvd-fullbleed"></span>
+            <div class="dvd-dash__body">
+              <div class="dvd-side dvd-side--dash">
+                <span class="dvd-card__label">Filters</span
+                ><span class="dvd-side__item">Recommended</span><span class="dvd-cell"></span
+                ><span class="dvd-side__item">Delivery time</span><span class="dvd-cell"></span
+                ><span class="dvd-side__item">Highest rated</span
+                ><span class="dvd-module dvd-fullbleed"></span
+                ><span class="dvd-card__label">Price range</span>
+              </div>
+              <span class="dvd-vline"></span>
+              <div class="dvd-split__main">
+                <p class="dvd-card__label">Popular near you</p>
+                <div class="dvd-trio dvd-trio--3">
+                  <span class="dvd-img dvd-img--sm"></span><span class="dvd-img dvd-img--sm"></span
+                  ><span class="dvd-img dvd-img--sm"></span>
+                </div>
+                <span class="dvd-module dvd-fullbleed"></span>
+                <p class="dvd-card__label">New on Uber Eats</p>
+                <div class="dvd-trio dvd-trio--3">
+                  <span class="dvd-img dvd-img--sm"></span><span class="dvd-img dvd-img--sm"></span
+                  ><span class="dvd-img dvd-img--sm"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dvd-ex__cap">Eats</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="dvd-related">
+      <a
+        class="dvd-related__item"
+        routerLink="/bdl/document/data-display/list-item"
+        >List item</a
+      >
+      <a
+        class="dvd-related__item"
+        routerLink="/bdl/design-system/layout/card"
+        >Card</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/avatar"
+      >&#8592; Avatar</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/badge"
+      >Badge &#8594;</a
+    >
+  </nav>
+</article>

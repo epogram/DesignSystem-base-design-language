@@ -1,0 +1,291 @@
+.bdt-page {
+  max-width: 800px;
+  margin-inline: auto;
+  padding: var(--bdl-sizing-scale900) var(--bdl-sizing-scale800);
+}
+
+// ── Header ──────────────────────────────────────────────────────────────────
+.bdt-breadcrumb {
+  font: var(--bdl-font-LabelSmall);
+  color: var(--bdl-content-tertiary);
+  margin: 0 0 var(--bdl-sizing-scale300);
+}
+
+.bdt-title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale500);
+  margin-bottom: var(--bdl-sizing-scale600);
+}
+
+.bdt-title {
+  font: var(--bdl-font-HeadingXLarge);
+  color: var(--bdl-content-primary);
+  margin: 0;
+}
+
+.bdt-lead {
+  font: var(--bdl-font-ParagraphLarge);
+  color: var(--bdl-content-secondary);
+  margin: 0 0 var(--bdl-sizing-scale800);
+  max-width: 64ch;
+}
+
+// ── Sections ─────────────────────────────────────────────────────────────────
+.bdt-section {
+  margin-bottom: var(--bdl-sizing-scale1200);
+  border-top: 1px solid var(--bdl-border-transparent);
+  padding-top: var(--bdl-sizing-scale900);
+}
+
+.bdt-section__title {
+  font: var(--bdl-font-HeadingSmall);
+  color: var(--bdl-content-primary);
+  margin: 0 0 var(--bdl-sizing-scale600);
+}
+
+.bdt-section__desc {
+  font: var(--bdl-font-ParagraphMedium);
+  color: var(--bdl-content-secondary);
+  margin: 0 0 var(--bdl-sizing-scale600);
+  max-width: 68ch;
+
+  code {
+    font: var(--bdl-font-MonoParagraphSmall);
+    color: var(--bdl-content-primary);
+    background: var(--bdl-background-secondary);
+    padding: 0 var(--bdl-sizing-scale200);
+    border-radius: var(--bdl-radius-100);
+  }
+}
+
+.bdt-subsection__title {
+  font: var(--bdl-font-LabelLarge);
+  color: var(--bdl-content-primary);
+  margin: var(--bdl-sizing-scale900) 0 var(--bdl-sizing-scale400);
+}
+
+// ── Layout-grid figure (guides + content overlay) ────────────────────────────
+.bdt-lg {
+  position: relative;
+  margin: var(--bdl-sizing-scale600) 0 var(--bdl-sizing-scale900);
+  padding: var(--bdl-sizing-scale700);
+  background: var(--bdl-accent-50);
+  border-radius: var(--bdl-radius-300);
+
+  &--bordered {
+    background: var(--bdl-background-primary);
+    border: 1px solid var(--bdl-border-opaque);
+  }
+}
+
+.bdt-lg__guides {
+  position: absolute;
+  inset: var(--bdl-sizing-scale700);
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--bdl-sizing-scale300);
+}
+
+.bdt-lg__guide {
+  background: var(--bdl-accent-100);
+  border-radius: var(--bdl-radius-100);
+}
+
+.bdt-lg__content {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--bdl-sizing-scale300);
+
+  &--wrap {
+    grid-auto-flow: row;
+  }
+}
+
+.bdt-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+  padding: 0 var(--bdl-sizing-scale200);
+  // Painel fixo (accent-50 light-blue) → célula em cor fixa (não inverte no dark).
+  background: var(--bdl-black);
+  color: var(--bdl-white);
+  border-radius: var(--bdl-radius-100);
+  font: var(--bdl-font-MonoLabelXSmall);
+  text-align: center;
+  overflow: hidden;
+}
+
+// ── Behavior measures ────────────────────────────────────────────────────────
+.bdt-lg__behavior,
+.bdt-lg__region {
+  position: relative;
+  display: flex;
+  min-height: 96px;
+  border-radius: var(--bdl-radius-100);
+}
+
+.bdt-lg__region--center {
+  gap: var(--bdl-sizing-scale400);
+}
+
+.bdt-lg__measure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--bdl-sizing-scale200);
+  flex: 1;
+  background: var(--bdl-accent-100);
+  color: var(--bdl-accent-600); // fixo: contraste no light-blue fixo em ambos os temas
+  border-radius: var(--bdl-radius-100);
+  font: var(--bdl-font-MonoLabelSmall);
+
+  .material-symbols-rounded { font-size: var(--bdl-sizing-scale600); }
+
+  &--fixed {
+    flex: 2;
+    background: var(--bdl-content-primary);
+    color: var(--bdl-content-inverse-primary); // inverte junto com o fill (dark mode ok)
+  }
+}
+
+// ── Anatomy strips ───────────────────────────────────────────────────────────
+// Columns: solid medium-blue columns separated by white gaps
+.bdt-strip {
+  display: flex;
+  align-items: stretch;
+  gap: var(--bdl-sizing-scale400);
+  min-height: 140px;
+  margin: var(--bdl-sizing-scale600) 0 var(--bdl-sizing-scale900);
+  padding: var(--bdl-sizing-scale400);
+  background: var(--bdl-background-primary);
+  border: 1px solid var(--bdl-border-transparent);
+  border-radius: var(--bdl-radius-300);
+  overflow: hidden;
+}
+
+.bdt-strip__col {
+  flex: 1;
+}
+
+.bdt-strip__col--solid {
+  background: var(--bdl-accent-300);
+}
+
+// Gutter: pale columns with thin medium-blue gutter lines between them.
+// The medium-blue container shows only through the narrow inter-column gaps.
+.bdt-strip--gutter {
+  background: var(--bdl-accent-300);
+  gap: var(--bdl-sizing-scale200);
+  padding: 0;
+
+  .bdt-strip__col {
+    background: var(--bdl-accent-100);
+  }
+}
+
+// Margin: pale columns with solid medium-blue bars on the outer edges
+.bdt-strip--margin {
+  background: var(--bdl-accent-50);
+  gap: var(--bdl-sizing-scale400);
+  padding: 0;
+
+  .bdt-strip__col {
+    background: var(--bdl-accent-100);
+  }
+}
+
+.bdt-strip--margin .bdt-strip__edge {
+  flex: 0 0 var(--bdl-sizing-scale700);
+  background: var(--bdl-accent-300);
+}
+
+// ── Do / Don't ───────────────────────────────────────────────────────────────
+.bdt-dodont {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--bdl-sizing-scale700);
+  margin: var(--bdl-sizing-scale600) 0 var(--bdl-sizing-scale900);
+}
+
+.bdt-dodont__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bdl-sizing-scale400);
+}
+
+.bdt-dodont__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale200);
+  align-self: flex-start;
+  font: var(--bdl-font-LabelXSmall);
+  padding: var(--bdl-sizing-scale0) var(--bdl-sizing-scale400);
+  border-radius: var(--bdl-radius-200);
+
+  .material-symbols-rounded { font-size: var(--bdl-sizing-scale550); }
+
+  &--do {
+    background: var(--bdl-background-secondary);
+    color: var(--bdl-content-primary);
+  }
+
+  &--dont {
+    background: var(--bdl-background-accent-light);
+    color: var(--bdl-content-accent);
+  }
+}
+
+.bdt-dodont__caption {
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-secondary);
+  margin: 0;
+}
+
+// ── Related components ───────────────────────────────────────────────────────
+.bdt-related {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bdl-sizing-scale600);
+  margin-top: var(--bdl-sizing-scale400);
+}
+
+.bdt-related__item {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--bdl-sizing-scale600) var(--bdl-sizing-scale800);
+  border: 1px solid var(--bdl-border-opaque);
+  border-radius: var(--bdl-radius-300);
+  font: var(--bdl-font-LabelMedium);
+  color: var(--bdl-content-primary);
+}
+
+// ── Pagination ────────────────────────────────────────────────────────────────
+.bdt-pagination {
+  display: flex;
+  justify-content: space-between;
+  padding-top: var(--bdl-sizing-scale800);
+  border-top: 1px solid var(--bdl-border-transparent);
+  margin-top: var(--bdl-sizing-scale1200);
+}
+
+.bdt-pagination__prev,
+.bdt-pagination__next {
+  font: var(--bdl-font-LabelMedium);
+  color: var(--bdl-content-accent);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+// ── Responsive ───────────────────────────────────────────────────────────────
+@media (max-width: 640px) {
+  .bdt-page {
+    padding: var(--bdl-sizing-scale800) var(--bdl-sizing-scale600);
+  }
+
+  .bdt-dodont {
+    grid-template-columns: 1fr;
+  }
+}

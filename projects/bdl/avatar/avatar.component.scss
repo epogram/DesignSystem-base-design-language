@@ -1,0 +1,57 @@
+// Avatar — clone fiel do baseui/avatar (styled-components.ts).
+// Root (host): círculo inline-block; a DIMENSÃO é sempre dele (host binding), e a
+// imagem apenas o preenche. `flex: none` porque um pai flex encolheria o círculo.
+.bdl-avatar {
+  box-sizing: border-box;
+  display: inline-block;
+  border-radius: 50%;
+  flex: none;
+}
+
+// Imagem: preenche o Root e recorta pelo centro. Oculta até carregar.
+//
+// A dimensão vem do Root, e não de estilo próprio, por causa do reset global
+// (`img { max-width: 100% }` em styles.scss): com largura própria, um contêiner mais
+// estreito que o avatar cortava só a LARGURA — a altura ficava inteira e o círculo
+// virava oval. Foi o que apareceu na topbar, onde a caixa de conteúdo do botão tem
+// 20px e o avatar, 40px.
+.bdl-avatar__img {
+  box-sizing: border-box;
+  display: none;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  border-radius: 50%;
+  object-fit: cover;
+
+  &--loaded {
+    display: block;
+  }
+}
+
+// Iniciais: tipografia ParagraphMedium (font300), cor inversa, centralizadas, ocupam o Root.
+.bdl-avatar__initials {
+  font: var(--bdl-font-ParagraphMedium);
+  color: var(--bdl-content-inverse-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-weight: bold;
+}
+
+// ── Extensões da Epogram (opcionais) ─────────────────────────────────────────
+// `tone="auto"`: a cor vem do host (`--bdl-avatar-ink`), e a letra cresce com o
+// círculo — 36% do diâmetro — em vez de ficar no tamanho de parágrafo, que num avatar
+// de 28px estoura e num de 84px some.
+.bdl-avatar--toned .bdl-avatar__initials {
+  color: var(--bdl-avatar-ink, var(--bdl-content-inverse-primary));
+  font: 600 calc(var(--bdl-avatar-dim, 40px) * 0.36) / 1 var(--bdl-font-family);
+  letter-spacing: 0.02em;
+}
+
+// `shape="rounded"`: empresa. O canto acompanha o tamanho para a forma não mudar.
+.bdl-avatar--rounded,
+.bdl-avatar--rounded .bdl-avatar__img {
+  border-radius: calc(var(--bdl-avatar-dim, 40px) * 0.28);
+}

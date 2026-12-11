@@ -1,0 +1,177 @@
+/* Radio / RadioGroup — clone de baseui/radio styled-components. */
+.bdl-radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-start;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.bdl-radio-group--horizontal {
+  flex-direction: row;
+  align-items: center;
+}
+.bdl-radio-group--disabled {
+  cursor: not-allowed;
+}
+
+/* host display:contents → label + description viram filhos diretos do grupo. */
+.bdl-radio {
+  display: contents;
+}
+
+.bdl-radio__root {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  cursor: pointer;
+  margin-top: var(--bdl-sizing-scale200);
+  margin-bottom: var(--bdl-sizing-scale200);
+  /* cores resolvidas por estado (getOuterColor / getInnerColor) */
+  --bdl-r-outer: var(--bdl-content-tertiary); /* tickBorder */
+  --bdl-r-inner: var(--bdl-background-primary); /* tickFill */
+}
+.bdl-radio--place-top .bdl-radio__root,
+.bdl-radio--place-bottom .bdl-radio__root {
+  flex-direction: column;
+}
+.bdl-radio--horizontal .bdl-radio__root {
+  margin-right: var(--bdl-sizing-scale200);
+}
+.bdl-radio--disabled .bdl-radio__root {
+  cursor: not-allowed;
+}
+/* hasDescription && !horizontal → sem margin-bottom (a description encosta) */
+.bdl-radio--has-desc:not(.bdl-radio--horizontal) .bdl-radio__root {
+  margin-bottom: 0;
+}
+/* placement: top/left renderizam o label antes via order */
+.bdl-radio--place-top .bdl-radio__label,
+.bdl-radio--place-left .bdl-radio__label {
+  order: -1;
+}
+
+/* ===== Outer (getOuterColor) ===== */
+.bdl-radio--error:not(.bdl-radio--disabled) .bdl-radio__root {
+  --bdl-r-outer: var(--bdl-border-negative); /* tickBorderError (unchecked) */
+}
+.bdl-radio:not(.bdl-radio--checked):not(.bdl-radio--error):not(.bdl-radio--disabled)
+  .bdl-radio__root:has(.bdl-radio__input:focus-visible) {
+  --bdl-r-outer: var(--bdl-border-selected);
+}
+.bdl-radio--checked:not(.bdl-radio--error):not(.bdl-radio--disabled) .bdl-radio__root {
+  --bdl-r-outer: var(--bdl-content-primary); /* tickFillSelected */
+}
+.bdl-radio--checked:not(.bdl-radio--error):not(.bdl-radio--disabled) .bdl-radio__root:hover {
+  --bdl-r-outer: var(--bdl-gray-900);
+}
+.bdl-radio--checked:not(.bdl-radio--error):not(.bdl-radio--disabled) .bdl-radio__root:active {
+  --bdl-r-outer: var(--bdl-gray-800);
+}
+.bdl-radio--checked.bdl-radio--error:not(.bdl-radio--disabled) .bdl-radio__root {
+  --bdl-r-outer: var(--bdl-content-negative); /* tickFillErrorSelected */
+}
+.bdl-radio--checked.bdl-radio--error:not(.bdl-radio--disabled) .bdl-radio__root:hover {
+  --bdl-r-outer: var(--bdl-red-700);
+}
+.bdl-radio--checked.bdl-radio--error:not(.bdl-radio--disabled) .bdl-radio__root:active {
+  --bdl-r-outer: var(--bdl-red-800);
+}
+.bdl-radio--disabled .bdl-radio__root {
+  --bdl-r-outer: var(--bdl-background-state-disabled); /* tickFillDisabled */
+}
+
+/* ===== Inner (getInnerColor) ===== */
+.bdl-radio:not(.bdl-radio--checked):not(.bdl-radio--disabled) .bdl-radio__root:hover {
+  --bdl-r-inner: var(--bdl-gray-50); /* tickFillHover */
+}
+.bdl-radio:not(.bdl-radio--checked):not(.bdl-radio--disabled) .bdl-radio__root:active {
+  --bdl-r-inner: var(--bdl-gray-100); /* tickFillActive */
+}
+.bdl-radio--checked .bdl-radio__root {
+  --bdl-r-inner: var(--bdl-content-inverse-primary); /* tickMarkFill */
+}
+.bdl-radio--disabled .bdl-radio__root {
+  --bdl-r-inner: var(--bdl-content-inverse-primary); /* tickMarkFillDisabled */
+}
+
+/* ===== Mark ===== */
+.bdl-radio__outer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--bdl-sizing-scale700); /* 20 */
+  height: var(--bdl-sizing-scale700);
+  margin: var(--bdl-sizing-scale0); /* 2px */
+  border-radius: 50%;
+  outline: none;
+  vertical-align: middle;
+  background-color: var(--bdl-r-outer);
+  transition-duration: var(--bdl-timing-200);
+  transition-timing-function: var(--bdl-ease-out);
+}
+.bdl-radio--checked .bdl-radio__root:has(.bdl-radio__input:focus-visible) .bdl-radio__outer {
+  box-shadow: 0 0 0 3px var(--bdl-border-accent);
+}
+.bdl-radio__inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--bdl-r-inner);
+  transform: scale(0.7);
+  transition-duration: var(--bdl-timing-200);
+  transition-timing-function: var(--bdl-ease-out);
+}
+.bdl-radio--checked .bdl-radio__inner {
+  transform: scale(0.3);
+}
+
+/* ===== Label ===== */
+.bdl-radio__label {
+  vertical-align: middle;
+  color: var(--bdl-content-primary);
+  font: var(--bdl-font-LabelMedium);
+  padding-left: var(--bdl-sizing-scale300);
+}
+.bdl-radio__label:empty {
+  display: none;
+}
+.bdl-radio--place-left .bdl-radio__label {
+  padding-left: 0;
+  padding-right: var(--bdl-sizing-scale300);
+}
+.bdl-radio--place-top .bdl-radio__label {
+  padding-left: 0;
+  padding-bottom: var(--bdl-sizing-scale300);
+}
+.bdl-radio--place-bottom .bdl-radio__label {
+  padding-left: 0;
+  padding-top: var(--bdl-sizing-scale300);
+}
+.bdl-radio--disabled .bdl-radio__label {
+  color: var(--bdl-content-secondary);
+}
+
+/* ===== Description ===== */
+.bdl-radio__description {
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-secondary);
+  cursor: auto;
+  max-width: 240px;
+  margin-left: var(--bdl-sizing-scale900); /* 32 */
+}
+.bdl-radio--horizontal .bdl-radio__description {
+  margin-left: 0;
+  margin-right: var(--bdl-sizing-scale200);
+}
+
+/* Input oculto (mantém foco/teclado nativo do grupo) */
+.bdl-radio__input {
+  width: 0;
+  height: 0;
+  margin: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  position: absolute;
+}

@@ -1,0 +1,286 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Expression</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Icons</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      Icons 2.0 is a unified icon system for product and marketing, with 1300+ icons. It is designed
+      to be clear, functional, and consistent, and aligns with Base typography and brand guidelines.
+    </p>
+  </header>
+
+  <!-- Icon showcase wall (plain glyphs on the page surface) -->
+  <div
+    class="ic-wall"
+    aria-hidden="true">
+    @for (p of wallIcons; track $index) {
+      <span class="ic-wall__cell"
+        ><bdl-icon
+          [d]="p"
+          size="28"
+      /></span>
+    }
+  </div>
+
+  <!-- Design principles -->
+  <section
+    class="bdt-section"
+    aria-labelledby="principles-heading">
+    <h2
+      id="principles-heading"
+      class="bdt-section__title">
+      Design principles
+    </h2>
+    <dl class="ic-principles">
+      <div class="ic-principles__row">
+        <dt>Geometrical</dt>
+        <dd>Built from basic shapes, the icons have a clean and structured feel.</dd>
+      </div>
+      <div class="ic-principles__row">
+        <dt>Bold and simple</dt>
+        <dd>Strong silhouettes and minimal detail make icons instantly recognizable.</dd>
+      </div>
+      <div class="ic-principles__row">
+        <dt>Open and spacious</dt>
+        <dd>Generous negative space gives icons a clear, breathable feel.</dd>
+      </div>
+      <div class="ic-principles__row">
+        <dt>Smoothly curved</dt>
+        <dd>Soft curves and corners add flow and warmth to geometric shapes.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- Terminology -->
+  <section
+    class="bdt-section"
+    aria-labelledby="terminology-heading">
+    <h2
+      id="terminology-heading"
+      class="bdt-section__title">
+      Terminology
+    </h2>
+    <p class="bdt-section__desc">
+      Icons are visual symbols designed for clear, immediate recognition and used to convey
+      categories, features, and actions.
+    </p>
+    <p class="bdt-section__desc">
+      Icons are used in UI elements, marketing material and for way-finding across Uber. Icons are
+      different from Badges, Product selectors, Illustrations and UI components.
+    </p>
+
+    <div
+      class="ic-terms"
+      aria-hidden="true">
+      <figure class="ic-term">
+        <span class="ic-term__art ic-term__art--glyph">
+          <bdl-icon
+            [d]="carPath"
+            size="46" />
+          <bdl-icon
+            class="ic-term__bolt"
+            [d]="boltPath"
+            size="18" />
+        </span>
+        <figcaption class="ic-term__label">Icon</figcaption>
+      </figure>
+      <figure class="ic-term">
+        <span class="ic-term__art ic-term__art--glyph">
+          <bdl-icon
+            [d]="carPath"
+            size="46"
+            color="var(--bdl-content-accent)" />
+        </span>
+        <figcaption class="ic-term__label">Badge</figcaption>
+      </figure>
+      <figure class="ic-term">
+        <span class="ic-term__art ic-term__art--glyph">
+          <svg
+            class="ic-car"
+            viewBox="0 0 64 32">
+            <path
+              class="ic-car__body"
+              d="M4 25C4 22 6 21 9 21L16 21C19 14 24 12 30 12L40 12C47 12 51 16 54 21L59 22C62 23 62 25 62 26C62 28 61 28 60 28L4 28Z" />
+            <path
+              class="ic-car__glass"
+              d="M21 21C23 16 26 14 30 14L39 14C43 14 46 16 48 21Z" />
+            <circle
+              class="ic-car__tire"
+              cx="17"
+              cy="28"
+              r="4.2" />
+            <circle
+              class="ic-car__tire"
+              cx="47"
+              cy="28"
+              r="4.2" />
+          </svg>
+          <bdl-icon
+            class="ic-term__bolt"
+            [d]="boltPath"
+            size="18" />
+        </span>
+        <figcaption class="ic-term__label">Illicon</figcaption>
+      </figure>
+      <figure class="ic-term">
+        <span class="ic-term__art ic-term__art--illustration">
+          <bdl-icon
+            [d]="carPath"
+            size="40"
+            color="var(--bdl-content-on-color)" />
+        </span>
+        <figcaption class="ic-term__label">Illustration</figcaption>
+      </figure>
+      <figure class="ic-term">
+        <span class="ic-term__art ic-term__art--button"
+          ><bdl-icon
+            [d]="carPath"
+            size="24"
+        /></span>
+        <figcaption class="ic-term__label">Icon-only button</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Access icons -->
+  <section
+    class="bdt-section"
+    aria-labelledby="access-heading">
+    <h2
+      id="access-heading"
+      class="bdt-section__title">
+      Access icons
+    </h2>
+    <figure
+      class="ic-fig"
+      aria-hidden="true">
+      <div class="ic-panel">
+        <div class="ic-panel__bar"><span>Manage libraries</span><bdl-delete size="16" /></div>
+        <div class="ic-panel__row">
+          <span class="ic-panel__thumb"></span>
+          <span class="ic-panel__name"
+            ><strong>Base Design Language</strong><em>Base core</em></span
+          >
+          <span class="ic-panel__btn">Remove</span>
+        </div>
+        <div class="ic-panel__row">
+          <span class="ic-panel__thumb"></span>
+          <span class="ic-panel__name"><strong>Base UI kit</strong><em>Base core</em></span>
+          <span class="ic-panel__btn">Remove</span>
+        </div>
+        <div class="ic-panel__row ic-panel__row--selected">
+          <span class="ic-panel__thumb"></span>
+          <span class="ic-panel__name"><strong>Base 2.0 icons</strong><em>Base core</em></span>
+          <span class="ic-panel__btn">Remove</span>
+        </div>
+      </div>
+    </figure>
+    <p class="bdt-section__desc">
+      All icons appear in the Assets panel. You can also change the asset list view in this panel.
+    </p>
+  </section>
+
+  <!-- Swap icons -->
+  <section
+    class="bdt-section"
+    aria-labelledby="swap-heading">
+    <h2
+      id="swap-heading"
+      class="bdt-section__title">
+      Swap icons
+    </h2>
+    <figure
+      class="ic-fig"
+      aria-hidden="true">
+      <div class="ic-swap">
+        <span class="ic-swap__keys">Cmd + Opt</span>
+        <bdl-plus
+          size="24"
+          color="var(--bdl-content-tertiary)" />
+        <span class="ic-swap__chip"
+          ><bdl-icon
+            [d]="carPath"
+            size="24"
+        /></span>
+        <span class="ic-swap__target"
+          ><bdl-icon
+            [d]="heartPath"
+            size="18" /><span class="ic-swap__lines"
+            ><strong>Label</strong><em>Paragraph</em></span
+          ></span
+        >
+      </div>
+    </figure>
+    <p class="bdt-section__desc">
+      In addition to using the dropdown menu in the Design panel, you can swap icons by dragging one
+      component onto another.
+    </p>
+    <p class="bdt-section__desc">
+      Press and hold <strong>Cmd + Opt (Ctrl + Alt on Windows)</strong> while dragging a component
+      from the components list onto a component in your document to replace it.
+    </p>
+  </section>
+
+  <!-- Find icons -->
+  <section
+    class="bdt-section"
+    aria-labelledby="find-heading">
+    <h2
+      id="find-heading"
+      class="bdt-section__title">
+      Find icons
+    </h2>
+    <figure
+      class="ic-fig"
+      aria-hidden="true">
+      <div class="ic-find">
+        <span class="ic-find__glyph"
+          ><bdl-icon
+            [d]="homePath"
+            size="48"
+        /></span>
+        <div class="ic-find__panel">
+          <div class="ic-find__name">home <bdl-chevron-down size="14" /></div>
+          <div class="ic-find__lib">
+            Base 2.0 icons
+            <bdl-check
+              size="14"
+              color="var(--bdl-content-accent)" />
+          </div>
+          <p class="ic-find__tags">icon, home, house, living, location</p>
+          <div class="ic-find__field"><span>Size</span><span class="ic-find__select">12</span></div>
+          <div class="ic-find__field">
+            <span>Theme</span><span class="ic-find__select">Outlined</span>
+          </div>
+        </div>
+      </div>
+    </figure>
+    <p class="bdt-section__desc">
+      Icons are named by metaphor and use clear, descriptive labels. Each icon also includes
+      searchable keywords, which we refer to as metadata tags.
+    </p>
+    <p class="bdt-section__desc">
+      The Base icon library mirrors the code repository, so renaming icons is costly and
+      time-consuming. In Figma's Assets panel, search for the keyword <code>icon</code> to limit
+      results to icons only. Our team can add additional tags at any time to improve
+      discoverability.
+    </p>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/expression/illicons"
+      >&#8592; Illicons</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/expression/motion"
+      >Motion &#8594;</a
+    >
+  </nav>
+</article>

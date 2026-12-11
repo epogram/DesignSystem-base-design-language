@@ -1,0 +1,191 @@
+<article class="bdt-page asp">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Stepper</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      A stepper is a component used to increase or decrease a numeric value. It typically uses plus and minus buttons to
+      increase and decrease the value.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="asp-hero" aria-hidden="true">
+    <div class="asp-hero__pattern"></div>
+    <div class="asp-card asp-hero__card">
+      <p class="asp-card__h">Tell us about your trip</p>
+      <span class="asp-input asp-input--icon"><span class="material-symbols-rounded" aria-hidden="true">home</span> Weekend Party</span>
+      <span class="asp-input asp-input--select">College <span class="asp-chev material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+      <div class="asp-row">
+        <span class="asp-row__label"><span class="material-symbols-rounded" aria-hidden="true">group</span> Number of Passengers</span>
+        <span class="asp-stepper"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">15</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span>
+      </div>
+      <p class="asp-sub asp-sub--right">Max. 55 passengers</p>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Nudger, spin button, input stepper, numeric stepper</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">The stepper component has two buttons on each size to increase and decreases the value in the middle.</p>
+    <div class="asp-stage asp-stage--diagram" aria-hidden="true">
+      <span class="asp-anno asp-anno--accent asp-pin-btnl">Button<br /><em>(Required)</em></span>
+      <span class="asp-anno asp-anno--accent asp-pin-btnr">Button<br /><em>(Required)</em></span>
+      <span class="asp-stepper asp-stepper--lg"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">15</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span>
+      <span class="asp-anno asp-anno--accent asp-pin-val">Value text<br /><em>(Required)</em></span>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      The stepper should be used for a steady increase or decrease in value. There should always be a minimum and maximum
+      value for the stepper. The increment value can be changed but must be the same and in whole numbers.
+    </p>
+    <p class="bdt-section__desc">
+      The stepper is most commonly used for passenger count or order item count. There's also a
+      <a class="asp-link" href="#">Time stepper</a> specifically used for time.
+    </p>
+
+    <div class="asp-dodont">
+      <div class="asp-dodont__item">
+        <div class="asp-stage asp-stage--do"><div class="asp-card asp-card--inline"><div class="asp-row"><span class="asp-row__label">Signature tuna poke bow</span><span class="asp-stepper"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">2</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Always use whole numbers.</p>
+      </div>
+      <div class="asp-dodont__item">
+        <div class="asp-stage asp-stage--dont"><div class="asp-card asp-card--inline"><div class="asp-row"><span class="asp-row__label">Preferred temperture</span><span class="asp-stepper"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">73.6</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use decimals in the value. The range is too large for steppers.</p>
+      </div>
+    </div>
+    <div class="asp-dodont">
+      <div class="asp-dodont__item">
+        <div class="asp-stage asp-stage--do"><div class="asp-card asp-card--inline"><div class="asp-row"><span class="asp-row__label"><strong>Number of Passengers</strong><br />Maximum 55</span><span class="asp-stepper"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">15</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">There should be a limit to the minimum and maximum values. It is also best to set the default value as the most commonly used value.</p>
+      </div>
+      <div class="asp-dodont__item">
+        <div class="asp-stage asp-stage--dont"><div class="asp-card asp-card--inline"><div class="asp-row"><span class="asp-row__label">Number of passengers</span><span class="asp-stepper"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">1315</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't let the stepper go on and on without limit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">The left button decreases the value in the middle, and the right button increases it.</p>
+    <div class="asp-twocol" aria-hidden="true">
+      <div class="asp-card asp-card--inline"><div class="asp-row"><span class="asp-row__label"><strong>Number of Passengers</strong><br />Maximum 55</span><span class="asp-stepper"><span class="asp-step-btn asp-step-btn--off"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">1</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div></div>
+      <div class="asp-card asp-card--inline"><div class="asp-row"><span class="asp-row__label"><strong>Number of Passengers</strong><br />Maximum 55</span><span class="asp-stepper"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">55</span><span class="asp-step-btn asp-step-btn--off"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div></div>
+    </div>
+  </section>
+
+  <!-- States -->
+  <section class="bdt-section" aria-labelledby="states-heading">
+    <h2 id="states-heading" class="bdt-section__title">States</h2>
+    <p class="bdt-section__desc">
+      The stepper has two buttons to adjust the value. They have the same states as the button component. However, the entire
+      component is adjustable using gestures when using a screen reader. This means the focus state is around the whole
+      component instead of each button.
+    </p>
+    <div class="asp-states">
+      <div class="asp-states__row">
+        <div class="asp-states__demo" aria-hidden="true"><span class="asp-skel"></span></div>
+        <div class="asp-states__copy"><strong>Preloading</strong><p>The entire stepper is replaced with the <code class="asp-code">placeholder</code> component</p></div>
+      </div>
+      <div class="asp-states__row">
+        <div class="asp-states__demo" aria-hidden="true"><span class="asp-stepper"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">1</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div>
+        <div class="asp-states__copy"><strong>Enabled</strong><p><strong>Text</strong> <code class="asp-code">contentPrimary</code></p><p><strong>Enabled button</strong> Secondary button style with <code class="asp-code">backgroundSecondary</code> background and <code class="asp-code">contentPrimary</code> icon</p><p><strong>Disabled button</strong> Disabled button style with <code class="asp-code">backgroundStateDisabled</code> background and <code class="asp-code">contentStateDisabled</code> icon</p></div>
+      </div>
+      <div class="asp-states__row">
+        <div class="asp-states__demo" aria-hidden="true"><span class="asp-stepper asp-st--focus"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">1</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div>
+        <div class="asp-states__copy"><strong>Focus</strong><p><strong>Text</strong> <code class="asp-code">contentPrimary</code></p><p><strong>Outlined</strong> 3px border <code class="asp-code">borderAccent</code></p></div>
+      </div>
+      <div class="asp-states__row">
+        <div class="asp-states__demo" aria-hidden="true"><span class="asp-stepper asp-stepper--disabled"><span class="asp-step-btn asp-step-btn--off"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">1</span><span class="asp-step-btn asp-step-btn--off"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div>
+        <div class="asp-states__copy"><strong>Disabled</strong><p><strong>Text</strong> <code class="asp-code">contentStateDisabled</code></p><p><strong>Buttons</strong> Disabled button style with <code class="asp-code">backgroundStateDisabled</code> background and <code class="asp-code">contentStateDisabled</code> icon</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <p class="bdt-section__desc">
+      Typically the stepper shouldn't have a maximum value over 3 digits. However, the stepper component should be able to go
+      as wide as its container, and then the value truncates.
+    </p>
+    <div class="asp-stage" aria-hidden="true"><span class="asp-stepper asp-stepper--wide"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val asp-step-val--trunc">100000000000000000…</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <div class="asp-ex-grid" aria-hidden="true">
+      <figure class="asp-ex">
+        <div class="asp-phone asp-phone--inline">
+          <div class="asp-phone__bar"><span class="asp-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="asp-phone__title">Uber Charter</span><span class="asp-phone__help">Help</span></div>
+          <div class="asp-phone__body">
+            <div class="asp-steps"><span class="asp-steps__on"></span><span class="asp-steps__on"></span><span></span><span></span><span></span></div>
+            <div class="asp-note"><span class="material-symbols-rounded" aria-hidden="true">info</span> To get an instant quote and complete your booking, log in to your Uber account</div>
+            <p class="asp-card__h">Tell us about your trip</p>
+            <span class="asp-input asp-input--icon"><span class="material-symbols-rounded" aria-hidden="true">home</span> Weekend Party</span>
+            <span class="asp-input asp-input--select">College <span class="asp-chev material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+            <div class="asp-row"><span class="asp-row__label"><span class="material-symbols-rounded" aria-hidden="true">group</span> Number of Passengers</span><span class="asp-stepper"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">15</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></div>
+            <p class="asp-sub asp-sub--right">Max. 55 passengers</p>
+            <span class="asp-btn asp-btn--primary">Log-in to get prices <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span>
+          </div>
+        </div>
+        <figcaption class="asp-ex__cap">Uber Charter passenger count</figcaption>
+      </figure>
+      <figure class="asp-ex"></figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <div class="asp-ex-grid asp-ex-grid--wide" aria-hidden="true">
+      <figure class="asp-ex">
+        <div class="asp-dash">
+          <div class="asp-dash__top"><span class="asp-dash__brand">Uber Eats Manager</span><span class="asp-dash__topright">Get help · FAQ · Log out</span></div>
+          <div class="asp-dash__body">
+            <div class="asp-dash__nav"><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="asp-dash__main">
+              <p class="asp-card__h">General settings</p>
+              <p class="asp-field"><span><strong>Contactless ordering</strong><br />Customers can scan your unique QR code to view your menu, order and pay.</span><span class="asp-btn asp-btn--dark asp-btn--sm">Get your QR code</span></p>
+              <p class="asp-field"><span><strong>Enable Dine-in ordering</strong><br />Allow in-store customers to order from their table using the Uber Eats app.</span><span class="asp-switch"></span></p>
+              <p class="asp-field"><span><strong>Item count per bag</strong><br />Set approximately how many items fit in a bag.</span><span class="asp-stepper"><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">remove</span></span><span class="asp-step-val">5</span><span class="asp-step-btn"><span class="material-symbols-rounded" aria-hidden="true">add</span></span></span></p>
+            </div>
+          </div>
+        </div>
+        <figcaption class="asp-ex__cap">Uber Eats Manager item count</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="asp-related">
+      <a class="asp-related__item" routerLink="/bdl/document/input-control/time-picker"><strong>Time picker</strong><span>One version of the time picker uses a stepper</span></a>
+      <a class="asp-related__item" routerLink="/bdl/document/input-control/slider"><strong>Slider</strong><span>For larger range of values, slider might be a better choice</span></a>
+      <a class="asp-related__item" routerLink="/bdl/document/input-control/select"><strong>Select</strong><span>Selecting a value in a menu of values can also be an option</span></a>
+      <a class="asp-related__item" routerLink="/bdl/document/action/button"><strong>Button</strong><span>The stepper buttons follows the same behavior as Buttons</span></a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/star-rating">&#8592; Star rating</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/switch">Switch &#8594;</a>
+  </nav>
+
+</article>

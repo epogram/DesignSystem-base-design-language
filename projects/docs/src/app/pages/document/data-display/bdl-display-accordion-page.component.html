@@ -1,0 +1,891 @@
+<article class="bdt-page aca">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Accordion</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      An accordion is a vertical stack of collapsible panels that allows users to expand or collapse each panel individually
+      to reveal or hide their content. It typically presents content that is one level deep.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div class="aca-hero" aria-hidden="true">
+    <div class="aca-hero__art"></div>
+    <div class="aca-card aca-hero__card">
+      <p class="aca-card__h">FAQs</p>
+      <div class="aca aca--flush">
+        <div class="aca__item aca__item--open">
+          <div class="aca__head"><span class="aca__label">What is the difference between vouchers and gift cards?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+          <p class="aca__body">With vouchers, you can distribute value credit to your team or clients while improving control over the way they redeem it. Gift cards, on the other hand, are a more flexible, prepaid payment instrument for employees or customers.</p>
+        </div>
+        <div class="aca__item"><div class="aca__head"><span class="aca__label">How do people claim or use vouchers?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+        <div class="aca__item"><div class="aca__head"><span class="aca__label">How do businesses typically use vouchers and gift cards?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+      </div>
+    </div>
+    <div class="aca-hero__art"></div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Collapsible panels, expanding/collapsing sections, accordion menu, or folding panels</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      An accordion panel is made up of a heading and content section. At a minimum, an accordion is required to have a label,
+      collapse/expand button, and divider.
+    </p>
+    <p class="bdt-section__desc">
+      The heading area of the accordion supports optional elements such as leading artwork, paragraph, supporting paragraph,
+      and trailing label and paragraph.
+    </p>
+    <p class="bdt-section__desc">
+      The content area of an accordion is commonly composed of a list view, but can hold a collection of components to
+      display different types of content such as, typography, inputs, graphs, and cards.
+    </p>
+
+    <div class="aca-stage" aria-hidden="true">
+      <div class="aca-anatomy">
+        <p class="aca-anatomy__state">Collapse</p>
+        <div class="aca-card aca-anatomy__panel">
+          <div class="aca__item aca__item--open aca-anatomy__head">
+            <span class="aca-num aca-num--1">1</span>
+            <span class="aca-num aca-num--2">2</span>
+            <span class="aca-num aca-num--5">5</span>
+            <span class="aca-num aca-num--6">6</span>
+            <span class="aca-num aca-num--7">7</span>
+            <span class="aca-num aca-num--8">8</span>
+            <span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span>
+            <span class="aca-anatomy__txt"><span class="aca__label">Label</span><span class="aca__sub">Paragraph</span><span class="aca__sub">Support paragraph</span></span>
+            <span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+          </div>
+        </div>
+
+        <p class="aca-anatomy__state">Expanded</p>
+        <div class="aca-card aca-anatomy__panel">
+          <div class="aca__item aca__item--open">
+            <div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca-anatomy__txt"><span class="aca__label">Label</span><span class="aca__sub">Paragraph</span><span class="aca__sub">Support paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+            <div class="aca__body aca-anatomy__grid">
+              <span class="aca-num aca-num--9">9</span>
+              <span><span class="aca__label">Label</span><br /><span class="aca__sub">Paragraph</span></span>
+              <span class="aca-right"><span class="aca__label">Label</span><br /><span class="aca__sub">Paragraph</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ol class="aca-legend" aria-hidden="true">
+      <li>Artwork</li>
+      <li>Label (required)</li>
+      <li>Content container</li>
+      <li>Content container</li>
+      <li>Content container</li>
+      <li>Content container</li>
+      <li>Collapse/expand icon (required)</li>
+      <li>Divider (required for collapse)</li>
+      <li>Divider (required for expanded)</li>
+    </ol>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">An accordion is a container that displays information that users can hide or reveal.</p>
+
+    <h3 class="bdt-subsection__title">Use for</h3>
+    <ul class="bdt-list">
+      <li>Shortening pages by lumping related information together</li>
+      <li>Reducing scrolling for non-crucial content, especially on mobile interfaces</li>
+    </ul>
+
+    <div class="aca-stage" aria-hidden="true">
+      <div class="aca-dash">
+        <div class="aca-dash__top"><span class="aca-dash__brand">Uber for Business</span><span class="aca-muted"><span class="material-symbols-rounded" aria-hidden="true">info</span> Help</span><span class="aca-avatar"></span></div>
+        <div class="aca-dash__body">
+          <div class="aca-dash__nav">
+            <span><span class="material-symbols-rounded" aria-hidden="true">home</span> Home</span><span class="aca-dash__nav--on"><span class="material-symbols-rounded" aria-hidden="true">flight</span> Travel programs</span><span><span class="material-symbols-rounded" aria-hidden="true">restaurant</span> Meal programs</span><span><span class="material-symbols-rounded" aria-hidden="true">local_activity</span> Vouchers</span><span><span class="material-symbols-rounded" aria-hidden="true">hub</span> Central</span>
+            <span class="aca-dash__nav-sp"></span>
+            <span><span class="material-symbols-rounded" aria-hidden="true">group</span> People</span><span><span class="material-symbols-rounded" aria-hidden="true">bar_chart</span> Insights</span><span><span class="material-symbols-rounded" aria-hidden="true">description</span> Programs</span>
+          </div>
+          <div class="aca-dash__main">
+            <div class="aca-promo">
+              <div>
+                <p class="aca-card__h">Travel programs</p>
+                <p class="aca-muted">Make it easy for employees to expense rides directly from the Uber app and track your team's transportation spending</p>
+                <ul class="aca-check"><li><span class="material-symbols-rounded" aria-hidden="true">check</span> Set usage and spending limits</li><li><span class="material-symbols-rounded" aria-hidden="true">check</span> Available in 10,000+ cities worldwide</li><li><span class="material-symbols-rounded" aria-hidden="true">check</span> 24/7 online support</li></ul>
+                <span class="aca-btn aca-btn--primary aca-btn--sm">Get started</span>
+              </div>
+              <div class="aca-phone aca-phone--mini"><div class="aca-map"></div></div>
+            </div>
+            <p class="aca-card__label">Customize your programs</p>
+            <div class="aca-trio"><span class="aca-tile"><span class="material-symbols-rounded" aria-hidden="true">work</span> Business travel</span><span class="aca-tile"><span class="material-symbols-rounded" aria-hidden="true">mail</span> Recruiting</span><span class="aca-tile"><span class="material-symbols-rounded" aria-hidden="true">public</span> Late night rides</span></div>
+            <p class="aca-card__label">Hide</p>
+            <div class="aca aca--flush">
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">What are the types of vouchers?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">What are the types of vouchers?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">What are the types of vouchers?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">How do I distribute vouchers?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="bdt-section__desc">
+      Accordions are often used to display FAQ, product information, and forms (forms often use accordions for progressive
+      disclosure).
+    </p>
+    <p class="bdt-section__desc">
+      Accordions save space on the screen and provide a way to manage a lot of content without overwhelming users with
+      excessive information, listing non-essential information to an interface reduces clutter and cognitive load on users.
+    </p>
+    <p class="bdt-section__desc">
+      An accordion enables users to focus on one section at a time while also giving them control over what content to see.
+      Applying the accordion to long content rich screens can make screens appear less daunting with content grouped
+      together into logical sections, allowing users to form a mental model of the information available, all while
+      minimizing scrolling.
+    </p>
+    <p class="bdt-section__desc">
+      <em>Though accordions can shorten pages and reduce scrolling, they can increase the interaction cost by requiring
+      people to decide on a topic heading and clicking in to expand and see content.</em>
+    </p>
+
+    <h3 class="bdt-subsection__title">Don't use for</h3>
+    <ul class="bdt-list"><li>Displaying essential information</li></ul>
+    <p class="bdt-section__desc">
+      Be mindful that when you are using an accordion, you are hiding content from users — accordions should not be used to
+      display essential information, as hiding content behind an accordion can diminish people's awareness of that
+      information.
+    </p>
+    <p class="bdt-section__desc">
+      If users need to open the majority of the accordion items, it's best not to use an accordion and instead reveal the
+      content all at once by default. Forcing users to expand an accordion to display full content can be cumbersome.
+    </p>
+
+    <div class="aca-dodont">
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--do">
+          <div class="aca-phone aca-phone--ex">
+            <div class="aca-map aca-map--tall"></div>
+            <div class="aca-phone__body">
+              <p class="aca-card__h aca-card__h--sm">Exxon</p>
+              <p class="aca-muted">Gas station &middot; Restroom &middot; Gold rewards<br /><span class="material-symbols-rounded filled" aria-hidden="true">star</span> 4.7 &middot; 0.5 mi</p>
+              <div class="aca aca--flush">
+                <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">bar_chart</span></span><span class="aca__label">Gas prices</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+                  <div class="aca__body"><div class="aca-row"><span>Regular</span><strong>US $4.50</strong></div><div class="aca-row"><span>Premium</span><strong>US $5.50</strong></div></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__ic material-symbols-rounded" aria-hidden="true">schedule</span><span class="aca__label">Open until 9pm</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">trip_origin</span></span><span class="aca__label">132 Geary St., San Francisco, CA</span></div></div>
+              </div>
+              <span class="aca-btn aca-btn--primary"><span class="material-symbols-rounded" aria-hidden="true">navigation</span> Navigate</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Use an accordion to contain secondary or supporting content that is supplementary. This reduces the clutter on the screen and make it easy to quickly skim through a location detail.</p>
+      </div>
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--dont">
+          <div class="aca-phone aca-phone--ex">
+            <div class="aca-phone__body">
+              <div class="aca-row"><span class="aca-muted">Uber</span><span class="aca-chip">Help</span></div>
+              <p class="aca-phone__h">You're now ready to earn with Uber Eats</p>
+              <p class="aca-muted">Start making deliveries or get approved for rides to earn up to $X more hourly.*</p>
+              <div class="aca aca--flush">
+                <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">Delivery</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+                  <div class="aca__body"><div class="aca-alert"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Incomplete items due</div>
+                    <div class="aca-row aca-row--line"><span><strong>Start making deliveries</strong><br /><span class="aca-muted">Explore the app and start delivering</span></span><span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div>
+                    <div class="aca-row aca-row--line"><span><strong>Tax settings</strong><br /><span class="aca-bad">Incomplete</span></span><span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div>
+                    <div class="aca-row aca-row--line"><span><strong>Safety training</strong><br /><span class="aca-bad">Incomplete</span></span><span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div></div></div>
+                <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">Rides</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+                  <div class="aca__body"><div class="aca-row aca-row--line"><span><strong>Driver's license</strong><br /><span class="aca-ok">Recommended</span></span><span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't put a blocking error inside an accordion where users can't move forward without digging into an accordion. Essential messages should not be hidden inside an accordion.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Accordion versus tree view</h3>
+    <p class="bdt-section__desc">
+      The main differences between an accordion and a tree view are in their structures and use cases. Accordions are
+      well-suited for compactly presenting grouped content with collapsible panels, while tree views are designed to
+      represent and navigate through hierarchical data with nested nodes.
+    </p>
+    <div class="aca-stage" aria-hidden="true">
+      <div class="aca-compare">
+        <div class="aca-compare__col">
+          <div class="aca-card">
+            <p class="aca-card__h aca-card__h--sm">FAQs</p>
+            <div class="aca aca--flush">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">How do businesses use vouchers?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><p class="aca__body aca-muted">Coupons can also introduce new product lines and help sell excess or unwanted inventory to make room for newer products.</p></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">What are the types of vouchers?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">How do I pay for vouchers?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">How do I distribute vouchers?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="aca-compare__col">
+          <ul class="aca-tree">
+            <li><span class="material-symbols-rounded" aria-hidden="true">expand_more</span> Use case 1
+              <ul>
+                <li><span class="material-symbols-rounded" aria-hidden="true">expand_more</span> Incentive type 1
+                  <ul><li>breakdown 1</li><li>breakdown 2</li><li>breakdown 3</li></ul>
+                </li>
+                <li><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span> Incentive type 2</li>
+                <li><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span> Incentive type 3</li>
+              </ul>
+            </li>
+            <li><span class="material-symbols-rounded" aria-hidden="true">expand_more</span> Use case 2</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <table class="bdt-table" aria-label="Accordion versus tree view">
+      <thead><tr><th></th><th>Accordion</th><th>Tree view</th></tr></thead>
+      <tbody>
+        <tr><td>Category</td><td>Container display</td><td>Navigation</td></tr>
+        <tr><td>Structure</td><td>Consists of a vertical stack of collapsible panels or sections. Each panel has a heading/title and can be expanded or collapsed individually to show or hide content</td><td>Represents hierarchical data as a branching structure, similar to an actual tree. It consists of a parent and child nodes, forming a nested hierarchy</td></tr>
+        <tr><td>Level</td><td>Single level</td><td>Multi-level (hierarchical)</td></tr>
+        <tr><td>Use case</td><td>Useful when you have a limited amount of screen space and want to present related content in a compact manner. They're commonly used for displaying grouped content, navigation menus, FAQs, or settings</td><td>Tree views are ideal when you need to present structured and nested information, such as file directories, organizational charts, or product categories in e-commerce platforms.</td></tr>
+        <tr><td>Interaction</td><td>Users can expand or collapse individual accordion panels by clicking on the heading or collapse/expand button</td><td>Users can expand or collapse nodes to reveal or hide child nodes and their associated content. Tree views often allow users to navigate through different levels of data</td></tr>
+        <tr><td>Icon placement</td><td>Right</td><td>Left</td></tr>
+        <tr><td>Icon treatment</td><td>ChevronDown (collapsed)<br />ChevronUp (expanded)</td><td>ChevronRight (collapsed)<br />ChevronDown (expanded)</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Accordion versus view/read more</h3>
+    <p class="bdt-section__desc">
+      Although both Accordion and View more serve the purpose of managing content visibility and user interaction in design,
+      there is a difference between an accordion and a View more interaction.
+    </p>
+    <bdl-semantic-table
+      [columns]="viewMoreCols"
+      [data]="viewMoreRows"
+      aria-label="Accordion versus view/read more"
+    />
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+
+    <h3 class="bdt-subsection__title">Collapse and expand</h3>
+    <p class="bdt-section__desc">The accordion can have the flexibility to be configured to expand a single panel at a time or multiple panels at a time.</p>
+
+    <h4 class="aca-h4">Single active</h4>
+    <div class="aca-twocol" aria-hidden="true">
+      <div class="aca-card">
+        <p class="aca-card__h aca-card__h--sm">How to improve your score</p>
+        <div class="aca aca--flush">
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">block</span></span><span class="aca__label">Avoid close proximity</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><p class="aca__body aca-muted">Use the three-second rule to ensure a safe following distance and avoid a collision. Following other vehicles at a safe distance gives you enough time to react if another driver makes a mistake.</p></div>
+          <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">engineering</span></span><span class="aca__label">Avoid hard breaking</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+          <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">u_turn_left</span></span><span class="aca__label">Avoid sharp turns</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+          <div class="aca__item"><div class="aca__head"><span class="aca__ic material-symbols-rounded" aria-hidden="true">schedule</span><span class="aca__label">Avoid speeding</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+        </div>
+      </div>
+      <div class="aca-states__copy">
+        <p><b>Single active</b> on an accordion to expand <b>only one item</b> at a time. For example, if you select a second item, it'll automatically collapse the one that was previously expanded. This allows users to focus on specific sections of content.</p>
+        <p><b>Pro:</b> Users can read and find the content quickly</p>
+        <p><b>Con:</b> Doesn't allow for content comparison</p>
+        <p>Single active are best used for:</p>
+        <ul class="bdt-list"><li>Step-by-step processes</li><li>Progressive disclosures</li><li>Form wizard</li><li>Smaller screens</li></ul>
+      </div>
+    </div>
+
+    <h4 class="aca-h4">Multi-active</h4>
+    <div class="aca-twocol" aria-hidden="true">
+      <div class="aca-card">
+        <p class="aca-card__h aca-card__h--sm">How to improve your score</p>
+        <div class="aca aca--flush">
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">block</span></span><span class="aca__label">Avoid close proximity</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><p class="aca__body aca-muted">If you find yourself becoming three brake-often, it might be because you aren't paying enough attention to traffic.</p></div>
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">engineering</span></span><span class="aca__label">Avoid hard breaking</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><p class="aca__body aca-muted">Slow down before you enter the turn, and do not zip past other vehicles. Sharp turns are frequently accompanied by an advisory speed sign.</p></div>
+          <div class="aca__item"><div class="aca__head"><span class="aca__ic material-symbols-rounded" aria-hidden="true">schedule</span><span class="aca__label">Avoid speeding</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+        </div>
+      </div>
+      <div class="aca-states__copy">
+        <p><b>Multi-active</b> enables an accordion to <b>expand multiple panels</b> at a time to give users more control and flexibility.</p>
+        <p><b>Pro:</b> Users can open and close the panels as needed</p>
+        <p><b>Con:</b> It can get unwieldy in areas with limited space (mobile) with too many accordions open. The user won't be focusing on a single section at a time</p>
+        <p>Multi-active are best used for:</p>
+        <ul class="bdt-list"><li>FAQs or when content within the accordion is not hierarchical or users are likely to reference multiple sections simultaneously</li><li>Content heavy screens that have multiple expandable accordions can encourage users to explore and interact with various sections at their pace, without the need to repeatedly open and close panels</li></ul>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Default view</h3>
+    <p class="bdt-section__desc">
+      The affordance to collapse and expand the accordion is done on the header area. The icon and container is interactive
+      to trigger the collapse/expand behavior of the accordion. An accordion most always expand information below the title,
+      never above.
+    </p>
+    <h4 class="aca-h4">Set default view to close</h4>
+    <p class="bdt-section__desc">
+      The default view of the accordion is typically closed or in a collapsed state where the heading area is only visible.
+      The purpose of this default view is to present a compact and organized interface that enables users to easily navigate
+      and find content that is relevant to them without overwhelming them with detail at once. Users can selectively open and
+      explore other accordion panels that they want to learn more about, especially while dealing with large amounts of
+      information.
+    </p>
+    <div class="aca-dodont">
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--do">
+          <div class="aca-phone aca-phone--ex">
+            <div class="aca-map aca-map--sm"></div>
+            <div class="aca-phone__body">
+              <p class="aca-phone__h aca-phone__h--sm">Pay for your rental as you earn</p>
+              <p class="aca-muted">When you pay the Daily Pal, the Cost you incur towards rental is over the same amount you earn for the day. If you've paid weekly, rental over the same amount you've paid.</p>
+              <span class="aca-chip aca-chip--dark">$0</span>
+              <p class="aca-card__label">FAQs</p>
+              <div class="aca aca--flush">
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">Can I change how I pay later?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">What happens if I don't make enough?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">Can I still use the cash out feature?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">Where can I see my rental balance?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">Are there any fees?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Default view of the accordion is set to close to reduce clutter and display a more organized and compact view.</p>
+      </div>
+    </div>
+
+    <h4 class="aca-h4">Single panel set to open by default</h4>
+    <p class="bdt-section__desc">
+      There might be a scenario where having a single panel open by default is necessary while keeping the rest of the panels
+      closed is helpful to surface content. This can enable users to immediately notice information and encourage users to
+      explore the contents of other panels.
+    </p>
+    <p class="bdt-section__desc">
+      Be mindful of the drawbacks of having an accordion panel open by default such as, visual complexity and ensuring the
+      experience is intuitive.
+    </p>
+    <div class="aca-dodont">
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--caution">
+          <div class="aca-phone aca-phone--ex">
+            <div class="aca-phone__body">
+              <p class="aca-phone__h aca-phone__h--sm aca-center"><span class="material-symbols-rounded" aria-hidden="true">arrow_back</span> Insights score</p>
+              <div class="aca-gauge"><span class="aca-gauge__val">90</span></div>
+              <p class="aca-muted aca-center">You're in the top 3%</p>
+              <div class="aca-row aca-row--line"><span><strong>Driver rating</strong><br /><span class="aca-muted">You can swap this component out with your own tabs or other custom component.</span></span></div>
+              <div class="aca-bars"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <span class="aca-chip">Details <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span>
+              <div class="aca aca--flush">
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">Satisfaction rating</span><span class="aca-ok">96%</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">Acceptance rate</span><span class="aca-ok">82%</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">Cancellation rate</span><span class="aca-ok">4%</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">In a case where there is a set list view of accordion panels, the first panel is set to open by default.</p>
+      </div>
+    </div>
+
+    <h4 class="aca-h4">All panels default view to open</h4>
+    <p class="bdt-section__desc">
+      Do not set all the accordion panels open as the default view. It can make a page or screen look busier and potentially
+      create cognitive overload to users. On mobile, open accordion panels set by default may hide other information below
+      the fold and users may miss the content. It can also result in longer page length that will require users to scroll to
+      access content further down the page. Consider <strong>not</strong> using an accordion in these scenarios and instead
+      reveal the content all at once by default.
+    </p>
+    <div class="aca-dodont">
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--dont">
+          <div class="aca-phone aca-phone--ex">
+            <div class="aca-phone__body">
+              <p class="aca-phone__h aca-phone__h--sm">Ongoing order</p>
+              <div class="aca aca--flush">
+                <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">Check the status of my order</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><div class="aca__body"><div class="aca-skel"></div><div class="aca-skel"></div><div class="aca-skel aca-skel--60"></div></div></div>
+                <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">Change items in my order</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><div class="aca__body"><div class="aca-skel"></div><div class="aca-skel aca-skel--80"></div></div></div>
+                <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">Change my delivery address</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><div class="aca__body"><div class="aca-skel"></div><div class="aca-skel aca-skel--60"></div></div></div>
+                <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">I have a price adjustment issue</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Avoid having all accordion panels open by default. This can lengthen page height and make discovering key details cumbersome.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Collapse/expand button placement</h3>
+    <p class="bdt-section__desc">
+      By default, the collapse/expand button is placed <strong>at the end</strong> of the heading title. This helps to align
+      type elements on a consistent appearance in accordion's content should be consistent throughout the screen and should
+      not alternate left and right placement.
+    </p>
+    <p class="bdt-section__desc">
+      A trailing collapse/expand icon for the accordion is used by the new component that functions like an accordion but is
+      used for navigation and displaying multiple levels of content to show hierarchy.
+    </p>
+    <div class="aca-dodont">
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--do">
+          <div class="aca-card aca-card--inline">
+            <p class="aca-muted">Building type<br /><strong>Apartment</strong></p>
+            <div class="aca aca--flush">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">apartment</span></span><span class="aca__txt"><strong>Apartment</strong><br /><span class="aca-muted">condo, high-rise, or complex</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">home</span></span><span class="aca__txt"><strong>House</strong><br /><span class="aca-muted">single-family or multi-family home</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">apartment</span></span><span class="aca__txt"><strong>Business</strong><br /><span class="aca-muted">commercial or privately owned structure</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">flag</span></span><span class="aca__txt"><strong>Other</strong></span></div></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Button placement of the accordion is set to right.</p>
+      </div>
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--dont">
+          <div class="aca-card aca-card--inline">
+            <p class="aca-muted">Building type<br /><strong>Apartment</strong></p>
+            <div class="aca aca--flush">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__chev aca__chev--lead"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">apartment</span></span><span class="aca__txt"><strong>Apartment</strong><br /><span class="aca-muted">condo, high-rise, or complex</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">home</span></span><span class="aca__txt"><strong>House</strong><br /><span class="aca-muted">single-family or multi-family home</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">apartment</span></span><span class="aca__txt"><strong>Business</strong><br /><span class="aca-muted">commercial or privately owned structure</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">flag</span></span><span class="aca__txt"><strong>Other</strong></span></div></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't place the button of the accordion on the left and consider using a tree view.</p>
+      </div>
+    </div>
+
+    <h4 class="aca-h4">Collapse and expand icon</h4>
+    <p class="bdt-section__desc">
+      Icon plays an important role in indicating what state the accordion is in - collapsed or expanded. The
+      <code class="aca-code">chevronDown</code> and <code class="aca-code">chevronUp</code> icon serve as an indicator of the
+      direction of movement, or more specifically, where the user's view will be moved to once the icon has been tapped or
+      clicked. Always have an icon button.
+    </p>
+    <p class="bdt-section__desc">
+      Previously, the accordion panels showed a <code class="aca-code">+/-</code> icon but there has been
+      <a class="aca-link" href="#">studies</a> that the chevron card significantly performs better.
+    </p>
+    <p class="bdt-section__desc">
+      Do not use the <code class="aca-code">chevronRight</code> icon to indicate that an item is an accordion.
+      <code class="aca-code">ChevronRight</code> is already used to indicate to drill into a screen. Avoid using the same
+      icon for different purposes as it may cause confusion to users.
+    </p>
+
+    <h3 class="bdt-subsection__title">Scrolling content</h3>
+    <p class="bdt-section__desc">
+      The entire accordion should scroll vertically when the content is longer than the viewport. The content
+      <strong>should not</strong> scroll inside of an individual panel. Content should never scroll horizontally in an
+      accordion.
+    </p>
+    <div class="aca-dodont">
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--do">
+          <div class="aca-phone aca-phone--ex">
+            <div class="aca-phone__body">
+              <span class="aca-back material-symbols-rounded" aria-hidden="true">arrow_back</span>
+              <p class="aca-phone__h">Audio recording</p>
+              <div class="aca-seg"><span class="aca-seg__on">General</span><span class="aca-seg__off">Privacy</span><span class="aca-seg__off">Troubleshooting</span></div>
+              <div class="aca aca--flush">
+                <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">Can the driver or rider listen to the recording later?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><div class="aca__body"><div class="aca-skel"></div><div class="aca-skel"></div><div class="aca-skel aca-skel--60"></div></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">What if I don't want to be recorded?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">Am I required to get consent to record? Is the law different in different states?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Entire accordion panels scroll vertically when content is longer than the viewport.</p>
+      </div>
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--dont">
+          <div class="aca-phone aca-phone--ex">
+            <div class="aca-phone__body">
+              <span class="aca-back material-symbols-rounded" aria-hidden="true">arrow_back</span>
+              <p class="aca-phone__h">Audio recording</p>
+              <div class="aca-seg"><span class="aca-seg__on">General</span><span class="aca-seg__off">Privacy</span><span class="aca-seg__off">Troubleshooting</span></div>
+              <div class="aca aca--flush">
+                <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">Can the driver or rider listen to the recording later?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><div class="aca__body aca__body--scroll"><div class="aca-skel"></div><div class="aca-skel"></div><div class="aca-skel aca-skel--60"></div></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">Is it still recording when I'm on a call with someone else?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+                <div class="aca__item"><div class="aca__head"><span class="aca__label">Will the driver/rider know if I'm recording?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not have content inside the accordion panel scroll.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Inset accordions</h3>
+    <p class="bdt-section__desc">
+      Though full width accordions create strong visual impact and a sense of immersion and focus on the content, inset
+      accordions may be used to ensure that the layout has a defined boundary for organization and content remains readable.
+    </p>
+    <p class="bdt-section__desc">
+      Accordion panels that are inset should be grouped together as one unit if the contents are related to each other. They
+      should not be treated as individual containers unless the information is different or are separate sections.
+    </p>
+    <div class="aca-dodont">
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--do">
+          <div class="aca-card aca-card--inline">
+            <p class="aca-card__h aca-card__h--sm">How to improve your score</p>
+            <div class="aca aca--inset">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">block</span></span><span class="aca__label">Avoid close proximity</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><p class="aca__body aca-muted">Use the three-second rule to ensure a safe following distance and avoid a collision.</p><span class="aca-chip">Learn more</span></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">engineering</span></span><span class="aca__label">Avoid hard breaking</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">u_turn_left</span></span><span class="aca__label">Avoid sharp turns</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic material-symbols-rounded" aria-hidden="true">schedule</span><span class="aca__label">Avoid speeding</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Group related accordion content together as one unit.</p>
+      </div>
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--dont">
+          <div class="aca-card aca-card--inline">
+            <p class="aca-card__h aca-card__h--sm">How to improve your score</p>
+            <div class="aca aca--inset aca--gap">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">block</span></span><span class="aca__label">Avoid close proximity</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><p class="aca__body aca-muted">Use the three-second rule to ensure a safe following distance and avoid a collision.</p><span class="aca-chip">Learn more</span></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">engineering</span></span><span class="aca__label">Avoid hard breaking</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">u_turn_left</span></span><span class="aca__label">Avoid sharp turns</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic material-symbols-rounded" aria-hidden="true">schedule</span><span class="aca__label">Avoid speeding</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Avoid treating accordion panels as individual containers when content is related.</p>
+      </div>
+    </div>
+    <div class="aca-dodont">
+      <div class="aca-dodont__item">
+        <div class="aca-stage aca-stage--do">
+          <div class="aca-card aca-card--inline">
+            <p class="aca-card__h aca-card__h--sm">How to improve your score</p>
+            <div class="aca aca--inset">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">block</span></span><span class="aca__label">Avoid close proximity</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><p class="aca__body aca-muted">Use the three-second rule to ensure a safe following distance and avoid a collision.</p><span class="aca-chip">Learn more</span></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">engineering</span></span><span class="aca__label">Avoid hard breaking</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">u_turn_left</span></span><span class="aca__label">Avoid sharp turns</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic material-symbols-rounded" aria-hidden="true">schedule</span><span class="aca__label">Avoid speeding</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+            </div>
+            <p class="aca-card__label">More information</p>
+            <div class="aca aca--inset">
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">bar_chart</span></span><span class="aca__txt"><strong>How CMT calculates your score</strong></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">group</span></span><span class="aca__txt"><strong>Behaviors that affect your score</strong></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Accordion containers can be displayed to show different sections of information.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- States -->
+  <section class="bdt-section" aria-labelledby="states-heading">
+    <h2 id="states-heading" class="bdt-section__title">States</h2>
+
+    <h3 class="bdt-subsection__title">Full width accordions</h3>
+    <p class="bdt-section__desc">The states of the accordion in full width is displayed as:</p>
+    <div class="aca-states">
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st"><span class="aca-skel aca-skel--40"></span><span class="aca-skel aca-skel--80"></span></div></div><div class="aca-states__copy"><strong>Preloading</strong><p>Image, text, and icon content uses the <code class="aca-code">placeholder</code> component.</p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Enabled</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div></div><div class="aca-states__copy"><strong>Enabled (collapsed)</strong><p>The default state before a user interacts with the accordion. Icon button uses <code class="aca-code">chevron_down_small</code> for collapsed in <code class="aca-code">contentTertiary</code>. Include divider</p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Active</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><p class="aca__body aca-muted">Custom content. You can swap this component out with your own tabs or other custom component.</p></div></div><div class="aca-states__copy"><strong>Active (Expanded)</strong><p>Active state is when the accordion is expanded or opened. Icon button uses <code class="aca-code">chevron_up_small</code> in <code class="aca-code">contentTertiary</code> and a <code class="aca-code">cell divider</code> is present at the bottom edge of the panel.</p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--disabled"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Disabled</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div></div><div class="aca-states__copy"><strong>Disabled</strong><p>The disabled state follows the pattern of: text and icon uses the color token <code class="aca-code">contentStateDisabled</code>. Image (e.i. badge, logo) is dimmed to 40% opacity.</p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--focus"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Focus</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div></div><div class="aca-states__copy"><strong>Focus</strong><p>Focus states for accordion show when a user highlights them using a keyboard or voice. See keyboard web tabbing map.</p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--hover"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Hover</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div></div><div class="aca-states__copy"><strong>Hover</strong><p>The state that appears when the user pauses over the accordion using a cursor. Accordion's header area background color is set to 4% black.</p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--pressed"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Pressed, mouse down</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div></div><div class="aca-states__copy"><strong>Pressed and move down</strong><p>Pressed states indicate a user-initiated tap. The pressed feedback are on top of the accordion starting from where the user tapped. Accordion's header area background color is 8% black.</p></div></div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Inset accordions</h3>
+    <p class="bdt-section__desc">When accordions are inset with a 16 left and right padding, it will get a 12 corner radius, and a 2 outline stroke.</p>
+    <div class="aca-states">
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--inset"><span class="aca-skel aca-skel--40"></span><span class="aca-skel aca-skel--80"></span></div></div><div class="aca-states__copy"><strong>Preloading</strong><p>Image, text, and icon content uses the <code class="aca-code">placeholder</code> component with a 2 outlined stroke inside <code class="aca-code">borderOpaque</code></p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--inset"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Enabled</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div></div><div class="aca-states__copy"><strong>Enabled</strong><p>2 outlined stroke <code class="aca-code">borderOpaque</code></p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--inset aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Active</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><div class="aca__body"><div class="aca-row"><span>Label</span><span>Label</span></div><div class="aca-row"><span>Label</span><span>Label</span></div><div class="aca-row"><span>Label</span><span>Label</span></div></div></div></div><div class="aca-states__copy"><strong>Active</strong><p>2 outlined stroke <code class="aca-code">borderOpaque</code></p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--inset aca-st--disabled"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Disabled</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div></div><div class="aca-states__copy"><strong>Disabled</strong><p>The disabled state follows the pattern of: text and icon uses the color token <code class="aca-code">contentStateDisabled</code>. Image (e.i. badge, logo) is dimmed to 40% opacity. 2 outlined stroke <code class="aca-code">borderOpaque</code></p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--inset aca-st--focus"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Focus</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div></div><div class="aca-states__copy"><strong>Focus</strong><p>3 outlined stroke <code class="aca-code">borderAccent</code></p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--inset aca-st--hover"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Hover</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div></div><div class="aca-states__copy"><strong>Hover</strong><p>2 outlined stroke inside <code class="aca-code">borderOpaque</code> and with a 4% black overlay.</p></div></div>
+      <div class="aca-states__row"><div class="aca-states__demo"><div class="aca__item aca-st aca-st--inset aca-st--pressed"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__label">Pressed, mouse down</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div></div><div class="aca-states__copy"><strong>Pressed, mouse down</strong><p>2 outlined stroke inside <code class="aca-code">borderOpaque</code> and with a 8% black overlay.</p></div></div>
+    </div>
+  </section>
+
+  <!-- Motion and timing -->
+  <section class="bdt-section" aria-labelledby="motion-heading">
+    <h2 id="motion-heading" class="bdt-section__title">Motion and timing</h2>
+    <div class="aca-twocol aca-twocol--top" aria-hidden="true">
+      <div>
+        <h4 class="aca-h4">Accordion Expand</h4>
+        <div class="aca-track"><span class="aca-track__lbl">Chevron</span><span class="aca-track__bar" style="left:0;width:48%">Accelerate/Decelerate · Rotate 180° counter-clockwise</span></div>
+        <div class="aca-track"><span class="aca-track__lbl">Container</span><span class="aca-track__bar" style="left:0;width:38%">Accelerate/Decelerate · Expand along y axis</span></div>
+        <div class="aca-track"><span class="aca-track__lbl">Content below</span><span class="aca-track__bar" style="left:0;width:38%">Accelerate/Decelerate · Reposition</span></div>
+        <div class="aca-track"><span class="aca-track__lbl">Item 1</span><span class="aca-track__bar" style="left:18%;width:30%">Linear · Opacity 0%-100%</span></div>
+        <div class="aca-track"><span class="aca-track__lbl">Item 2</span><span class="aca-track__bar" style="left:30%;width:30%">Decelerate · y Position change − 32px</span></div>
+        <div class="aca-track"><span class="aca-track__lbl">Item Etc.</span><span class="aca-track__bar" style="left:42%;width:30%">Decelerate · y Position change − 50px</span></div>
+      </div>
+      <div>
+        <h4 class="aca-h4">Accordion Collapse</h4>
+        <div class="aca-track"><span class="aca-track__lbl">Chevron</span><span class="aca-track__bar" style="left:0;width:48%">Accelerate/Decelerate · Rotate 180° clockwise</span></div>
+        <div class="aca-track"><span class="aca-track__lbl">Container</span><span class="aca-track__bar" style="left:8%;width:40%">Accelerate/Decelerate · Collapse along y axis</span></div>
+        <div class="aca-track"><span class="aca-track__lbl">Content below</span><span class="aca-track__bar" style="left:8%;width:40%">Accelerate/Decelerate · Reposition</span></div>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      The accordion container expands over a 500 ms duration, while the chevron rotates 180° counter-clockwise, and the
+      content below repositions, all using accelerate-decelerate easing, Quintic easeInOut, cubic-bezier(0.83, 0, 0.17, 1).
+      At the 200 ms mark, the first item fades in using linear easing and shifts down 32px over a 200 ms duration. If the
+      accordion contains additional items, they enter offset by 50 ms each.
+    </p>
+    <p class="bdt-section__desc">
+      The accordion container collapses over 500 ms, hiding the items within. The chevron rotates 180° clockwise, and content
+      below repositions. Each transformation uses accelerate-decelerate easing, Quintic easeInOut, cubic-bezier(0.83, 0, 0.17, 1).
+    </p>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <p class="bdt-section__desc">
+      Titles or headings should strike a balance between brevity and informativeness, providing users with a clear idea of
+      what to anticipate upon expanding the accordion panel.
+    </p>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="bdt-section__desc">Shows how the component behaves in narrow viewports like on native mobile and mobile web.</p>
+    <div class="aca-bp aca-bp--magenta" aria-hidden="true">
+      <div class="aca-bp__cols aca-bp__cols--magenta"></div>
+      <div class="aca-bp__phone">
+        <div class="aca-phone__status"><span>9:41</span><span>&#9201; &#9926; &#9737;</span></div>
+        <div class="aca aca--flush">
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__txt"><strong>Label</strong><br /><span class="aca-muted">Paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div><div class="aca__body aca-row"><span><strong>Label</strong><br /><span class="aca-muted">Paragraph</span></span><span><strong>Label</strong></span></div></div>
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__txt"><strong>Label</strong><br /><span class="aca-muted">Paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div><div class="aca__body aca-row"><span><strong>Label</strong><br /><span class="aca-muted">Paragraph</span></span><span><strong>Label</strong></span></div></div>
+        </div>
+      </div>
+      <span class="aca-bp__badge aca-bp__badge--magenta">Compact/Small (320-599)</span>
+      <span class="aca-bp__width">Content width</span>
+    </div>
+    <p class="aca-cap-strong">Compact / Small (320-599)</p>
+    <p class="bdt-section__desc">For viewports 599 and below, the width of accordion panels spans to 4 columns with a 16 spacing left and right.</p>
+
+    <h3 class="bdt-subsection__title">Medium</h3>
+    <p class="bdt-section__desc">Shows how the component behaves in wider viewports like on iPads and Desktop screens.</p>
+    <div class="aca-bp aca-bp--green" aria-hidden="true">
+      <div class="aca-bp__rows"><span></span><span></span><span></span><span></span></div>
+      <div class="aca-bp__cols aca-bp__cols--green aca-bp__cols--inset"></div>
+      <div class="aca-bp__panel">
+        <div class="aca aca--flush">
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__txt"><strong>Label</strong><br /><span class="aca-muted">Paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__txt"><strong>Label</strong><br /><span class="aca-muted">Paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__txt"><strong>Label</strong><br /><span class="aca-muted">Paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__txt"><strong>Label</strong><br /><span class="aca-muted">Paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+        </div>
+      </div>
+      <span class="aca-bp__badge aca-bp__badge--green">Compact/Medium/Margin off (600-1135)</span>
+      <span class="aca-bp__width">Content width</span>
+    </div>
+    <p class="aca-cap-strong">Compact/Medium/Margin off (600-1135)</p>
+    <p class="bdt-section__desc">On a medium grid, an accordion panel can have a span of 8 columns.</p>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <p class="bdt-section__desc">Shows how the component behaves in wider viewports like on iPads and Desktop screens.</p>
+    <div class="aca-bp aca-bp--blue" aria-hidden="true">
+      <div class="aca-bp__cols aca-bp__cols--blue"></div>
+      <span class="aca-bp__badge aca-bp__badge--blue">Compact / Large / Margin off (1136 to up)</span>
+      <div class="aca-bp__panel aca-bp__panel--wide">
+        <div class="aca aca--flush">
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__txt"><strong>Label</strong><br /><span class="aca-muted">Support paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__txt"><strong>Label</strong><br /><span class="aca-muted">Support paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__txt"><strong>Label</strong><br /><span class="aca-muted">Support paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+          <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="aca__txt"><strong>Label</strong><br /><span class="aca-muted">Support paragraph</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+        </div>
+      </div>
+      <span class="aca-bp__width">Content width</span>
+    </div>
+    <p class="aca-cap-strong">Compact/Large/Margin off (1136 to up)</p>
+    <p class="bdt-section__desc">On a large grid, an accordion panel can span 6, 12, or a different number of columns depending on the amount of content.</p>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <h3 class="bdt-subsection__title">Mobile</h3>
+    <div class="aca-ex-grid" aria-hidden="true">
+      <figure class="aca-ex">
+        <div class="aca-phone aca-phone--ex">
+          <div class="aca-phone__body">
+            <div class="aca-row"><span class="aca-muted">Allow customers to make changes to this item</span></div>
+            <div class="aca aca--flush">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__txt"><strong>Bases</strong><br /><span class="aca-muted">2 options</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+                <div class="aca__body"><div class="aca-row aca-row--line"><span>No Base</span><span class="aca-box"></span></div><div class="aca-row aca-row--line"><span>Sushi rice</span><span class="aca-box"></span></div><div class="aca-row aca-row--line"><span>Brown rice</span><span class="aca-box"></span></div><div class="aca-row aca-row--line"><span>Mixed greens</span><span class="aca-box"></span></div></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__txt"><strong>Toppings</strong><br /><span class="aca-muted">7 options</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__txt"><strong>Proteins</strong><br /><span class="aca-muted">3 options</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+            </div>
+            <div class="aca-row aca-row--line"><span><strong>Item hours</strong><br /><span class="aca-muted">Restrict the days and time this item will be available for this menu</span></span><span class="aca-chip">Edit</span></div>
+            <p class="aca-muted"><strong>Tuesday - Sunday</strong><br />3:00 - 9:00PM</p>
+          </div>
+        </div>
+        <figcaption class="aca-ex__cap">Item options</figcaption>
+      </figure>
+      <figure class="aca-ex">
+        <div class="aca-phone aca-phone--ex">
+          <div class="aca-phone__body">
+            <span class="aca-select"><span class="aca-muted"><span class="material-symbols-rounded" aria-hidden="true">search</span> Search airline</span></span>
+            <p class="aca-card__label">Popular airlines</p>
+            <div class="aca aca--flush">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">Alaska Airlines</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+                <div class="aca__body"><div class="aca-row aca-row--line"><span><span class="material-symbols-rounded" aria-hidden="true">flight</span> Terminal 1</span></div><div class="aca-row aca-row--line"><span><span class="material-symbols-rounded" aria-hidden="true">flight</span> Terminal 3</span></div><div class="aca-row aca-row--line"><span><span class="material-symbols-rounded" aria-hidden="true">check</span> CLEAR Terminal 3</span></div><div class="aca-row aca-row--line"><span><span class="material-symbols-rounded" aria-hidden="true">accessible</span> Accessibility Terminal 1</span></div></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__txt"><strong>American Airlines</strong><br /><span class="aca-muted">Terminal B</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__txt"><strong>Delta Airlines</strong><br /><span class="aca-muted">Terminal A</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__txt"><strong>Southwest Airlines</strong><br /><span class="aca-muted">Terminal E</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__txt"><strong>United Airlines</strong><br /><span class="aca-muted">Terminal G, Terminal 3</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="aca-ex__cap">Which airline?</figcaption>
+      </figure>
+      <figure class="aca-ex">
+        <div class="aca-phone aca-phone--ex">
+          <div class="aca-phone__body">
+            <span class="aca-back material-symbols-rounded" aria-hidden="true">arrow_back</span><p class="aca-phone__h aca-phone__h--sm aca-center">Order details</p>
+            <div class="aca-map aca-map--sm"></div>
+            <p class="aca-phone__h aca-phone__h--sm">Sweetgreen delivered by Lifeng</p>
+            <p class="aca-muted">Oct 12 &middot; 5:30 PM<br />US$ 12.90 &middot; Order completed</p>
+            <div class="aca-trio aca-trio--2"><span class="aca-chip"><span class="material-symbols-rounded" aria-hidden="true">receipt</span> Receipt</span><span class="aca-chip"><span class="material-symbols-rounded" aria-hidden="true">autorenew</span> Reorder</span></div>
+            <div class="aca aca--flush">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">shopping_cart</span></span><span class="aca__txt"><strong>Your order</strong><br /><span class="aca-muted">3 items</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+                <div class="aca__body"><div class="aca-row aca-row--line"><span>Shroomami</span><strong>$12.00</strong></div><div class="aca-row aca-row--line"><span>Jasmine green tea</span><strong>$3.00</strong></div><div class="aca-row aca-row--line"><span>Jasmine green tea</span><strong>$3.00</strong></div></div></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="aca-ex__cap">Order details</figcaption>
+      </figure>
+      <figure class="aca-ex">
+        <div class="aca-phone aca-phone--ex">
+          <div class="aca-phone__body">
+            <span class="aca-back material-symbols-rounded" aria-hidden="true">arrow_back</span><p class="aca-phone__h aca-phone__h--sm aca-center">Review delivery</p>
+            <div class="aca aca--flush">
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">directions_car</span></span><span class="aca__txt"><strong>Meet at curb</strong><br /><span class="aca-muted">Add note for driver</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div></div>
+            </div>
+            <p class="aca-phone__h aca-phone__h--sm">Dropoff</p>
+            <p class="aca-muted">1234 Chicago Circle</p>
+            <div class="aca aca--flush">
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">person</span></span><span class="aca__label">Add recipient</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">directions_car</span></span><span class="aca__txt"><strong>Meet at curb</strong><br /><span class="aca-muted">Add note for driver</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div></div>
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">Protect your package</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+                <div class="aca__body aca-trio--2"><span class="aca-tile"><span class="material-symbols-rounded" aria-hidden="true">add</span> Package protection+<br /><span class="aca-muted">Prevent against theft or harm</span></span><span class="aca-tile"><span class="material-symbols-rounded" aria-hidden="true">add</span> PIN protection<br /><span class="aca-muted">Recipient will need a 4-digit PIN</span></span></div></div>
+            </div>
+            <p class="aca-card__label">Review package guidelines</p>
+            <span class="aca-btn aca-btn--primary">Confirm order &middot; $12.25</span>
+          </div>
+        </div>
+        <figcaption class="aca-ex__cap">Review delivery</figcaption>
+      </figure>
+      <figure class="aca-ex">
+        <div class="aca-phone aca-phone--ex">
+          <div class="aca-phone__body">
+            <span class="aca-back material-symbols-rounded" aria-hidden="true">arrow_back</span><p class="aca-phone__h aca-phone__h--sm aca-center">Uber Pro Eligibility</p>
+            <div class="aca-gauge aca-gauge--red"><span class="aca-gauge__val aca-gauge__val--sm">Ineligible</span></div>
+            <p class="aca-muted aca-center">for Gold</p>
+            <div class="aca-row"><span class="aca-chip"><span class="material-symbols-rounded" aria-hidden="true">lightbulb</span> Suggestion</span></div>
+            <p class="aca-muted">Improve your Uber Pro Eligibility to regain your Gold status.</p>
+            <div class="aca aca--flush">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">person</span></span><span class="aca__txt"><strong>Rides</strong><br /><span class="aca-bad">2 needs attention</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+                <div class="aca__body aca-trio--2"><span class="aca-tile aca-tile--err">8%<br /><span class="aca-muted">Cancellation rate</span></span><span class="aca-tile aca-tile--err">71%<br /><span class="aca-muted">Acceptance rate</span></span></div>
+                <div class="aca-tile aca-tile--ok">4.98 <span class="material-symbols-rounded filled" aria-hidden="true">star</span><br /><span class="aca-muted">Rating</span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__ic"><span class="material-symbols-rounded" aria-hidden="true">shopping_cart</span></span><span class="aca__label">Delivery</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="aca-ex__cap">Uber Pro Eligibility</figcaption>
+      </figure>
+      <figure class="aca-ex">
+        <div class="aca-phone aca-phone--ex">
+          <div class="aca-phone__body">
+            <p class="aca-phone__h aca-phone__h--sm"><span class="material-symbols-rounded filled" aria-hidden="true">star</span> Uber One<br /><span class="aca-muted">Member since January 2025</span></p>
+            <div class="aca-row aca-row--line"><span>Total savings</span><strong class="aca-gold">$192.43</strong></div>
+            <p class="aca-card__label">Exclusive offers<br /><span class="aca-muted">From Uber</span></p>
+            <div class="aca aca--flush">
+              <div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__txt"><strong>Unlock $20 in Uber Cash</strong><br /><span class="aca-muted">Finish 3 orders or rides. Complete by Friday 23</span></span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div>
+                <div class="aca__body"><div class="aca-row aca-row--line"><span><span class="material-symbols-rounded" aria-hidden="true">check</span> Place 1 restaurant order</span></div><div class="aca-row aca-row--line"><span><span class="material-symbols-rounded" aria-hidden="true">check</span> Take 1 ride</span></div><div class="aca-row aca-row--line"><span><span class="material-symbols-rounded" aria-hidden="true">radio_button_unchecked</span> Place 1 grocery or convenience order</span></div></div></div>
+            </div>
+            <p class="aca-card__label">From stores</p>
+            <div class="aca-row aca-row--line"><span><strong>Dos Toros</strong><br /><span class="aca-muted">$0 Delivery Fee · 20-30 min</span></span></div>
+            <p class="aca-card__label">Your benefits</p>
+            <div class="aca-row aca-row--line"><span><span class="material-symbols-rounded" aria-hidden="true">payments</span> Unlimited $0 Delivery Fee</span></div>
+          </div>
+        </div>
+        <figcaption class="aca-ex__cap">Uber One</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Web</h3>
+    <div class="aca-ex-grid aca-ex-grid--wide" aria-hidden="true">
+      <figure class="aca-ex">
+        <div class="aca-dash">
+          <div class="aca-dash__top"><span class="aca-dash__brand"><span class="material-symbols-rounded filled" aria-hidden="true">star</span> Uber One</span><span class="aca-muted">Manage membership</span><span class="aca-avatar"></span></div>
+          <div class="aca-dash__body aca-dash__body--single">
+            <div class="aca-promo aca-promo--gold"><span>Benefits</span></div>
+            <div class="aca-quint"><span class="aca-tile"><span class="material-symbols-rounded" aria-hidden="true">package_2</span><br /><span class="aca-muted">$0 Delivery Fee</span></span><span class="aca-tile"><span class="material-symbols-rounded" aria-hidden="true">savings</span><br /><span class="aca-muted">Up to 10% off</span></span><span class="aca-tile"><span class="material-symbols-rounded" aria-hidden="true">payments</span><br /><span class="aca-muted">Earn 6% Uber Cash</span></span><span class="aca-tile"><span class="material-symbols-rounded" aria-hidden="true">card_giftcard</span><br /><span class="aca-muted">$5 credit</span></span><span class="aca-tile"><span class="material-symbols-rounded filled" aria-hidden="true">star</span><br /><span class="aca-muted">Exclusive offers</span></span></div>
+            <p class="aca-card__label">Frequently asked questions</p>
+            <div class="aca aca--flush">
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">What is Uber One?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">How do I cancel my Uber One membership?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">How do I purchase an Uber One membership?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">My Uber One discount didn't apply</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+              <div class="aca__item"><div class="aca__head"><span class="aca__label">What's the $5 credit on orders?</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></div></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="aca-ex__cap">Uber One membership</figcaption>
+      </figure>
+      <figure class="aca-ex">
+        <div class="aca-dash">
+          <div class="aca-dash__top"><span class="aca-dash__brand">Uber Freight</span><span class="aca-muted">Create LTL shipment</span><span class="aca-avatar"></span></div>
+          <div class="aca-dash__body aca-dash__body--split">
+            <div class="aca-dash__main">
+              <p class="aca-card__h aca-card__h--sm">Create LTL shipment</p>
+              <p class="aca-card__label">Pickup &amp; delivery</p>
+              <span class="aca-select"><span class="aca-muted">Enter pickup city, ZIP or address</span></span>
+              <span class="aca-select"><span class="aca-muted">Enter delivery city, ZIP or address</span></span>
+              <p class="aca-card__label">Shipment information</p>
+              <div class="aca aca--inset"><div class="aca__item aca__item--open"><div class="aca__head"><span class="aca__label">Item 1</span><span class="aca__chev"><span class="material-symbols-rounded" aria-hidden="true">expand_less</span></span></div><div class="aca__body"><div class="aca-skel"></div><div class="aca-skel aca-skel--80"></div></div></div></div>
+              <p class="aca-card__label">Accessorials (optional)</p>
+              <div class="aca-trio aca-trio--3"><span class="aca-muted"><span class="material-symbols-rounded" aria-hidden="true">check_box_outline_blank</span> Prepaid and add</span><span class="aca-muted"><span class="material-symbols-rounded" aria-hidden="true">check_box_outline_blank</span> Sorting and segregation</span><span class="aca-muted"><span class="material-symbols-rounded" aria-hidden="true">check_box_outline_blank</span> Inside pickup</span></div>
+            </div>
+            <div class="aca-map aca-map--side"></div>
+          </div>
+        </div>
+        <figcaption class="aca-ex__cap">Uber Freight - Create LTL shipment</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="aca-related">
+      <a class="aca-related__item" routerLink="/bdl/document/data-display/tree-view">Tree view</a>
+      <a class="aca-related__item" routerLink="/bdl/document/data-display/list-item">List item</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/time-picker">&#8592; Time picker</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/data-display/avatar">Avatar &#8594;</a>
+  </nav>
+
+</article>

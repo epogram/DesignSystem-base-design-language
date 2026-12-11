@@ -1,0 +1,119 @@
+.bdl-fu {
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-secondary, var(--bdl-content-primary));
+}
+
+.bdl-fu__aria-live {
+  position: absolute;
+  top: 0;
+  left: -4px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.bdl-fu__label {
+  font: var(--bdl-font-LabelMedium);
+  color: var(--bdl-content-primary);
+  margin-bottom: var(--bdl-sizing-scale300);
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.bdl-fu__file-rows {
+  margin-top: var(--bdl-sizing-scale300);
+}
+
+.bdl-fu__file-row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: var(--bdl-sizing-scale300);
+}
+
+.bdl-fu__item-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  margin-right: var(--bdl-sizing-scale300);
+  color: var(--bdl-content-secondary);
+}
+
+.bdl-fu__thumbnail {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: var(--bdl-border-radius-200, 4px);
+}
+
+.bdl-fu__file-row-column {
+  flex: 1;
+  min-width: 0;
+}
+
+.bdl-fu__file-row-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bdl-sizing-scale300);
+}
+
+.bdl-fu__file-row-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.bdl-fu__file-name {
+  font: var(--bdl-font-LabelSmall);
+  color: var(--bdl-content-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: var(--bdl-sizing-scale0);
+}
+
+.bdl-fu__upload-message {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font: var(--bdl-font-ParagraphXSmall);
+}
+
+.bdl-fu__status-icon {
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+.bdl-fu__delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--bdl-content-secondary);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 0;
+
+  &:hover {
+    background-color: var(--bdl-background-secondary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--bdl-border-accent);
+    outline-offset: 2px;
+  }
+}
+
+.bdl-fu__hint {
+  font: var(--bdl-font-ParagraphXSmall);
+  color: var(--bdl-content-secondary);
+  margin-top: var(--bdl-sizing-scale300);
+}

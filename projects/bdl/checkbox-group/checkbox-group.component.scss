@@ -1,0 +1,98 @@
+// CheckboxGroup — estilos via tokens --bdl-*.
+bdl-checkbox-group {
+  .checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--bdl-sizing-scale300); // 8px
+
+    &__label {
+      font: var(--bdl-font-LabelSmall); // 14px
+      font-weight: var(--bdl-font-weight-bold);
+      color: var(--bdl-content-primary);
+    }
+
+    &__list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    &__item {
+      border-bottom: 1px solid var(--bdl-border-transparent);
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    &__option {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 0;
+      cursor: pointer;
+      width: 100%;
+
+      &--disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+
+      &:hover:not(&--disabled) {
+        .checkbox-group__box {
+          border-color: var(--bdl-content-primary);
+        }
+      }
+    }
+
+    &__input {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+      margin: 0;
+
+      &:focus-visible + .checkbox-group__box {
+        outline: 2px solid var(--bdl-content-primary);
+        outline-offset: 2px;
+      }
+
+      &:checked + .checkbox-group__box {
+        background: var(--bdl-content-primary);
+        border-color: var(--bdl-content-primary);
+      }
+    }
+
+    &__box {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: var(--bdl-radius-300); // 8px
+      border: 2px solid var(--bdl-border-transparent);
+      background: var(--bdl-background-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      transition:
+        background var(--bdl-timing-150) var(--bdl-ease-out),
+        border-color var(--bdl-timing-150) var(--bdl-ease-out);
+    }
+
+    &__check {
+      font-size: 16px;
+      color: var(--bdl-content-inverse-primary);
+      line-height: 1;
+      font-variation-settings: 'wght' 700;
+    }
+
+    &__text {
+      font-size: 0.95rem;
+      font-weight: var(--bdl-font-weight-bold);
+      color: var(--bdl-content-primary);
+      line-height: 1.4;
+    }
+  }
+}

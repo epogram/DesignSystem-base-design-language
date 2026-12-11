@@ -1,0 +1,145 @@
+// Snackbar Element
+
+.bdl-sb__measure-wrap {
+  position: absolute;
+  visibility: hidden;
+  pointer-events: none;
+  overflow: hidden;
+  height: 0;
+}
+
+.bdl-sb__root {
+  background-color: var(--bdl-background-primary);
+  border-radius: var(--bdl-radius-400);
+  box-shadow: 0px 16px 48px rgba(0, 0, 0, 0.22);
+  color: var(--bdl-content-primary);
+  display: inline-block;
+  max-width: 540px;
+  min-width: 320px;
+}
+
+.bdl-sb__content {
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+}
+
+.bdl-sb__start-enhancer {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding-left: var(--bdl-sizing-scale600);
+}
+
+.bdl-sb__message {
+  font: var(--bdl-font-ParagraphMedium);
+  color: var(--bdl-content-primary);
+  margin: 0;
+  padding: var(--bdl-sizing-scale600);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  flex: 1 1 auto;
+
+  &--has-action {
+    padding-right: 0;
+  }
+}
+
+.bdl-sb__action-btn {
+  all: unset;
+  cursor: pointer;
+  flex-shrink: 0;
+  white-space: nowrap;
+  font: var(--bdl-font-LabelSmall);
+  color: var(--bdl-content-primary);
+  padding: var(--bdl-sizing-scale300) var(--bdl-sizing-scale600);
+  border-radius: 999px;
+  margin-right: var(--bdl-sizing-scale300);
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--bdl-content-primary);
+    outline-offset: 2px;
+  }
+
+  &--measure {
+    pointer-events: none;
+  }
+}
+
+.bdl-sb__wrap-action {
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: var(--bdl-sizing-scale300);
+  padding-right: var(--bdl-sizing-scale300);
+}
+
+// Dark mode only: superfície escura elevada + borda mais clara para separar do fundo.
+// O texto já adapta via content-primary; aqui só ajustamos fundo e borda. Light intacto.
+.bdl-root[data-bdl-theme='dark'] .bdl-sb__root {
+  background-color: var(--bdl-background-tertiary);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+// Snackbar Placement (outlet)
+
+.bdl-sb__placement {
+  position: fixed;
+  z-index: var(--bdl-z-snackbar, 2100);
+  display: flex;
+  flex-direction: column;
+  margin: var(--bdl-sizing-scale300);
+  opacity: 0;
+  transition: opacity var(--bdl-animation-timing400, 400ms) ease;
+  pointer-events: none;
+
+  &--visible {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  // Placement positions
+  &--topLeft {
+    top: 0;
+    left: 0;
+    align-items: flex-start;
+  }
+
+  &--top {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    align-items: center;
+  }
+
+  &--topRight {
+    top: 0;
+    right: 0;
+    align-items: flex-end;
+  }
+
+  &--bottomRight {
+    bottom: 0;
+    right: 0;
+    align-items: flex-end;
+  }
+
+  &--bottom {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    align-items: center;
+  }
+
+  &--bottomLeft {
+    bottom: 0;
+    left: 0;
+    align-items: flex-start;
+  }
+}

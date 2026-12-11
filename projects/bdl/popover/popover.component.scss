@@ -1,0 +1,42 @@
+/* Popover — clone de baseui/popover styled-components (Body/Inner). */
+.bdl-popover__trigger {
+  display: inline-block;
+}
+
+.bdl-popover__body {
+  background-color: var(--bdl-background-tertiary);
+  border-radius: var(--bdl-radius-400); /* 12px */
+  box-shadow: var(--bdl-shadow-400);
+  opacity: 0;
+  transition: opacity 0.1s var(--bdl-ease-out), transform 0.1s var(--bdl-ease-out);
+}
+.bdl-popover__body--open {
+  opacity: 1;
+}
+.bdl-popover__inner {
+  background-color: var(--bdl-background-tertiary);
+  border-radius: var(--bdl-radius-400); /* 12px */
+  padding: var(--bdl-sizing-scale300); /* 8px */
+  color: var(--bdl-content-primary);
+  position: relative;
+}
+
+/* Conteúdo em forma de MENU — opções empilhadas ocupando a linha inteira.
+   Aplicar no elemento `bdlPopoverContent`, envolvendo um `bdl-button-group` terciário.
+
+   Existe porque o popover já é a superfície (fundo, raio, sombra e o respiro de 8px):
+   um `bdl-menu` aqui dentro traria fundo, borda, raio e uma segunda sombra próprios, e
+   as duas empilhadas viram um cartão dentro de outro. O button-group não traz moldura,
+   então a de fora é a única. É a mesma construção do menu de idioma da topbar. */
+.bdl-popover__menu {
+  min-width: 200px;
+}
+.bdl-popover__menu .bdl-button-group {
+  flex-direction: column;
+  align-items: stretch;
+}
+/* Prefixo da opção: âncora para o olho varrer a coluna sem ler cada rótulo inteiro. */
+.bdl-popover__menu .material-symbols-rounded {
+  margin-inline-end: var(--bdl-sizing-scale200);
+  font-size: 18px;
+}

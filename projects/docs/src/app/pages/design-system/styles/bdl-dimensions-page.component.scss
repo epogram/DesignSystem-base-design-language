@@ -1,0 +1,238 @@
+.bdt-page {
+  max-width: 800px;
+  margin-inline: auto;
+  padding: var(--bdl-sizing-scale900) var(--bdl-sizing-scale800);
+}
+
+// ── Header ──────────────────────────────────────────────────────────────────
+.bdt-breadcrumb {
+  font: var(--bdl-font-LabelSmall);
+  color: var(--bdl-content-tertiary);
+  margin: 0 0 var(--bdl-sizing-scale300);
+}
+
+.bdt-title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale500);
+  margin-bottom: var(--bdl-sizing-scale600);
+}
+
+.bdt-title {
+  font: var(--bdl-font-HeadingXLarge);
+  color: var(--bdl-content-primary);
+  margin: 0;
+}
+
+.bdt-lead {
+  font: var(--bdl-font-ParagraphLarge);
+  color: var(--bdl-content-secondary);
+  margin: 0 0 var(--bdl-sizing-scale800);
+  max-width: 64ch;
+}
+
+// ── Sections ─────────────────────────────────────────────────────────────────
+.bdt-section {
+  margin-bottom: var(--bdl-sizing-scale1200);
+  border-top: 1px solid var(--bdl-border-transparent);
+  padding-top: var(--bdl-sizing-scale900);
+}
+
+.bdt-section__title {
+  font: var(--bdl-font-HeadingSmall);
+  color: var(--bdl-content-primary);
+  margin: 0 0 var(--bdl-sizing-scale600);
+}
+
+.bdt-section__desc {
+  font: var(--bdl-font-ParagraphMedium);
+  color: var(--bdl-content-secondary);
+  margin: 0 0 var(--bdl-sizing-scale600);
+  max-width: 68ch;
+}
+
+.bdt-subsection__title {
+  font: var(--bdl-font-LabelLarge);
+  color: var(--bdl-content-primary);
+  margin: var(--bdl-sizing-scale900) 0 var(--bdl-sizing-scale400);
+}
+
+// ── Callout ──────────────────────────────────────────────────────────────────
+.bdt-callout {
+  background: var(--bdl-background-secondary);
+  border-radius: var(--bdl-radius-200);
+  padding: var(--bdl-sizing-scale600) var(--bdl-sizing-scale700);
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-secondary);
+  margin: var(--bdl-sizing-scale600) 0;
+  max-width: 68ch;
+}
+
+// ── Hero core sizes ──────────────────────────────────────────────────────────
+.bdt-dim-hero {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--bdl-sizing-scale900);
+  flex-wrap: wrap;
+  margin: 0 0 var(--bdl-sizing-scale900);
+  padding: var(--bdl-sizing-scale800);
+  background: var(--bdl-background-secondary);
+  border-radius: var(--bdl-radius-300);
+}
+
+.bdt-dim-hero__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--bdl-sizing-scale400);
+}
+
+.bdt-dim-hero__box {
+  display: block;
+  background: var(--bdl-content-primary);
+  border-radius: var(--bdl-radius-100);
+}
+
+.bdt-dim-hero__label {
+  font: var(--bdl-font-LabelSmall);
+  color: var(--bdl-content-accent);
+}
+
+// ── Spacing scale ramp ───────────────────────────────────────────────────────
+.bdt-scale {
+  margin: var(--bdl-sizing-scale600) 0 var(--bdl-sizing-scale900);
+  padding: var(--bdl-sizing-scale800) var(--bdl-sizing-scale700);
+  background: var(--bdl-background-secondary);
+  border-radius: var(--bdl-radius-300);
+  overflow-x: auto;
+}
+
+.bdt-scale__caption {
+  font: var(--bdl-font-LabelSmall);
+  color: var(--bdl-content-accent);
+  margin-bottom: var(--bdl-sizing-scale600);
+}
+
+.bdt-scale__track {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--bdl-sizing-scale500);
+  min-width: max-content;
+}
+
+.bdt-scale__col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--bdl-sizing-scale300);
+}
+
+.bdt-scale__size {
+  font: var(--bdl-font-LabelXSmall);
+  color: var(--bdl-content-tertiary);
+  white-space: nowrap;
+}
+
+.bdt-scale__bar {
+  display: block;
+  height: 120px;
+  background: var(--bdl-content-primary);
+  border-radius: var(--bdl-radius-100);
+}
+
+.bdt-scale__unit {
+  font: var(--bdl-font-LabelXSmall);
+  color: var(--bdl-content-tertiary);
+  white-space: nowrap;
+}
+
+.bdt-scale__col--core {
+  .bdt-scale__size,
+  .bdt-scale__unit {
+    color: var(--bdl-content-accent);
+  }
+
+  .bdt-scale__bar {
+    background: var(--bdl-background-primary);
+    border: 1px solid var(--bdl-border-accent);
+  }
+}
+
+.bdt-scale__axis {
+  display: block;
+  font: var(--bdl-font-LabelXSmall);
+  color: var(--bdl-content-accent);
+  margin-top: var(--bdl-sizing-scale400);
+}
+
+// ── Baseline grid ────────────────────────────────────────────────────────────
+.bdt-baseline {
+  height: 200px;
+  margin: var(--bdl-sizing-scale600) 0 var(--bdl-sizing-scale900);
+  padding: var(--bdl-sizing-scale600) var(--bdl-sizing-scale700);
+  background: var(--bdl-background-secondary);
+  border-radius: var(--bdl-radius-300);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    var(--bdl-border-accent) 0,
+    var(--bdl-border-accent) 1px,
+    transparent 1px,
+    transparent 8px
+  );
+  background-position: 0 var(--bdl-sizing-scale600);
+  background-clip: content-box;
+}
+
+// ── Archetype core sizes example ─────────────────────────────────────────────
+.bdt-archetype {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--bdl-sizing-scale1200);
+  flex-wrap: wrap;
+  margin: var(--bdl-sizing-scale600) 0 0;
+  padding: var(--bdl-sizing-scale900) var(--bdl-sizing-scale800);
+  background: var(--bdl-background-secondary);
+  border-radius: var(--bdl-radius-300);
+}
+
+.bdt-archetype__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--bdl-sizing-scale600);
+}
+
+.bdt-archetype__label {
+  font: var(--bdl-font-LabelMedium);
+  color: var(--bdl-content-accent);
+}
+
+.bdt-archetype__box {
+  display: block;
+  background: var(--bdl-content-primary);
+  border-radius: var(--bdl-radius-100);
+}
+
+// ── Pagination ────────────────────────────────────────────────────────────────
+.bdt-pagination {
+  display: flex;
+  justify-content: space-between;
+  padding-top: var(--bdl-sizing-scale800);
+  border-top: 1px solid var(--bdl-border-transparent);
+  margin-top: var(--bdl-sizing-scale1200);
+}
+
+.bdt-pagination__prev,
+.bdt-pagination__next {
+  font: var(--bdl-font-LabelMedium);
+  color: var(--bdl-content-accent);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+// ── Responsive ───────────────────────────────────────────────────────────────
+@media (max-width: 640px) {
+  .bdt-page {
+    padding: var(--bdl-sizing-scale800) var(--bdl-sizing-scale600);
+  }
+}

@@ -1,0 +1,116 @@
+/* Badge / NotificationCircle / HintDot — clone de baseui/badge styled-components. */
+.bdl-badge {
+  position: relative;
+  display: inline-block;
+  line-height: initial;
+}
+
+/* StyledRoot embrulha a âncora; em modo inline (contents) o chip vira filho direto. */
+.bdl-badge__anchor {
+  display: contents;
+}
+.bdl-badge__positioner {
+  display: contents;
+  line-height: initial;
+}
+/* Anexado (âncora projetada não-vazia): Positioner absoluto posicionado por inline-style. */
+.bdl-badge:has(.bdl-badge__anchor:not(:empty)) .bdl-badge__positioner {
+  display: block;
+  position: absolute;
+}
+
+.bdl-badge--hidden {
+  visibility: hidden;
+}
+
+/* ===== Badge chip ===== */
+.bdl-badge__chip {
+  box-sizing: border-box;
+  height: var(--bdl-sizing-scale700); /* 20 */
+  display: inline-flex;
+  align-items: center;
+}
+.bdl-badge__chip--rectangle {
+  border-radius: var(--bdl-radius-200); /* 4 */
+  padding-left: var(--bdl-sizing-scale100); /* 4 */
+  padding-right: var(--bdl-sizing-scale100);
+  font: var(--bdl-font-LabelSmall);
+}
+.bdl-badge__chip--pill {
+  border-radius: var(--bdl-radius-500); /* 16 */
+  padding-left: var(--bdl-sizing-scale300); /* 8 */
+  padding-right: var(--bdl-sizing-scale300);
+  font: var(--bdl-font-LabelSmall);
+}
+/* hierarquia secondary usa ParagraphSmall (só rectangle no original) */
+.bdl-badge-c--secondary-accent.bdl-badge__chip,
+.bdl-badge-c--secondary-primary.bdl-badge__chip,
+.bdl-badge-c--secondary-positive.bdl-badge__chip,
+.bdl-badge-c--secondary-negative.bdl-badge__chip,
+.bdl-badge-c--secondary-warning.bdl-badge__chip {
+  font: var(--bdl-font-ParagraphSmall);
+}
+
+/* ===== NotificationCircle ===== */
+.bdl-badge__circle {
+  height: var(--bdl-sizing-scale700); /* 20 */
+  width: var(--bdl-sizing-scale700);
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: var(--bdl-font-LabelXSmall);
+}
+
+/* ===== HintDot ===== */
+.bdl-badge__dot {
+  box-sizing: content-box;
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  border: 4px solid var(--bdl-background-primary);
+}
+
+/* ===== Cores (getColorStyles) — hierarquia-cor ===== */
+/* primary */
+.bdl-badge-c--primary-accent {
+  color: var(--bdl-content-on-color);
+  background-color: var(--bdl-background-accent);
+}
+.bdl-badge-c--primary-primary {
+  color: var(--bdl-content-inverse-primary);
+  background-color: var(--bdl-background-inverse-primary);
+}
+.bdl-badge-c--primary-positive {
+  color: var(--bdl-content-on-color);
+  background-color: var(--bdl-background-positive);
+}
+.bdl-badge-c--primary-negative {
+  color: var(--bdl-content-on-color);
+  background-color: var(--bdl-background-negative);
+}
+.bdl-badge-c--primary-warning {
+  color: var(--bdl-content-on-color-inverse);
+  background-color: var(--bdl-background-warning);
+}
+/* secondary */
+.bdl-badge-c--secondary-accent {
+  color: var(--bdl-content-accent);
+  background-color: var(--bdl-background-accent-light);
+}
+.bdl-badge-c--secondary-primary {
+  color: var(--bdl-content-primary);
+  background-color: var(--bdl-background-secondary);
+}
+.bdl-badge-c--secondary-positive {
+  color: var(--bdl-content-positive);
+  background-color: var(--bdl-background-positive-light);
+}
+.bdl-badge-c--secondary-negative {
+  color: var(--bdl-content-negative);
+  background-color: var(--bdl-background-negative-light);
+}
+.bdl-badge-c--secondary-warning {
+  color: var(--bdl-content-warning);
+  background-color: var(--bdl-background-warning-light);
+}

@@ -1,0 +1,204 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Content design</p>
+    <h1 class="bdt-title">Messages</h1>
+    <nav class="msg-tabs" aria-label="Message types">
+      <a class="msg-tab" routerLink="/bdl/design-system/content-design/error-messages">Error messages</a>
+      <a class="msg-tab" routerLink="/bdl/design-system/content-design/text-messages">Text messages</a>
+      <a class="msg-tab" routerLink="/bdl/design-system/content-design/push-notifications">Push notifications</a>
+      <span class="msg-tab msg-tab--active" aria-current="page">Ring messages</span>
+    </nav>
+  </header>
+
+  <!-- Ring messages intro -->
+  <section class="bdt-section bdt-section--flush" aria-labelledby="ring-heading">
+    <h2 id="ring-heading" class="bdt-section__title">Ring messages</h2>
+    <p class="bdt-section__desc">
+      Ring, which stands for <strong>rider in-app messaging</strong>, is our primary in-app messaging channel for
+      communicating with customers.
+    </p>
+    <p class="bdt-section__desc">
+      Ring is used by most teams at Uber to communicate with riders, Uber Eats users, and other customers. It's used most
+      commonly for marketing and sales messages, but it can also be used for essential product, legal, and safety
+      messages.
+    </p>
+  </section>
+
+  <!-- TL;DR -->
+  <section class="bdt-section" aria-labelledby="tldr-heading">
+    <h2 id="tldr-heading" class="bdt-section__title">TL;DR</h2>
+    <div class="dt-tldr">
+      <ul class="bdt-list">
+        <li>Ring headers should entice a user to take action, since they are the only element that shows on small devices</li>
+        <li>Focus CTAs on tangible, specific action; be clear over clever</li>
+        <li>Character count (standard—partial screen)
+          <ul class="bdt-list bdt-list--sub">
+            <li>Header: 25</li>
+            <li>Body: 52</li>
+            <li>CTA: 15</li>
+          </ul>
+        </li>
+        <li>Character count (interstitial—whole screen)
+          <ul class="bdt-list bdt-list--sub">
+            <li>Header: 25</li>
+            <li>Body: 60 (no bullets) or 30 (each bullet, up to 3)</li>
+            <li>CTA: 15</li>
+          </ul>
+        </li>
+        <li>Get Ring training in <span class="bdt-link">this video</span> and join #rider-support-ring on Slack for additional questions and advice</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Anatomy of a Ring message -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy of a Ring message</h2>
+    <p class="bdt-section__desc">
+      There are 2 types of Ring messages: <strong>standard messages</strong>, which take up a portion of the screen, and
+      <strong>interstitial messages,</strong> which take the whole screen. They can include these elements:
+    </p>
+    <ul class="bdt-list">
+      <li>Key image</li>
+      <li>Header</li>
+      <li>Body</li>
+      <li>CTA</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Standard Ring message</h3>
+    <p class="bdt-section__desc">To accommodate all device sizes, Standard Ring messages can be displayed in 3 sizes:</p>
+
+    <p class="dt-rule"><strong>Small:</strong> header only</p>
+    <div class="rg-card rg-card--sm">
+      <span class="rg-bag" aria-hidden="true"></span>
+      <span class="rg-card__head">Planning a family trip? &#8594;</span>
+    </div>
+
+    <p class="dt-rule"><strong>Medium:</strong> header + CTA</p>
+    <div class="rg-card rg-card--md">
+      <div class="rg-card__text">
+        <span class="rg-card__head">Planning a family trip?</span>
+        <span class="rg-card__cta">Go big with XL &#8594;</span>
+      </div>
+      <span class="rg-watch" aria-hidden="true"><i></i></span>
+    </div>
+
+    <p class="dt-rule"><strong>Large:</strong> header + body + CTA</p>
+    <div class="rg-card rg-card--lg">
+      <div class="rg-scene" aria-hidden="true">
+        <span class="rg-person"></span>
+        <span class="rg-win"></span>
+        <span class="rg-win"></span>
+        <span class="rg-tower"></span>
+        <span class="rg-plane"></span>
+      </div>
+      <span class="rg-card__head">Planning a family trip?</span>
+      <p class="rg-card__body">There's room for up to X people in an Uber XL</p>
+      <span class="rg-pill">Go big with XL &#8594;</span>
+    </div>
+
+    <p class="msg-label">Character counts</p>
+    <table class="dd dd--cc">
+      <thead><tr><th></th><th>English</th><th>Translated</th><th>ZH/JA/KO*</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Header</th><td>25</td><td>30</td><td>17</td></tr>
+        <tr><th scope="row">Body</th><td>52</td><td>67</td><td>35</td></tr>
+        <tr><th scope="row">CTA</th><td>15</td><td>18</td><td>17</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Interstitial Ring message</h3>
+    <p class="bdt-section__desc">The body text of an interstitial Ring messages can include bullet points, which increases the possible character count.</p>
+
+    <figure class="rg-inter-ex">
+      <div class="rg-inter">
+        <div class="rg-inter__hero">
+          <span class="rg-inter__close">&#10005;</span>
+          <span class="rg-binoc" aria-hidden="true"><i class="rg-binoc__hair"></i><i class="rg-binoc__lens"></i><i class="rg-binoc__lens"></i></span>
+        </div>
+        <div class="rg-inter__body">
+          <h4 class="rg-inter__title">Enjoy 30% off your rides</h4>
+          <p class="rg-inter__desc">Go rediscover your city for less—this week only.</p>
+          <span class="rg-inter__cta">Ride now &#8594;</span>
+          <span class="rg-inter__home"></span>
+        </div>
+      </div>
+    </figure>
+
+    <p class="msg-label">Character counts</p>
+    <table class="dd dd--cc">
+      <thead><tr><th></th><th>English</th><th>Translated</th><th>ZH/JA/KO*</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Header</th><td>25</td><td>30</td><td>17</td></tr>
+        <tr><th scope="row">Body</th><td>60</td><td>80</td><td>44</td></tr>
+        <tr><th scope="row">Body (3 bullet points)</th><td>30 each</td><td>38 each</td><td>22</td></tr>
+        <tr><th scope="row">CTA</th><td>15</td><td>18</td><td>17</td></tr>
+      </tbody>
+    </table>
+    <p class="bdt-section__desc rg-foot">*Total number of characters available for ZH/JA/KO markets as determined by the max-width character test for ideographic alphabets (such as Japanese).</p>
+
+    <h3 class="bdt-subsection__title">Evergreen Ring message</h3>
+    <p class="bdt-section__desc">
+      Uber keeps an inventory of evergreen Ring messages to use when there are no other Ring messages to show. They're
+      updated regularly (by marketing) as new products and promotions become available. Go to the
+      <span class="bdt-link">evergreen Ring playbook</span> for information.
+    </p>
+  </section>
+
+  <!-- Writing guidelines -->
+  <section class="bdt-section" aria-labelledby="writing-heading">
+    <h2 id="writing-heading" class="bdt-section__title">Writing guidelines</h2>
+    <p class="bdt-section__desc">Each Ring message should answer one or more of these questions for the user:</p>
+    <ul class="bdt-list">
+      <li>What are we telling the user about?</li>
+      <li>Why should the user care?</li>
+      <li>How does the user take action?</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Header</h3>
+    <ul class="bdt-list">
+      <li>To make Ring messages effective for devices of all sizes, headers have to tell the whole story — or at least enough of the story to entice a user to take action.</li>
+      <li>Headers can be questions, calls to action, or simple statements.</li>
+    </ul>
+    <table class="dd dd--single">
+      <thead><tr><th>Do</th></tr></thead>
+      <tbody>
+        <tr><td>Going out with friends?</td></tr>
+        <tr><td>Go green with Uber</td></tr>
+        <tr><td>Grocery is now on Uber</td></tr>
+        <tr><td>App update required</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Body text</h3>
+    <p class="bdt-section__desc">Use simple language so messages are easy to scan.</p>
+
+    <h3 class="bdt-subsection__title">CTA</h3>
+    <p class="bdt-section__desc">Calls to action should be specific and actionable.</p>
+    <table class="dd">
+      <thead><tr><th>Do</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td>Ride now</td><td>Next</td></tr>
+        <tr><td>Request waiver</td><td>Learn more</td></tr>
+        <tr><td>Place order</td><td>Options</td></tr>
+        <tr><td>App update required</td><td>Get details</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Related resources -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related resources</h2>
+    <div class="msg-related">
+      <span class="msg-related__card">Ring guidelines SOT deck</span>
+      <span class="msg-related__card">Ring training video</span>
+      <span class="msg-related__card">Evergreen Ring playbook</span>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/content-design/push-notifications">&#8592; Push notifications</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/content-design/money">Money &#8594;</a>
+  </nav>
+
+</article>

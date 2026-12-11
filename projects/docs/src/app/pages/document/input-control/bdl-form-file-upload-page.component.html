@@ -1,0 +1,700 @@
+<article class="bdt-page afu">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">File upload</h1>
+      <span class="bdt-badge bdt-badge--partial">Partially stable</span>
+    </div>
+    <p class="bdt-lead">
+      A file uploader allows users to upload and attach one or more files. It shows the upload progress and status of each
+      file.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="afu-hero" aria-hidden="true">
+    <div class="afu-hero__pattern"></div>
+    <div class="afu-card afu-hero__card">
+      <p class="afu-card__label">Upload</p>
+      <div class="afu-file">
+        <span class="afu-file__art afu-file__art--food"></span>
+        <span class="afu-file__main"><strong>Burger</strong><span class="afu-status afu-status--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Upload successful</span></span>
+        <span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span>
+      </div>
+      <p class="afu-hint">File size: maximum 2GB</p>
+      <p class="afu-field"><span><strong>Total</strong><br /><span class="afu-sub">The original total was $11.98</span></span><strong>$6.58</strong></p>
+      <span class="afu-btn afu-btn--primary">Send for review</span>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">File drop, File input, Drop zone</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      File upload consists of a label, a hint, an action (ie. buttons and/or drop zone), and a section for all uploaded file
+      element(s).
+    </p>
+    <p class="bdt-section__desc">The file upload can be configured as buttons or a drag-and-drop zone.</p>
+
+    <div class="afu-anatomy" aria-hidden="true">
+      <div class="afu-anatomy__diagram">
+        <p class="afu-card__label afu-anatomy__pin" data-pin="Label (Optional)">Label</p>
+        <div class="afu-action"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-cap-btn"><span class="material-symbols-rounded" aria-hidden="true">photo_camera</span></span></div>
+        <p class="afu-hint afu-anatomy__pin" data-pin="Hint (Optional)">Hint</p>
+        <div class="afu-file afu-file--err">
+          <span class="afu-file__art afu-file__art--food"></span>
+          <span class="afu-file__main"><strong>Filename.jpg</strong><span class="afu-status afu-status--err"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Upload failed</span></span>
+          <span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">refresh</span></span><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span>
+        </div>
+        <div class="afu-file">
+          <span class="afu-file__art afu-file__art--food"></span>
+          <span class="afu-file__main"><strong>Filename.jpg</strong><span class="afu-sub">Description</span><span class="afu-progress"><span class="afu-progress__bar" style="width:55%"></span></span></span>
+          <span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span>
+        </div>
+      </div>
+      <div class="afu-anatomy__legend">
+        <p><span class="afu-anno">Upload actions <em>(Required)</em></span></p>
+        <p><span class="afu-anno">Upload files <em>(Required)</em></span></p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Label &amp; Hint</h3>
+    <p class="bdt-section__desc">The label sets the context of the purpose of the file upload. The hint gives specific file limitations or requirements.</p>
+    <p class="bdt-section__desc">For more information on Labels, read about <a class="afu-link" href="#">text field anatomy</a>.</p>
+
+    <h3 class="bdt-subsection__title">Action zone</h3>
+    <p class="bdt-section__desc">This is the area users interact with to access and upload their files.</p>
+    <div class="afu-twocol" aria-hidden="true">
+      <figure class="afu-opt">
+        <div class="afu-zone">
+          <p class="afu-card__label">Label</p>
+          <div class="afu-action afu-action--boxed"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-cap-btn"><span class="material-symbols-rounded" aria-hidden="true">photo_camera</span></span></div>
+          <p class="afu-hint">Hint</p>
+        </div>
+        <figcaption>Buttons only</figcaption>
+      </figure>
+      <figure class="afu-opt">
+        <div class="afu-zone">
+          <p class="afu-card__label">Label</p>
+          <div class="afu-dropzone"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-dropzone__ph">Placeholder</span></div>
+          <p class="afu-hint">Hint</p>
+        </div>
+        <figcaption>(Web) Drag and drop zone</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Uploaded files</h3>
+    <p class="bdt-section__desc">
+      There are two types of files. The file list item can be used for all file types. The media element is only used for
+      media file types (i.e. images and videos).
+    </p>
+
+    <h4 class="afu-h4">File list item – Standard</h4>
+    <div class="afu-stage afu-stage--diagram" aria-hidden="true">
+      <div class="afu-file afu-file--demo">
+        <span class="afu-anno afu-anno--accent afu-pin-art">Artwork <em>(Optional)</em></span>
+        <span class="afu-file__art afu-file__art--food"></span>
+        <span class="afu-file__main"><strong>Filename.jpg <span class="afu-anno afu-anno--accent afu-pin-name">File name (required)</span></strong><span class="afu-status afu-status--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Upload successful</span><span class="afu-anno afu-anno--accent afu-pin-desc">Description (optional)</span></span>
+        <span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span>
+        <span class="afu-anno afu-anno--accent afu-pin-trail">Trailing content (required)</span>
+      </div>
+    </div>
+
+    <h4 class="afu-h4">File list item – Compact</h4>
+    <div class="afu-stage afu-stage--diagram" aria-hidden="true">
+      <div class="afu-file afu-file--compact afu-file--demo">
+        <span class="afu-anno afu-anno--accent afu-pin-name">File name (Required)</span>
+        <strong>Filename.jpg</strong>
+        <span class="afu-status-dot afu-status-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span>
+        <span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span>
+        <span class="afu-anno afu-anno--accent afu-pin-status">Status (Required)</span>
+        <span class="afu-anno afu-anno--accent afu-pin-action">Action (Required)</span>
+      </div>
+    </div>
+
+    <h4 class="afu-h4">Media</h4>
+    <div class="afu-stage afu-stage--diagram" aria-hidden="true">
+      <div class="afu-media afu-media--demo">
+        <span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span>
+        <span class="afu-anno afu-anno--accent afu-pin-mediaaction">Action (Required)</span>
+        <span class="afu-anno afu-anno--accent afu-pin-image">Image (Required)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Use File upload to allow users to upload one or more files. The File upload provides clear guidance on what should be
+      attached and shows the progress and status of each file. Users often use it to submit receipts, images, or documents.
+    </p>
+    <bdl-semantic-table
+      [columns]="behaviorCols"
+      [data]="behaviorRows"
+      aria-label="Behavior and platform"
+    />
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <div class="afu-ex-grid" aria-hidden="true">
+      <figure class="afu-ex">
+        <div class="afu-card afu-card--inline">
+          <p class="afu-card__h">Add photos of your vehicle</p>
+          <p class="afu-sub">Take photos of all the damage to your vehicle and all other property damage resulted from the crash.</p>
+          <span class="afu-upload-btn afu-upload-btn--block"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span>
+          <div class="afu-grid afu-grid--2"><span class="afu-media afu-media--food"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span><span class="afu-media afu-media--food"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span></div>
+        </div>
+        <figcaption class="afu-ex__cap"><strong>Media uploads</strong><br />Select and upload media files, such as crash reports, images, or documents.</figcaption>
+      </figure>
+      <figure class="afu-ex">
+        <div class="afu-card afu-card--inline">
+          <p class="afu-card__h">Partner branding</p>
+          <p class="afu-card__label">Business name</p>
+          <span class="afu-input">Friends of pets</span>
+          <p class="afu-card__label">Do you want a branded partnership?</p>
+          <span class="afu-input afu-input--select">Yes <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span>
+          <p class="afu-sub">Sign up flow will include partner name and logo</p>
+          <p class="afu-card__label">Logo</p>
+          <div class="afu-dropzone"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-dropzone__ph">or drop files</span></div>
+          <p class="afu-hint">.png format, transparent background, 80px tall and maximum 480px wide</p>
+        </div>
+        <figcaption class="afu-ex__cap"><strong>Form attachments</strong><br />Attach the required files to a form submission, such as logos, resumes, or supporting documents, along with their submission.</figcaption>
+      </figure>
+    </div>
+    <div class="afu-ex-grid" aria-hidden="true">
+      <figure class="afu-ex">
+        <div class="afu-card afu-card--inline">
+          <p class="afu-card__h">Import CSV</p>
+          <p class="afu-sub">You can import a CSV file to update properties within the pricing table. This will not update any other properties</p>
+          <p class="afu-card__label afu-card__label--sm">Step 1: Upload CSV file</p>
+          <div class="afu-dropzone"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-dropzone__ph">or drop files</span></div>
+          <div class="afu-file afu-file--compact"><strong>EMEA_Pricing.csv</strong><span class="afu-status-dot afu-status-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+          <div class="afu-file afu-file--compact"><strong>US_CAN_Pricing.csv</strong><span class="afu-status-dot afu-status-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+          <span class="afu-btn afu-btn--primary">Validate</span>
+        </div>
+        <figcaption class="afu-ex__cap"><strong>Upload documents</strong><br />Upload files such as PDFs, spreadsheets, or word-processing documents to send to the server.</figcaption>
+      </figure>
+      <figure class="afu-ex">
+        <div class="afu-card afu-card--inline">
+          <p class="afu-card__h">Profile image</p>
+          <p class="afu-sub">You can import a CSV file to update properties within the pricing table. This will not update any other properties</p>
+          <p class="afu-card__label afu-card__label--sm">Profile photo</p>
+          <span class="afu-avatar afu-avatar--xl"></span>
+          <p class="afu-hint">Your visual profile picture</p>
+        </div>
+        <figcaption class="afu-ex__cap"><strong>Profile picture / Avatar upload</strong><br />Select an image file from a device and upload it to use as a profile picture or avatar.</figcaption>
+      </figure>
+    </div>
+    <p class="bdt-section__desc"><strong>Product images</strong> — Upload images of available menus and individual products.</p>
+  </section>
+
+  <!-- Clear file requirements -->
+  <section class="bdt-section" aria-labelledby="requirements-heading">
+    <h2 id="requirements-heading" class="bdt-section__title">Clear file requirements</h2>
+    <p class="bdt-section__desc">Give users clear instructions and specific file requirements upfront in the hint to prevent errors.</p>
+    <div class="afu-dodont">
+      <div class="afu-dodont__item">
+        <div class="afu-stage afu-stage--do">
+          <div class="afu-zone afu-zone--card"><p class="afu-card__label">Upload images</p><div class="afu-action"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">photo_camera</span> Capture</span></div><p class="afu-hint">You can upload .jpg .png .gif file formats</p></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do provide clear instructions of file limitations upfront to the user.</p>
+      </div>
+      <div class="afu-dodont__item">
+        <div class="afu-stage afu-stage--dont">
+          <div class="afu-zone afu-zone--card"><p class="afu-card__label">Upload images</p><div class="afu-action"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">photo_camera</span> Capture</span></div><p class="afu-hint">Input valid files</p></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't provide unclear instructions, where users are unsure about the requirements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Single vs multiple -->
+  <section class="bdt-section" aria-labelledby="single-multiple-heading">
+    <h2 id="single-multiple-heading" class="bdt-section__title">Single vs multiple file upload</h2>
+    <h3 class="bdt-subsection__title">Type definition</h3>
+    <bdl-semantic-table
+      [columns]="singleMultiCols"
+      [data]="singleMultiRows"
+      aria-label="Single vs multiple"
+    />
+
+    <h4 class="afu-h4">One file uploader per screen</h4>
+    <p class="bdt-section__desc">
+      Limiting the page to only one file upload per page will limit the risk of user error, especially with the
+      <code class="afu-code">drag and drop + buttons</code> layout. If you have multiple drop zones on one page, it increases
+      the coordination needed for the user.
+    </p>
+    <div class="afu-stage afu-stage--narrow" aria-hidden="true">
+      <div class="afu-card afu-card--inline">
+        <p class="afu-card__h">I received a different item</p>
+        <p class="afu-sub">Please attach photos of the item(s) you received.</p>
+        <p class="afu-card__label afu-card__label--sm">A good photo has:</p>
+        <p class="afu-li"><span class="afu-status-dot afu-status-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span> All items are visible</p>
+        <p class="afu-li"><span class="afu-status-dot afu-status-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span> Good lightning</p>
+        <p class="afu-li"><span class="afu-status-dot afu-status-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span> No people in the background</p>
+        <p class="afu-card__label afu-card__label--sm">Upload photo</p>
+        <div class="afu-action afu-action--boxed"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-cap-btn"><span class="material-symbols-rounded" aria-hidden="true">photo_camera</span></span></div>
+        <p class="afu-hint">File size: less than 10MB each</p>
+      </div>
+    </div>
+    <div class="afu-dodont">
+      <div class="afu-dodont__item">
+        <div class="afu-stage afu-stage--caution">
+          <div class="afu-card afu-card--inline">
+            <p class="afu-card__h afu-card__h--sm">Action needed</p>
+            <p class="afu-sub">These help ensure that you can operate on Uber Eats based on your store setup.</p>
+            <p class="afu-field afu-field--sm"><span>Photo ID of authorised representative</span><span class="afu-upload-link">Upload</span></p>
+            <p class="afu-field afu-field--sm"><span>National ID of Legal representative</span><span class="afu-upload-link">Upload</span></p>
+            <p class="afu-field afu-field--sm"><span><strong>Bank statement</strong><br />Must show the full IBAN number and business entity name. Must match your Bank account details.</span><span class="afu-upload-link">Upload</span></p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">In special cases where you have multiple file uploads on one page, it is important to clearly label each uploader and provide clear instructions on how to use them.</p>
+      </div>
+      <div class="afu-dodont__item">
+        <div class="afu-stage afu-stage--dont">
+          <div class="afu-card afu-card--inline">
+            <p class="afu-card__h afu-card__h--sm">Add photos of your vehicle (optional)</p>
+            <p class="afu-sub">Show drivers what your vehicle looks like from up to 6 photos. Try to include photos of your vehicle's exterior &amp; interior.</p>
+            <div class="afu-grid afu-grid--3"><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span></div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't add multiple file uploader components when you need to upload multiple files related to the same upload. It not only creates visual clutter but will also complicate the flow.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Continuous upload feedback -->
+  <section class="bdt-section" aria-labelledby="feedback-heading">
+    <h2 id="feedback-heading" class="bdt-section__title">Providing continuous upload feedback</h2>
+    <p class="bdt-section__desc">
+      During the upload process, the file uploader should provide feedback about the progress of the upload, such as a
+      progress bar or status message. This helps the user understand that the upload is working and how long it will take.
+    </p>
+    <p class="bdt-section__desc"><strong>Intentful friction</strong></p>
+  </section>
+
+  <!-- List with Artwork vs Media Item -->
+  <section class="bdt-section" aria-labelledby="artwork-vs-media-heading">
+    <h2 id="artwork-vs-media-heading" class="bdt-section__title">List with Artwork vs Media Item?</h2>
+    <p class="bdt-section__desc">
+      List and media items can both be used to represent file items with a visual preview. However, the additional
+      functionality differs between the two as follows:
+    </p>
+    <table class="bdt-table" aria-label="Media item vs file list item with artwork">
+      <thead><tr><th></th><th>Media item</th><th>File list item w/ Artwork</th></tr></thead>
+      <tbody>
+        <tr><td>File name</td><td><span class="material-symbols-rounded" aria-hidden="true">close</span> No</td><td><span class="material-symbols-rounded" aria-hidden="true">check_circle</span> Yes</td></tr>
+        <tr><td>Flexible preview size</td><td><span class="material-symbols-rounded" aria-hidden="true">check_circle</span> Yes</td><td><span class="material-symbols-rounded" aria-hidden="true">close</span> No</td></tr>
+        <tr><td>Labeled state</td><td><span class="material-symbols-rounded" aria-hidden="true">close</span> No</td><td><span class="material-symbols-rounded" aria-hidden="true">check_circle</span> Yes</td></tr>
+        <tr><td>Multiple related actions</td><td><span class="material-symbols-rounded" aria-hidden="true">close</span> No</td><td><span class="material-symbols-rounded" aria-hidden="true">check_circle</span> Yes</td></tr>
+      </tbody>
+    </table>
+
+    <h4 class="afu-h4">File item with artwork</h4>
+    <div class="afu-dodont">
+      <div class="afu-dodont__item">
+        <div class="afu-stage afu-stage--do">
+          <div class="afu-card afu-card--inline">
+            <p class="afu-card__h afu-card__h--sm">Upload ride dataset</p>
+            <div class="afu-file"><span class="afu-file__art afu-file__art--doc"><span class="material-symbols-rounded" aria-hidden="true">description</span></span><span class="afu-file__main"><strong>RidesSF_Dataset.xlsx</strong><span class="afu-status afu-status--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Upload successful</span><span class="afu-progress"><span class="afu-progress__bar" style="width:100%"></span></span></span></div>
+            <p class="afu-hint">Maximum 200 rows</p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Use list items with an artwork to display uploads where the metadata of the file (name, format, size, status) is of equal or higher importance to the preview, like a list of data documents.</p>
+      </div>
+      <div class="afu-dodont__item">
+        <div class="afu-stage afu-stage--caution">
+          <div class="afu-media afu-media--doc"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">Adding in previews for text or data-heavy documents is usually not very helpful to users and can be an extra engineering effort. Consider using a plain list item.</p>
+      </div>
+    </div>
+
+    <h4 class="afu-h4">Media item</h4>
+    <div class="afu-dodont">
+      <div class="afu-dodont__item">
+        <div class="afu-stage afu-stage--do">
+          <div class="afu-card afu-card--inline">
+            <p class="afu-card__h afu-card__h--sm">Upload cover image</p>
+            <p class="afu-sub">Your store must have a cover image to be visible on Uber Eats.</p>
+            <p class="afu-field afu-field--sm"><span><span class="material-symbols-rounded" aria-hidden="true">place</span> <strong>Pasta Supreme</strong><br />88 Potato Street</span></p>
+            <p class="afu-card__label afu-card__label--sm">Upload photo</p>
+            <div class="afu-media afu-media--lg afu-media--food"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+            <p class="afu-hint">Image must be 2880 x 2304 px max</p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Use media items for image-focused uploads, like uploading restaurant menu items, restaurant cover images, or pictures of your vehicle.</p>
+      </div>
+      <div class="afu-dodont__item">
+        <div class="afu-stage afu-stage--do">
+          <div class="afu-card afu-card--inline">
+            <p class="afu-card__h afu-card__h--sm">New voucher campaign</p>
+            <p class="afu-card__label afu-card__label--sm">Add an approved logo</p>
+            <div class="afu-media afu-media--lg afu-media--logo"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+            <p class="afu-field afu-field--sm"><span>Use as default logo</span><span class="afu-check afu-check--on"><span class="material-symbols-rounded" aria-hidden="true">check</span></span></p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Leverage larger image previews when the uploaded files should be glanceable or there are requirements that the image is clear and certain information is visible.</p>
+      </div>
+    </div>
+
+    <div class="afu-stage afu-stage--narrow" aria-hidden="true">
+      <div class="afu-card afu-card--inline">
+        <p class="afu-card__h afu-card__h--sm">Background check</p>
+        <p class="afu-sub">For authentication purposes, background checks are run when you first sign up and periodically as you continue driving with Uber. This helps maintain a safe experience for everyone.</p>
+        <p class="afu-card__label afu-card__label--sm">Upload driver's license</p>
+        <div class="afu-media afu-media--lg afu-media--license"></div>
+      </div>
+    </div>
+    <div class="afu-callout afu-callout--caution">
+      <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+      <p>Be careful with large previews that might accidentally expose confidential user information (someone looking over their shoulder).</p>
+    </div>
+  </section>
+
+  <!-- Behavior / States -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <h3 class="bdt-subsection__title">States</h3>
+
+    <h4 class="afu-h4">File upload — Web</h4>
+    <ul class="afu-statelist">
+      <li><strong>Enabled</strong> Label text is <code class="afu-code">contentPrimary</code>. Upload button has <code class="afu-code">backgroundPrimary</code> fill and text and icon are <code class="afu-code">contentPrimary</code>. Drag and drop background has <code class="afu-code">backgroundTertiary</code> fill and placeholder text is <code class="afu-code">contentTertiary</code>. Hint text is <code class="afu-code">contentTertiary</code>.</li>
+      <li><strong>Hover</strong> Upload button receives a 4% black overlay fill.</li>
+      <li><strong>On press</strong> Upload button receives an 8% black overlay fill.</li>
+      <li><strong>On drag</strong> Drag and drop container has a 3 <code class="afu-code">borderSelected</code> outline and fill of <code class="afu-code">backgroundPrimary</code>.</li>
+      <li><strong>Focus</strong> Upload button has a 3 <code class="afu-code">borderAccent</code> outline.</li>
+      <li><strong>Success</strong> Hint text and supporting iconography become <code class="afu-code">contentPositive</code>.</li>
+      <li><strong>Error</strong> Hint text and supporting iconography become <code class="afu-code">contentNegative</code>.</li>
+    </ul>
+
+    <h4 class="afu-h4">Mobile</h4>
+    <ul class="afu-statelist">
+      <li><strong>Enabled</strong> Label text is <code class="afu-code">contentPrimary</code>. Buttons have <code class="afu-code">backgroundTertiary</code> fill and text and icon are <code class="afu-code">contentPrimary</code>. Hint text is <code class="afu-code">contentTertiary</code>.</li>
+      <li><strong>Hover</strong> Buttons receive a 4% black overlay fill.</li>
+      <li><strong>On press</strong> Buttons receive an 8% black overlay fill.</li>
+      <li><strong>Focus</strong> Buttons receive a 3px <code class="afu-code">borderAccent</code> outline.</li>
+      <li><strong>Error</strong> Hint text and supporting iconography become <code class="afu-code">contentNegative</code>.</li>
+      <li><strong>Success</strong> Hint text and supporting iconography become <code class="afu-code">contentPositive</code>.</li>
+      <li><strong>Disabled</strong> All text, iconography, and containers are <code class="afu-code">contentDisabled</code>.</li>
+    </ul>
+
+    <h4 class="afu-h4">File list item — Standard</h4>
+    <ul class="afu-statelist">
+      <li><strong>Preloading</strong> Placeholder component for elements inside. Background of <code class="afu-code">backgroundSecondary</code></li>
+      <li><strong>Hover</strong> 4% black overlay fill.</li>
+      <li><strong>Pressed</strong> 8% black overlay fill.</li>
+      <li><strong>Focus</strong> Outlined in 3px <code class="afu-code">borderAccent</code>.</li>
+      <li><strong>Active</strong> Outline with 3px <code class="afu-code">borderSelected</code>.</li>
+      <li><strong>Loading</strong> Artwork has a 2 <code class="afu-code">borderTransparent</code> and fill of <code class="afu-code">contentInverseSecondary</code>. Progress bar - determinate component between file name and description.</li>
+      <li><strong>Error</strong> Artwork has a 2 <code class="afu-code">borderNegative</code> and fill of <code class="afu-code">backgroundLightNegative</code>. Description and supporting iconography become <code class="afu-code">contentNegative</code>.</li>
+      <li><strong>Success</strong> Description and supporting iconography become <code class="afu-code">contentPositive</code>.</li>
+    </ul>
+
+    <h4 class="afu-h4">File list item — Compact</h4>
+    <ul class="afu-statelist">
+      <li><strong>Enabled</strong> File name is <code class="afu-code">contentPrimary</code>. Button has <code class="afu-code">backgroundTertiary</code> fill and icon is <code class="afu-code">contentPrimary</code>.</li>
+      <li><strong>Hover</strong> 4% black overlay fill. <strong>Pressed</strong> 8% black overlay fill.</li>
+      <li><strong>Focus</strong> Outline 3 <code class="afu-code">borderAccent</code> outline. <strong>Active</strong> Outline 3 <code class="afu-code">borderSelected</code>.</li>
+      <li><strong>Loading</strong> Display progress circle component before the trailing icon.</li>
+      <li><strong>Error</strong> Display <code class="afu-code">contentNegative</code> status indicator before the trailing icon.</li>
+      <li><strong>Success</strong> Display <code class="afu-code">contentPositive</code> status indicator before the trailing icon.</li>
+      <li><strong>Disabled</strong> Text and icon use color token <code class="afu-code">contentStateDisabled</code>. Button background uses <code class="afu-code">backgroundStateDisabled</code>.</li>
+    </ul>
+
+    <h4 class="afu-h4">File media item</h4>
+    <ul class="afu-statelist">
+      <li><strong>Enabled / Success</strong> Button has <code class="afu-code">backgroundTertiary</code> fill and icon is <code class="afu-code">contentPrimary</code>.</li>
+      <li><strong>Hover (Web only)</strong> 4% black overlay on Artwork with button component. <strong>Pressed (Web only)</strong> 8% black overlay on Artwork and display button component.</li>
+      <li><strong>Focus</strong> 3 <code class="afu-code">borderAccent</code> outline. <strong>Active</strong> 3 <code class="afu-code">borderSelected</code> outline.</li>
+      <li><strong>Loading</strong> Artwork has <code class="afu-code">backgroundPrimary</code> fill and a 3 <code class="afu-code">borderTransparent</code> outline. Display button and progress circle component.</li>
+      <li><strong>Error</strong> Artwork has <code class="afu-code">backgroundPrimary</code> fill and a 3 <code class="afu-code">borderNegative</code> outline. Display a <code class="afu-code">contentNegative</code> status indicator on the top right.</li>
+      <li><strong>Disabled</strong> Artwork gets dimmed to 40% opacity. Icon uses color token <code class="afu-code">contentStateDisabled</code>. Button background is <code class="afu-code">backgroundStateDisabled</code>.</li>
+    </ul>
+
+    <div class="afu-statedemo" aria-hidden="true">
+      <span class="afu-media afu-media--food"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+      <span class="afu-media afu-media--food afu-media--focus"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+      <span class="afu-media afu-media--loading"><span class="afu-spinner"></span></span>
+      <span class="afu-media afu-media--errstate"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span><span class="afu-media__dot">!</span></span>
+    </div>
+  </section>
+
+  <!-- Displaying uploaded files -->
+  <section class="bdt-section" aria-labelledby="display-heading">
+    <h2 id="display-heading" class="bdt-section__title">Displaying uploaded files</h2>
+    <p class="bdt-section__desc">
+      The number of files uploaded, as well as their type, combined with the importance of access to controls to upload
+      more/replace files dictates the display of the uploaded files.
+    </p>
+
+    <h3 class="bdt-subsection__title">Single</h3>
+    <p class="bdt-section__desc">A single file upload is recommended to override the positioning of the action zone to minimize the needed vertical space.</p>
+    <div class="afu-callout">
+      In order to create this layout in Figma, you'll need to replace the <code class="afu-code">Upload element / Action</code>
+      with <code class="afu-code">Upload element / Media</code> or <code class="afu-code">/ List item</code>.
+    </div>
+    <p class="afu-eyebrow">Supported file type elements: All</p>
+    <div class="afu-ex-grid" aria-hidden="true">
+      <figure class="afu-ex">
+        <div class="afu-card afu-card--inline">
+          <p class="afu-card__h afu-card__h--sm">Add people</p>
+          <div class="afu-file afu-file--compact"><strong>members.csv</strong><span class="afu-status afu-status--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Upload successful</span></div>
+          <p class="afu-hint">Maximum 200 rows</p>
+        </div>
+        <figcaption class="afu-ex__cap">List item</figcaption>
+      </figure>
+      <figure class="afu-ex">
+        <div class="afu-card afu-card--inline">
+          <p class="afu-card__h afu-card__h--sm">Take a photo of the store</p>
+          <div class="afu-media afu-media--lg afu-media--store"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+          <p class="afu-hint">Include the store's posted hours in the photo, if possible.</p>
+        </div>
+        <figcaption class="afu-ex__cap">Media</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Multiple – List view</h3>
+    <p class="bdt-section__desc">
+      Multiple file items can be displayed in a vertical list view. This approach is useful for uploads where the file
+      metadata (like name and type) is as important as the preview (if one is present).
+    </p>
+    <p class="afu-eyebrow">Supported file type elements: List item</p>
+    <div class="afu-ex-grid" aria-hidden="true">
+      <figure class="afu-ex">
+        <div class="afu-card afu-card--inline">
+          <p class="afu-card__h afu-card__h--sm">Invite your team</p>
+          <div class="afu-action afu-action--boxed"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-dropzone__ph">or drop files</span></div>
+          <div class="afu-file afu-file--compact"><strong>Anna_Burdak.csv</strong><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div>
+          <div class="afu-file afu-file--compact"><strong>Anna_2092.csv</strong><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div>
+          <div class="afu-file afu-file--compact"><strong>Anna_Lobert.csv</strong><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></span></div>
+        </div>
+        <figcaption class="afu-ex__cap">Standard</figcaption>
+      </figure>
+      <figure class="afu-ex">
+        <div class="afu-card afu-card--inline">
+          <p class="afu-card__h afu-card__h--sm">Docs hub</p>
+          <p class="afu-card__label afu-card__label--sm">Attach documents</p>
+          <div class="afu-action afu-action--boxed"><span class="afu-upload-btn afu-upload-btn--block"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-cap-btn"><span class="material-symbols-rounded" aria-hidden="true">link</span></span></div>
+          <div class="afu-file afu-file--compact"><strong>EarnerOnboardingForm.docx</strong><span class="afu-status-dot afu-status-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+          <div class="afu-file afu-file--compact"><strong>VehicleInsurance.pdf</strong><span class="afu-status-dot afu-status-dot--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+          <div class="afu-file afu-file--compact"><strong>DriversLicense.pdf</strong><span class="afu-spinner afu-spinner--sm"></span><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+        </div>
+        <figcaption class="afu-ex__cap">Compact</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Multiple – Grid</h3>
+    <p class="bdt-section__desc">
+      Grids are the most common ways to display multiple media file elements. See the <a class="afu-link" href="#">Breakpoints</a>
+      section to learn more about the type of grids we support on different platforms.
+    </p>
+    <p class="afu-eyebrow">Supported file type elements: Media</p>
+    <div class="afu-stage afu-stage--narrow" aria-hidden="true">
+      <div class="afu-card afu-card--inline">
+        <p class="afu-card__h afu-card__h--sm">Upload every page of your menu</p>
+        <div class="afu-action afu-action--boxed"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-dropzone__ph">or drop files</span></div>
+        <p class="afu-hint">Add PDF, JPG, or TIFF files (5 MB max)</p>
+        <div class="afu-grid afu-grid--4">
+          <span class="afu-media afu-media--doc"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+          <span class="afu-media afu-media--doc"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+          <span class="afu-media afu-media--doc"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+          <span class="afu-media afu-media--doc"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+          <span class="afu-media afu-media--doc"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+          <span class="afu-media afu-media--doc"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+          <span class="afu-media afu-media--doc"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+          <span class="afu-media afu-media--loading"><span class="afu-spinner"></span></span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Multiple – Carousel</h3>
+    <p class="bdt-section__desc">
+      Media items can horizontally scroll to allow for more content. This behavior is beneficial when horizontal space is
+      limited.
+    </p>
+    <p class="bdt-section__desc">
+      Make sure to maintain carousel best practices – peek the next media item enough (at least 16 from the edge of the
+      screen) so that users can see there is more to scroll.
+    </p>
+    <p class="afu-eyebrow">Supported file type elements: Media</p>
+    <div class="afu-stage afu-stage--narrow" aria-hidden="true">
+      <div class="afu-card afu-card--inline">
+        <p class="afu-card__h afu-card__h--sm">Bug report</p>
+        <p class="afu-field afu-field--sm"><span>Describe your issue</span><span class="afu-sub">53/100</span></p>
+        <p class="afu-card__label afu-card__label--sm">Attach screenshots</p>
+        <div class="afu-action afu-action--boxed"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-dropzone__ph">or drop files</span></div>
+        <div class="afu-row afu-row--scroll">
+          <span class="afu-media afu-media--food"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+          <span class="afu-media afu-media--food"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+          <span class="afu-media afu-media--food afu-media--peek"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drag and drop zone -->
+  <section class="bdt-section" aria-labelledby="dnd-heading">
+    <h2 id="dnd-heading" class="bdt-section__title">Drag and drop zone</h2>
+    <p class="bdt-section__desc">
+      When files are dragged into the drop zone, they should automatically be processed to reflect user action, but
+      additional friction can be created to confirm or edit the file/media item.
+    </p>
+    <p class="bdt-section__desc">Display error feedback when:</p>
+    <ul class="bdt-list">
+      <li>User adds a file that doesn't meet the requirements</li>
+      <li>User adds more than the maximum number of files allowed</li>
+    </ul>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <h3 class="bdt-subsection__title">Label and Hint</h3>
+    <p class="bdt-section__desc">The file upload label and hint follow the same behavior as the <a class="afu-link" href="#">Text field component</a>.</p>
+    <h3 class="bdt-subsection__title">File list item</h3>
+    <p class="bdt-section__desc">File names should truncate in the middle if it is too long.</p>
+    <div class="afu-twocol" aria-hidden="true">
+      <figure class="afu-opt">
+        <div class="afu-file"><span class="afu-file__art afu-file__art--food"></span><span class="afu-file__main"><strong>largeburger…largefries.jpg</strong><span class="afu-sub">2MB</span></span><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+        <figcaption>Standard</figcaption>
+      </figure>
+      <figure class="afu-opt">
+        <div class="afu-file afu-file--compact"><strong>largeburger…largefrieswithketchup.jpg</strong><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+        <figcaption>Compact</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <h3 class="bdt-subsection__title">Mobile grids</h3>
+    <p class="bdt-section__desc">
+      Media file sizes should be consistently the same size in a grid. Common grids for a mobile device are 2 or 3 per row and
+      many more for wide viewports.
+    </p>
+    <div class="afu-callout afu-callout--caution">
+      Avoid placing more than 3 items on a mobile device. Although it has no localization implications, the level of UI
+      density, especially on smaller device viewports, creates unnecessary clutter. If you're tight on space, consider using a
+      carousel instead.
+    </div>
+
+    <h3 class="bdt-subsection__title">Web layout grids</h3>
+    <p class="bdt-section__desc">
+      Media files can be placed in a grid to respond to responsive media queries. Media file types work with any of our layout
+      grids. Below is an example of how the Media file types might be laid out by defining column spans for each media item for
+      the different grid sizes Small, Medium, and Large.
+    </p>
+    <div class="afu-bp afu-bp--magenta" aria-hidden="true">
+      <span class="afu-bp__badge afu-bp__badge--magenta">Compact / Small / Margins off (320 to 599)</span>
+      <div class="afu-grid afu-grid--2"><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span></div>
+    </div>
+    <p class="afu-caption">Compact Small Margins off (320 to 599)</p>
+    <div class="afu-bp afu-bp--green" aria-hidden="true">
+      <span class="afu-bp__badge afu-bp__badge--green">Compact / Medium / Margins off (600-1135)</span>
+      <div class="afu-grid afu-grid--4"><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span></div>
+    </div>
+    <p class="afu-caption">Compact Medium Margins off (600-1135)</p>
+    <div class="afu-bp afu-bp--blue" aria-hidden="true">
+      <span class="afu-bp__badge afu-bp__badge--blue">Compact / Large / Margins off (1136-…)</span>
+      <div class="afu-grid afu-grid--6"><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span></div>
+    </div>
+    <p class="afu-caption">Compact Large Margins off (1136-…)</p>
+  </section>
+
+  <!-- Customizations -->
+  <section class="bdt-section" aria-labelledby="custom-heading">
+    <h2 id="custom-heading" class="bdt-section__title">Customizations</h2>
+    <h3 class="bdt-subsection__title">Artwork size</h3>
+    <p class="bdt-section__desc">The media item element comes at a 1:1 ratio by default, however, it can be customized to 4:3.</p>
+    <div class="afu-twocol" aria-hidden="true">
+      <figure class="afu-opt">
+        <div class="afu-media afu-media--lg afu-media--food"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+        <figcaption>1:1 Ratio</figcaption>
+      </figure>
+      <figure class="afu-opt">
+        <div class="afu-media afu-media--43 afu-media--food"><span class="afu-media__del"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+        <figcaption>4:3 Ratio</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <h3 class="bdt-subsection__title">Mobile</h3>
+    <div class="afu-ex-grid" aria-hidden="true">
+      <figure class="afu-ex">
+        <div class="afu-phone">
+          <div class="afu-phone__bar"><span class="afu-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="afu-phone__title">Help</span></div>
+          <div class="afu-phone__body">
+            <p class="afu-card__h afu-card__h--sm">Next: send photos of your vehicle</p>
+            <p class="afu-sub">This is required as it claims no actual damage. Please record ID itself and make sure the lighting is good.</p>
+            <div class="afu-action afu-action--boxed"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">photo_camera</span> Capture</span></div>
+            <div class="afu-grid afu-grid--3"><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span><span class="afu-media afu-media--food"></span></div>
+            <span class="afu-btn afu-btn--primary">Next</span>
+          </div>
+        </div>
+        <figcaption class="afu-ex__cap">Insurance</figcaption>
+      </figure>
+      <figure class="afu-ex">
+        <div class="afu-phone">
+          <div class="afu-phone__bar"><span class="afu-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="afu-phone__title">Substitute item</span></div>
+          <div class="afu-phone__body">
+            <div class="afu-file afu-file--compact"><span class="afu-file__art afu-file__art--food afu-file__art--sm"></span><span class="afu-file__main"><strong>I'd like the closest item in stock</strong></span></div>
+            <p class="afu-card__label afu-card__label--sm">Item notes</p>
+            <span class="afu-input afu-input--tall">&nbsp;</span>
+            <p class="afu-card__label afu-card__label--sm">Add a photo</p>
+            <div class="afu-action afu-action--boxed"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-cap-btn"><span class="material-symbols-rounded" aria-hidden="true">photo_camera</span></span></div>
+            <span class="afu-btn afu-btn--primary">Save the substitute</span>
+          </div>
+        </div>
+        <figcaption class="afu-ex__cap">Grocery</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Web</h3>
+    <div class="afu-ex-grid afu-ex-grid--wide" aria-hidden="true">
+      <figure class="afu-ex">
+        <div class="afu-dash">
+          <div class="afu-dash__tabs"><span class="afu-tab">Uber One</span><span class="afu-tab afu-tab--on">Partnerships</span></div>
+          <div class="afu-dash__body">
+            <p class="afu-crumb">Partnerships <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span> New partner</p>
+            <p class="afu-card__h">New partnership</p>
+            <div class="afu-grid afu-grid--2">
+              <div><p class="afu-card__label">Do you want a branded partnership?</p><span class="afu-input afu-input--select">Yes <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><p class="afu-hint">Sign up flow will include partner name and logo</p></div>
+              <div><p class="afu-card__label">Do you want a branded partnership?</p><span class="afu-input afu-input--select">Yes <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span><p class="afu-hint">Sign up flow will include partner name and logo</p></div>
+            </div>
+            <p class="afu-card__label">Label</p>
+            <div class="afu-dropzone"><span class="afu-upload-btn"><span class="material-symbols-rounded" aria-hidden="true">cloud_upload</span> Upload</span><span class="afu-dropzone__ph">Placeholder</span></div>
+            <p class="afu-hint">Hint</p>
+            <div class="afu-file"><span class="afu-file__art afu-file__art--food"></span><span class="afu-file__main"><strong>Filename.jpg</strong><span class="afu-status afu-status--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Upload successful</span></span><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+            <div class="afu-file"><span class="afu-file__art"></span><span class="afu-file__main"><strong>Filename.jpg</strong><span class="afu-sub">Description</span><span class="afu-progress"><span class="afu-progress__bar" style="width:40%"></span></span></span><span class="afu-icbtn"><span class="material-symbols-rounded" aria-hidden="true">delete</span></span></div>
+            <p class="afu-field afu-field--foot"><span class="afu-btn afu-btn--bare">Cancel</span><span class="afu-btn afu-btn--primary afu-btn--sm">Create partnership</span></p>
+          </div>
+        </div>
+        <figcaption class="afu-ex__cap">Partnerships</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/date-picker">&#8592; Date picker</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/menu">Menu &#8594;</a>
+  </nav>
+
+</article>

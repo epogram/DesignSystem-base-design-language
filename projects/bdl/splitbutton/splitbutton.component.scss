@@ -1,0 +1,155 @@
+// SplitButton — estilos via tokens --bdl-*; cor de marca em --bdl-destaque.
+bdl-splitbutton {
+  display: contents;
+}
+
+bdl-splitbutton .splitbutton {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  border: 2px solid var(--bdl-border-transparent);
+  background: var(--bdl-background-primary);
+  overflow: visible;
+  transition:
+    border-color var(--bdl-timing-150) var(--bdl-ease-out),
+    box-shadow var(--bdl-timing-150) var(--bdl-ease-out);
+
+  &:focus-within {
+    border-color: var(--bdl-destaque);
+    box-shadow: 0 0 0 3px rgba(39, 110, 241, 0.12);
+  }
+
+  &:hover:not(.splitbutton--disabled) {
+    border-color: var(--bdl-content-secondary);
+  }
+
+  &--disabled {
+    opacity: var(--bdl-opacity-disabled);
+    pointer-events: none;
+  }
+}
+
+// Badge (red dot)
+bdl-splitbutton .splitbutton__badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--bdl-destaque);
+  border: 2px solid var(--bdl-background-primary);
+  z-index: 1;
+  pointer-events: none;
+  animation: splitbutton-badge-pulse 2s ease-in-out infinite;
+}
+
+@keyframes splitbutton-badge-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(39, 110, 241, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(39, 110, 241, 0);
+  }
+}
+
+// Main label button
+bdl-splitbutton .splitbutton__main {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 var(--bdl-sizing-scale600); // 16px
+  background: transparent;
+  border: none;
+  border-radius: 9999px 0 0 9999px;
+  font: var(--bdl-font-LabelSmall);
+  font-weight: var(--bdl-font-weight-bold);
+  color: var(--bdl-content-primary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background var(--bdl-timing-150) var(--bdl-ease-out);
+
+  &:hover:not(:disabled) {
+    background: var(--bdl-background-secondary);
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+// Divider
+bdl-splitbutton .splitbutton__divider {
+  width: 1px;
+  height: 20px;
+  background: var(--bdl-border-transparent);
+  flex-shrink: 0;
+}
+
+// Dropdown trigger
+bdl-splitbutton .splitbutton__trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 40px;
+  background: transparent;
+  border: none;
+  border-radius: 0 9999px 9999px 0;
+  cursor: pointer;
+  padding: 0;
+  color: var(--bdl-content-primary);
+  transition: background var(--bdl-timing-150) var(--bdl-ease-out);
+
+  &:hover:not(:disabled) {
+    background: var(--bdl-background-secondary);
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+// Arrow icon
+bdl-splitbutton .splitbutton__arrow {
+  font-size: 20px;
+  transition: transform var(--bdl-timing-200) var(--bdl-ease-out);
+  user-select: none;
+
+  &--open {
+    transform: rotate(180deg);
+  }
+}
+
+// Backdrop
+bdl-splitbutton .splitbutton-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--bdl-z-overlay);
+}
+
+// Panel
+bdl-splitbutton .splitbutton-panel {
+  position: fixed;
+  z-index: calc(var(--bdl-z-overlay) + 1);
+  background: var(--bdl-background-primary);
+  border: 1px solid var(--bdl-border-transparent);
+  border-radius: var(--bdl-radius-400); // 12px
+  box-shadow: var(--bdl-shadow-700);
+  padding: var(--bdl-sizing-scale300); // 8px
+  animation: splitbutton-panel-in var(--bdl-timing-150) cubic-bezier(0.16, 1, 0.3, 1) both;
+  overflow: hidden;
+}
+
+@keyframes splitbutton-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

@@ -1,0 +1,57 @@
+/* Rating — clone de baseui/rating styled-components. */
+.bdl-rating {
+  margin: 0;
+  padding: 0;
+  display: inline-block;
+}
+.bdl-rating:focus {
+  outline: none;
+}
+
+/* Estrela (StyledStar) */
+.bdl-rating-star {
+  padding: 0;
+  margin: 0 var(--bdl-sizing-scale300) 0 0; /* scale300 = 8px; última zera abaixo */
+  display: inline-block;
+  transition: transform var(--bdl-timing-400);
+  cursor: pointer;
+  line-height: 1;
+  position: relative;
+  outline: none;
+  outline-offset: 2px;
+}
+.bdl-rating-star:last-of-type {
+  margin-right: 0;
+}
+.bdl-rating-star--selected {
+  transform: scale(1.35);
+}
+.bdl-rating-star:focus-visible {
+  outline: 3px solid var(--bdl-border-accent);
+}
+.bdl-rating-star::after {
+  content: var(--bdl-star-icon);
+  height: 100%;
+  transition: all var(--bdl-timing-400);
+}
+
+/* Emoticon (StyledEmoticon) — sem reset de margem na última (igual ao original) */
+.bdl-rating-emoticon {
+  padding: 0;
+  margin: 0 var(--bdl-sizing-scale300) 0 0;
+  display: inline-block;
+  transition: transform var(--bdl-timing-400);
+  cursor: pointer;
+  outline: none;
+  outline-offset: 2px;
+}
+.bdl-rating-emoticon--selected {
+  transform: scale(1.1);
+}
+.bdl-rating-emoticon:focus-visible {
+  outline: 3px solid var(--bdl-border-accent);
+}
+.bdl-rating-emoticon::after {
+  content: var(--bdl-emoticon-icon);
+  transition: all var(--bdl-timing-400);
+}

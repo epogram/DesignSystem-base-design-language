@@ -1,0 +1,24 @@
+/* Notification — clone de baseui/notification (Toast inline). */
+.bdl-notification {
+  display: flex;
+  justify-content: space-between;
+  box-sizing: content-box; /* original: width 288 + padding → total 320 */
+  width: 288px;
+  padding: var(--bdl-sizing-scale600); /* 16 */
+  margin: var(--bdl-sizing-scale600); /* 16 (override do Notification) */
+  border-radius: var(--bdl-radius-400); /* 12 */
+  font: var(--bdl-font-ParagraphMedium);
+  color: var(--bdl-content-primary);
+}
+.bdl-notification--info {
+  background-color: var(--bdl-background-accent-light);
+}
+.bdl-notification--positive {
+  background-color: var(--bdl-background-positive-light);
+}
+.bdl-notification--warning {
+  background-color: var(--bdl-background-warning-light);
+}
+.bdl-notification--negative {
+  background-color: var(--bdl-background-negative-light);
+}

@@ -1,0 +1,937 @@
+<article class="bdt-page atl">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Action</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Tile</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      A tile is a button-like component that can contain additional controls for selection patterns. The elements inside a
+      tile are stacked in a way that lends themselves to a tile shape which can be square or rectangular, depending on the
+      layout.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="atl-hero" aria-hidden="true">
+    <div class="atl-hero__pattern"></div>
+    <div class="atl-phone atl-hero__phone">
+      <div class="atl-row atl-row--scroll">
+        <div class="atl-tile atl-tile--selected atl-tile--sm"><span class="atl-tile__label">Bouquet only</span><span class="atl-tile__price">$50.00</span></div>
+        <div class="atl-tile atl-tile--sm"><span class="atl-tile__label">Ceramic vase</span><span class="atl-tile__price">$65.00</span></div>
+        <div class="atl-tile atl-tile--sm atl-tile--cut"><span class="atl-tile__label">Gl…</span><span class="atl-tile__price">$7…</span></div>
+      </div>
+      <p class="atl-phone__h">Style: Rustic</p>
+      <div class="atl-swatches"><span class="atl-swatch atl-swatch--on"></span><span class="atl-swatch"></span><span class="atl-swatch"></span></div>
+      <p class="atl-phone__h atl-phone__h--row">Handwritten note <span class="atl-count">0/300</span></p>
+      <span class="atl-input atl-input--ghost">Add a personalized note (Optional)</span>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Widget, big button, nava tile, tile group, radio tiles, check tiles, toggle tiles</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      A tile is, at minimum, made of a container and a label. The top content of the tile contains leading and trailing
+      elements stacked side by side. Below, the bottom content supports a label and up to 2 additional paragraphs.
+    </p>
+    <p class="bdt-section__desc">Leading content is typically artwork, and trailing content is typically a control.</p>
+
+    <div class="atl-anatomy" aria-hidden="true">
+      <div class="atl-anatomy__labels atl-anatomy__labels--top">
+        <span class="atl-anno atl-anno--accent">Leading content<br /><em>(Optional)</em></span>
+        <span class="atl-anno atl-anno--accent">Trailing content<br /><em>(Optional)</em></span>
+      </div>
+      <div class="atl-tile atl-anatomy__tile">
+        <div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--check"></span></div>
+        <div class="atl-tile__body">
+          <span class="atl-tile__label">Label</span>
+          <span class="atl-tile__para">Paragraph</span>
+          <span class="atl-tile__para">Paragraph</span>
+        </div>
+      </div>
+      <span class="atl-anno atl-anno--accent atl-anatomy__pin-top">Top content</span>
+      <span class="atl-anno atl-anno--accent atl-anatomy__pin-bottom">Bottom content</span>
+      <span class="atl-anno atl-anno--accent atl-anatomy__pin-label">Label<br /><em>(Recommended)</em></span>
+      <span class="atl-anno atl-anno--accent atl-anatomy__pin-para">Paragraph line 2 and 3<br /><em>(Optional)</em></span>
+      <span class="atl-anno atl-anno--accent atl-anatomy__pin-container">Container<br /><em>(Required)</em></span>
+    </div>
+  </section>
+
+  <!-- Leading content -->
+  <section class="bdt-section" aria-labelledby="leading-heading">
+    <h2 id="leading-heading" class="bdt-section__title">Leading content</h2>
+    <p class="bdt-section__desc">
+      Leading content can be off or customized to support any type of artwork or a single label.
+    </p>
+    <div class="atl-optgrid atl-optgrid--5" aria-hidden="true">
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-ctrl atl-ctrl--check"></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>None</strong>Leading content off</figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--check"></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Artwork medium</strong>24 x 24</figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--lg"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--check"></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Artwork large</strong>36 x 36</figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--xl"></span><span class="atl-ctrl atl-ctrl--check"></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Artwork custom</strong>Larger than 36</figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__lead-label">Label</span><span class="atl-ctrl atl-ctrl--check"></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Label</strong></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Trailing content -->
+  <section class="bdt-section" aria-labelledby="trailing-heading">
+    <h2 id="trailing-heading" class="bdt-section__title">Trailing content</h2>
+    <p class="bdt-section__desc">
+      Trailing content can be off or support a badge, labels (up to 2), a chevron, or controls like a Check, Radio or Switch.
+    </p>
+    <div class="atl-optgrid atl-optgrid--4" aria-hidden="true">
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>None</strong>Trailing content off</figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-dot"></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Badge</strong>Can be a standard tag, badge, or dot</figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-trail"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Label, paragraph, chevron</strong>Can support either a label, paragraph, or both</figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-chevron material-symbols-rounded" aria-hidden="true">chevron_right</span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Chevron</strong></figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-trail"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Label, paragraph</strong>Either a label, paragraph, or both</figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--check"></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Check</strong></figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--radio"></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Radio</strong></figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--switch"></span></div><div class="atl-tile__body"><span class="atl-tile__label">Label</span><span class="atl-tile__para">Paragraph</span></div></div>
+        <figcaption><strong>Switch</strong></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      Use tiles to allow users to make <strong>selections</strong>, take <strong>actions</strong>, or
+      <strong>navigate</strong> somewhere new. The behavior of a tile will dictate its appearance.
+    </p>
+
+    <h3 class="bdt-subsection__title">Selection tiles and action tiles</h3>
+    <p class="bdt-section__desc">
+      Tiles that allow users to make selections (selection tiles) are styled differently from those that allow users to take
+      actions and navigate (action tiles).
+    </p>
+
+    <div class="atl-cols" aria-hidden="true">
+      <div class="atl-stage">
+        <p class="atl-phone__h">Select a size</p>
+        <div class="atl-grid atl-grid--2">
+          <div class="atl-tile atl-tile--selected"><span class="atl-tile__label">Short</span><span class="atl-tile__para">$5.85</span><span class="atl-tile__para">130 Cal.</span></div>
+          <div class="atl-tile atl-tile--selected3"><span class="atl-tile__label">Tall</span><span class="atl-tile__para">$5.95</span><span class="atl-tile__para">140 Cal.</span></div>
+          <div class="atl-tile"><span class="atl-tile__label">Grande</span><span class="atl-tile__para">$6.65</span><span class="atl-tile__para">190 Cal.</span></div>
+          <div class="atl-tile atl-tile--disabled"><span class="atl-tile__label">Venti</span><span class="atl-tile__para">$7.65</span><span class="atl-tile__para">270 Cal.</span></div>
+        </div>
+        <div class="atl-ctrl-row"><span class="atl-ctrl atl-ctrl--radio"></span><span class="atl-ctrl atl-ctrl--radio atl-ctrl--on"></span><span class="atl-ctrl atl-ctrl--check"></span><span class="atl-ctrl atl-ctrl--check atl-ctrl--on"></span></div>
+      </div>
+      <div class="atl-stage">
+        <p class="atl-phone__h">Explore</p>
+        <div class="atl-grid atl-grid--2">
+          <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-tile__label">Ride</span></div>
+          <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128722;</span><span class="atl-tile__label">Shop</span></div>
+          <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128273;</span><span class="atl-tile__label">Rent</span></div>
+          <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128230;</span><span class="atl-tile__label">Package</span></div>
+        </div>
+        <span class="atl-btn atl-btn--primary">Send a package</span>
+      </div>
+    </div>
+
+    <div class="atl-twocol">
+      <div><h4 class="atl-h4">Selection tiles</h4><p class="bdt-section__desc">Selection tiles are outlined similarly to how our Checks and Radio buttons are outlined in the system.</p></div>
+      <div><h4 class="atl-h4">Action tiles</h4><p class="bdt-section__desc">Action tiles which allow users to take actions or navigate, mimic the behavior and visual language of our secondary buttons in the system.</p></div>
+    </div>
+  </section>
+
+  <!-- Use cases -->
+  <section class="bdt-section" aria-labelledby="use-cases-heading">
+    <h2 id="use-cases-heading" class="bdt-section__title">Use cases</h2>
+
+    <h3 class="bdt-subsection__title">Make selections</h3>
+    <p class="bdt-section__desc">Use tiles groups to allow users to make choices.</p>
+
+    <div class="atl-cols">
+      <div class="atl-stage" aria-hidden="true">
+        <p class="atl-phone__h">Select a size</p>
+        <div class="atl-grid atl-grid--4">
+          <div class="atl-tile atl-tile--center"><span class="atl-ctrl atl-ctrl--radio"></span><span class="atl-tile__label">Small</span><span class="atl-tile__para">$5.85</span><span class="atl-tile__para">100 Cal.</span></div>
+          <div class="atl-tile atl-tile--center atl-tile--selected3"><span class="atl-ctrl atl-ctrl--radio atl-ctrl--on"></span><span class="atl-tile__label">Medium</span><span class="atl-tile__para">$7.95</span><span class="atl-tile__para">200 Cal.</span></div>
+          <div class="atl-tile atl-tile--center"><span class="atl-ctrl atl-ctrl--radio"></span><span class="atl-tile__label">Large</span><span class="atl-tile__para">$9.95</span><span class="atl-tile__para">400 Cal.</span></div>
+          <div class="atl-tile atl-tile--center"><span class="atl-ctrl atl-ctrl--radio"></span><span class="atl-tile__label">Super</span><span class="atl-tile__para">$10.95</span><span class="atl-tile__para">600 Cal.</span></div>
+        </div>
+      </div>
+      <div class="atl-col">
+        <h4 class="atl-h4">Single selection (radio)</h4>
+        <p class="bdt-section__desc">Use a single select tile group when users can choose only 1 choice from a set.</p>
+      </div>
+    </div>
+
+    <div class="atl-cols">
+      <div class="atl-stage" aria-hidden="true">
+        <p class="atl-phone__h">Ride amenities</p>
+        <p class="atl-phone__sub">Choose up to 2</p>
+        <div class="atl-grid atl-grid--4">
+          <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128167;</span><span class="atl-ctrl atl-ctrl--check"></span><span class="atl-tile__label">Bottled water</span><span class="atl-tile__para">+$1.00</span></div>
+          <div class="atl-tile atl-tile--center atl-tile--selected3"><span class="atl-tile__art atl-tile__art--md">&#128246;</span><span class="atl-ctrl atl-ctrl--check atl-ctrl--on"></span><span class="atl-tile__label">Wi-Fi</span><span class="atl-tile__para">+$2.00</span></div>
+          <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#129461;</span><span class="atl-ctrl atl-ctrl--check"></span><span class="atl-tile__label">Extra leg room</span><span class="atl-tile__para">+$2.00</span></div>
+          <div class="atl-tile atl-tile--center atl-tile--selected3"><span class="atl-tile__art atl-tile__art--md">&#128267;</span><span class="atl-ctrl atl-ctrl--check atl-ctrl--on"></span><span class="atl-tile__label">Charger</span><span class="atl-tile__para">Free</span></div>
+        </div>
+        <p class="atl-phone__h">Accessibility controls</p>
+        <div class="atl-grid atl-grid--3">
+          <div class="atl-tile"><span class="atl-tile__label">T+</span><span class="atl-ctrl atl-ctrl--switch atl-ctrl--on"></span><span class="atl-tile__para">Larger type</span></div>
+          <div class="atl-tile"><span class="atl-tile__label">B</span><span class="atl-ctrl atl-ctrl--switch"></span><span class="atl-tile__para">Bold type</span></div>
+          <div class="atl-tile atl-tile--selected3"><span class="atl-tile__label"><span class="material-symbols-rounded" aria-hidden="true">dark_mode</span></span><span class="atl-ctrl atl-ctrl--switch atl-ctrl--on"></span><span class="atl-tile__para">Dark mode</span></div>
+        </div>
+      </div>
+      <div class="atl-col">
+        <h4 class="atl-h4">Multi-selection (check or switch)</h4>
+        <p class="bdt-section__desc">Use a multi-select tile group when a user needs to select one or multiple options in a list.</p>
+        <p class="bdt-section__desc">
+          When choosing between a control like a check or a switch, use a check for an option saved after a final button is
+          tapped and a switch if it takes immediate effect. <em>See also,</em>
+          <a class="atl-link" href="#">Switch versus check?</a>
+        </p>
+      </div>
+    </div>
+
+    <p class="bdt-section__desc">
+      It's best to let users know how many options they can select, especially if there is no control.
+    </p>
+    <div class="atl-dodont">
+      <div class="atl-dodont__item">
+        <div class="atl-stage atl-stage--do" aria-hidden="true">
+          <p class="atl-phone__h">Ride add-ons <span class="atl-phone__sub atl-phone__sub--inline"><span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span> Choose up to 3</span></p>
+          <div class="atl-grid atl-grid--2">
+            <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Pet friendly</span><span class="atl-tile__para">+$5.00</span></div>
+            <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128690;</span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Bike rack</span><span class="atl-tile__para">+$5.00</span></div>
+            <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#127935;</span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Ski rack</span><span class="atl-tile__para">+$5.00</span></div>
+            <div class="atl-tile atl-tile--selected3"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-ctrl atl-ctrl--check atl-ctrl--on"></span></div><span class="atl-tile__label">Car seat</span><span class="atl-tile__para">+$10.00</span></div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do let users know how many options they can select in a multi-selection tile group, especially when the control isn't included.</p>
+      </div>
+      <div class="atl-dodont__item">
+        <div class="atl-stage atl-stage--caution" aria-hidden="true">
+          <p class="atl-phone__h">Ride add-ons</p>
+          <div class="atl-grid atl-grid--2">
+            <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Pet friendly</span><span class="atl-tile__para">+$5.00</span></div>
+            <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128690;</span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Bike rack</span><span class="atl-tile__para">+$5.00</span></div>
+            <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#127935;</span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Ski rack</span><span class="atl-tile__para">+$5.00</span></div>
+            <div class="atl-tile atl-tile--selected3"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-ctrl atl-ctrl--check atl-ctrl--on"></span></div><span class="atl-tile__label">Car seat</span><span class="atl-tile__para">+$10.00</span></div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">Don't leave users in the dark about how many options they can select in a multi-selection tile group, especially when the control isn't included.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Trigger actions</h3>
+    <p class="bdt-section__desc">
+      Tiles can also allow users to take actions, similar to Buttons. For example, tapping a tile could result in action like
+      sharing your trip or starting a live chat.
+    </p>
+    <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+      <p class="atl-phone__h">Safety tools</p>
+      <div class="atl-grid atl-grid--3">
+        <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128106;</span><span class="atl-tile__label">Share trip</span></div>
+        <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md"><span class="material-symbols-rounded" aria-hidden="true">warning</span></span><span class="atl-tile__label">Report issue</span></div>
+        <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#127911;</span><span class="atl-tile__label">Get live support</span></div>
+        <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#127908;</span><span class="atl-tile__label">Record audio</span></div>
+        <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128665;</span><span class="atl-tile__label">Report accident</span></div>
+        <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md atl-tile__art--danger"><span class="material-symbols-rounded" aria-hidden="true">call</span></span><span class="atl-tile__label">Contact 911</span></div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Navigate</h3>
+    <p class="bdt-section__desc">
+      Use tiles to allow users to navigate. They can often be used as an entry point into a new destination or to drill down
+      into more options.
+    </p>
+    <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+      <div class="atl-grid atl-grid--3">
+        <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md"><span class="material-symbols-rounded" aria-hidden="true">help</span></span><span class="atl-tile__label">Help</span></div>
+        <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128179;</span><span class="atl-tile__label">Wallet</span></div>
+        <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md"><span class="material-symbols-rounded" aria-hidden="true">schedule</span></span><span class="atl-tile__label">Activity</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best practices -->
+  <section class="bdt-section" aria-labelledby="best-practices-heading">
+    <h2 id="best-practices-heading" class="bdt-section__title">Best practices</h2>
+
+    <h3 class="bdt-subsection__title">To use a control or not?</h3>
+    <p class="bdt-section__desc">
+      It's better to include a selection control inside the tile to set expectations with users. However, it may not be
+      necessary for all contexts and use cases.
+    </p>
+    <p class="bdt-section__desc">The control may be left off when the content clarifies that the choice is single or multiple.</p>
+    <p class="bdt-section__desc">E.g.</p>
+    <ul class="bdt-list">
+      <li>"Choose a time" - single select</li>
+      <li>"Choose a ride" - single select</li>
+      <li>"Choose your ride options. Select up to 4" - multi-select</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">More than one</h3>
+    <p class="bdt-section__desc">
+      Tiles require the company of other tiles and should come in 2 or more. If you desire a single tile, consider using a
+      <a class="atl-link" href="#">card</a> component instead.
+    </p>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <p class="bdt-section__desc">Tiles can behave like links, buttons, checkboxes, switches, and radio buttons.</p>
+
+    <h3 class="bdt-subsection__title">Tap target behavior</h3>
+    <div class="atl-behavior" aria-hidden="true">
+      <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art">&#127798;</span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Extra spicy</span><span class="atl-tile__para">Ghost pepper, chili pepper, and serrano pepper</span></div>
+      <span class="atl-behavior__arrow material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+      <div class="atl-tile atl-tile--selected3"><div class="atl-tile__top"><span class="atl-tile__art">&#127798;</span><span class="atl-ctrl atl-ctrl--check atl-ctrl--on"></span></div><span class="atl-tile__label">Extra spicy</span><span class="atl-tile__para">Ghost pepper, chili pepper, and serrano pepper</span></div>
+    </div>
+    <p class="bdt-section__desc">
+      Interacting with any part of the tile will select it with an outline and activate the control inside (if present).
+    </p>
+
+    <h3 class="bdt-subsection__title">Single selection (radio)</h3>
+    <p class="bdt-section__desc">
+      In a single select tile group, tiles behave like radio buttons. Tapping or clicking on a tile allows one item to be
+      selected. Selecting one tile will automatically deselect all other items in the set.
+    </p>
+
+    <h3 class="bdt-subsection__title">Multi-selection (check or switch)</h3>
+    <p class="bdt-section__desc">
+      In a multi-select tile group, tiles behave like a check box or switch. Tapping or clicking will select the tile. Users
+      can select one or multiple items at a time. A selected tile can be tapped again to be deselected.
+    </p>
+    <p class="bdt-section__desc">
+      Mult-select tiles are independent of one another. Interacting with one tile should not control another tile.
+    </p>
+  </section>
+
+  <!-- States -->
+  <section class="bdt-section" aria-labelledby="states-heading">
+    <h2 id="states-heading" class="bdt-section__title">States</h2>
+
+    <h3 class="bdt-subsection__title">Selection tiles</h3>
+    <div class="atl-states" aria-hidden="true">
+      <div class="atl-states__row">
+        <div class="atl-tile atl-tile--ghost"><span class="atl-skel atl-skel--sm"></span><span class="atl-skel"></span></div>
+        <div class="atl-states__copy"><strong>Preloading</strong><p>Placeholder for elements inside<br />Background of <code class="atl-code">backgroundPrimary</code><br />Outlined in 2px border <code class="atl-code">borderOpaque</code></p></div>
+      </div>
+      <div class="atl-states__row">
+        <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Enabled</span><span class="atl-tile__para">Paragraph</span></div>
+        <div class="atl-states__copy"><strong>Enabled</strong><p>Background of <code class="atl-code">backgroundPrimary</code><br />Outlined in 2px border <code class="atl-code">borderOpaque</code></p></div>
+      </div>
+      <div class="atl-states__row">
+        <div class="atl-tile atl-st--hover"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Hover</span><span class="atl-tile__para">Paragraph</span></div>
+        <div class="atl-states__copy"><strong>Hover</strong><p>Background of <code class="atl-code">backgroundPrimary</code> with a 4% black overlay<br />Outlined in 2px border <code class="atl-code">borderOpaque</code></p></div>
+      </div>
+      <div class="atl-states__row">
+        <div class="atl-tile atl-st--pressed"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Pressed</span><span class="atl-tile__para">Paragraph</span></div>
+        <div class="atl-states__copy"><strong>Pressed</strong><p>Background of <code class="atl-code">backgroundPrimary</code> with an 8% black overlay<br />Outlined in 2px border <code class="atl-code">borderOpaque</code></p></div>
+      </div>
+      <div class="atl-states__row">
+        <div class="atl-tile atl-tile--selected3"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--check atl-ctrl--on"></span></div><span class="atl-tile__label">Active</span><span class="atl-tile__para">Paragraph</span></div>
+        <div class="atl-states__copy"><strong>Selected</strong><p>Background of <code class="atl-code">backgroundPrimary</code><br />Outlined in 3px border <code class="atl-code">borderSelected</code></p></div>
+      </div>
+      <div class="atl-states__row">
+        <div class="atl-tile atl-tile--disabled"><div class="atl-tile__top"><span class="atl-tile__art"><span class="material-symbols-rounded" aria-hidden="true">favorite</span></span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Disabled</span><span class="atl-tile__para">Paragraph</span></div>
+        <div class="atl-states__copy"><strong>Disabled</strong><p>Background of <code class="atl-code">backgroundPrimary</code><br />Outlined in 2px border <code class="atl-code">borderStateDisabled</code><br />Text and icons use the color token <code class="atl-code">contentStateDisabled</code> and images get dimmed to 40% opacity.</p></div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Action tiles</h3>
+    <div class="atl-states" aria-hidden="true">
+      <div class="atl-states__row">
+        <div class="atl-tile atl-tile--action atl-tile--ghost"><span class="atl-skel atl-skel--sm"></span></div>
+        <div class="atl-states__copy"><strong>Preloading</strong><p>Placeholder component for elements inside<br />Background of <code class="atl-code">backgroundSecondary</code></p></div>
+      </div>
+      <div class="atl-states__row">
+        <div class="atl-tile atl-tile--action"><span class="atl-tile__label">Enabled</span><span class="atl-tile__para">Paragraph</span></div>
+        <div class="atl-states__copy"><strong>Enabled</strong><p>Background of <code class="atl-code">backgroundSecondary</code></p></div>
+      </div>
+      <div class="atl-states__row">
+        <div class="atl-tile atl-tile--action atl-st--hover"><span class="atl-tile__label">Hover</span><span class="atl-tile__para">Paragraph</span></div>
+        <div class="atl-states__copy"><strong>Hover</strong><p>Background of <code class="atl-code">backgroundSecondary</code> with a 4% black overlay</p></div>
+      </div>
+      <div class="atl-states__row">
+        <div class="atl-tile atl-tile--action atl-st--pressed"><span class="atl-tile__label">Pressed</span><span class="atl-tile__para">Paragraph</span></div>
+        <div class="atl-states__copy"><strong>Pressed</strong><p>Background of <code class="atl-code">backgroundSecondary</code> with an 8% black overlay</p></div>
+      </div>
+      <div class="atl-states__row">
+        <div class="atl-tile atl-tile--action atl-tile--na">n/a</div>
+        <div class="atl-states__copy"><strong>Active (Selected)</strong><p>This state is not available for Tiles that behave like Buttons. If you need an active (selected) state for Tiles, use the <a class="atl-link" href="#">states and treatments for the selection Tiles</a>.</p></div>
+      </div>
+      <div class="atl-states__row">
+        <div class="atl-tile atl-tile--action atl-tile--disabled"><span class="atl-tile__label">Disabled</span><span class="atl-tile__para">Paragraph</span></div>
+        <div class="atl-states__copy"><strong>Disabled</strong><p>Background of <code class="atl-code">backgroundSecondary</code><br />Text and icons use the color token <code class="atl-code">contentStateDisabled</code> and images get dimmed to 40% opacity.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Artwork -->
+  <section class="bdt-section" aria-labelledby="artwork-heading">
+    <h2 id="artwork-heading" class="bdt-section__title">Artwork</h2>
+    <p class="bdt-section__desc">
+      Artwork assets support icons, vectors, or photos. They come with default sizes and behavior but can be customized.
+    </p>
+    <ul class="bdt-list">
+      <li>Artwork medium: 24</li>
+      <li>Artwork large: 36</li>
+      <li>Artwork custom: larger than 36.</li>
+      <li>Default behavior: Aspect fill</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Supported artwork behaviors</h3>
+    <table class="bdt-table" aria-label="Supported artwork behaviors">
+      <thead><tr><th>Behavior</th><th>iOS</th><th>Android</th><th>Web</th></tr></thead>
+      <tbody>
+        <tr><td>Center<br /><span class="atl-td-desc">The image is centered in the view, but the length and width of the image are not stretched.</span></td><td><code class="atl-code">center</code></td><td><code class="atl-code">center</code></td><td><code class="atl-code">object-fit: none</code></td></tr>
+        <tr><td>Scale to fill<br /><span class="atl-td-desc">The image is stretched to match the size of the container while ignoring the original aspect ratio. This will result in the asset being skewed if the asset is not the exact same size as the container.</span></td><td><code class="atl-code">scaleToFill</code></td><td><code class="atl-code">fitXY</code></td><td><code class="atl-code">object-fit: fill</code></td></tr>
+        <tr><td>Aspect fill<br /><span class="atl-td-desc">The image's shortest side (either height or width) is stretched to fill the container completely. The proportions of the image are not distorted from their original aspect ratio. Some portion of the asset may be clipped.</span></td><td><code class="atl-code">scaleAspectFill</code> + some custom code</td><td><code class="atl-code">centerCrop</code> + adjustViewBounds</td><td><code class="atl-code">object-fit: cover</code></td></tr>
+        <tr><td>Aspect fit<br /><span class="atl-td-desc">The asset's longest side (either height or width) is stretched to fill the artwork container completely. The original aspect ratio is maintained. This may result in extra space around the asset.</span></td><td><code class="atl-code">scaleAspectFit</code></td><td><code class="atl-code">fitCenter</code></td><td><code class="atl-code">object-fit: contain</code></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Badges and tags -->
+  <section class="bdt-section" aria-labelledby="badges-heading">
+    <h2 id="badges-heading" class="bdt-section__title">Badges and tags</h2>
+    <p class="bdt-section__desc">Badges and tags inside a tile can behave in two ways: absolutely positioned or inline.</p>
+
+    <h3 class="bdt-subsection__title">Absolutely positioned</h3>
+    <p class="bdt-section__desc">
+      They can overlap content and be absolutely positioned inside the top content. This is more common when the top content
+      contains an image or is center-aligned.
+    </p>
+    <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+      <div class="atl-grid atl-grid--3">
+        <div class="atl-tile atl-tile--selected3 atl-tile--center atl-tile--relative"><span class="atl-badge atl-badge--pos">New</span><span class="atl-tile__art atl-tile__art--lg">&#127818;</span><span class="atl-tile__label">Passion fruit</span></div>
+        <div class="atl-tile atl-tile--center atl-tile--relative"><span class="atl-tile__art atl-tile__art--lg">&#127850;</span><span class="atl-tile__label">Oreo cookie</span></div>
+        <div class="atl-tile atl-tile--center atl-tile--relative"><span class="atl-tile__art atl-tile__art--lg">&#127859;</span><span class="atl-tile__label">Lemon</span></div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Inline</h3>
+    <p class="bdt-section__desc">
+      Or they take up space in the layout. This is more common when the top content contains labels that wrap to the next
+      line.
+    </p>
+    <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+      <div class="atl-grid atl-grid--2">
+        <div class="atl-tile"><div class="atl-tile__top atl-tile__top--wrap"><span class="atl-tile__label">20% off stores near you</span><span class="atl-badge atl-badge--pos">New</span></div><span class="atl-tile__para">Exclusions apply. See details for more information.</span></div>
+        <div class="atl-tile"><div class="atl-tile__top atl-tile__top--wrap"><span class="atl-tile__label">$10 off your next 5 rides, up to $20</span></div><span class="atl-tile__para">Exclusions apply. See details for more information.</span></div>
+        <div class="atl-tile atl-tile--selected3"><span class="atl-tile__label">Request now</span><span class="atl-tile__para">Closed car is 8min away</span></div>
+        <div class="atl-tile"><div class="atl-tile__top atl-tile__top--wrap"><span class="atl-tile__label">Schedule a ride in advance</span><span class="atl-badge atl-badge--pos">New</span></div><span class="atl-tile__para">Choose a time</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horizontal scroll -->
+  <section class="bdt-section" aria-labelledby="hscroll-heading">
+    <h2 id="hscroll-heading" class="bdt-section__title">Horizontal scroll</h2>
+    <p class="bdt-section__desc">
+      Tiles can scroll horizontally to allow for more content. This behavior is beneficial when horizontal space is limited,
+      or labels need to localize in many languages.
+    </p>
+    <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+      <div class="atl-phone atl-phone--inline">
+        <div class="atl-phone__bar"><span class="atl-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="atl-phone__title">Customize</span></div>
+        <div class="atl-phone__body">
+          <p class="atl-field"><span>&#128663; <strong>UberX</strong> 4+<br />8:15am - 3 min away</span><strong>$8.57</strong></p>
+          <p class="atl-phone__h atl-phone__h--row">Add-ons <span class="atl-chevron material-symbols-rounded" aria-hidden="true">expand_less</span></p>
+          <p class="atl-phone__sub">Choose up to 3</p>
+          <div class="atl-row atl-row--scroll">
+            <div class="atl-tile atl-tile--selected3 atl-tile--sm"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-ctrl atl-ctrl--check atl-ctrl--on"></span></div><span class="atl-tile__label">Pet friendly</span><span class="atl-tile__para">+$5.00</span></div>
+            <div class="atl-tile atl-tile--sm"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128690;</span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Bike rack</span><span class="atl-tile__para">+$5.00</span></div>
+            <div class="atl-tile atl-tile--sm"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-ctrl atl-ctrl--check"></span></div><span class="atl-tile__label">Baby car seat</span><span class="atl-tile__para">+$10.00</span></div>
+            <div class="atl-tile atl-tile--sm"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-ctrl atl-ctrl--check atl-ctrl--on"></span></div><span class="atl-tile__label">Child car seat</span><span class="atl-tile__para">+$10.00</span></div>
+            <div class="atl-tile atl-tile--action atl-tile--center atl-tile--sm atl-tile--peek"><span class="atl-tile__art atl-tile__art--md"><span class="material-symbols-rounded" aria-hidden="true">more_horiz</span></span><span class="atl-tile__label">See all</span><span class="atl-tile__para">+3 more</span></div>
+          </div>
+          <p class="atl-field"><span><span class="material-symbols-rounded" aria-hidden="true">schedule</span> Pickup type<br />Standard</span><span class="atl-tag">Change</span></p>
+          <span class="atl-btn atl-btn--primary">Next</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Minimum peek size</h3>
+    <p class="bdt-section__desc">
+      Tiles placed in a horizontal scroll use a peeking card as an affordance for users to know there are more tiles. With
+      this interaction, the tile size can be customized to suit the content within, as long as the peeking tile is at least 24
+      from the edge of the screen; otherwise, the peeking affordance can be missed.
+    </p>
+    <div class="atl-dodont">
+      <div class="atl-dodont__item">
+        <div class="atl-stage atl-stage--do" aria-hidden="true">
+          <div class="atl-phone atl-phone--inline">
+            <div class="atl-phone__body">
+              <p class="atl-phone__h">Grocery</p>
+              <p class="atl-phone__h atl-phone__h--sm">Featured stores</p>
+              <div class="atl-row atl-row--peekgood">
+                <div class="atl-tile atl-tile--center atl-tile--sm"><span class="atl-tile__label">Costco</span><span class="atl-tile__para">20-30 min</span></div>
+                <div class="atl-tile atl-tile--center atl-tile--sm"><span class="atl-tile__label">M'Coll's</span><span class="atl-tile__para">20-30 min</span></div>
+                <div class="atl-tile atl-tile--center atl-tile--sm atl-tile--peekhalf"><span class="atl-tile__label">G…</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">In a horizontal scroll tile group, do peek the next card enough (at least 24 from the edge of the screen) so that users can see there is more to scroll.</p>
+      </div>
+      <div class="atl-dodont__item">
+        <div class="atl-stage atl-stage--dont" aria-hidden="true">
+          <div class="atl-phone atl-phone--inline">
+            <div class="atl-phone__body">
+              <p class="atl-phone__h">Grocery</p>
+              <p class="atl-phone__h atl-phone__h--sm">Featured stores</p>
+              <div class="atl-row atl-row--peekbad">
+                <div class="atl-tile atl-tile--center atl-tile--sm"><span class="atl-tile__label">Costco</span><span class="atl-tile__para">20-30 min</span></div>
+                <div class="atl-tile atl-tile--center atl-tile--sm"><span class="atl-tile__label">M'Coll's</span><span class="atl-tile__para">20-30 min</span></div>
+                <div class="atl-tile atl-tile--center atl-tile--sm atl-tile--peeksliver"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't peek the next card less than 24 from the edge of the screen. The affordance that there are more cards is difficult to see and users may not realize they can scroll.</p>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      Setting the width of the tile to be a percentage of the screen can achieve a minimum peek size, but you may consider a
+      minimum width for tiles on smaller viewports to avoid tiles becoming too narrow and truncating labels too early. For
+      example, the minimum width of the tiles on this small Android device has been set to 152.
+    </p>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section class="bdt-section" aria-labelledby="wrap-heading">
+    <h2 id="wrap-heading" class="bdt-section__title">Wrapping and truncation</h2>
+    <p class="bdt-section__desc">
+      Labels inside tiles are set to wrap to the next line by default but can be customized to truncate if desired.
+    </p>
+    <div class="atl-cols" aria-hidden="true">
+      <figure class="atl-opt">
+        <div class="atl-tile"><span class="atl-tile__label">Lorem ipsum dolor sit amet, consectetur adipiscing elit</span><span class="atl-tile__para">Cras blandit urna id vehicula aliquam. Maecenas sagittis lectus quis.</span></div>
+        <figcaption>Text labels will wrap to the next line by default. <em>Obviously, avoid this much content, especially on mobile. This is just for demonstration. &#128512;</em></figcaption>
+      </figure>
+      <figure class="atl-opt">
+        <div class="atl-tile"><span class="atl-tile__label atl-trunc">Lorem ipsum dolor sit amet,…</span><span class="atl-tile__para atl-trunc">Cras blandit urna id vehicula aliquam…</span></div>
+        <figcaption>Text can be set to truncate if desired.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+
+    <h3 class="bdt-subsection__title">Mobile grids</h3>
+    <p class="bdt-section__desc">
+      They can be positioned in a grid. Common grids for a mobile device are 2 per row or 3 per row, and many more for wide
+      viewports.
+    </p>
+    <p class="bdt-section__desc">Avoid more than 3 across on mobile to ensure labels fit smaller devices without truncation or hyphenation.</p>
+
+    <div class="atl-dodont">
+      <div class="atl-dodont__item">
+        <div class="atl-stage atl-stage--do" aria-hidden="true">
+          <p class="atl-phone__display">Home</p>
+          <p class="atl-phone__h">Go anywhere</p>
+          <div class="atl-grid atl-grid--3">
+            <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-tile__label">Ride</span></div>
+            <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128230;</span><span class="atl-tile__label">Package</span></div>
+            <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md"><span class="material-symbols-rounded" aria-hidden="true">schedule</span></span><span class="atl-tile__label">Hourly</span></div>
+            <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128197;</span><span class="atl-tile__label">Reserve</span></div>
+            <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128273;</span><span class="atl-tile__label">Rent</span></div>
+            <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128690;</span><span class="atl-tile__label">2 wheels</span></div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do grid tiles 2 or 3 across on mobile with 8 spacing between them.</p>
+      </div>
+      <div class="atl-dodont__item">
+        <div class="atl-stage atl-stage--caution" aria-hidden="true">
+          <p class="atl-phone__display">Home</p>
+          <p class="atl-phone__h">Go anywhere</p>
+          <div class="atl-grid atl-grid--4">
+            <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-tile__label atl-trunc">Ho…</span></div>
+            <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128197;</span><span class="atl-tile__label atl-trunc">Res…</span></div>
+            <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-tile__label atl-trunc">Ube…</span></div>
+            <div class="atl-tile atl-tile--action atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128273;</span><span class="atl-tile__label">Rent</span></div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--caution"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</span>
+        <p class="bdt-dodont__caption">Avoid more than 3 tiles across on mobile to ensure labels can fit on smaller devices without truncating or hyphenating.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Web grids</h3>
+    <p class="bdt-section__desc">
+      Tiles can be placed in a grid to respond to responsive media queries. Tiles work with any of the Base
+      <a class="atl-link" href="#">layout grids</a> but are most commonly placed in our <code class="atl-code">Compact</code>
+      layouts with a space of 16 between them. The following examples show how the tiles might be laid out by defining column
+      spans for each tile for the grid sizes Small, Medium, and Large.
+    </p>
+
+    <div class="atl-bp atl-bp--magenta" aria-hidden="true">
+      <span class="atl-bp__badge atl-bp__badge--magenta">Compact / Small / Margins off (320 to 599)</span>
+      <div class="atl-bp__cols atl-bp__cols--magenta">
+        <div class="atl-grid atl-grid--2">
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 1</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 2</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 3</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 4</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 5</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 6</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="atl-caption">Compact Small Margins off (320 to 599)</p>
+
+    <div class="atl-bp atl-bp--green" aria-hidden="true">
+      <span class="atl-bp__badge atl-bp__badge--green">Compact / Medium / Margins off (600-1135)</span>
+      <div class="atl-bp__cols atl-bp__cols--green">
+        <div class="atl-grid atl-grid--3">
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 1</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 2</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 3</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 4</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 5</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 6</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="atl-caption">Compact Medium Margins off (600-1135)</p>
+
+    <div class="atl-bp atl-bp--blue" aria-hidden="true">
+      <span class="atl-bp__badge atl-bp__badge--blue">Compact / Large / Margins off (1136-…)</span>
+      <div class="atl-bp__cols atl-bp__cols--blue">
+        <div class="atl-grid atl-grid--6">
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 1</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 2</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 3</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 4</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 5</span></div>
+          <div class="atl-tile atl-tile--mini"><span class="atl-tile__label">Tile 6</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="atl-caption">Compact Large Margins off (1136-…)</p>
+
+    <div class="atl-related atl-related--single">
+      <a class="atl-related__item" routerLink="/bdl/design-system/styles/layout-grids">Layout grids</a>
+    </div>
+  </section>
+
+  <!-- Customizations -->
+  <section class="bdt-section" aria-labelledby="custom-heading">
+    <h2 id="custom-heading" class="bdt-section__title">Customizations</h2>
+
+    <h3 class="bdt-subsection__title">Alignment</h3>
+    <p class="bdt-section__desc">Tiles come with a default alignment but can be customized.</p>
+    <div class="atl-align">
+      <div class="atl-align__row">
+        <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+          <div class="atl-grid atl-grid--3">
+            <div class="atl-tile atl-tile--selected3"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-ctrl atl-ctrl--radio atl-ctrl--on"></span></div><span class="atl-tile__label">Request now</span><span class="atl-tile__para">8min away</span></div>
+            <div class="atl-tile"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128197;</span><span class="atl-ctrl atl-ctrl--radio"></span></div><span class="atl-tile__label">Schedule ahead</span><span class="atl-tile__para">Choose a time</span></div>
+            <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg"><span class="material-symbols-rounded" aria-hidden="true">mail</span></span></div>
+          </div>
+        </div>
+        <p class="atl-side">Default alignment</p>
+      </div>
+      <div class="atl-align__row">
+        <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+          <div class="atl-grid atl-grid--3">
+            <div class="atl-tile atl-tile--selected3"><div class="atl-tile__top"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-ctrl atl-ctrl--radio atl-ctrl--on"></span></div><span class="atl-tile__label">Request now</span><span class="atl-tile__para">8min away</span></div>
+            <div class="atl-tile"><span class="atl-tile__label">Schedule ahead</span><span class="atl-tile__para">Choose a time</span></div>
+            <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg"><span class="material-symbols-rounded" aria-hidden="true">mail</span></span></div>
+          </div>
+        </div>
+        <div class="atl-side"><strong>Left alignment</strong><p>If leading content is turned off, the top content can be aligned left if desired.</p></div>
+      </div>
+      <div class="atl-align__row">
+        <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+          <div class="atl-grid atl-grid--3">
+            <div class="atl-tile atl-tile--selected3 atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-tile__label">Request now</span><span class="atl-tile__para">8min away</span></div>
+            <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128197;</span><span class="atl-tile__label">Schedule ahead</span><span class="atl-tile__para">Choose a time</span></div>
+            <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg"><span class="material-symbols-rounded" aria-hidden="true">mail</span></span></div>
+          </div>
+        </div>
+        <div class="atl-side"><strong>Center alignment</strong><p>All content in both the top and bottom sections can be aligned center.</p></div>
+      </div>
+      <div class="atl-align__row">
+        <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+          <div class="atl-grid atl-grid--3">
+            <div class="atl-tile atl-tile--right"><span class="atl-tile__art atl-tile__art--md">&#128137;</span><span class="atl-tile__label">Get vaccinated</span></div>
+            <div class="atl-tile atl-tile--right"><span class="atl-tile__art atl-tile__art--md">&#128230;</span><span class="atl-tile__label">Send a package</span></div>
+            <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg"><span class="material-symbols-rounded" aria-hidden="true">mail</span></span></div>
+          </div>
+        </div>
+        <div class="atl-side"><strong>Right alignment</strong><p>In this example, the top content is aligned right, and the trailing content is off.</p></div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Color</h3>
+    <p class="bdt-section__desc">
+      Background and text color changes are supported. Ensure that text and controls on top of a given background pass
+      accessibility standards for <a class="atl-link" href="#">color contrast</a>.
+    </p>
+    <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+      <div class="atl-grid atl-grid--5">
+        <div class="atl-tile atl-tile--center atl-tile--c-red"><span class="atl-tile__label">Costco</span><span class="atl-tile__para">20-30 min</span></div>
+        <div class="atl-tile atl-tile--center atl-tile--c-yellow"><span class="atl-tile__label">McColl's</span><span class="atl-tile__para">20-30 min</span></div>
+        <div class="atl-tile atl-tile--center atl-tile--c-green"><span class="atl-tile__label">Couch Food</span><span class="atl-tile__para">20-30 min</span></div>
+        <div class="atl-tile atl-tile--center atl-tile--c-dark"><span class="atl-tile__label">Foodary</span><span class="atl-tile__para">20-30 min</span></div>
+        <div class="atl-tile atl-tile--center atl-tile--c-mint"><span class="atl-tile__label">IGA</span><span class="atl-tile__para">20-30 min</span></div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Text styles</h3>
+    <p class="bdt-section__desc">
+      Tiles come with default typography styles and sizes but can be customized to suit the needs of the content.
+    </p>
+    <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+      <div class="atl-grid atl-grid--2">
+        <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--md">&#128181;</span><span class="atl-tile__label">Uber Cash</span><span class="atl-tile__big">$20.24</span></div>
+        <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--md"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="atl-tile__label">Uber Rewards points</span><span class="atl-tile__big">1,923</span></div>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      In this example, the paragraph line has been customized from <code class="atl-code">paragraphSmall</code> to
+      <code class="atl-code">headingSmall</code>.
+    </p>
+
+    <h3 class="bdt-subsection__title">Spacing</h3>
+    <p class="bdt-section__desc">
+      Tiles come with default spacing but can be customized to suit the needs of the content.
+    </p>
+    <div class="atl-stage atl-stage--narrow" aria-hidden="true">
+      <div class="atl-grid atl-grid--2">
+        <div class="atl-tile atl-tile--flush"><span class="atl-tile__art atl-tile__art--fill">&#127818;</span><span class="atl-tile__label atl-tile__label--pad">Passion fruit</span></div>
+        <div class="atl-tile atl-tile--flush atl-tile--selected3"><span class="atl-tile__art atl-tile__art--fill">&#127859;</span><span class="atl-tile__label atl-tile__label--pad">Lemon zest</span></div>
+        <div class="atl-tile atl-tile--flush atl-tile--selected3"><span class="atl-tile__art atl-tile__art--fill">&#127851;</span><span class="atl-tile__label atl-tile__label--pad">Nutty chocolate</span></div>
+        <div class="atl-tile atl-tile--flush"><span class="atl-tile__art atl-tile__art--fill">&#127857;</span><span class="atl-tile__label atl-tile__label--pad">Mango coconut</span></div>
+      </div>
+    </div>
+    <p class="bdt-section__desc">In this example, the spacing has been removed on the top content so that the image fills the entire Tile.</p>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="atl-eyebrow">Action tiles</p>
+    <div class="atl-ex-grid" aria-hidden="true">
+      <figure class="atl-ex">
+        <div class="atl-phone atl-phone--inline">
+          <div class="atl-map atl-map--sm"></div>
+          <div class="atl-phone__sheet">
+            <p class="atl-phone__h atl-phone__h--center">Heading to Cafe Brazil</p>
+            <p class="atl-phone__sub atl-phone__sub--center">Arriving at 8:15 PM</p>
+            <div class="atl-promo">Cool off with local Eats <span>Browse Eats <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span></div>
+            <p class="atl-phone__h atl-phone__h--sm">Safety tools</p>
+            <div class="atl-grid atl-grid--3">
+              <div class="atl-tile atl-tile--action atl-tile--center atl-tile--xs"><span class="atl-tile__art atl-tile__art--md atl-tile__art--danger"><span class="material-symbols-rounded" aria-hidden="true">call</span></span><span class="atl-tile__label">Contact 911</span></div>
+              <div class="atl-tile atl-tile--action atl-tile--center atl-tile--xs"><span class="atl-tile__art atl-tile__art--md"><span class="material-symbols-rounded" aria-hidden="true">warning</span></span><span class="atl-tile__label">Report issue</span></div>
+              <div class="atl-tile atl-tile--action atl-tile--center atl-tile--xs"><span class="atl-tile__art atl-tile__art--md">&#128106;</span><span class="atl-tile__label">Share trip</span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="atl-ex__cap">Rides on trip</figcaption>
+      </figure>
+
+      <figure class="atl-ex">
+        <div class="atl-phone atl-phone--inline">
+          <div class="atl-phone__bar"><span class="atl-phone__back material-symbols-rounded" aria-hidden="true">close</span><span class="atl-phone__title">Sam James</span><span class="atl-avatar atl-avatar--xs"></span></div>
+          <div class="atl-phone__body">
+            <p class="atl-pill">4.90 <span class="material-symbols-rounded filled" aria-hidden="true">star</span></p>
+            <div class="atl-grid atl-grid--3">
+              <div class="atl-tile atl-tile--action atl-tile--center atl-tile--xs"><span class="atl-tile__art atl-tile__art--md"><span class="material-symbols-rounded" aria-hidden="true">help</span></span><span class="atl-tile__label">Help</span></div>
+              <div class="atl-tile atl-tile--action atl-tile--center atl-tile--xs"><span class="atl-tile__art atl-tile__art--md">&#128179;</span><span class="atl-tile__label">Wallet</span></div>
+              <div class="atl-tile atl-tile--action atl-tile--center atl-tile--xs"><span class="atl-tile__art atl-tile__art--md"><span class="material-symbols-rounded" aria-hidden="true">schedule</span></span><span class="atl-tile__label">Activity</span></div>
+            </div>
+            <p class="atl-field"><span>Uber Cash</span><strong>42.25</strong></p>
+            <p class="atl-field"><span>Uber Rewards</span><strong><span class="material-symbols-rounded filled" aria-hidden="true">star</span> 1,923 pts</strong></p>
+            <p class="atl-field"><span>Eats Pass - free trial</span></p>
+          </div>
+        </div>
+        <figcaption class="atl-ex__cap">Rides account</figcaption>
+      </figure>
+
+      <figure class="atl-ex">
+        <div class="atl-phone atl-phone--inline">
+          <div class="atl-phone__bar"><span class="atl-phone__menu material-symbols-rounded" aria-hidden="true">menu</span><span class="atl-phone__title">Where to?</span><span class="atl-avatar atl-avatar--xs"></span></div>
+          <div class="atl-phone__body">
+            <span class="atl-input"><span class="material-symbols-rounded" aria-hidden="true">search</span> Where to? <span class="atl-tag">Now <span class="material-symbols-rounded" aria-hidden="true">expand_more</span></span></span>
+            <p class="atl-field"><span>&#127968; Home<br />2232 McGee Ave</span></p>
+            <p class="atl-field"><span>&#128188; Work<br />1455 Market st</span></p>
+            <p class="atl-phone__h atl-phone__h--sm">Around you</p>
+            <div class="atl-promo atl-promo--dark">Schedule a ride in advance <span>Reserve a ride <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></span></div>
+            <div class="atl-grid atl-grid--3">
+              <div class="atl-tile atl-tile--action atl-tile--center atl-tile--xs"><span class="atl-tile__art atl-tile__art--md">&#127869;</span></div>
+              <div class="atl-tile atl-tile--action atl-tile--center atl-tile--xs"><span class="atl-tile__art atl-tile__art--md">&#127828;</span></div>
+              <div class="atl-tile atl-tile--action atl-tile--center atl-tile--xs"><span class="atl-tile__art atl-tile__art--md">&#128690;</span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="atl-ex__cap">Rides home</figcaption>
+      </figure>
+    </div>
+
+    <p class="atl-eyebrow">Selection tiles</p>
+    <div class="atl-ex-grid" aria-hidden="true">
+      <figure class="atl-ex">
+        <div class="atl-phone atl-phone--inline">
+          <div class="atl-phone__art atl-phone__art--food"><span class="atl-x material-symbols-rounded" aria-hidden="true">close</span></div>
+          <div class="atl-phone__body">
+            <p class="atl-phone__h">4 Assorted Donuts</p>
+            <p class="atl-phone__sub">$6.99</p>
+            <p class="atl-phone__h atl-phone__h--sm">Choose flavors</p>
+            <p class="atl-phone__sub">Select up to 4</p>
+            <div class="atl-grid atl-grid--2">
+              <div class="atl-tile atl-tile--selected3 atl-tile--center atl-tile--relative"><span class="atl-badge atl-badge--pos">New</span><span class="atl-tile__art atl-tile__art--lg">&#127818;</span><span class="atl-tile__label">Passion fruit</span></div>
+              <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg">&#127859;</span><span class="atl-tile__label">Lemon zest</span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="atl-ex__cap">Eats storefront</figcaption>
+      </figure>
+
+      <figure class="atl-ex">
+        <div class="atl-phone atl-phone--inline">
+          <div class="atl-phone__bar"><span class="atl-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="atl-phone__title">Checkout</span></div>
+          <div class="atl-phone__body">
+            <div class="atl-row">
+              <div class="atl-tile atl-tile--selected3 atl-tile--center atl-tile--xs"><span class="atl-tile__label">&#128666; Delivery</span></div>
+              <div class="atl-tile atl-tile--center atl-tile--xs"><span class="atl-tile__label">&#128694; Pickup</span></div>
+            </div>
+            <p class="atl-field"><span>&#127968; 321 Fake St. Unit 1<br />San Francisco, CA 94103, USA</span><span class="atl-chevron material-symbols-rounded" aria-hidden="true">chevron_right</span></p>
+            <p class="atl-field"><span>&#128075; Hand it to me<br />Will meet outside</span><span class="atl-chevron material-symbols-rounded" aria-hidden="true">chevron_right</span></p>
+            <p class="atl-phone__h atl-phone__h--sm">Payment details</p>
+            <span class="atl-btn atl-btn--primary">Place order</span>
+          </div>
+        </div>
+        <figcaption class="atl-ex__cap">Checkout</figcaption>
+      </figure>
+
+      <figure class="atl-ex">
+        <div class="atl-phone atl-phone--inline">
+          <div class="atl-phone__bar"><span class="atl-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="atl-phone__title">Schedule delivery</span></div>
+          <div class="atl-phone__body">
+            <p class="atl-phone__sub">Costco Wholesale opens at 10:00 AM</p>
+            <div class="atl-grid atl-grid--3">
+              <div class="atl-tile atl-tile--selected3 atl-tile--center"><span class="atl-tile__label">Today</span><span class="atl-tile__para">Jan 12</span></div>
+              <div class="atl-tile atl-tile--center"><span class="atl-tile__label">Tomorrow</span><span class="atl-tile__para">Jan 13</span></div>
+              <div class="atl-tile atl-tile--center"><span class="atl-tile__label">Wed</span><span class="atl-tile__para">Jan 14</span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="atl-ex__cap">Eats grocery</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <p class="atl-eyebrow">Selection tiles</p>
+    <div class="atl-ex-grid atl-ex-grid--wide" aria-hidden="true">
+      <figure class="atl-ex">
+        <div class="atl-dash">
+          <div class="atl-dash__row">
+            <div class="atl-phone__art atl-phone__art--food atl-dash__art"><span class="atl-x material-symbols-rounded" aria-hidden="true">close</span></div>
+            <div class="atl-dash__main">
+              <p class="atl-phone__h">4 Assorted Donuts</p>
+              <p class="atl-phone__sub">$6.99</p>
+              <p class="atl-phone__h atl-phone__h--sm">Choose flavors</p>
+              <p class="atl-phone__sub">Select up to 4</p>
+              <div class="atl-grid atl-grid--4">
+                <div class="atl-tile atl-tile--selected3 atl-tile--center atl-tile--relative"><span class="atl-badge atl-badge--pos">New</span><span class="atl-tile__art atl-tile__art--lg">&#127818;</span><span class="atl-tile__label">Passion fruit</span></div>
+                <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg">&#127859;</span><span class="atl-tile__label">Lemon zest</span></div>
+                <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg">&#127851;</span><span class="atl-tile__label">Nutty chocolate</span></div>
+                <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg">&#127857;</span><span class="atl-tile__label">Mango coconut</span></div>
+                <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg">&#127850;</span><span class="atl-tile__label">Sprinkled ole</span></div>
+                <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg">&#127850;</span><span class="atl-tile__label">Oreo cookie</span></div>
+                <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg">&#129363;</span><span class="atl-tile__label">Maple bacon</span></div>
+                <div class="atl-tile atl-tile--center"><span class="atl-tile__art atl-tile__art--lg">&#129372;</span><span class="atl-tile__label">Peanut butter</span></div>
+              </div>
+              <span class="atl-btn atl-btn--primary atl-btn--hug">Add to cart</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="atl-ex__cap">Donut shop desktop</figcaption>
+      </figure>
+
+      <figure class="atl-ex">
+        <div class="atl-dash">
+          <div class="atl-dash__top"><span class="atl-dash__brand">Uber for Business</span><span class="atl-dash__topright"><span class="material-symbols-rounded" aria-hidden="true">info</span> Help</span></div>
+          <div class="atl-dash__body">
+            <p class="atl-phone__h">Uber for business travel</p>
+            <div class="atl-grid atl-grid--3">
+              <div class="atl-tile atl-tile--c-blue"><span class="atl-tile__art atl-tile__art--md">&#127970;</span><span class="atl-tile__label">Business travel</span><span class="atl-tile__para">Help pay for your employees' rides in over 70 countries.</span></div>
+              <div class="atl-tile atl-tile--c-blue"><span class="atl-tile__art atl-tile__art--md">&#128663;</span><span class="atl-tile__label">Daily commutes</span><span class="atl-tile__para">Let them use the Uber app to get to and from the office.</span></div>
+              <div class="atl-tile atl-tile--c-blue"><span class="atl-tile__art atl-tile__art--md">&#127769;</span><span class="atl-tile__label">Late-night rides</span><span class="atl-tile__para">Help get your employees home after dark.</span></div>
+            </div>
+            <p class="atl-phone__h atl-phone__h--sm">FAQ's</p>
+            <p class="atl-field"><span>How do businesses use vouchers?</span><span class="atl-chevron material-symbols-rounded" aria-hidden="true">expand_more</span></p>
+            <p class="atl-field"><span>What are the types of vouchers?</span><span class="atl-chevron material-symbols-rounded" aria-hidden="true">expand_more</span></p>
+          </div>
+        </div>
+        <figcaption class="atl-ex__cap">Uber for business travel</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="atl-related">
+      <a class="atl-related__item" routerLink="/bdl/document/action/button">Button</a>
+      <a class="atl-related__item" routerLink="/bdl/document/surfaces/card">Card</a>
+      <a class="atl-related__item" routerLink="/bdl/document/data-display/list-item">List item</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/action/sliding-button">&#8592; Sliding button</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/action/timed-button">Timed button &#8594;</a>
+  </nav>
+
+</article>

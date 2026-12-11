@@ -1,0 +1,257 @@
+.bdt-page {
+  max-width: 800px;
+  margin-inline: auto;
+  padding: var(--bdl-sizing-scale900) var(--bdl-sizing-scale800);
+}
+
+// ── Header ──────────────────────────────────────────────────────────────────
+.bdt-breadcrumb {
+  font: var(--bdl-font-LabelSmall);
+  color: var(--bdl-content-tertiary);
+  margin: 0 0 var(--bdl-sizing-scale300);
+}
+
+.bdt-title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale500);
+  margin-bottom: var(--bdl-sizing-scale600);
+}
+
+.bdt-title {
+  font: var(--bdl-font-HeadingXLarge);
+  color: var(--bdl-content-primary);
+  margin: 0;
+}
+
+.bdt-badge {
+  display: inline-block;
+  padding: var(--bdl-sizing-scale0) var(--bdl-sizing-scale400);
+  border-radius: var(--bdl-radius-200);
+  font: var(--bdl-font-LabelXSmall);
+  background: var(--bdl-background-accent-light);
+  color: var(--bdl-content-accent);
+  white-space: nowrap;
+}
+
+.bdt-lead {
+  font: var(--bdl-font-ParagraphLarge);
+  color: var(--bdl-content-secondary);
+  margin: 0 0 var(--bdl-sizing-scale800);
+  max-width: 64ch;
+}
+
+// ── Sections ─────────────────────────────────────────────────────────────────
+.bdt-section {
+  margin-bottom: var(--bdl-sizing-scale1200);
+}
+
+.bdt-section__title {
+  font: var(--bdl-font-HeadingSmall);
+  color: var(--bdl-content-primary);
+  margin: 0 0 var(--bdl-sizing-scale600);
+}
+
+.bdt-required {
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-tertiary);
+  font-weight: var(--bdl-font-weight-normal);
+}
+
+.bdt-optional {
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-tertiary);
+  font-weight: var(--bdl-font-weight-normal);
+}
+
+.bdt-section__desc {
+  font: var(--bdl-font-ParagraphMedium);
+  color: var(--bdl-content-secondary);
+  margin: 0 0 var(--bdl-sizing-scale600);
+  max-width: 68ch;
+}
+
+.bdt-subsection__title {
+  font: var(--bdl-font-LabelLarge);
+  color: var(--bdl-content-primary);
+  margin: var(--bdl-sizing-scale800) 0 var(--bdl-sizing-scale300);
+}
+
+// ── Anatomy diagram ──────────────────────────────────────────────────────────
+.bdt-anatomy {
+  border: 1px solid var(--bdl-border-transparent);
+  border-radius: var(--bdl-radius-300);
+  background: var(--bdl-background-secondary);
+  padding: var(--bdl-sizing-scale800);
+  display: flex;
+  flex-direction: column;
+  gap: var(--bdl-sizing-scale500);
+  margin-bottom: var(--bdl-sizing-scale800);
+}
+
+.bdt-anatomy__row {
+  display: flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale500);
+  font: var(--bdl-font-ParagraphSmall);
+}
+
+.bdt-anatomy__required {
+  font: var(--bdl-font-LabelXSmall);
+  color: var(--bdl-content-negative);
+  width: 56px;
+  flex-shrink: 0;
+}
+
+.bdt-anatomy__optional {
+  font: var(--bdl-font-LabelXSmall);
+  color: var(--bdl-content-tertiary);
+  width: 56px;
+  flex-shrink: 0;
+}
+
+.bdt-anatomy__dash {
+  color: var(--bdl-content-tertiary);
+  flex-shrink: 0;
+}
+
+.bdt-anatomy__field {
+  font: var(--bdl-font-LabelSmall);
+  color: var(--bdl-content-primary);
+  width: 80px;
+  flex-shrink: 0;
+}
+
+.bdt-anatomy__example {
+  font: var(--bdl-font-MonoParagraphSmall);
+  color: var(--bdl-content-secondary);
+  display: flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale300);
+}
+
+// ── Color swatch ─────────────────────────────────────────────────────────────
+.bdt-swatch {
+  display: inline-block;
+  width: var(--bdl-sizing-scale600);
+  height: var(--bdl-sizing-scale600);
+  border-radius: 50%;
+  border: 1px solid var(--bdl-border-transparent);
+  flex-shrink: 0;
+
+  &--black {
+    background: var(--bdl-black);
+    border-color: var(--bdl-content-tertiary);
+  }
+}
+
+// ── Callout ──────────────────────────────────────────────────────────────────
+.bdt-callout {
+  background: var(--bdl-background-secondary);
+  border-radius: var(--bdl-radius-200);
+  padding: var(--bdl-sizing-scale600) var(--bdl-sizing-scale700);
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-secondary);
+  margin: var(--bdl-sizing-scale300) 0 var(--bdl-sizing-scale700);
+
+  &--highlight {
+    background: var(--bdl-background-inverse-secondary);
+    color: var(--bdl-content-inverse-primary);
+  }
+}
+
+// ── List ─────────────────────────────────────────────────────────────────────
+.bdt-list {
+  font: var(--bdl-font-ParagraphMedium);
+  color: var(--bdl-content-secondary);
+  padding-left: var(--bdl-sizing-scale800);
+  margin: 0 0 var(--bdl-sizing-scale600);
+
+  li { margin-bottom: var(--bdl-sizing-scale300); }
+}
+
+// ── Tiers diagram ─────────────────────────────────────────────────────────────
+.bdt-tiers-diagram {
+  border: 1px solid var(--bdl-border-transparent);
+  border-radius: var(--bdl-radius-300);
+  background: var(--bdl-background-secondary);
+  padding: var(--bdl-sizing-scale900) var(--bdl-sizing-scale800);
+  margin-bottom: var(--bdl-sizing-scale900);
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: var(--bdl-sizing-scale600) var(--bdl-sizing-scale800);
+}
+
+.bdt-tier-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bdl-sizing-scale600);
+  justify-content: center;
+}
+
+.bdt-tier-node {
+  font: var(--bdl-font-MonoParagraphSmall);
+  color: var(--bdl-content-primary);
+  padding: var(--bdl-sizing-scale300) var(--bdl-sizing-scale500);
+  border: 1px solid var(--bdl-border-transparent);
+  border-radius: var(--bdl-radius-200);
+  background: var(--bdl-background-primary);
+  white-space: nowrap;
+
+  &--primitive {
+    display: flex;
+    align-items: center;
+    gap: var(--bdl-sizing-scale300);
+  }
+}
+
+.bdt-tier-labels {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: var(--bdl-sizing-scale800);
+  font: var(--bdl-font-LabelXSmall);
+  color: var(--bdl-content-tertiary);
+  border-top: 2px solid var(--bdl-content-primary);
+  padding-top: var(--bdl-sizing-scale400);
+
+  &__component {
+    color: var(--bdl-content-accent);
+    border-top-color: var(--bdl-border-accent);
+  }
+}
+
+// ── Pagination ────────────────────────────────────────────────────────────────
+.bdt-pagination {
+  display: flex;
+  justify-content: space-between;
+  padding-top: var(--bdl-sizing-scale800);
+  border-top: 1px solid var(--bdl-border-transparent);
+  margin-top: var(--bdl-sizing-scale1200);
+}
+
+.bdt-pagination__prev,
+.bdt-pagination__next {
+  font: var(--bdl-font-LabelMedium);
+  color: var(--bdl-content-accent);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+// ── Responsive (mobile ≤ 640px) ───────────────────────────────────────────────
+@media (max-width: 640px) {
+  .bdt-page {
+    padding: var(--bdl-sizing-scale800) var(--bdl-sizing-scale600);
+  }
+
+  // Stack the 3 tiers (primitive → semantic → component) instead of overflowing
+  .bdt-tiers-diagram {
+    grid-template-columns: 1fr;
+  }
+
+  // Let the monospace example drop below its labels when space is tight
+  .bdt-anatomy__row {
+    flex-wrap: wrap;
+  }
+}

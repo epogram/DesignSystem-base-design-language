@@ -1,0 +1,248 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Content design</p>
+    <h1 class="bdt-title">Messages</h1>
+    <nav class="msg-tabs" aria-label="Message types">
+      <a class="msg-tab" routerLink="/bdl/design-system/content-design/error-messages">Error messages</a>
+      <a class="msg-tab" routerLink="/bdl/design-system/content-design/text-messages">Text messages</a>
+      <span class="msg-tab msg-tab--active" aria-current="page">Push notifications</span>
+      <a class="msg-tab" routerLink="/bdl/design-system/content-design/ring-messages">Ring messages</a>
+    </nav>
+  </header>
+
+  <!-- Push notifications intro -->
+  <section class="bdt-section bdt-section--flush" aria-labelledby="push-heading">
+    <h2 id="push-heading" class="bdt-section__title">Push notifications</h2>
+    <p class="bdt-section__desc">
+      Push notifications are short messages sent from an application to a user's device, even when the user isn't
+      currently using an Uber app. Pushes can appear on the lock screen, in the notification center on the home screen, or
+      in a banner at the top of whichever screen the user is engaged with.
+    </p>
+    <p class="bdt-section__desc">
+      Pushes help users accomplish their goals with ease and surface time-sensitive information about rides and orders,
+      for example, when the user needs it.
+    </p>
+  </section>
+
+  <!-- TL;DR -->
+  <section class="bdt-section" aria-labelledby="tldr-heading">
+    <h2 id="tldr-heading" class="bdt-section__title">TL;DR</h2>
+    <div class="dt-tldr">
+      <ul class="bdt-list">
+        <li>A push notification should communicate the critical information the user needs right now and provide a way to take action</li>
+        <li>Character counts are highly restricted due to localization:
+          <ul class="bdt-list bdt-list--sub">
+            <li>Header: 25</li>
+            <li>Body: Aim for fewer than 40 characters, but don't exceed 100</li>
+          </ul>
+        </li>
+        <li>Interactive or visual elements should complement the content but not be necessary to convey its intended meaning</li>
+        <li>It's OK to use emojis to suggest tone or emotion, but the message should make sense without them</li>
+        <li>Action buttons are calls to action that allow users to respond to notifications quickly without opening the app
+          <ul class="bdt-list bdt-list--sub">
+            <li>Use up to 3 buttons of up to 10 characters each</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Anatomy of a push -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy of a push</h2>
+    <p class="bdt-section__desc">
+      All push notifications must be written for display on both Android and iOS (these platforms have different
+      specifications).
+    </p>
+    <ul class="bdt-list">
+      <li><strong>Follow the golden rule for localization:</strong> This states that you should leave enough room for the English text to expand up to 30% in other languages (or up to 200% if the English text is fewer than 10 characters)</li>
+      <li><strong>Always err on the side of brevity:</strong> Character count limits are only an approximation for available pixel width, and some characters are wider than others</li>
+    </ul>
+
+    <figure class="pn-ex">
+      <div class="pn-banner">
+        <span class="pn-icon">Uber</span>
+        <div class="pn-banner__body">
+          <div class="pn-banner__row">
+            <span class="pn-banner__title">Send packages across town 📦</span>
+            <span class="pn-time">now</span>
+          </div>
+          <p class="pn-banner__desc">Know when your items have been delivered with real time tracking and PIN confirmation</p>
+        </div>
+      </div>
+    </figure>
+
+    <p class="bdt-section__desc">Below are the specs that ensure that our pushes work on every device.</p>
+    <table class="dd dd--specs">
+      <thead><tr><th>Component</th><th>Specs</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">App icon</th><td>Default small icon (can't be changed)</td></tr>
+        <tr>
+          <th scope="row">Rich media</th>
+          <td><strong>Recommended:</strong> 2:1 aspect ratio, landscape<span class="spec-gap"></span><strong>Common sizes:</strong><br>512 x 256 pixels<br>1440 x 720 pixels<span class="spec-gap"></span><strong>Max width:</strong> 2,000 pixels<br><strong>Min width:</strong> 300 pixels</td>
+        </tr>
+        <tr>
+          <th scope="row">Title</th>
+          <td><strong>English:</strong> 19-25 characters<br><strong>Translated:</strong> 40-50 characters<span class="spec-gap"></span>Titles of more than 25 characters may be truncated. Therefore, it's good practice to frontload the title with the most critical information.</td>
+        </tr>
+        <tr><th scope="row">Time stamp</th><td>When the message was received (autogenerated)</td></tr>
+        <tr>
+          <th scope="row">Message</th>
+          <td><strong>English:</strong> 30-40 characters, but no more than 100<br><strong>Translated:</strong> 150 characters</td>
+        </tr>
+        <tr>
+          <th scope="row">Action buttons</th>
+          <td><strong>English:</strong> Up to 3; 20 characters each<br><strong>Translated:</strong> 30 characters each</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Writing guidelines -->
+  <section class="bdt-section" aria-labelledby="writing-heading">
+    <h2 id="writing-heading" class="bdt-section__title">Writing guidelines</h2>
+    <p class="bdt-section__desc">Push notifications should answer these 3 questions:</p>
+    <ul class="bdt-list">
+      <li>What does the user need to know right now? (<strong>Your driver is here</strong>)</li>
+      <li>Why should the user care? (<strong>Your driver will wait 2 min</strong>)</li>
+      <li>How should the user take action? (<strong>Please meet your driver at your pickup spot</strong>)</li>
+    </ul>
+
+    <p class="msg-label">Header (required)</p>
+    <ul class="bdt-list">
+      <li>Headers must be succinct and enticing. They should either provide all the key information or entice the reader to engage with the body text to get a full understanding.</li>
+    </ul>
+    <table class="dd dd--single">
+      <thead><tr><th>Do</th></tr></thead>
+      <tbody>
+        <tr><td>Your driver is arriving</td></tr>
+        <tr><td>Rate your trip</td></tr>
+        <tr><td>Need a faster pickup?</td></tr>
+      </tbody>
+    </table>
+
+    <p class="msg-label">Body (required)</p>
+    <ul class="bdt-list">
+      <li>Avoid repeating words or concepts from the header in the body</li>
+      <li>Put critical contextual information in the first 30-40 characters of the body</li>
+    </ul>
+    <table class="dd dd--single">
+      <thead><tr><th>Do</th></tr></thead>
+      <tbody>
+        <tr><td>After arriving, they'll wait 2 min before leaving</td></tr>
+        <tr><td>Thanks for riding with [driver name]! Please rate your trip</td></tr>
+        <tr><td>Boost your offer amount to attract more drivers and get where you're going faster</td></tr>
+      </tbody>
+    </table>
+
+    <p class="msg-label">Action button (optional)</p>
+    <ul class="bdt-list">
+      <li>When there's an action the user can take, use action buttons so the user can respond without opening the app. Use clear, short CTAs</li>
+    </ul>
+
+    <figure class="pn-ex">
+      <div class="pn-stage">
+        <div class="pn-notif">
+          <div class="pn-notif__head">
+            <span class="pn-notif__cat">TIME SENSITIVE</span>
+            <span class="pn-time">Yesterday, 10:44</span>
+          </div>
+          <div class="pn-notif__main">
+            <span class="pn-icon">Uber</span>
+            <div class="pn-notif__text">
+              <p class="pn-notif__title">Rate your trip</p>
+              <p class="pn-notif__body">Thanks for riding with Jonathan! Please rate your trip.</p>
+            </div>
+            <span class="pn-notif__thumb"></span>
+          </div>
+          <div class="pn-notif__sys">
+            <p class="pn-notif__syslabel">Leave on Time Sensitive notifications from Uber? This allows Uber to deliver important notifications immediately.</p>
+            <div class="pn-notif__btns">
+              <span class="pn-btn">Leave On</span>
+              <span class="pn-btn">Turn off</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </figure>
+
+    <table class="dd dd--single">
+      <thead><tr><th>Do</th></tr></thead>
+      <tbody>
+        <tr><td>Leave on // Turn off</td></tr>
+        <tr><td>Ride now</td></tr>
+        <tr><td>Tip // Send message</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Style considerations -->
+  <section class="bdt-section" aria-labelledby="style-heading">
+    <h2 id="style-heading" class="bdt-section__title">Style considerations</h2>
+
+    <h3 class="bdt-subsection__title">Personalization</h3>
+    <p class="bdt-section__desc">Personalizing a push notification can increase its effectiveness.</p>
+    <ul class="bdt-list">
+      <li>Address users by name when possible</li>
+    </ul>
+    <p class="bdt-section__desc"><strong>John, you've accomplished a lot today. Treat yourself with 30% off.</strong></p>
+    <ul class="bdt-list">
+      <li>Include information like hometown and other local specifics when it makes sense</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Punctuation</h3>
+    <ul class="bdt-list">
+      <li>Skip the periods in headers and single-sentence pushes, but do use periods in the body if you have two or more short sentences</li>
+      <li>Use exclamation points sparingly, as they can make it seem like you're shouting</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Variables</h3>
+    <p class="bdt-section__desc">
+      Avoid variables if you can, but if you need to use a name or other variable in the notification, remember to account
+      for the maximum possible character count of the variable in question
+    </p>
+
+    <h3 class="bdt-subsection__title">Emojis</h3>
+    <p class="bdt-section__desc">It's OK to use a single emoji in a push notification. Make sure to follow the guidance in <span class="bdt-link">Emojis</span> to avoid pitfalls.</p>
+    <ul class="bdt-list">
+      <li>Include an emoji only at the end of a message, and put it outside any punctuation</li>
+      <li>The message should make sense without the emoji</li>
+    </ul>
+  </section>
+
+  <!-- Localization -->
+  <section class="bdt-section" aria-labelledby="localization-heading">
+    <h2 id="localization-heading" class="bdt-section__title">Localization</h2>
+    <p class="bdt-section__desc">
+      Add a note for engineering, instructing them to include the maximum character limit in the Rosetta Key Description to
+      give the translators some guardrails. Below are the specs that ensure that our pushes work on every device.
+    </p>
+  </section>
+
+  <!-- Related resources -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related resources</h2>
+    <p class="bdt-section__desc">
+      Our agreements with our mobile OS partners (Apple, Google), our industry regulators, and the tools we use to manage
+      notifications all impose rules on how and when we send notifications to customers. Learn the rules before composing
+      your notifications.
+    </p>
+    <div class="pn-related">
+      <span class="pn-card"><span class="pn-card__title">Product tone</span></span>
+      <span class="pn-card"><span class="pn-card__title">Driver CRM push…</span></span>
+      <span class="pn-card"><span class="pn-card__title">Driver push…</span></span>
+      <span class="pn-card"><span class="pn-card__title">Global consumer CR…</span></span>
+      <span class="pn-card"><span class="pn-card__title">Hemingway app</span><span class="pn-card__desc">Check the grade level of your content</span></span>
+      <span class="pn-card"><span class="pn-card__title">Apple notifications…</span></span>
+      <span class="pn-card"><span class="pn-card__title">Android notification…</span></span>
+      <span class="pn-card"><span class="pn-card__title">Emojis</span></span>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/content-design/text-messages">&#8592; Text messages</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/content-design/ring-messages">Ring messages &#8594;</a>
+  </nav>
+
+</article>

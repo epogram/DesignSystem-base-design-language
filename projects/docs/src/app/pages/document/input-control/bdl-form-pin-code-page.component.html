@@ -1,0 +1,294 @@
+<article class="bdt-page apc">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">PIN code</h1>
+      <span class="bdt-badge bdt-badge--partial">Partially stable</span>
+    </div>
+    <p class="bdt-lead">
+      A PIN code (Personal Identification Number) field is commonly used for secure authentication and access control.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="apc-hero" aria-hidden="true">
+    <div class="apc-hero__pattern"></div>
+    <div class="apc-phone apc-hero__phone">
+      <div class="apc-phone__status"><span>9:41</span><span>&#9646;&#9646;&#9646;</span></div>
+      <div class="apc-phone__body">
+        <p class="apc-phone__h2">Enter the 4-digit code sent to you at (408) 499-7696</p>
+        <div class="apc-pin"><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common Alternative names</h3>
+  <p class="bdt-section__desc">PIN, Passcode</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+    <p class="bdt-section__desc">
+      PIN code fields follow the same general anatomy of other input types (text field, select, etc.) except for the main
+      container where a user provides the input – instead of using one container, the PIN code field utilizes as many
+      containers as the length of the required code is (also called slots).
+    </p>
+
+    <div class="apc-anatomy" aria-hidden="true">
+      <span class="apc-anno apc-anno--accent apc-pin-label">Label<br /><em>(Optional)</em></span>
+      <span class="apc-anno apc-anno--accent apc-pin-hint">Hint<br /><em>(Optional)</em></span>
+      <div class="apc-field apc-field--demo">
+        <p class="apc-field__label">Label</p>
+        <div class="apc-pin"><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot apc-slot--hl"></span></div>
+        <p class="apc-field__hint">Hint</p>
+      </div>
+      <span class="apc-anno apc-anno--accent apc-pin-slot">Slot<br /><em>(Required)</em></span>
+    </div>
+
+    <h3 class="bdt-subsection__title">Slot ranges</h3>
+    <p class="bdt-section__desc">
+      The length of the PIN code is flexible. Depending on the type of code, it can be
+      <strong>anywhere from 4 (minimum) to 8 (maximum)</strong> characters.
+    </p>
+    <div class="apc-twocol" aria-hidden="true">
+      <figure class="apc-opt">
+        <div class="apc-field"><p class="apc-field__label">Label</p><div class="apc-pin"><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span></div><p class="apc-field__hint">Hint</p></div>
+        <figcaption>4 (Minimum)</figcaption>
+      </figure>
+      <figure class="apc-opt">
+        <div class="apc-field"><p class="apc-field__label">Label</p><div class="apc-pin"><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span></div><p class="apc-field__hint">Hint</p></div>
+        <figcaption>8 (Maximum)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">
+      PIN code fields are often used when a user is asked to provide a string of characters to access their accounts and data
+      and authorize sensitive actions securely.
+    </p>
+
+    <div class="apc-cols">
+      <div class="apc-col">
+        <div class="apc-stage" aria-hidden="true">
+          <div class="apc-card apc-card--inline">
+            <p class="apc-card__h">Enter the 4-digit code sent to you at (408) 499-7696</p>
+            <div class="apc-pin"><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span><span class="apc-slot"></span></div>
+            <span class="apc-btn apc-btn--secondary">I didn't receive code</span>
+            <span class="apc-btn apc-btn--bare">Login with password</span>
+          </div>
+        </div>
+        <h4 class="apc-h4">2FA one time PIN code</h4>
+        <p class="bdt-section__desc">
+          PIN code fields are most commonly used for two-factor authentication during Signup / Login flows, where users
+          receive a temporary code they need to input for added authentication.
+        </p>
+      </div>
+      <div class="apc-col">
+        <div class="apc-stage" aria-hidden="true">
+          <div class="apc-card apc-card--inline">
+            <p class="apc-card__h">Enter company code</p>
+            <div class="apc-pin"><span class="apc-slot apc-slot--filled">A</span><span class="apc-slot apc-slot--filled">0</span><span class="apc-slot apc-slot--filled">B</span><span class="apc-slot apc-slot--filled">5</span><span class="apc-slot apc-slot--filled">X</span><span class="apc-slot apc-slot--filled">9</span><span class="apc-slot apc-slot--filled">7</span><span class="apc-slot apc-slot--filled">5</span></div>
+            <p class="apc-step"><span class="apc-step__n">1</span> Open the Uber app and go to Account &gt; Wallet</p>
+            <p class="apc-step"><span class="apc-step__n">2</span> Find 'Payment profile' and select 'Add new payment profile'</p>
+            <p class="apc-step"><span class="apc-step__n">3</span> Select 'I have a code' and enter the code above. Select 'Join now' link.</p>
+          </div>
+        </div>
+        <h4 class="apc-h4">Account linking PIN code</h4>
+        <p class="bdt-section__desc">
+          PIN code fields enable users to securely link and verify accounts, devices, or services by entering a code during
+          the linking process, ensuring a secure connection between entities.
+        </p>
+      </div>
+    </div>
+
+    <div class="apc-stage apc-stage--narrow" aria-hidden="true">
+      <div class="apc-card apc-card--inline apc-card--center">
+        <p class="apc-dots">&#8226;&#8226;&#8226;</p>
+        <p class="apc-card__h apc-card__h--center">Enter the the PIN code Maria shared with you</p>
+        <div class="apc-pin"><span class="apc-slot apc-slot--active">|</span><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span></div>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      <strong>Trip / Delivery PIN code</strong> — In Uber's context, another prevalent scenario is using PIN code fields to
+      ensure both the passenger and the driver accurately identify each other, and that the delivery contents reach the
+      customer who ordered them.
+    </p>
+  </section>
+
+  <!-- Masked vs Unmasked -->
+  <section class="bdt-section" aria-labelledby="masked-heading">
+    <h2 id="masked-heading" class="bdt-section__title">Masked vs Unmasked</h2>
+    <bdl-semantic-table
+      [columns]="maskedCols"
+      [data]="maskedRows"
+      aria-label="Masked vs unmasked"
+    />
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+
+    <h3 class="bdt-subsection__title">Prototype</h3>
+    <p class="bdt-section__desc"><strong>Unmasked</strong> — Click on the input to start the prototype. Use your keyboard to type in <code class="apc-code">1234</code></p>
+    <div class="apc-figma-embed" aria-hidden="true"><span class="apc-figma-embed__mark">&#9670;</span><p>Log in to Figma to view this file</p><span class="apc-btn apc-btn--primary apc-btn--sm">Log in</span></div>
+    <p class="bdt-section__desc"><strong>Masked</strong> — Click on the input to start the prototype. Use your keyboard to type in <code class="apc-code">1234</code></p>
+    <div class="apc-figma-embed" aria-hidden="true"><span class="apc-figma-embed__mark">&#9670;</span><p>Log in to Figma to view this file</p><span class="apc-btn apc-btn--primary apc-btn--sm">Log in</span></div>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <p class="bdt-section__desc">
+      The PIN code field follows all applicable states from the <a class="apc-link" href="#">text field component</a>, where
+      applicable.
+    </p>
+    <div class="apc-states" aria-hidden="true">
+      <figure class="apc-state"><div class="apc-field"><p class="apc-field__label">Label</p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span></div><p class="apc-field__hint">Hint</p></div><figcaption>Enabled</figcaption></figure>
+      <figure class="apc-state"><div class="apc-field"><p class="apc-field__label">Label</p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--active">|</span><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span></div><p class="apc-field__hint">Hint</p></div><figcaption>Active</figcaption></figure>
+      <figure class="apc-state"><div class="apc-field"><p class="apc-field__label">Label</p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--err apc-slot--filled">!</span><span class="apc-slot apc-slot--err apc-slot--filled">$</span><span class="apc-slot apc-slot--err apc-slot--filled">)</span><span class="apc-slot apc-slot--err apc-slot--filled">%</span></div><p class="apc-field__hint apc-field__hint--err"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Hint</p></div><figcaption>Error</figcaption></figure>
+      <figure class="apc-state"><div class="apc-field"><p class="apc-field__label">Label</p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--ok apc-slot--filled">1</span><span class="apc-slot apc-slot--ok apc-slot--filled">2</span><span class="apc-slot apc-slot--ok apc-slot--filled">3</span><span class="apc-slot apc-slot--ok apc-slot--filled">4</span></div><p class="apc-field__hint apc-field__hint--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span> Hint</p></div><figcaption>Success</figcaption></figure>
+      <figure class="apc-state"><div class="apc-field"><p class="apc-field__label">Label <span class="apc-ind apc-ind--err">!</span></p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span></div><p class="apc-field__hint">Hint</p></div><figcaption>Incomplete</figcaption></figure>
+      <figure class="apc-state"><div class="apc-field"><p class="apc-field__label">Label <span class="apc-ind apc-ind--ok"><span class="material-symbols-rounded" aria-hidden="true">check</span></span></p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--filled">1</span><span class="apc-slot apc-slot--filled">2</span><span class="apc-slot apc-slot--filled">3</span><span class="apc-slot apc-slot--filled">4</span></div><p class="apc-field__hint">Hint</p></div><figcaption>Complete</figcaption></figure>
+      <figure class="apc-state"><div class="apc-field apc-field--disabled"><p class="apc-field__label">Label</p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--ph">1</span><span class="apc-slot apc-slot--ph">2</span><span class="apc-slot apc-slot--ph">3</span><span class="apc-slot apc-slot--ph">4</span></div><p class="apc-field__hint">Hint</p></div><figcaption>Disabled</figcaption></figure>
+      <figure class="apc-state"><div class="apc-field"><p class="apc-field__label">Label</p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--filled">1</span><span class="apc-slot apc-slot--filled">2</span><span class="apc-slot apc-slot--filled">3</span><span class="apc-slot apc-slot--filled">4</span></div><p class="apc-field__hint">Hint</p></div><figcaption>Read only</figcaption></figure>
+      <figure class="apc-state"><div class="apc-field"><p class="apc-field__label">Label</p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--filled apc-slot--hover">1</span><span class="apc-slot apc-slot--filled">2</span><span class="apc-slot apc-slot--filled">3</span><span class="apc-slot apc-slot--filled">4</span></div><p class="apc-field__hint">Hint</p></div><figcaption>Hover</figcaption></figure>
+      <figure class="apc-state"><div class="apc-field"><p class="apc-field__label">Label</p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--filled apc-slot--pressed">1</span><span class="apc-slot apc-slot--filled">2</span><span class="apc-slot apc-slot--filled">3</span><span class="apc-slot apc-slot--filled">4</span></div><p class="apc-field__hint">Hint</p></div><figcaption>Pressed</figcaption></figure>
+      <figure class="apc-state"><div class="apc-field"><p class="apc-field__label">Label</p><div class="apc-pin apc-pin--sm"><span class="apc-slot apc-slot--filled">1</span><span class="apc-slot apc-slot--filled">2</span><span class="apc-slot apc-slot--filled">3</span><span class="apc-slot apc-slot--loading"><span class="apc-spinner"></span></span></div><p class="apc-field__hint">Hint</p></div><figcaption>Loading</figcaption></figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Error and Success handling</h3>
+    <p class="bdt-section__desc">
+      Something important to note is that while PIN code fields do separate the input in multiple containers, they are still
+      treated as a single string of input. What this means for Error and Success states is that
+      <strong>you cannot surface either on an individual slot level, only once the input has been filled out.</strong>
+    </p>
+    <div class="apc-dodont">
+      <div class="apc-dodont__item">
+        <div class="apc-stage apc-stage--do">
+          <div class="apc-card apc-card--inline"><p class="apc-card__h apc-card__h--sm">Enter code</p><div class="apc-pin"><span class="apc-slot apc-slot--err apc-slot--filled">!</span><span class="apc-slot apc-slot--err apc-slot--filled">$</span><span class="apc-slot apc-slot--err apc-slot--filled">)</span><span class="apc-slot apc-slot--err apc-slot--filled">%</span></div><p class="apc-field__hint apc-field__hint--err"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Unsupported characters</p></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+      </div>
+      <div class="apc-dodont__item">
+        <div class="apc-stage apc-stage--dont">
+          <div class="apc-card apc-card--inline"><p class="apc-card__h apc-card__h--sm">Enter code</p><div class="apc-pin"><span class="apc-slot apc-slot--err apc-slot--filled">!</span><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span></div><p class="apc-field__hint apc-field__hint--err"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Unsupported characters</p></div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Placeholder value (Unmasked)</h3>
+    <p class="bdt-section__desc">
+      Similarly to text fields, placeholders are a required part of the PIN code field. We've added some additional logic to
+      aid with displaying a placeholder that always matches the number of slots the field uses.
+    </p>
+    <table class="bdt-table" aria-label="Placeholder logic">
+      <thead><tr><th>Type</th><th>Description</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>Default placeholder</td><td>Display when no explicit placeholder is provided (ex: empty string)</td><td># of slots: 4<br />placeholder: None<br />displayed: <strong>9999</strong></td></tr>
+        <tr><td>Custom placeholder<br /><code class="apc-code">placeholderLength&gt;pinCode.length</code></td><td>Display the first [n] characters of the placeholder provided, where [n] is the # of slots the field has.</td><td># of slots: 4<br />placeholder: 12345<br />displayed: <strong>1234</strong></td></tr>
+        <tr><td>Custom placeholder<br /><code class="apc-code">placeholderLength&lt;pinCode.length</code></td><td>Display the characters in a loop, until the entire length of the field has been filled.</td><td># of slots: 6 · placeholder: 1234 · displayed: <strong>123412</strong><br /># of slots: 4 · placeholder: A · displayed: <strong>AAAA</strong></td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Component width</h3>
+    <p class="bdt-section__desc">
+      The PIN code field is an <strong>intrinsic width</strong> component, meaning it takes the size of its content. While this
+      works for most use cases, there are scenarios where the combination of slot numbers and selected component size exceeds
+      the available width the device provides.
+    </p>
+    <p class="bdt-section__desc">
+      In these cases, we shrink each PIN slot down to fill the available width. Our code components do this automatically,
+      however, you need to manually set the auto layout property to Fill in Figma.
+    </p>
+    <div class="apc-twocol" aria-hidden="true">
+      <figure class="apc-opt">
+        <div class="apc-card apc-card--inline"><p class="apc-card__h apc-card__h--sm"><span class="material-symbols-rounded" aria-hidden="true">arrow_back</span> Enter company code</p><div class="apc-pin"><span class="apc-slot apc-slot--filled">A</span><span class="apc-slot apc-slot--filled">C</span><span class="apc-slot apc-slot--filled">7</span><span class="apc-slot apc-slot--filled">4</span><span class="apc-slot apc-slot--filled">%</span><span class="apc-slot apc-slot--filled">D</span></div></div>
+        <figcaption>Before</figcaption>
+      </figure>
+      <figure class="apc-opt">
+        <div class="apc-card apc-card--inline"><p class="apc-card__h apc-card__h--sm"><span class="material-symbols-rounded" aria-hidden="true">arrow_back</span> Enter company code</p><div class="apc-pin apc-pin--fill"><span class="apc-slot apc-slot--filled">A</span><span class="apc-slot apc-slot--filled">C</span><span class="apc-slot apc-slot--filled">7</span><span class="apc-slot apc-slot--filled">4</span><span class="apc-slot apc-slot--filled">%</span><span class="apc-slot apc-slot--filled">D</span><span class="apc-slot apc-slot--filled">X</span><span class="apc-slot apc-slot--filled">H</span></div></div>
+        <figcaption>After</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+    <h3 class="bdt-subsection__title">Mobile</h3>
+    <div class="apc-ex-grid" aria-hidden="true">
+      <figure class="apc-ex">
+        <div class="apc-phone apc-phone--inline">
+          <div class="apc-phone__bar"><span class="apc-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="apc-phone__help"><span class="material-symbols-rounded" aria-hidden="true">call</span> <span class="material-symbols-rounded" aria-hidden="true">info</span></span></div>
+          <div class="apc-phone__body apc-phone__body--center">
+            <span class="apc-glyph material-symbols-rounded" aria-hidden="true">lock</span>
+            <p class="apc-phone__h2 apc-center">Enter the PIN code Maria shared with you</p>
+            <div class="apc-pin"><span class="apc-slot apc-slot--active">|</span><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span><span class="apc-slot apc-slot--ph">9</span></div>
+            <span class="apc-btn apc-btn--bare">I need help</span>
+          </div>
+          <div class="apc-keypad"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span></span><span>0</span><span><span class="material-symbols-rounded" aria-hidden="true">backspace</span></span></div>
+        </div>
+        <figcaption class="apc-ex__cap">Earner PIN Code</figcaption>
+      </figure>
+      <figure class="apc-ex">
+        <div class="apc-phone apc-phone--inline">
+          <div class="apc-phone__body">
+            <p class="apc-phone__h2">Enter company code</p>
+            <div class="apc-pin"><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span></div>
+            <p class="apc-step"><span class="apc-step__n">1</span> Open the Uber app and go to Account &gt; Wallet</p>
+            <p class="apc-step"><span class="apc-step__n">2</span> Find 'Payment profile' and select 'Add new payment profile'</p>
+            <p class="apc-step"><span class="apc-step__n">3</span> Select 'I have a code' and enter the code above. Select 'Join now' to link.</p>
+            <span class="apc-btn apc-btn--primary">Save</span>
+          </div>
+          <div class="apc-keyboard"></div>
+        </div>
+        <figcaption class="apc-ex__cap">Business account linking</figcaption>
+      </figure>
+    </div>
+    <div class="apc-ex-grid" aria-hidden="true">
+      <figure class="apc-ex">
+        <div class="apc-phone apc-phone--inline">
+          <div class="apc-phone__bar"><span class="apc-phone__back material-symbols-rounded" aria-hidden="true">arrow_back</span><span class="apc-phone__title">Keyless access</span></div>
+          <div class="apc-phone__body">
+            <p class="apc-phone__sub">Personal access code</p>
+            <div class="apc-pin"><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span></div>
+            <p class="apc-phone__sub">Enter passcode to unlock</p>
+            <span class="apc-btn apc-btn--primary">Unlock</span>
+          </div>
+          <div class="apc-keypad"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span></span><span>0</span><span><span class="material-symbols-rounded" aria-hidden="true">backspace</span></span></div>
+        </div>
+        <figcaption class="apc-ex__cap">Eats keyless access</figcaption>
+      </figure>
+      <figure class="apc-ex">
+        <div class="apc-phone apc-phone--inline">
+          <div class="apc-phone__body">
+            <p class="apc-phone__h2">Enter the 4-digit code sent to you at (408) 499-7696</p>
+            <div class="apc-pin"><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span><span class="apc-slot apc-slot--ph">0</span></div>
+            <span class="apc-btn apc-btn--secondary">I didn't receive code</span>
+            <span class="apc-btn apc-btn--bare">Login with password</span>
+          </div>
+          <div class="apc-keypad"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span></span><span>0</span><span><span class="material-symbols-rounded" aria-hidden="true">backspace</span></span></div>
+        </div>
+        <figcaption class="apc-ex__cap">Login authentication (Mobile Web)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Related components</h2>
+    <div class="apc-related">
+      <a class="apc-related__item" routerLink="/bdl/document/input-control/text-field">Text field</a>
+      <a class="apc-related__item" routerLink="/bdl/document/input-control/select">Select</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/menu">&#8592; Menu</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/radio">Radio &#8594;</a>
+  </nav>
+
+</article>

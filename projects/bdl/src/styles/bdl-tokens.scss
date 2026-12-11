@@ -1,0 +1,547 @@
+// ═════════════════════════════════════════════════════════════════════════════
+// bdl-tokens.scss — FONTE ÚNICA DE VALORES (Fase 3 — Foundations)
+// Valores transcritos EXATAMENTE do repositório baseui v18.1.0:
+//   tokens/color-primitive-tokens · themes/{light,dark}-theme/color-foundation-tokens
+//   · color-semantic-tokens · themes/shared/*
+// Modelo de tema (D3): este arquivo é a forma emitida (CSS custom properties) do
+// objeto de tema TS (themes/bdl-theme.ts), que referencia estas mesmas vars.
+// 4 camadas de cor: primitive → foundation → semantic (component vem por componente).
+// Escopo `.bdl-root`; dark em `.bdl-root[data-bdl-theme='dark']`. Sem valores hardcoded
+// fora deste arquivo. Prefixo `--bdl-*`.
+// ═════════════════════════════════════════════════════════════════════════════
+
+// ─── SHARED: não dependem de tema (typography/sizing/borders/lighting/animation/z) ───
+@mixin shared {
+  // Typography — famílias. Uber Move é proprietária e não é distribuída no projeto;
+  // mantemos o nome à frente (se os arquivos forem adicionados, passam a valer) e
+  // caímos numa substituta open-source (Google Fonts, ver index.html) antes do system stack.
+  --bdl-font-family: UberMoveText, Inter, system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  // Headings/Display usam UberMove (fonte de display do Base Web) → Plus Jakarta Sans
+  --bdl-font-family-heading: UberMove, UberMoveText, 'Plus Jakarta Sans', Inter, system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --bdl-font-family-mono: UberMoveMono, 'Roboto Mono', 'Lucida Console', Monaco, monospace;
+  --bdl-font-weight-normal: 400;
+  --bdl-font-weight-medium: 500;
+  --bdl-font-weight-bold: 700;
+
+  // Typography — escalas (weight size/line-height) — shorthand `font:`
+  --bdl-font-ParagraphXSmall: 400 12px/20px var(--bdl-font-family);
+  --bdl-font-ParagraphSmall: 400 14px/20px var(--bdl-font-family);
+  --bdl-font-ParagraphMedium: 400 16px/24px var(--bdl-font-family);
+  --bdl-font-ParagraphLarge: 400 18px/28px var(--bdl-font-family);
+  --bdl-font-LabelXSmall: 500 12px/16px var(--bdl-font-family);
+  --bdl-font-LabelSmall: 500 14px/16px var(--bdl-font-family);
+  --bdl-font-LabelMedium: 500 16px/20px var(--bdl-font-family);
+  --bdl-font-LabelLarge: 500 18px/24px var(--bdl-font-family);
+  --bdl-font-HeadingXSmall: 700 20px/28px var(--bdl-font-family-heading);
+  --bdl-font-HeadingSmall: 700 24px/32px var(--bdl-font-family-heading);
+  --bdl-font-HeadingMedium: 700 28px/36px var(--bdl-font-family-heading);
+  --bdl-font-HeadingLarge: 700 32px/40px var(--bdl-font-family-heading);
+  --bdl-font-HeadingXLarge: 700 36px/44px var(--bdl-font-family-heading);
+  --bdl-font-HeadingXXLarge: 700 40px/52px var(--bdl-font-family-heading);
+  --bdl-font-DisplayXSmall: 700 36px/44px var(--bdl-font-family-heading);
+  --bdl-font-DisplaySmall: 700 44px/52px var(--bdl-font-family-heading);
+  --bdl-font-DisplayMedium: 700 52px/64px var(--bdl-font-family-heading);
+  --bdl-font-DisplayLarge: 700 96px/112px var(--bdl-font-family-heading);
+
+  // Typography — escalas Mono (mesma métrica das base, família mono)
+  --bdl-font-MonoParagraphXSmall: 400 12px/20px var(--bdl-font-family-mono);
+  --bdl-font-MonoParagraphSmall: 400 14px/20px var(--bdl-font-family-mono);
+  --bdl-font-MonoParagraphMedium: 400 16px/24px var(--bdl-font-family-mono);
+  --bdl-font-MonoParagraphLarge: 400 18px/28px var(--bdl-font-family-mono);
+  --bdl-font-MonoLabelXSmall: 500 12px/16px var(--bdl-font-family-mono);
+  --bdl-font-MonoLabelSmall: 500 14px/16px var(--bdl-font-family-mono);
+  --bdl-font-MonoLabelMedium: 500 16px/20px var(--bdl-font-family-mono);
+  --bdl-font-MonoLabelLarge: 500 18px/24px var(--bdl-font-family-mono);
+  --bdl-font-MonoHeadingXSmall: 700 20px/28px var(--bdl-font-family-mono);
+  --bdl-font-MonoHeadingSmall: 700 24px/32px var(--bdl-font-family-mono);
+  --bdl-font-MonoHeadingMedium: 700 28px/36px var(--bdl-font-family-mono);
+  --bdl-font-MonoHeadingLarge: 700 32px/40px var(--bdl-font-family-mono);
+  --bdl-font-MonoHeadingXLarge: 700 36px/44px var(--bdl-font-family-mono);
+  --bdl-font-MonoHeadingXXLarge: 700 40px/52px var(--bdl-font-family-mono);
+  --bdl-font-MonoDisplayXSmall: 700 36px/44px var(--bdl-font-family-mono);
+  --bdl-font-MonoDisplaySmall: 700 44px/52px var(--bdl-font-family-mono);
+  --bdl-font-MonoDisplayMedium: 700 52px/64px var(--bdl-font-family-mono);
+  --bdl-font-MonoDisplayLarge: 700 96px/112px var(--bdl-font-family-mono);
+
+  // Typography — letter-spacing (o shorthand `font:` não carrega; aplica-se à parte).
+  // Régua da página `styles/typography-tokens`: todos os estilos usam 0, exceto Heading X Small.
+  --bdl-font-letter-spacing: 0px;
+  --bdl-font-letter-spacing-HeadingXSmall: 0.3px;
+
+  // Sizing (scale)
+  --bdl-sizing-scale0: 2px;
+  --bdl-sizing-scale100: 4px;
+  --bdl-sizing-scale200: 6px;
+  --bdl-sizing-scale300: 8px;
+  --bdl-sizing-scale400: 10px;
+  --bdl-sizing-scale500: 12px;
+  --bdl-sizing-scale550: 14px;
+  --bdl-sizing-scale600: 16px;
+  --bdl-sizing-scale650: 18px;
+  --bdl-sizing-scale700: 20px;
+  --bdl-sizing-scale750: 22px;
+  --bdl-sizing-scale800: 24px;
+  --bdl-sizing-scale850: 28px;
+  --bdl-sizing-scale900: 32px;
+  --bdl-sizing-scale950: 36px;
+  --bdl-sizing-scale1000: 40px;
+  --bdl-sizing-scale1200: 48px;
+  --bdl-sizing-scale1400: 56px;
+  --bdl-sizing-scale1600: 64px;
+  --bdl-sizing-scale2400: 96px;
+  --bdl-sizing-scale3200: 128px;
+  --bdl-sizing-scale4800: 192px;
+
+  // Borders — radius + por componente
+  --bdl-radius-100: 2px;
+  --bdl-radius-200: 4px;
+  --bdl-radius-300: 8px;
+  --bdl-radius-400: 12px;
+  --bdl-radius-500: 16px;
+  --bdl-button-border-radius-mini: 4px;
+  --bdl-button-border-radius: 8px;
+  --bdl-input-border-radius-mini: 4px;
+  --bdl-input-border-radius: 8px;
+  --bdl-popover-border-radius: 8px;
+  --bdl-tag-border-radius: 24px;
+  --bdl-checkbox-border-radius: 0px;
+  --bdl-surface-border-radius: 0px;
+
+  // Lighting — shadows / overlays / direcionais
+  --bdl-shadow-400: 0 1px 4px hsla(0, 0%, 0%, 0.16);
+  --bdl-shadow-500: 0 2px 8px hsla(0, 0%, 0%, 0.16);
+  --bdl-shadow-600: 0 4px 16px hsla(0, 0%, 0%, 0.16);
+  --bdl-shadow-700: 0 8px 24px hsla(0, 0%, 0%, 0.16);
+  --bdl-overlay-0: inset 0 0 0 1000px hsla(0, 0%, 0%, 0);
+  --bdl-overlay-100: inset 0 0 0 1000px hsla(0, 0%, 0%, 0.04);
+  --bdl-overlay-200: inset 0 0 0 1000px hsla(0, 0%, 0%, 0.08);
+  --bdl-overlay-300: inset 0 0 0 1000px hsla(0, 0%, 0%, 0.12);
+  --bdl-overlay-400: inset 0 0 0 1000px hsla(0, 0%, 0%, 0.16);
+  --bdl-overlay-500: inset 0 0 0 1000px hsla(0, 0%, 0%, 0.2);
+  --bdl-overlay-600: inset 0 0 0 1000px hsla(0, 0%, 0%, 0.24);
+  --bdl-shadow-shallow-above: 0 -4px 16px rgba(0, 0, 0, 0.12);
+  --bdl-shadow-shallow-below: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --bdl-shadow-deep-above: 0 -16px 48px rgba(0, 0, 0, 0.22);
+  --bdl-shadow-deep-below: 0 16px 48px rgba(0, 0, 0, 0.22);
+
+  // Animation — timing + curvas
+  --bdl-timing-0: 0ms;
+  --bdl-timing-100: 100ms;
+  --bdl-timing-150: 150ms;
+  --bdl-timing-200: 200ms;
+  --bdl-timing-250: 250ms;
+  --bdl-timing-300: 300ms;
+  --bdl-timing-400: 400ms;
+  --bdl-timing-500: 500ms;
+  --bdl-timing-600: 600ms;
+  --bdl-timing-700: 700ms;
+  --bdl-timing-800: 800ms;
+  --bdl-timing-900: 900ms;
+  --bdl-timing-1000: 1000ms;
+  --bdl-ease-linear: cubic-bezier(0, 0, 1, 1);
+  --bdl-ease-out: cubic-bezier(0.2, 0.8, 0.4, 1);
+  --bdl-ease-in: cubic-bezier(0.8, 0.2, 0.6, 1);
+  --bdl-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --bdl-ease-decelerate: cubic-bezier(0.22, 1, 0.36, 1);
+
+  // Breakpoints (referência; media queries usam o mixin SCSS em utilities)
+  --bdl-breakpoint-small: 320px;
+  --bdl-breakpoint-medium: 600px;
+  --bdl-breakpoint-large: 1136px;
+
+  // Z-index + opacity
+  --bdl-z-overlay: 1000; // popovers/dropdowns/menus (abaixo de modal)
+  --bdl-z-modal: 2000;
+  --bdl-opacity-disabled: 0.48;
+
+  // Tag palette (kind: solid=600, light-bg=50, light-text=700). Valores light.
+  --bdl-tag-gray-bg: #727272;    --bdl-tag-gray-bg-l: #f3f3f3;    --bdl-tag-gray-text-l: #5e5e5e;
+  --bdl-tag-red-bg: #de1135;     --bdl-tag-red-bg-l: #fff0ee;     --bdl-tag-red-text-l: #bb032a;
+  --bdl-tag-orange-bg: #c54600;  --bdl-tag-orange-bg-l: #fff0e9;  --bdl-tag-orange-text-l: #a33b04;
+  --bdl-tag-yellow-bg: #9f6402;  --bdl-tag-yellow-bg-l: #fdf2dc;  --bdl-tag-yellow-text-l: #845201;
+  --bdl-tag-green-bg: #0e8345;   --bdl-tag-green-bg-l: #eaf6ed;   --bdl-tag-green-text-l: #166c3b;
+  --bdl-tag-blue-bg: #276ef1;    --bdl-tag-blue-bg-l: #eff4fe;    --bdl-tag-blue-text-l: #175bcc;
+  --bdl-tag-purple-bg: #944de7;  --bdl-tag-purple-bg-l: #f9f1ff;  --bdl-tag-purple-text-l: #7c3ec3;
+  --bdl-tag-magenta-bg: #ca26a5; --bdl-tag-magenta-bg-l: #feeff9; --bdl-tag-magenta-text-l: #a91a90;
+  --bdl-tag-teal-bg: #007f8c;    --bdl-tag-teal-bg-l: #e2f8fb;    --bdl-tag-teal-text-l: #016974;
+  --bdl-tag-lime-bg: #4f7f06;    --bdl-tag-lime-bg-l: #eef6e3;    --bdl-tag-lime-text-l: #3f6900;
+}
+
+// ─── COMPONENT tokens: Button (4ª camada) — referenciam semantic (flip automático) ──
+@mixin button-tokens {
+  --bdl-button-primary-fill: var(--bdl-background-inverse-primary);
+  --bdl-button-primary-text: var(--bdl-content-inverse-primary);
+  --bdl-button-primary-hover-overlay: var(--bdl-overlay-inverse-hover);
+  --bdl-button-primary-active-overlay: var(--bdl-overlay-inverse-pressed);
+  --bdl-button-secondary-fill: var(--bdl-background-secondary);
+  --bdl-button-secondary-text: var(--bdl-content-primary);
+  --bdl-button-secondary-hover-overlay: var(--bdl-overlay-hover);
+  --bdl-button-secondary-active-overlay: var(--bdl-overlay-pressed);
+  --bdl-button-tertiary-fill: transparent;
+  --bdl-button-tertiary-text: var(--bdl-content-primary);
+  --bdl-button-tertiary-hover-overlay: var(--bdl-overlay-hover);
+  --bdl-button-tertiary-active-overlay: var(--bdl-overlay-pressed);
+  --bdl-button-danger-primary-fill: var(--bdl-background-negative);
+  --bdl-button-danger-primary-text: var(--bdl-content-on-color);
+  --bdl-button-danger-secondary-fill: var(--bdl-background-secondary);
+  --bdl-button-danger-secondary-text: var(--bdl-red-700);
+  --bdl-button-danger-tertiary-fill: transparent;
+  --bdl-button-danger-tertiary-text: var(--bdl-red-700);
+  --bdl-button-disabled-fill: var(--bdl-background-state-disabled);
+  --bdl-button-disabled-text: var(--bdl-content-state-disabled);
+  // Checkbox / Radio (tick*)
+  --bdl-tick-fill: var(--bdl-background-primary);
+  --bdl-tick-fill-hover: var(--bdl-gray-50);
+  --bdl-tick-fill-active: var(--bdl-gray-100);
+  --bdl-tick-fill-selected: var(--bdl-content-primary);
+  --bdl-tick-fill-selected-hover: var(--bdl-gray-900);
+  --bdl-tick-fill-error-selected: var(--bdl-content-negative);
+  --bdl-tick-fill-disabled: var(--bdl-background-state-disabled);
+  --bdl-tick-border: var(--bdl-content-tertiary);
+  --bdl-tick-border-error: var(--bdl-border-negative);
+  --bdl-tick-mark-fill: var(--bdl-content-inverse-primary);
+  --bdl-tick-mark-fill-disabled: var(--bdl-content-inverse-primary);
+  // scrollbar — a escala de cinza inverte entre os temas (gray-300 é #c6c6c6 no claro
+  // e #484848 no escuro), então um único mapeamento serve aos dois: o polegar fica
+  // sempre discreto sobre o fundo, e o hover sempre ganha contraste.
+  --bdl-scrollbar-thumb: var(--bdl-gray-300);
+  --bdl-scrollbar-thumb-hover: var(--bdl-gray-400);
+  --bdl-scrollbar-track: transparent;
+  // outline (Button Group exclusive)
+  --bdl-button-outline-fill: transparent;
+  --bdl-button-outline-text: var(--bdl-content-primary);
+  --bdl-button-outline-outer-border: var(--bdl-border-opaque);
+  // accent (extensão Epogram) — CTA na cor de marca (--bdl-destaque). Overlay escurece no hover.
+  --bdl-button-accent-fill: var(--bdl-destaque);
+  --bdl-button-accent-text: var(--bdl-content-on-color);
+  --bdl-button-accent-hover-overlay: var(--bdl-overlay-hover);
+  --bdl-button-accent-active-overlay: var(--bdl-overlay-pressed);
+  --bdl-button-accent-selected-fill: var(--bdl-destaque);
+  --bdl-button-accent-selected-text: var(--bdl-content-on-color);
+  // Selected (double border) + focus outer
+  --bdl-button-inner-border: var(--bdl-content-inverse-primary);
+  --bdl-button-outer-border: var(--bdl-border-selected);
+  --bdl-button-focus-outer-border: var(--bdl-border-accent);
+  --bdl-button-danger-tertiary-outer-border: var(--bdl-red-700);
+  // Selected fills/texts (o estado selected troca fill+text, além da borda dupla)
+  --bdl-button-primary-selected-fill: var(--bdl-background-inverse-primary);
+  --bdl-button-primary-selected-text: var(--bdl-content-inverse-primary);
+  --bdl-button-secondary-selected-fill: var(--bdl-background-inverse-primary);
+  --bdl-button-secondary-selected-text: var(--bdl-content-inverse-primary);
+  --bdl-button-tertiary-selected-fill: transparent;
+  --bdl-button-tertiary-selected-text: var(--bdl-content-primary);
+  --bdl-button-danger-primary-selected-fill: var(--bdl-background-negative);
+  --bdl-button-danger-primary-selected-text: var(--bdl-content-on-color);
+  --bdl-button-danger-secondary-selected-fill: var(--bdl-background-negative);
+  --bdl-button-danger-secondary-selected-text: var(--bdl-content-on-color);
+  --bdl-button-danger-tertiary-selected-fill: var(--bdl-background-primary);
+  --bdl-button-danger-tertiary-selected-text: var(--bdl-red-700);
+  // Spinner (foreground = accent; background varia por kind)
+  --bdl-button-spinner-fg: var(--bdl-background-accent);
+  --bdl-button-spinner-bg: var(--bdl-background-primary);
+  --bdl-button-spinner-bg-tertiary: var(--bdl-background-tertiary);
+  --bdl-button-disabled-spinner-fg: var(--bdl-content-state-disabled);
+  // Hover/active overlays dos danger (= overlay alpha hover/pressed)
+  --bdl-button-danger-primary-hover-overlay: var(--bdl-overlay-hover);
+  --bdl-button-danger-primary-active-overlay: var(--bdl-overlay-pressed);
+  --bdl-button-danger-secondary-hover-overlay: var(--bdl-overlay-hover);
+  --bdl-button-danger-secondary-active-overlay: var(--bdl-overlay-pressed);
+  --bdl-button-danger-tertiary-hover-overlay: var(--bdl-overlay-hover);
+  --bdl-button-danger-tertiary-active-overlay: var(--bdl-overlay-pressed);
+  // outline (Button Group exclusive) — overlays + selected
+  --bdl-button-outline-hover-overlay: var(--bdl-overlay-hover);
+  --bdl-button-outline-active-overlay: var(--bdl-overlay-pressed);
+  --bdl-button-outline-selected-fill: transparent;
+  --bdl-button-outline-selected-text: var(--bdl-content-primary);
+  // Bordas / disabled-active
+  --bdl-button-transparent-border: transparent;
+  --bdl-button-disabled-active-fill: var(--bdl-background-state-disabled);
+  --bdl-button-disabled-active-text: var(--bdl-content-state-disabled);
+  --bdl-button-tertiary-disabled-active-fill: var(--bdl-background-state-disabled);
+  --bdl-button-tertiary-disabled-active-text: var(--bdl-content-state-disabled);
+}
+
+// ─── FOUNDATION palettes (numeradas) — idênticas em light/dark ───────────────────
+@mixin foundation-palettes {
+  --bdl-primary-50: #f6f6f6;
+  --bdl-primary-100: #eeeeee;
+  --bdl-primary-200: #e2e2e2;
+  --bdl-primary-300: #cbcbcb;
+  --bdl-primary-400: #afafaf;
+  --bdl-primary-500: #6b6b6b;
+  --bdl-primary-600: #545454;
+  --bdl-primary-700: #333333;
+  --bdl-accent-50: #eff3fe;
+  --bdl-accent-100: #d4e2fc;
+  --bdl-accent-200: #a0bff8;
+  --bdl-accent-300: #5b91f5;
+  --bdl-accent-400: #276ef1;
+  --bdl-accent-500: #1e54b7;
+  --bdl-accent-600: #174291;
+  --bdl-accent-700: #102c60;
+  --bdl-negative-50: #ffefed;
+  --bdl-negative-100: #fed7d2;
+  --bdl-negative-200: #f1998e;
+  --bdl-negative-300: #e85c4a;
+  --bdl-negative-400: #e11900;
+  --bdl-negative-500: #ab1300;
+  --bdl-negative-600: #870f00;
+  --bdl-negative-700: #5a0a00;
+  --bdl-warning-50: #fffaf0;
+  --bdl-warning-100: #fff2d9;
+  --bdl-warning-200: #ffe3ac;
+  --bdl-warning-300: #ffcf70;
+  --bdl-warning-400: #ffc043;
+  --bdl-warning-500: #bc8b2c;
+  --bdl-warning-600: #996f00;
+  --bdl-warning-700: #674d1b;
+  --bdl-positive-50: #e6f2ed;
+  --bdl-positive-100: #addec9;
+  --bdl-positive-200: #66d19e;
+  --bdl-positive-300: #06c167;
+  --bdl-positive-400: #048848;
+  --bdl-positive-500: #03703c;
+  --bdl-positive-600: #03582f;
+  --bdl-positive-700: #10462d;
+}
+
+// ─── PRIMITIVES + FOUNDATION anchors + SEMANTIC core — LIGHT ─────────────────────
+@mixin light {
+  // Primitives (light)
+  --bdl-gray-50: #f3f3f3;  --bdl-gray-100: #e8e8e8; --bdl-gray-200: #dddddd; --bdl-gray-300: #c6c6c6;
+  --bdl-gray-400: #a6a6a6; --bdl-gray-500: #868686; --bdl-gray-600: #727272; --bdl-gray-700: #5e5e5e;
+  --bdl-gray-800: #4b4b4b; --bdl-gray-900: #282828;
+  --bdl-blue-50: #eff4fe;  --bdl-blue-300: #a9c9ff; --bdl-blue-600: #276ef1; --bdl-blue-900: #11233f;
+  --bdl-red-50: #fff0ee;   --bdl-red-300: #ffb2ab;  --bdl-red-600: #de1135; --bdl-red-700: #bb032a; --bdl-red-800: #950f22;
+  --bdl-yellow-50: #fdf2dc; --bdl-yellow-200: #ffd688; --bdl-yellow-300: #f6bc2f; --bdl-yellow-600: #9f6402; --bdl-yellow-900: #392300;
+  --bdl-green-50: #eaf6ed; --bdl-green-300: #7fd99a; --bdl-green-600: #0e8345;
+
+  // Foundation anchors (light)
+  --bdl-white: #ffffff;
+  --bdl-black: #000000;
+  --bdl-primary: #000000;
+  --bdl-primary-a: var(--bdl-black);
+  --bdl-primary-b: var(--bdl-white);
+  --bdl-accent: var(--bdl-blue-600);
+  --bdl-negative: var(--bdl-red-600);
+  --bdl-warning: var(--bdl-yellow-300);
+  --bdl-positive: var(--bdl-green-600);
+  --bdl-mono-100: #ffffff; --bdl-mono-200: #f6f6f6; --bdl-mono-300: #eeeeee; --bdl-mono-400: #e2e2e2;
+  --bdl-mono-500: #cbcbcb; --bdl-mono-600: #afafaf; --bdl-mono-700: #6b6b6b; --bdl-mono-800: #545454;
+  --bdl-mono-900: #333333; --bdl-mono-1000: #000000;
+
+  @include foundation-palettes;
+
+  // Semantic core (light) — mapeamento exato do color-semantic-tokens
+  --bdl-background-primary: var(--bdl-primary-b);
+  --bdl-background-secondary: var(--bdl-gray-50);
+  --bdl-background-tertiary: var(--bdl-gray-100);
+  --bdl-background-inverse-primary: var(--bdl-primary-a);
+  --bdl-background-inverse-secondary: var(--bdl-gray-900);
+  --bdl-background-state-disabled: var(--bdl-gray-50);
+  --bdl-background-overlay: hsla(0, 0%, 0%, 0.5);
+  --bdl-background-overlay-art: hsla(0, 0%, 0%, 0);
+  --bdl-background-accent: var(--bdl-accent);
+  --bdl-background-negative: var(--bdl-negative);
+  --bdl-background-warning: var(--bdl-warning);
+  --bdl-background-positive: var(--bdl-positive);
+  --bdl-background-accent-light: var(--bdl-blue-50);
+  --bdl-background-accent-dark: var(--bdl-blue-900);
+  --bdl-background-negative-light: var(--bdl-red-50);
+  --bdl-background-warning-light: var(--bdl-yellow-50);
+  --bdl-background-positive-light: var(--bdl-green-50);
+  --bdl-background-always-dark: var(--bdl-black);
+  --bdl-background-always-light: var(--bdl-white);
+  --bdl-content-primary: var(--bdl-primary-a);
+  --bdl-content-secondary: var(--bdl-gray-800);
+  --bdl-content-tertiary: var(--bdl-gray-700);
+  --bdl-content-inverse-primary: var(--bdl-primary-b);
+  --bdl-content-inverse-secondary: var(--bdl-gray-200);
+  --bdl-content-inverse-tertiary: var(--bdl-gray-400);
+  --bdl-content-state-disabled: var(--bdl-gray-400);
+  --bdl-content-on-color: var(--bdl-white);
+  --bdl-content-on-color-inverse: var(--bdl-black);
+  --bdl-content-accent: var(--bdl-blue-600);
+  --bdl-content-negative: var(--bdl-red-600);
+  --bdl-content-warning: var(--bdl-yellow-600);
+  --bdl-content-positive: var(--bdl-green-600);
+  --bdl-border-opaque: var(--bdl-gray-50);
+  --bdl-border-transparent: hsla(0, 0%, 0%, 0.08);
+  --bdl-border-selected: var(--bdl-primary-a);
+  --bdl-border-inverse-opaque: var(--bdl-gray-800);
+  --bdl-border-inverse-transparent: hsla(0, 0%, 100%, 0.2);
+  --bdl-border-inverse-selected: var(--bdl-primary-b);
+  --bdl-border-state-disabled: var(--bdl-gray-50);
+  --bdl-border-accent: var(--bdl-blue-600);
+  --bdl-border-accent-light: var(--bdl-blue-300);
+  --bdl-border-negative: var(--bdl-red-600);
+  --bdl-border-negative-light: var(--bdl-red-300);
+  --bdl-border-warning: var(--bdl-yellow-600);
+  --bdl-border-warning-light: var(--bdl-yellow-200);
+  --bdl-border-positive: var(--bdl-green-600);
+  --bdl-border-positive-light: var(--bdl-green-300);
+
+  // Overlays de interação (hover/pressed) — light
+  --bdl-overlay-hover: rgba(0, 0, 0, 0.04);
+  --bdl-overlay-pressed: rgba(0, 0, 0, 0.08);
+  --bdl-overlay-inverse-hover: rgba(255, 255, 255, 0.1);
+  --bdl-overlay-inverse-pressed: rgba(255, 255, 255, 0.2);
+  --bdl-overlay-negative-hover: rgba(222, 17, 53, 0.1);
+  --bdl-overlay-negative-pressed: rgba(222, 17, 53, 0.15);
+}
+
+// ─── PRIMITIVES + FOUNDATION anchors + SEMANTIC core — DARK ──────────────────────
+@mixin dark {
+  // Primitives (dark)
+  --bdl-gray-50: #161616;  --bdl-gray-100: #292929; --bdl-gray-200: #383838; --bdl-gray-300: #484848;
+  --bdl-gray-400: #5d5d5d; --bdl-gray-500: #717171; --bdl-gray-600: #8c8c8c; --bdl-gray-700: #ababab;
+  --bdl-gray-800: #c4c4c4; --bdl-gray-900: #dedede;
+  --bdl-blue-50: #061431;  --bdl-blue-300: #2d4775; --bdl-blue-600: #5e8bdb; --bdl-blue-900: #11233f;
+  --bdl-red-50: #2e0608;   --bdl-red-300: #7f1f26;  --bdl-red-600: #de5b5d; --bdl-red-700: #ea9b98;
+  --bdl-yellow-50: #221201; --bdl-yellow-200: #4c3111; --bdl-yellow-300: #624013; --bdl-yellow-600: #ae8523;
+  --bdl-green-50: #081b0e; --bdl-green-300: #2a5237; --bdl-green-600: #5c9d70;
+  // tons dark adicionais usados pelo semantic
+  --bdl-blue-400-dark: #335ba3; --bdl-blue-500-dark: #3f6ec5;
+  --bdl-red-400-dark: #a32c34;  --bdl-red-500-dark: #c33840;
+  --bdl-yellow-400-dark: #7a5616; --bdl-yellow-500-dark: #916c1a;
+  --bdl-green-400-dark: #306c44; --bdl-green-500-dark: #3d8351;
+  --bdl-blue-100-dark: #182946; --bdl-red-100-dark: #4a1216; --bdl-yellow-100-dark: #39240a; --bdl-green-100-dark: #162f1e;
+
+  // Foundation anchors (dark)
+  --bdl-white: #ffffff;
+  --bdl-black: #000000;
+  --bdl-primary: #ffffff;
+  --bdl-primary-a: var(--bdl-gray-900); // gray900Dark
+  --bdl-primary-b: var(--bdl-gray-50); // gray50Dark
+  --bdl-accent: var(--bdl-blue-400-dark);
+  --bdl-negative: var(--bdl-red-400-dark);
+  --bdl-warning: var(--bdl-yellow-400-dark);
+  --bdl-positive: var(--bdl-green-400-dark);
+  --bdl-mono-100: #cbcbcb; --bdl-mono-200: #afafaf; --bdl-mono-300: #6b6b6b; --bdl-mono-400: #545454;
+  --bdl-mono-500: #333333; --bdl-mono-600: #292929; --bdl-mono-700: #1f1f1f; --bdl-mono-800: #141414;
+  --bdl-mono-900: #111111; --bdl-mono-1000: #000000;
+
+  @include foundation-palettes;
+
+  // Semantic core (dark) — mapeamento exato
+  --bdl-background-primary: var(--bdl-black);
+  --bdl-background-secondary: var(--bdl-gray-100);
+  --bdl-background-tertiary: var(--bdl-gray-200);
+  --bdl-background-inverse-primary: var(--bdl-gray-800);
+  --bdl-background-inverse-secondary: var(--bdl-gray-700);
+  --bdl-background-state-disabled: var(--bdl-gray-100);
+  --bdl-background-overlay: hsla(0, 0%, 0%, 0.7);
+  --bdl-background-overlay-art: hsla(0, 0%, 0%, 0.16);
+  --bdl-background-accent: var(--bdl-accent);
+  --bdl-background-negative: var(--bdl-negative);
+  --bdl-background-warning: var(--bdl-warning);
+  --bdl-background-positive: var(--bdl-positive);
+  --bdl-background-accent-light: var(--bdl-blue-100-dark);
+  --bdl-background-accent-dark: var(--bdl-blue-900);
+  --bdl-background-negative-light: var(--bdl-red-100-dark);
+  --bdl-background-warning-light: var(--bdl-yellow-100-dark);
+  --bdl-background-positive-light: var(--bdl-green-100-dark);
+  --bdl-background-always-dark: var(--bdl-gray-100);
+  --bdl-background-always-light: var(--bdl-gray-900);
+  --bdl-content-primary: var(--bdl-primary-a);
+  --bdl-content-secondary: var(--bdl-gray-800);
+  --bdl-content-tertiary: var(--bdl-gray-700);
+  --bdl-content-inverse-primary: var(--bdl-black);
+  --bdl-content-inverse-secondary: var(--bdl-gray-200);
+  --bdl-content-inverse-tertiary: var(--bdl-gray-300);
+  --bdl-content-state-disabled: var(--bdl-gray-400);
+  --bdl-content-on-color: var(--bdl-gray-900);
+  --bdl-content-on-color-inverse: var(--bdl-black);
+  --bdl-content-accent: var(--bdl-blue-600);
+  --bdl-content-negative: var(--bdl-red-600);
+  --bdl-content-warning: var(--bdl-yellow-600);
+  --bdl-content-positive: var(--bdl-green-600);
+  --bdl-border-opaque: var(--bdl-gray-100);
+  --bdl-border-transparent: hsla(0, 0%, 100%, 0.08);
+  --bdl-border-selected: var(--bdl-primary-a);
+  --bdl-border-inverse-opaque: var(--bdl-gray-300);
+  --bdl-border-inverse-transparent: hsla(0, 0%, 0%, 0.2);
+  --bdl-border-inverse-selected: var(--bdl-primary-b);
+  --bdl-border-state-disabled: var(--bdl-gray-100);
+  --bdl-border-accent: var(--bdl-blue-500-dark);
+  --bdl-border-accent-light: var(--bdl-blue-400-dark);
+  --bdl-border-negative: var(--bdl-red-500-dark);
+  --bdl-border-negative-light: var(--bdl-red-400-dark);
+  --bdl-border-warning: var(--bdl-yellow-500-dark);
+  --bdl-border-warning-light: var(--bdl-yellow-400-dark);
+  --bdl-border-positive: var(--bdl-green-500-dark);
+  --bdl-border-positive-light: var(--bdl-green-400-dark);
+
+  // Borda das tabelas (table/table-grid). Em LIGHT o token fica indefinido de propósito,
+  // então o componente usa o fallback rgba(0,0,0,.12) original (light intacto). Aqui no
+  // dark definimos um tom claro para a borda não sumir sobre o fundo escuro.
+  --bdl-table-border: rgba(255, 255, 255, 0.16);
+
+  // Overlays de interação — dark
+  --bdl-overlay-hover: rgba(255, 255, 255, 0.1);
+  --bdl-overlay-pressed: rgba(255, 255, 255, 0.15);
+  --bdl-overlay-negative-hover: rgba(163, 44, 52, 0.4);
+  --bdl-overlay-negative-pressed: rgba(163, 44, 52, 0.6);
+  --bdl-overlay-inverse-hover: rgba(0, 0, 0, 0.04);
+  --bdl-overlay-inverse-pressed: rgba(0, 0, 0, 0.08);
+}
+
+// ─── Aplicação ───────────────────────────────────────────────────────────────
+.bdl-root {
+  @include shared;
+  @include light;
+  @include button-tokens;
+
+  // ─── Marca Epogram "destaque" → aliases para o accent (azul). A indireção via
+  //     var() faz herdarem automaticamente o valor light/dark do token semântico
+  //     referenciado (em dark, --bdl-accent é redefinido neste mesmo .bdl-root e
+  //     vence a cascata, então o destaque acompanha). Não há vermelho de marca.
+  --bdl-destaque: var(--bdl-accent);
+  --bdl-destaque-hover: var(--bdl-accent-600);
+  --bdl-destaque-active: var(--bdl-accent-700);
+  --bdl-destaque-light: var(--bdl-accent-300);
+  --bdl-destaque-text: var(--bdl-content-on-color);
+  --bdl-destaque-border: var(--bdl-border-accent);
+  --bdl-destaque-bg-subtle: var(--bdl-background-accent-light);
+  --bdl-destaque-bg-drag: var(--bdl-background-accent-light);
+  --bdl-destaque-bg-selected: var(--bdl-background-accent-light);
+
+  color: var(--bdl-content-primary);
+  background-color: var(--bdl-background-primary);
+  font: var(--bdl-font-ParagraphMedium);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Dark aplica quando explícito (data-bdl-theme='dark') OU quando o app está em dark
+// (ThemeService adiciona `.dark` no <html>). O segundo seletor garante o tema nos
+// overlays do CDK (popover/select/datepicker), que recebem `.bdl-root` mas ficam
+// fora do wrapper do shell. Um `.bdl-root` que força `data-bdl-theme='light'`
+// (ex.: auth-layout) permanece claro.
+.bdl-root[data-bdl-theme='dark'],
+html.dark .bdl-root:not([data-bdl-theme='light']) {
+  @include dark;
+}
+
+// ─── A primeira pintura ──────────────────────────────────────────────────────
+// Os tokens vivem em `.bdl-root`, que só existe depois de o Angular montar o shell.
+// Até lá quem pinta a página é o <html> — e o script inline do index.html já lhe deu a
+// classe do tema. Sem estas duas regras, quem escolheu o escuro veria um flash claro.
+// São os dois primitivos da raiz (`--bdl-white` / `--bdl-black`) escritos onde os
+// tokens ainda não chegam; nenhuma tela de componente usa hex.
+html.light {
+  color-scheme: light;
+  background-color: #ffffff;
+}
+
+html.dark {
+  color-scheme: dark;
+  background-color: #000000;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bdl-root * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

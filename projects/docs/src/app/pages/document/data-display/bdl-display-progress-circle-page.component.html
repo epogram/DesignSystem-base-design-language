@@ -1,0 +1,389 @@
+<article class="bdt-page pcr">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Progress circle</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      A progress circle is a rotating circle or pill that indicates the status or state of
+      completion of a process that's part of a user flow, such as verifying personal information or
+      matching a rider with a driver. The circles can indicate either an open-ended or a precise
+      time duration, and they inform users that a process is underway or, in some cases, give them a
+      visual indication of how long the process will take.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="pcr-hero"
+    aria-hidden="true">
+    <div class="pcr-hero__art"></div>
+    <div class="pcr-card pcr-hero__card pcr-card--center">
+      <div class="pcr-cars">
+        <span class="pcr-car pcr-car--white"></span><span class="pcr-car pcr-car--black"></span>
+      </div>
+      <p class="pcr-h pcr-center">Confirming your reservation...</p>
+      <span class="pcr-spin"></span>
+    </div>
+    <div class="pcr-hero__art"></div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Spinner, loading, loader, activity, progress ring, progress, indicator, circular progress,
+    countdown timer
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="pcr-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+
+    <h3 class="bdt-subsection__title">Circle</h3>
+    <p class="bdt-section__desc">
+      At a minimum, a progress circle component contains a circle track and a progress indicator. An
+      optional label can accompany the circle below.
+    </p>
+    <div
+      class="pcr-stage pcr-stage--tall"
+      aria-hidden="true">
+      <div class="pcr-anatomy">
+        <span class="pcr-pin pcr-pin--track">Circle track<br /><span>(Required)</span></span>
+        <span class="pcr-pin pcr-pin--ind">Progress indicator<br /><span>(Required)</span></span>
+        <span
+          class="pcr-ring pcr-ring--lg"
+          style="--p: 25%"></span>
+        <p class="pcr-anatomy__cap">Uploading...</p>
+        <span class="pcr-pin pcr-pin--label">Label<br /><span>(Optional)</span></span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Pill</h3>
+    <p class="bdt-section__desc">
+      Similarly, a progress pill component contains a pill-shaped track and a progress indicator. An
+      optional label can be placed inside the pill.
+    </p>
+    <div
+      class="pcr-stage pcr-stage--tall"
+      aria-hidden="true">
+      <div class="pcr-anatomy pcr-anatomy--pill">
+        <span class="pcr-pin pcr-pin--track">Pill track<br /><span>(Required)</span></span>
+        <span class="pcr-pin pcr-pin--ind-pill"
+          >Progress indicator<br /><span>(Required)</span></span
+        >
+        <span class="pcr-pill pcr-pill--full"><span class="pcr-pill__label">100%</span></span>
+        <span class="pcr-pin pcr-pin--label">Label<br /><span>(Recommended)</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use progress circles to show progress in terms of activity or time remaining.
+    </p>
+    <p class="bdt-section__desc">
+      Progress circles can indicate the status of activities like loading content, payment
+      processing, or time remaining to accept an upsell offer.
+    </p>
+    <p class="bdt-section__desc">
+      There are 2 types of progress circles – <strong>indeterminate</strong>, used for open-ended
+      progress, and <strong>determinate</strong>, used for measurable progress.
+    </p>
+    <p class="bdt-section__desc">
+      The <strong>progress pill</strong> component only comes in the
+      <strong>determinate</strong> form.
+    </p>
+    <p class="bdt-section__desc">
+      Depending on the use case, one type of progress may be more appropriate than others.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Progress circle types">
+      <thead>
+        <tr>
+          <th>Progress type</th>
+          <th>Wait time</th>
+          <th>Duration</th>
+          <th>Behavior</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Indeterminate circle</td>
+          <td>Unknown</td>
+          <td>Short</td>
+          <td>Spins continuously</td>
+        </tr>
+        <tr>
+          <td>Determinate circle</td>
+          <td>Known</td>
+          <td>Long</td>
+          <td>Fills the circle from start to end</td>
+        </tr>
+        <tr>
+          <td>Determinate pill</td>
+          <td>Known</td>
+          <td>Long</td>
+          <td>Fills the pill from start to end</td>
+        </tr>
+      </tbody>
+    </table>
+    <h3 class="bdt-subsection__title">Common surfaces</h3>
+    <ul class="bdt-list">
+      <li>Inside of buttons and inputs</li>
+      <li>Sheets</li>
+      <li>Tables</li>
+      <li>Entire screens</li>
+    </ul>
+  </section>
+
+  <!-- Indeterminate -->
+  <section
+    class="bdt-section"
+    aria-labelledby="indeterminate-heading">
+    <h2
+      id="indeterminate-heading"
+      class="bdt-section__title">
+      Indeterminate progress circle
+    </h2>
+    <p class="bdt-section__desc"><em>(Open-ended progress)</em></p>
+    <p class="bdt-section__desc">
+      Use an indeterminate progress circle for a single-step process when the duration is short and
+      the time it takes to complete is unknown. Indeterminate progress components spin to indicate
+      activity but don't visualize time remaining.
+    </p>
+  </section>
+
+  <!-- Determinate circle -->
+  <section
+    class="bdt-section"
+    aria-labelledby="det-circle-heading">
+    <h2
+      id="det-circle-heading"
+      class="bdt-section__title">
+      Determinate progress circle
+    </h2>
+    <p class="bdt-section__desc"><em>(Measurable progress)</em></p>
+    <p class="bdt-section__desc">
+      Use a determinate progress circle for a single-step process when the duration is longer and
+      wait times are known. They indicate an activity with a clear start and end and give the user
+      an indication of how far along the process is. They are better suited when the user needs to
+      know the status of an action, such as the time remaining to download a file or install an
+      update. Provide an estimate of the total time of the task if the wait time is very high.
+    </p>
+  </section>
+
+  <!-- Determinate pill -->
+  <section
+    class="bdt-section"
+    aria-labelledby="det-pill-heading">
+    <h2
+      id="det-pill-heading"
+      class="bdt-section__title">
+      Determinate progress pill
+    </h2>
+    <p class="bdt-section__desc"><em>(Measurable progress)</em></p>
+    <p class="bdt-section__desc">
+      A progress pill is an alternative to the determinate progress circle. Use these for a
+      single-step process when the wait time is known, and the label is better suited in the middle.
+      This version allows progress and a label to be shown more compactly. A common use case is a
+      countdown timer, where the time remaining label lends itself to a pill shape.
+    </p>
+    <div class="pcr-dodont">
+      <div class="pcr-dodont__item">
+        <div class="pcr-stage pcr-stage--do">
+          <span class="pcr-pill pcr-pill--p60"><span class="pcr-pill__label">60sec</span></span>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">Clear and measurable progress.</p>
+      </div>
+      <div class="pcr-dodont__item">
+        <div class="pcr-stage pcr-stage--dont">
+          <span class="pcr-pill pcr-pill--loading"
+            ><span class="pcr-spin pcr-spin--sm"></span
+            ><span class="pcr-pill__label">Loading</span></span
+          >
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">Do not use this spinner for indeterminate progress.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use cases -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usecases-heading">
+    <h2
+      id="usecases-heading"
+      class="bdt-section__title">
+      Use cases
+    </h2>
+
+    <div
+      class="pcr-twocol"
+      aria-hidden="true">
+      <div class="pcr-stage pcr-stage--plain">
+        <div class="pcr-card pcr-card--dialog">
+          <div class="pcr-row">
+            <strong class="pcr-grow">Heading</strong
+            ><span class="pcr-ic"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            >
+          </div>
+          <p class="pcr-muted">
+            Select monthly invoices for this campaign below. Invoices will become available at the
+            end of each month.
+          </p>
+          <div class="pcr-li">
+            <span class="pcr-check">&#10003;</span
+            ><span class="pcr-grow"><strong>April 2023</strong></span
+            ><span class="pcr-muted">$1,8266.72</span>
+          </div>
+          <div class="pcr-li">
+            <span class="pcr-check">&#10003;</span
+            ><span class="pcr-grow"><strong>May 2023</strong></span
+            ><span class="pcr-muted">$1,8266.72</span>
+          </div>
+          <div class="pcr-li">
+            <span class="pcr-check">&#10003;</span
+            ><span class="pcr-grow"><strong>June 2023</strong></span
+            ><span class="pcr-muted">$1,8266.72</span>
+          </div>
+          <div class="pcr-row pcr-row--end">
+            <span class="pcr-btn pcr-btn--ghost">Cancel</span
+            ><span class="pcr-btn pcr-btn--dark"><span class="pcr-spin pcr-spin--inv"></span></span>
+          </div>
+        </div>
+      </div>
+      <div class="pcr-copy">
+        <strong>Tasks</strong>
+        <p class="pcr-muted">
+          Progress circles can show the progress of a task, inside a
+          <a
+            class="pcr-link"
+            href="#"
+            >button</a
+          >
+          or
+          <a
+            class="pcr-link"
+            href="#"
+            >empty state component</a
+          >, for example.
+        </p>
+      </div>
+    </div>
+
+    <div
+      class="pcr-twocol"
+      aria-hidden="true">
+      <figure class="pcr-ex">
+        <div class="pcr-transition pcr-transition--bare">
+          <div class="pcr-phone pcr-phone--sm">
+            <div class="pcr-phone__body pcr-center">
+              <div class="pcr-row">
+                <span class="pcr-grow"></span
+                ><span class="pcr-ic"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >close</span
+                  ></span
+                >
+              </div>
+              <p class="pcr-card__label">Size</p>
+              <div class="pcr-row">
+                <span class="pcr-btn pcr-btn--ghost pcr-grow">1 can</span
+                ><span class="pcr-btn pcr-btn--ghost pcr-grow">6 pack</span>
+              </div>
+              <p class="pcr-card__label">Available at 5</p>
+              <div class="pcr-li pcr-li--line">
+                <span class="pcr-thumb"></span><span class="pcr-grow"><strong>Revl</strong></span
+                ><span class="pcr-muted">$12.49</span>
+              </div>
+              <div class="pcr-li pcr-li--line">
+                <span class="pcr-thumb"></span
+                ><span class="pcr-grow"><strong>Whole Foods</strong></span
+                ><span class="pcr-muted">$13.49</span>
+              </div>
+              <span class="pcr-spin pcr-spin--overlay"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="pcr-ex__cap">Grocery</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="pcr-related">
+      <a
+        class="pcr-related__item"
+        routerLink="/bdl/document/data-display/empty-state"
+        >Empty state</a
+      >
+      <a
+        class="pcr-related__item"
+        routerLink="/bdl/document/data-display/placeholder"
+        >Placeholder</a
+      >
+      <a
+        class="pcr-related__item"
+        routerLink="/bdl/document/data-display/progress-bar"
+        >Progress bar</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/progress-bar"
+      >&#8592; Progress bar</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/progress-steps"
+      >Progress steps &#8594;</a
+    >
+  </nav>
+</article>

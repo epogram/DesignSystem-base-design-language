@@ -1,0 +1,177 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Styles</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Elevation</h1>
+    </div>
+    <p class="bdt-lead">
+      Elevation provides cues about the surface depth and stacking order of elements in an
+      experience.
+    </p>
+  </header>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Shadows, shadow tokens, surface tokens, depth, z-index</p>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use elevation to show how a component relates to other surfaces. Elevation appears as a
+      shadow.
+    </p>
+
+    <p class="bdt-section__desc">Common use cases include:</p>
+    <ul class="bdt-list">
+      <li>Elements placed on top of a map</li>
+      <li>A sheet overlaying a map</li>
+      <li>A dialog overlaying a screen</li>
+      <li>A snackbar overlapping content</li>
+      <li>A button dock with content scrolling behind it</li>
+    </ul>
+
+    <p class="bdt-section__desc">Use shadows to:</p>
+    <ul class="bdt-list">
+      <li>Indicate that a component is interactive</li>
+      <li>Show when a component is being dragged or lifted</li>
+    </ul>
+
+    <p class="bdt-section__desc">
+      Only use shadows when a component is elevated above the main surface. Don't use shadows to
+      define boundaries. Use color or borders instead.
+    </p>
+
+    <div class="bdt-dodont">
+      <div class="bdt-dodont__item">
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do
+        </span>
+        <p class="bdt-dodont__caption">Use a border or background color to create separation.</p>
+      </div>
+      <div class="bdt-dodont__item">
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't
+        </span>
+        <p class="bdt-dodont__caption">
+          Avoid adding a shadow to a banner or card to separate it from nearby content.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shadow types -->
+  <section
+    class="bdt-section"
+    aria-labelledby="shadow-types-heading">
+    <h2
+      id="shadow-types-heading"
+      class="bdt-section__title">
+      Shadow types
+    </h2>
+    <div class="bdt-callout">Shadows are supported in light mode only.</div>
+
+    <p class="bdt-section__desc">Shallow shadows apply to most use cases:</p>
+
+    <h3 class="bdt-subsection__title">Shallow above</h3>
+    <ul class="bdt-list">
+      <li>Sheet header</li>
+      <li>Full-screen modal</li>
+      <li>Overflow button dock</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Shallow below</h3>
+    <ul class="bdt-list">
+      <li>Dialog</li>
+      <li>Menu</li>
+      <li>Popover</li>
+      <li>Calendar (date picker)</li>
+    </ul>
+
+    <div
+      class="el-swatches"
+      aria-hidden="true">
+      <figure class="el-swatch">
+        <span class="el-swatch__box el-swatch__box--shallow-above"></span>
+        <figcaption class="el-swatch__name">Shallow above</figcaption>
+        <dl class="el-swatch__specs">
+          <dt>Fill</dt>
+          <dd>rgba(255, 255, 255, 1.0)</dd>
+          <dt>Shadow</dt>
+          <dd>0.0px -4.0px 16.0px 0px rgba(0, 0, 0, 0.12)</dd>
+        </dl>
+      </figure>
+      <figure class="el-swatch">
+        <span class="el-swatch__box el-swatch__box--shallow-below"></span>
+        <figcaption class="el-swatch__name">Shallow below</figcaption>
+        <dl class="el-swatch__specs">
+          <dt>Fill</dt>
+          <dd>rgba(255, 255, 255, 1.0)</dd>
+          <dt>Shadow</dt>
+          <dd>0.0px 4.0px 16.0px 0px rgba(0, 0, 0, 0.12)</dd>
+        </dl>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Deep below</h3>
+    <p class="bdt-section__desc">
+      Use deep shadows for components that need stronger visual hierarchy, such as tooltips and
+      snackbars.
+    </p>
+
+    <div
+      class="el-swatches"
+      aria-hidden="true">
+      <figure class="el-swatch">
+        <span class="el-swatch__box el-swatch__box--deep-above"></span>
+        <figcaption class="el-swatch__name">Deep above</figcaption>
+        <dl class="el-swatch__specs">
+          <dt>Fill</dt>
+          <dd>rgba(255, 255, 255, 1.0)</dd>
+          <dt>Shadow</dt>
+          <dd>0.0px -16.0px 48.0px 0px rgba(0, 0, 0, 0.22)</dd>
+        </dl>
+      </figure>
+      <figure class="el-swatch">
+        <span class="el-swatch__box el-swatch__box--deep-below"></span>
+        <figcaption class="el-swatch__name">Deep below</figcaption>
+        <dl class="el-swatch__specs">
+          <dt>Fill</dt>
+          <dd>rgba(255, 255, 255, 1.0)</dd>
+          <dt>Shadow</dt>
+          <dd>0.0px 16.0px 48.0px 0px rgba(0, 0, 0, 0.22)</dd>
+        </dl>
+      </figure>
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/styles/corner-radius-token-mapping"
+      >&#8592; Token mapping</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/expression/illicons"
+      >Illicons &#8594;</a
+    >
+  </nav>
+</article>

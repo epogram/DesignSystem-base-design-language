@@ -1,0 +1,60 @@
+/* Self-contained copies of bdl-input* rules (BdlInput is never rendered in payment-card template). */
+.bdl-input {
+  display: block;
+}
+
+.bdl-input__root {
+  box-sizing: border-box;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  width: 100%;
+  border: 2px solid var(--bdl-border-opaque);
+  border-radius: var(--bdl-input-border-radius);
+  background-color: var(--bdl-background-secondary);
+  transition: border var(--bdl-timing-200) var(--bdl-ease-out);
+}
+.bdl-input--mini .bdl-input__root { border-radius: var(--bdl-input-border-radius-mini); font: var(--bdl-font-ParagraphXSmall); }
+.bdl-input--compact .bdl-input__root { font: var(--bdl-font-ParagraphSmall); }
+.bdl-input--default .bdl-input__root { font: var(--bdl-font-ParagraphMedium); }
+.bdl-input--large .bdl-input__root { font: var(--bdl-font-ParagraphLarge); }
+.bdl-input--error .bdl-input__root { border-color: var(--bdl-border-negative); background-color: var(--bdl-background-primary); }
+.bdl-input--disabled .bdl-input__root { border-color: var(--bdl-background-state-disabled); background-color: var(--bdl-background-state-disabled); }
+.bdl-input:not(.bdl-input--disabled) .bdl-input__root:focus-within { border-color: var(--bdl-border-selected); background-color: var(--bdl-background-primary); }
+
+.bdl-input__container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.bdl-input__field {
+  box-sizing: border-box;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  font: inherit;
+  color: var(--bdl-content-primary);
+  caret-color: var(--bdl-content-primary);
+  cursor: text;
+}
+.bdl-input__field::placeholder { color: var(--bdl-content-tertiary); }
+.bdl-input--mini .bdl-input__field { padding: var(--bdl-sizing-scale100) var(--bdl-sizing-scale550); }
+.bdl-input--compact .bdl-input__field { padding: var(--bdl-sizing-scale200) var(--bdl-sizing-scale550); }
+.bdl-input--default .bdl-input__field { padding: var(--bdl-sizing-scale400) var(--bdl-sizing-scale550); }
+.bdl-input--large .bdl-input__field { padding: var(--bdl-sizing-scale550) var(--bdl-sizing-scale550); }
+.bdl-input--disabled .bdl-input__field { color: var(--bdl-content-state-disabled); cursor: not-allowed; }
+
+/* Card icon wrapper */
+.bdl-pc__icon-wrapper {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  flex-shrink: 0;
+
+  svg { display: block; }
+}

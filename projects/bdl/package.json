@@ -1,0 +1,65 @@
+{
+  "name": "@epogram/bdl",
+  "version": "0.1.1",
+  "description": "Base Design Language — design system da Epogram para Angular: 89 componentes standalone, design tokens, tema claro/escuro e i18n pt/en/es.",
+  "keywords": [
+    "angular",
+    "design-system",
+    "components",
+    "ui",
+    "design-tokens",
+    "signals",
+    "standalone",
+    "dark-mode",
+    "i18n",
+    "base-web",
+    "epogram"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/epogram/DesignSystem-base-design-language#readme",
+  "bugs": {
+    "url": "https://github.com/epogram/DesignSystem-base-design-language/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/epogram/DesignSystem-base-design-language.git",
+    "directory": "projects/bdl"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@angular/cdk": "^21.2.0",
+    "@angular/common": "^21.2.0",
+    "@angular/core": "^21.2.0",
+    "@angular/forms": "^21.2.0",
+    "@angular/router": "^21.2.0",
+    "@maskito/angular": "^5.3.1",
+    "@maskito/core": "^5.3.1",
+    "@maskito/kit": "^5.3.1",
+    "@maskito/phone": "^5.3.1",
+    "@ngx-translate/core": "^17.0.0",
+    "libphonenumber-js": "^1.13.7",
+    "lottie-web": "^5.13.0",
+    "rxjs": "~7.8.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "exports": {
+    "./styles/bdl-tokens": {
+      "sass": "./styles/bdl-tokens.scss"
+    },
+    "./styles/bdl-tones": {
+      "sass": "./styles/bdl-tones.scss"
+    },
+    "./styles/breakpoints": {
+      "sass": "./styles/_breakpoints.scss"
+    },
+    "./i18n/*.json": {
+      "default": "./i18n/*.json"
+    }
+  },
+  "sideEffects": false
+}

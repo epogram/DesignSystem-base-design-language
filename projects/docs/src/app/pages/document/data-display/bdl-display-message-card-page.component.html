@@ -1,0 +1,1166 @@
+<article class="bdt-page msg">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data display</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Message card</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      A message card is a card component optimized for message campaign content.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="msg-hero"
+    aria-hidden="true">
+    <div class="msg-hero__art"></div>
+    <div class="msg-phonecard">
+      <div class="msg-row">
+        <span class="msg-dot-sq"></span
+        ><span class="msg-grow"
+          ><strong>Los Angeles, CA</strong><br /><span class="msg-muted"
+            >Oct 8, 4:30 PST</span
+          ></span
+        >
+      </div>
+      <span class="msg-section-div"></span>
+      <div class="msg-card msg-card--teal">
+        <div class="msg-card__body">
+          <p class="msg-card__h">A faster way to get paid</p>
+          <p class="msg-card__p">
+            The Uber Freight debit card pays you 2 hours after POD approval.
+          </p>
+          <span class="msg-btn">Learn more &#8594;</span>
+        </div>
+        <div class="msg-asset msg-asset--card"></div>
+      </div>
+      <div class="msg-row">
+        <strong>$1,775</strong
+        ><span class="msg-grow msg-right"
+          ><span class="msg-muted">Van Reefer · 48.0t lbs<br />(88 mi total)</span></span
+        >
+      </div>
+    </div>
+    <div class="msg-hero__art"></div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Banner ad, campaign card, special content</p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack
+    <a
+      class="msg-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      A message card contains a heading, paragraph, CTA, an artwork asset, and a dismiss button*.
+      All parts of the message card can be configured on and off to suit the needs of the message.
+    </p>
+    <p class="bdt-section__desc">
+      The artwork in message cards can be placed on top or trailing to the side. Both photos and
+      illustrations can be used.
+    </p>
+
+    <div
+      class="msg-stage"
+      aria-hidden="true">
+      <div class="msg-anatomy">
+        <div class="msg-card msg-card--top">
+          <div class="msg-asset msg-asset--top msg-asset--avo">
+            <span class="msg-dismiss">&#10005;</span
+            ><span class="msg-pin msg-pin--dismiss">Dismiss button<br />(Optional)</span
+            ><span class="msg-pin msg-pin--asset">Asset</span>
+          </div>
+          <div class="msg-card__body">
+            <p class="msg-card__h msg-outline">
+              Heading <span class="msg-pin msg-pin--head">Heading</span>
+            </p>
+            <p class="msg-card__p msg-outline">
+              Consilio difficultates superare potest esse, immo
+              <span class="msg-pin msg-pin--para">Paragraph</span>
+            </p>
+            <span class="msg-btn msg-outline"
+              >Label <span class="msg-pin msg-pin--cta">CTA</span></span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="msg-stage"
+      aria-hidden="true">
+      <div class="msg-anatomy">
+        <div class="msg-card msg-card--trail">
+          <div class="msg-card__body">
+            <p class="msg-card__h msg-outline">
+              Heading <span class="msg-pin msg-pin--head">Heading</span>
+            </p>
+            <p class="msg-card__p msg-outline">
+              Consilio difficultates superare potest esse, immo
+              <span class="msg-pin msg-pin--para">Paragraph</span>
+            </p>
+            <span class="msg-btn msg-outline"
+              >Label <span class="msg-pin msg-pin--cta">CTA</span></span
+            >
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--avo">
+            <span class="msg-dismiss">&#10005;</span
+            ><span class="msg-pin msg-pin--dismiss2">Dismiss button<br />(Optional)</span
+            ><span class="msg-pin msg-pin--asset2">Asset</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use a message card as a snapshot-like preview of a message intended to encourage users to
+      click or tap to view more details.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Use for versus don't use for">
+      <thead>
+        <tr>
+          <th>Use for</th>
+          <th>Don't use for</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <ul class="msg-tlist">
+              <li>Engagement messaging</li>
+              <li>Brand campaigns</li>
+              <li>Safety campaigns ("Ride in safety")</li>
+              <li>Partnerships ("Clorox clean")</li>
+              <li>Upselling a new feature ("Introducing Uber Grocery")</li>
+              <li>Loyalty ("You reached platinum status")</li>
+              <li>Promotions, offers, and discounts ("Save 20% on UberEats")</li>
+            </ul>
+          </td>
+          <td>
+            <ul class="msg-tlist">
+              <li>
+                Global system messaging ("No connection"). Use a
+                <a
+                  class="msg-link"
+                  href="#"
+                  >System banner</a
+                >
+                instead
+              </li>
+              <li>
+                Ephemeral feedback messaging – a message used to follow up an action ("Copied to the
+                clipboard" or "Your address was saved"). Use a
+                <a
+                  class="msg-link"
+                  href="#"
+                  >Snackbar</a
+                >
+                instead
+              </li>
+            </ul>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="bdt-section__desc">
+      Message cards can be used for other use cases; however, be mindful that this component does
+      carry the risk of "banner blindness" given its campaign and advertising aesthetic. For more
+      utility-type messages, a contextual
+      <a
+        class="msg-link"
+        href="#"
+        >Banner</a
+      >
+      component might be better suited.
+    </p>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      In most cases, tapping a card will navigate to a destination. Tapping the dismiss button on a
+      card will remove it from view.
+    </p>
+    <h3 class="bdt-subsection__title">Touch target</h3>
+    <p class="bdt-section__desc">The entire surface of the card is a tap target.</p>
+    <div
+      class="msg-stage"
+      aria-hidden="true">
+      <div class="msg-card msg-card--trail msg-card--tap msg-card--sm">
+        <div class="msg-card__body">
+          <p class="msg-card__h">Heading</p>
+          <span class="msg-btn msg-btn--gray">Label</span>
+        </div>
+        <div class="msg-asset msg-asset--trail msg-asset--avo"></div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <div class="msg-states">
+      <div class="msg-states__row">
+        <div class="msg-states__demo">
+          <div class="msg-card msg-card--trail msg-card--sm msg-card--skel">
+            <div class="msg-card__body">
+              <span class="msg-skel msg-skel--40"></span><span class="msg-skel"></span>
+            </div>
+            <div class="msg-asset msg-asset--trail msg-asset--skel"></div>
+          </div>
+        </div>
+        <div class="msg-states__copy">
+          <strong>Preloading</strong>
+          <p>
+            Loading states happen before content can be loaded in. Message cards leverage loading
+            shimmers as placeholders until content is ready. (Not supported on Android)
+          </p>
+        </div>
+      </div>
+      <div class="msg-states__row">
+        <div class="msg-states__demo">
+          <div class="msg-card msg-card--trail msg-card--sm">
+            <div class="msg-card__body">
+              <p class="msg-card__h">Heading</p>
+              <span class="msg-btn msg-btn--gray">Label</span>
+            </div>
+            <div class="msg-asset msg-asset--trail msg-asset--avo"></div>
+          </div>
+        </div>
+        <div class="msg-states__copy">
+          <strong>Enabled</strong>
+          <p>The state before a user interacts with the card.</p>
+        </div>
+      </div>
+      <div class="msg-states__row">
+        <div class="msg-states__demo">
+          <div class="msg-card msg-card--trail msg-card--sm msg-st--hover">
+            <div class="msg-card__body">
+              <p class="msg-card__h">Heading</p>
+              <span class="msg-btn msg-btn--gray">Label</span>
+            </div>
+            <div class="msg-asset msg-asset--trail msg-asset--avo"></div>
+          </div>
+          <p class="msg-cap">Light cards · 4% black overlay</p>
+          <div class="msg-card msg-card--trail msg-card--sm msg-card--navy msg-st--hover-d">
+            <div class="msg-card__body">
+              <p class="msg-card__h">Heading</p>
+              <span class="msg-btn msg-btn--white">Label</span>
+            </div>
+            <div class="msg-asset msg-asset--trail msg-asset--plane"></div>
+          </div>
+          <p class="msg-cap">Dark cards · 10% white overlay</p>
+        </div>
+        <div class="msg-states__copy">
+          <strong>Hover</strong>
+          <p>
+            The state that appears when the user pauses over the card using a cursor. (Web only)
+          </p>
+        </div>
+      </div>
+      <div class="msg-states__row">
+        <div class="msg-states__demo">
+          <div class="msg-card msg-card--trail msg-card--sm msg-st--focus">
+            <div class="msg-card__body">
+              <p class="msg-card__h">Heading</p>
+              <span class="msg-btn msg-btn--gray">Label</span>
+            </div>
+            <div class="msg-asset msg-asset--trail msg-asset--avo"></div>
+          </div>
+        </div>
+        <div class="msg-states__copy">
+          <strong>Focus</strong>
+          <p>
+            Focus states for cards show when a user highlights them using a keyboard or voice. 3px
+            <code class="msg-code">borderAccent</code>
+          </p>
+        </div>
+      </div>
+      <div class="msg-states__row">
+        <div class="msg-states__demo">
+          <div class="msg-card msg-card--trail msg-card--sm msg-st--pressed">
+            <div class="msg-card__body">
+              <p class="msg-card__h">Heading</p>
+              <span class="msg-btn msg-btn--gray">Label</span><span class="msg-ripple"></span>
+            </div>
+            <div class="msg-asset msg-asset--trail msg-asset--avo"></div>
+          </div>
+          <p class="msg-cap">Dark cards · 8% black overlay</p>
+          <div class="msg-card msg-card--trail msg-card--sm msg-card--navy msg-st--pressed-d">
+            <div class="msg-card__body">
+              <p class="msg-card__h">Heading</p>
+              <span class="msg-btn msg-btn--white">Label</span
+              ><span class="msg-ripple msg-ripple--d"></span>
+            </div>
+            <div class="msg-asset msg-asset--trail msg-asset--plane"></div>
+          </div>
+          <p class="msg-cap">Dark cards · 20% white overlay</p>
+        </div>
+        <div class="msg-states__copy">
+          <strong>Pressed</strong>
+          <p>
+            Pressed states indicate a user-initiated tap. The pressed feedback layers on top of the
+            card start from where the user tapped. 8% black on cards with light background colors
+            and 20% white on cards with dark background colors.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Artwork -->
+  <section
+    class="bdt-section"
+    aria-labelledby="artwork-heading">
+    <h2
+      id="artwork-heading"
+      class="bdt-section__title">
+      Artwork
+    </h2>
+    <p class="bdt-section__desc">
+      Artwork assets support vectors or photos. They come with a default size and behavior but can
+      be customized.
+    </p>
+    <p class="bdt-section__desc">
+      Below are examples of how the supported image behaviors would work when an asset that is 230 X
+      230 is placed inside the card with trailing artwork.
+    </p>
+
+    <div class="msg-behaviors">
+      <div class="msg-behavior">
+        <div class="msg-fitbox"><span class="msg-fit msg-fit--center"></span></div>
+        <div>
+          <strong>Center</strong>
+          <p class="bdt-section__desc">
+            The image is centered in the view, but the length and width of the image are not
+            stretched.<br /><span class="msg-muted"
+              >iOS &amp; Android: <code class="msg-code">center</code> · Web:
+              <code class="msg-code">object-fit: none</code></span
+            >
+          </p>
+        </div>
+      </div>
+      <div class="msg-behavior">
+        <div class="msg-fitbox"><span class="msg-fit msg-fit--fill"></span></div>
+        <div>
+          <strong>Scale to fill</strong>
+          <p class="bdt-section__desc">
+            The asset height and width are stretched to match the size of the container while
+            ignoring the original aspect ratio. This will result in the asset being skewed if the
+            asset is not the exact same size as the container.<br /><span class="msg-muted"
+              >iOS <code class="msg-code">scaleToFill</code> · Android
+              <code class="msg-code">fitXY</code> · Web
+              <code class="msg-code">object-fit: fill</code></span
+            >
+          </p>
+        </div>
+      </div>
+      <div class="msg-behavior">
+        <div class="msg-fitbox"><span class="msg-fit msg-fit--cover"></span></div>
+        <div>
+          <strong>Aspect fill</strong>
+          <p class="bdt-section__desc">
+            The image's shortest side (either height or width) is stretched to fill the container.
+            The proportions of the image are not distorted from their original aspect ratio. Some
+            portion of the asset may be clipped.<br /><span class="msg-muted"
+              >iOS <code class="msg-code">scaleAspectFill</code> + custom code · Android
+              <code class="msg-code">centerCrop</code> + adjustViewBounds · Web
+              <code class="msg-code">object-fit: cover</code></span
+            >
+          </p>
+        </div>
+      </div>
+      <div class="msg-behavior">
+        <div class="msg-fitbox"><span class="msg-fit msg-fit--contain"></span></div>
+        <div>
+          <strong>Aspect fit</strong>
+          <p class="bdt-section__desc">
+            The asset's longest side (either height or width) is stretched to fill the artwork
+            container. The original aspect ratio is maintained. This may result in extra space
+            around the asset.<br /><span class="msg-muted"
+              >iOS <code class="msg-code">scaleAspectFit</code> · Android
+              <code class="msg-code">fitCenter</code> · Web
+              <code class="msg-code">object-fit: contain</code></span
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Artwork width</h3>
+    <p class="bdt-section__desc">
+      For cards with trailing artwork, the artwork container width is fixed to a default size of 112
+      but can be customized to a different size. The default image behavior is aspect fill. The
+      height of the artwork will depend on the amount of content placed inside the card.
+    </p>
+
+    <h3 class="bdt-subsection__title">Artwork top</h3>
+    <p class="bdt-section__desc">
+      The default width of the top artwork is variable depending on the viewport. It equals the
+      width of the device minus inset on either side. The default behavior is aspect fill. The
+      height is fixed to a default size of 132 but can be customized to a different size.
+    </p>
+
+    <h3 class="bdt-subsection__title">Aspect Fill + custom positioning</h3>
+    <div class="bdt-callout bdt-callout--warning">
+      <strong>(Not yet supported)</strong> – Some custom positioning is available on iOS, but the
+      positioning won't adjust automatically to the artwork size. This feature is not yet supported
+      on Android.
+    </div>
+    <p class="bdt-section__desc">
+      If the card height is tall, the asset will likely fill the height of the artwork container but
+      clip on the sides. In this case, you can also set the image to left, center, or right.
+    </p>
+    <div
+      class="msg-trio"
+      aria-hidden="true">
+      <figure class="msg-opt">
+        <div class="msg-card msg-card--trail msg-card--sm">
+          <div class="msg-card__body">
+            <p class="msg-card__h">Heading</p>
+            <span class="msg-btn msg-btn--gray">Label</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--avo msg-asset--left"></div>
+        </div>
+        <figcaption>Aspect fill with left positioning</figcaption>
+      </figure>
+      <figure class="msg-opt">
+        <div class="msg-card msg-card--trail msg-card--sm">
+          <div class="msg-card__body">
+            <p class="msg-card__h">Heading</p>
+            <span class="msg-btn msg-btn--gray">Label</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--avo"></div>
+        </div>
+        <figcaption>Aspect fill with center positioning</figcaption>
+      </figure>
+      <figure class="msg-opt">
+        <div class="msg-card msg-card--trail msg-card--sm">
+          <div class="msg-card__body">
+            <p class="msg-card__h">Heading</p>
+            <span class="msg-btn msg-btn--gray">Label</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--avo msg-asset--right"></div>
+        </div>
+        <figcaption>Aspect fill with right positioning</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Vectors in Figma components</h3>
+    <p class="bdt-section__desc">
+      It's impossible to replicate many asset behaviors described here when using vector assets
+      inside Figma components when your card height grows with the content, the vector inside will
+      not resize properly. This is a known issue with Figma.
+    </p>
+    <p class="bdt-section__desc">
+      An alternative workaround is to prototype by pasting bitmaps directly onto the artwork frame
+      and leveraging fill modes:
+    </p>
+    <ol class="bdt-list">
+      <li>
+        Copy as png — Select your vector asset; right-click &#8594; Copy/Paste as &#8594; Copy as
+        PNG or &#8984;C.
+      </li>
+      <li>
+        Copy properties — Paste the asset in Figma as a PNG and then right-click &#8594; Copy/paste
+        as &#8594; Copy properties or &#8984;C.
+      </li>
+      <li>
+        Paste properties — Select the artwork frame layer in the card component and paste the
+        properties directly onto it.
+      </li>
+      <li>
+        Change image fill properties — By default, this will set the artwork to
+        <code class="msg-code">fill</code>. To change the positioning, you can update the image fill
+        to <code class="msg-code">crop</code> and drag the image to line up with the desired edge.
+      </li>
+    </ol>
+  </section>
+
+  <!-- Customizations -->
+  <section
+    class="bdt-section"
+    aria-labelledby="custom-heading">
+    <h2
+      id="custom-heading"
+      class="bdt-section__title">
+      Customizations
+    </h2>
+    <h3 class="bdt-subsection__title">Background colors</h3>
+    <p class="bdt-section__desc">
+      Message cards leverage more colors in the primitive color palette. These color customizations
+      are locally contained to the message component and unavailable in other parts of the Base
+      system.
+    </p>
+    <p class="bdt-section__desc">
+      <a
+        class="msg-link"
+        href="#"
+        >Base Color Token Fallback</a
+      >
+      /
+      <a
+        class="msg-link"
+        href="#"
+        >Customization Process</a
+      >
+    </p>
+
+    <h3 class="bdt-subsection__title">Why color customizations</h3>
+    <p class="bdt-section__desc">
+      Now message cards support more brand campaigns. Imagine seeing an Uber ad in a TV commercial,
+      then a billboard, in a mailer, and then when you open the Rider app. Color is an important
+      element that should remain consistent across that campaign, regardless of the medium.
+    </p>
+    <div
+      class="msg-photogrid"
+      aria-hidden="true">
+      <span class="msg-photo msg-photo--a"></span><span class="msg-photo msg-photo--b"></span
+      ><span class="msg-photo msg-photo--c"></span><span class="msg-photo msg-photo--d"></span>
+    </div>
+
+    <h3 class="bdt-subsection__title">Text styles</h3>
+    <p class="bdt-section__desc">
+      The heading and paragraph styles can be customized to suit the card's content.
+    </p>
+
+    <h3 class="bdt-subsection__title">Text color logic</h3>
+    <p class="bdt-section__desc">(Automatic color logic not yet supported on iOS)</p>
+    <pre
+      class="msg-codeblock"><code>if background color = <span class="msg-c-accent">dark</span>, let text color = contentColor(white)
+if background color = <span class="msg-c-accent">light</span>, let text color = contentColorInverse (black)
+else
+  text color = contentColor(white)</code></pre>
+
+    <h3 class="bdt-subsection__title">Button color logic</h3>
+    <p class="bdt-section__desc">
+      (Automatic button color logic is not yet supported on iOS but can be manually set.) Both light
+      and dark cards (any other card besides white) get a white button.
+    </p>
+    <div
+      class="msg-stage"
+      aria-hidden="true">
+      <div class="msg-card msg-card--trail msg-card--sm msg-card--peach">
+        <div class="msg-card__body">
+          <p class="msg-card__h">Heading</p>
+          <p class="msg-card__p">Consilio difficultates superare potest esse, immo</p>
+          <span class="msg-btn msg-btn--white">Label</span>
+        </div>
+        <div class="msg-asset msg-asset--trail msg-asset--avo">
+          <span class="msg-dismiss">&#10005;</span>
+        </div>
+      </div>
+    </div>
+    <div class="msg-cardspecs">
+      <div>
+        <h4 class="msg-h4">Light background color card</h4>
+        <p class="msg-muted">
+          Card background <code class="msg-code">[Any light primitive color]</code><br />Content
+          <code class="msg-code">ContentOnColorInverse(Black)</code><br />Button background
+          <code class="msg-code">backgroundAlwaysLight(White)</code><br />Button text
+          <code class="msg-code">contentOnColorInverse(Black)</code><br />Dismiss button background
+          <code class="msg-code">backgroundAlwaysDark(black)</code> at 20% opacity<br />Dismiss icon
+          color <code class="msg-code">contentOnColor(White)</code>
+        </p>
+      </div>
+      <div>
+        <h4 class="msg-h4">Dark background color card</h4>
+        <p class="msg-muted">
+          Background <code class="msg-code">[Any dark primitive color]</code><br />Text
+          <code class="msg-code">contentOnColor</code><br />Button background
+          <code class="msg-code">backgroundAlwaysLight(White)</code><br />Button text
+          <code class="msg-code">contentOnColorInverse(Black)</code><br />Border none<br />Dismiss
+          button background <code class="msg-code">backgroundAlwaysDark(black)</code> at 20%
+          opacity<br />Dismiss icon color <code class="msg-code">contentOnColor(White)</code>
+        </p>
+      </div>
+      <div>
+        <h4 class="msg-h4">White background color card</h4>
+        <p class="msg-muted">
+          Card background <code class="msg-code">backgroundAlwaysLight(White)</code><br />Content
+          <code class="msg-code">ContentOnColorInverse(Black)</code><br />Button background
+          <code class="msg-code">Gray200</code><br />Button text
+          <code class="msg-code">contentOnColorInverse(Black)</code><br />Border 2px border
+          <code class="msg-code">opaque</code><br />Dismiss button background
+          <code class="msg-code">backgroundAlwaysLight(White)</code> at 60% opacity<br />Dismiss
+          icon color <code class="msg-code">contentOnColorInverse(Black)</code>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark mode -->
+  <section
+    class="bdt-section"
+    aria-labelledby="darkmode-heading">
+    <h2
+      id="darkmode-heading"
+      class="bdt-section__title">
+      Dark mode
+    </h2>
+    <p class="bdt-section__desc">
+      Unlike UI components that "flip" in dark mode, cards with rich illustrations can't simply be
+      "flipped". The result often looks more like a photo-negative.
+    </p>
+    <div class="msg-dodont">
+      <div class="msg-dodont__item">
+        <div class="msg-stage msg-stage--do">
+          <div class="msg-darkpair">
+            <span class="msg-darklbl"
+              ><span class="material-symbols-outlined">light_mode</span> Light mode</span
+            >
+            <div class="msg-card msg-card--trail msg-card--sm msg-card--peach">
+              <div class="msg-card__body">
+                <p class="msg-card__h">20% breakfast items</p>
+                <span class="msg-btn msg-btn--white">Order UberEats &#8594;</span>
+              </div>
+              <div class="msg-asset msg-asset--trail msg-asset--plate"></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Use an overlay for the card background and illustration, instead of flipping colors.
+        </p>
+      </div>
+      <div class="msg-dodont__item">
+        <div class="msg-stage msg-stage--dont">
+          <div class="msg-darkpair">
+            <span class="msg-darklbl"
+              ><span class="material-symbols-outlined">dark_mode</span> Dark mode</span
+            >
+            <div class="msg-card msg-card--trail msg-card--sm msg-card--navy">
+              <div class="msg-card__body">
+                <p class="msg-card__h">20% breakfast items</p>
+                <span class="msg-btn msg-btn--white">Order UberEats &#8594;</span>
+              </div>
+              <div class="msg-asset msg-asset--trail msg-asset--plate-inv"></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't flip colors in a card with complex illustrations. Use an overlay instead. This is an
+          example of how eggs on a plate look like a moon in the night sky when the colors of the
+          illustration are flipped.
+        </p>
+      </div>
+    </div>
+    <h3 class="bdt-subsection__title">Dark mode overlay</h3>
+    <p class="bdt-section__desc">
+      Instead of flipping colors in dark mode, we're using an overlay to dim the background color
+      and artwork so the colors don't vibrate too much in a dark environment. (<code
+        class="msg-code"
+        >backgroundOverlayArt</code
+      >)
+    </p>
+    <p class="bdt-section__desc">
+      Note how the overlay is below the text layer. We don't want the text to get dimmed because
+      we're aiming for accessible contrast ratios.
+    </p>
+  </section>
+
+  <!-- Carousels -->
+  <section
+    class="bdt-section"
+    aria-labelledby="carousels-heading">
+    <h2
+      id="carousels-heading"
+      class="bdt-section__title">
+      Carousels
+    </h2>
+    <p class="bdt-section__desc">(Not yet supported, post MVP)</p>
+    <div
+      class="msg-stage"
+      aria-hidden="true">
+      <div class="msg-carousel">
+        <div class="msg-card msg-card--trail msg-card--sm">
+          <div class="msg-card__body">
+            <p class="msg-card__h">Get in the driver's seat and get paid</p>
+            <p class="msg-card__p">
+              Drive in the platform with the largest network of active riders.
+            </p>
+            <span class="msg-btn msg-btn--gray">Drive or deliver</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--driver"></div>
+        </div>
+        <div class="msg-card msg-card--trail msg-card--sm msg-card--lilac">
+          <div class="msg-card__body">
+            <p class="msg-card__h">Welcome to San Francisco Airport</p>
+            <span class="msg-btn msg-btn--white">Request a ride</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--air"></div>
+        </div>
+        <div class="msg-card msg-card--trail msg-card--sm msg-card--navy">
+          <div class="msg-card__body">
+            <p class="msg-card__h">Get there faster with smart pickups</p>
+            <span class="msg-btn msg-btn--white">Find out what's new</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--plane"></div>
+        </div>
+      </div>
+    </div>
+    <h3 class="bdt-subsection__title">Card width</h3>
+    <p class="bdt-section__desc">
+      The card width is determined by the container width, often the device size on mobile, minus 32
+      – 16 for a space between cards, and 16 of the next card peeking.
+    </p>
+    <h3 class="bdt-subsection__title">Peek cards</h3>
+    <p class="bdt-section__desc">Message cards of all sizes support a carousel.</p>
+    <div class="msg-dodont">
+      <div class="msg-dodont__item">
+        <div class="msg-stage msg-stage--do">
+          <div class="msg-peek">
+            <div class="msg-card msg-card--top msg-card--xs msg-card--navy">
+              <div class="msg-asset msg-asset--top msg-asset--driver"></div>
+              <div class="msg-card__body"><p class="msg-card__h msg-card__h--xs">Heading</p></div>
+            </div>
+            <div class="msg-card msg-card--top msg-card--xs msg-card--navy">
+              <div class="msg-asset msg-asset--top msg-asset--driver"></div>
+              <div class="msg-card__body"><p class="msg-card__h msg-card__h--xs">Heading</p></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do">&#10003; Do</span>
+        <p class="bdt-dodont__caption">
+          Do use the same artwork variant (artwork top + artwork top or artwork trailing + artwork
+          trailing) when combining cards into a carousel.
+        </p>
+      </div>
+      <div class="msg-dodont__item">
+        <div class="msg-stage msg-stage--dont">
+          <div class="msg-peek">
+            <div class="msg-card msg-card--top msg-card--xs msg-card--navy">
+              <div class="msg-asset msg-asset--top msg-asset--driver"></div>
+              <div class="msg-card__body"><p class="msg-card__h msg-card__h--xs">Heading</p></div>
+            </div>
+            <div class="msg-card msg-card--trail msg-card--xs msg-card--navy">
+              <div class="msg-card__body"><p class="msg-card__h msg-card__h--xs">Heading</p></div>
+              <div class="msg-asset msg-asset--trail msg-asset--driver"></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont">&#10005; Don't</span>
+        <p class="bdt-dodont__caption">
+          Don't combine different artwork variants (artwork top + artwork trailing). The carousel
+          starts to look like crooked teeth.
+        </p>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      Additional guidelines around carousels can be found in
+      <a
+        class="msg-link"
+        href="#"
+        >Carousel Cards</a
+      >.
+    </p>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      The headline and paragraph are configured to wrap to the next line by default but can be set
+      to truncate to a specific number of lines if desired. The buttons are set to intrinsic width
+      (hug contents). If the content inside the button exceeds the width of its container, the label
+      will start to truncate.
+    </p>
+    <p class="bdt-section__desc">
+      Truncation is not recommended for the headline and paragraph because users with text enlarged
+      from accessibility features may not be able to read the message.
+    </p>
+    <div
+      class="msg-twocol-cap"
+      aria-hidden="true">
+      <figure class="msg-opt">
+        <div class="msg-card msg-card--trail msg-card--sm msg-card--blue">
+          <div class="msg-card__body">
+            <p class="msg-card__h">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+            <p class="msg-card__p">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Consilio difficultates
+              superare potest esse.
+            </p>
+            <span class="msg-btn msg-btn--white">Lorem ipsum dolor sit…</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--hand"></div>
+        </div>
+        <figcaption>Default</figcaption>
+      </figure>
+      <figure class="msg-opt">
+        <div class="msg-card msg-card--trail msg-card--sm msg-card--blue">
+          <div class="msg-card__body">
+            <p class="msg-card__h msg-trunc">Lorem ipsum dolor…</p>
+            <p class="msg-card__p msg-trunc2">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit…
+            </p>
+            <span class="msg-btn msg-btn--white">Lorem ipsum dolor sit…</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--hand"></div>
+        </div>
+        <figcaption>Option to truncate</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <p class="bdt-section__desc">
+      Message cards can work with any of our layout grids but are most commonly placed in our
+      Compact layouts with 16 space between them. Below is an example of how the message cards might
+      be laid out for the small, medium, and large breakpoint grids.
+    </p>
+
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="bdt-section__desc">
+      For narrow viewports 599 and below, the width of message cards typically spans all 4 four
+      columns with 16 spacing on either side.
+    </p>
+    <div
+      class="msg-bp msg-bp--magenta"
+      aria-hidden="true">
+      <span class="msg-bp__badge msg-bp__badge--magenta">Compact / Small (320 to 599)</span>
+      <div class="msg-bp__phone">
+        <div class="msg-card msg-card--trail msg-card--xs">
+          <div class="msg-card__body">
+            <p class="msg-card__h msg-card__h--xs">Message card 1</p>
+            <span class="msg-muted">Label &#8594;</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--hand"></div>
+        </div>
+        <div class="msg-card msg-card--trail msg-card--xs">
+          <div class="msg-card__body">
+            <p class="msg-card__h msg-card__h--xs">Message card 2</p>
+            <span class="msg-muted">Label &#8594;</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--hand"></div>
+        </div>
+        <div class="msg-card msg-card--trail msg-card--xs">
+          <div class="msg-card__body">
+            <p class="msg-card__h msg-card__h--xs">Message card 3</p>
+            <span class="msg-muted">Label &#8594;</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--hand"></div>
+        </div>
+      </div>
+      <span class="msg-bp__dim">Content width</span>
+    </div>
+
+    <h3 class="bdt-subsection__title">Medium</h3>
+    <p class="bdt-section__desc">
+      For wide viewports 600 and above, message cards can be laid out on a grid since there is more
+      real estate. Content in this medium grid example is set to span 4 columns but can be gridded
+      to span a different number of columns depending on the amount of content in the message card.
+    </p>
+    <div
+      class="msg-bp msg-bp--green"
+      aria-hidden="true">
+      <span class="msg-bp__badge msg-bp__badge--green"
+        >Compact / Medium / Margins off (600-1135)</span
+      >
+      <div class="msg-bp__grid">
+        <div class="msg-card msg-card--trail msg-card--xs">
+          <div class="msg-card__body">
+            <p class="msg-card__h msg-card__h--xs">Message card 1</p>
+            <span class="msg-muted">Label &#8594;</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--hand"></div>
+        </div>
+        <div class="msg-card msg-card--trail msg-card--xs">
+          <div class="msg-card__body">
+            <p class="msg-card__h msg-card__h--xs">Message card 2</p>
+            <span class="msg-muted">Label &#8594;</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--hand"></div>
+        </div>
+        <div class="msg-card msg-card--trail msg-card--xs">
+          <div class="msg-card__body">
+            <p class="msg-card__h msg-card__h--xs">Message card 3</p>
+            <span class="msg-muted">Label &#8594;</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--hand"></div>
+        </div>
+        <div class="msg-card msg-card--trail msg-card--xs">
+          <div class="msg-card__body">
+            <p class="msg-card__h msg-card__h--xs">Message card 4</p>
+            <span class="msg-muted">Label &#8594;</span>
+          </div>
+          <div class="msg-asset msg-asset--trail msg-asset--hand"></div>
+        </div>
+      </div>
+      <span class="msg-bp__dim">Content width</span>
+    </div>
+
+    <h3 class="bdt-subsection__title">Large</h3>
+    <p class="bdt-section__desc">
+      Content in this large grid example spans 3 columns, so message cards fit on one line. Message
+      cards can be gridded to span different columns depending on the message card's content.
+    </p>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <div
+      class="msg-ex-grid"
+      aria-hidden="true">
+      <figure class="msg-ex">
+        <div class="msg-phone">
+          <div class="msg-phone__body">
+            <div class="msg-row">
+              <span class="msg-search msg-grow">&#128269; Save you · Anywhere</span>
+            </div>
+            <div class="msg-row">
+              <strong>$662</strong
+              ><span class="msg-grow msg-right msg-muted">Van Reefer · 48.0t</span>
+            </div>
+            <div class="msg-row">
+              <span class="msg-dot-sq"></span
+              ><span class="msg-grow"><strong>San Francisco, CA</strong></span>
+            </div>
+            <div class="msg-row">
+              <span class="msg-dot-sq"></span
+              ><span class="msg-grow"><strong>Los Angeles, CA</strong></span>
+            </div>
+            <div class="msg-card msg-card--trail msg-card--xs msg-card--teal">
+              <div class="msg-card__body">
+                <p class="msg-card__h msg-card__h--xs">A faster way to get paid</p>
+                <span class="msg-btn msg-btn--white">Learn more &#8594;</span>
+              </div>
+              <div class="msg-asset msg-asset--trail msg-asset--card"></div>
+            </div>
+            <div class="msg-row">
+              <strong>$1,775</strong><span class="msg-grow msg-right msg-muted">Van Reefer</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="msg-ex__cap">Freight</figcaption>
+      </figure>
+      <figure class="msg-ex">
+        <div class="msg-phone">
+          <div class="msg-phone__body">
+            <div class="msg-row">
+              <span class="msg-back">&#8592;</span><strong>Delivery details</strong>
+            </div>
+            <div class="msg-seg">
+              <span class="msg-seg__on">Delivery</span><span class="msg-seg__off">Pickup</span>
+            </div>
+            <p class="msg-card__label">Your items</p>
+            <div class="msg-row">
+              <span class="msg-qty">1</span><span class="msg-grow">Tacos</span
+              ><strong>$11.50</strong>
+            </div>
+            <div class="msg-row">
+              <span class="msg-qty">1</span><span class="msg-grow">Nachos</span
+              ><strong>$10.50</strong>
+            </div>
+            <div class="msg-card msg-card--trail msg-card--xs msg-card--peach">
+              <div class="msg-card__body">
+                <p class="msg-card__h msg-card__h--xs">Save $6.89 on this order with Eats Pass</p>
+                <span class="msg-btn msg-btn--white">Try 1 month free &#8594;</span>
+              </div>
+              <div class="msg-asset msg-asset--trail msg-asset--plate"></div>
+            </div>
+            <p class="msg-card__label">Delivery estimate <span class="msg-muted">20-30min</span></p>
+          </div>
+        </div>
+        <figcaption class="msg-ex__cap">Eats</figcaption>
+      </figure>
+      <figure class="msg-ex">
+        <div class="msg-phone">
+          <div class="msg-phone__body">
+            <div class="msg-row">
+              <span class="msg-back">&#8592;</span
+              ><strong class="msg-grow msg-center">Trip Details</strong
+              ><span class="msg-ic"><span class="material-symbols-outlined">info</span></span>
+            </div>
+            <div class="msg-map msg-map--sm"></div>
+            <div class="msg-card msg-card--trail msg-card--xs msg-card--mint">
+              <div class="msg-card__body">
+                <p class="msg-card__h msg-card__h--xs">
+                  This fee was increased because of long wait time at pickup
+                </p>
+              </div>
+            </div>
+            <p class="msg-card__h">$12.17</p>
+            <p class="msg-muted">Upfront fare · UberX · Oct 12, 2022 · 9:51 AM</p>
+          </div>
+        </div>
+        <figcaption class="msg-ex__cap">Trip details</figcaption>
+      </figure>
+      <figure class="msg-ex">
+        <div class="msg-phone">
+          <div class="msg-phone__body">
+            <div class="msg-row">
+              <span class="msg-back"><span class="material-symbols-outlined">close</span></span
+              ><strong>Earnings</strong>
+            </div>
+            <p class="msg-muted">Apr 1 - Apr 10</p>
+            <p class="msg-card__h">$400.00</p>
+            <p class="msg-muted">22 trips in 12h 15m</p>
+            <span class="msg-btn msg-btn--dark">&#9889; Cash out</span>
+            <div class="msg-trio msg-trio--3">
+              <span class="msg-tile">&#9201; Activity</span
+              ><span class="msg-tile">&#10086; Promotions</span
+              ><span class="msg-tile">&#128202; Prop 22</span>
+            </div>
+            <div class="msg-card msg-card--trail msg-card--xs msg-card--peach">
+              <div class="msg-card__body">
+                <p class="msg-card__h msg-card__h--xs">Try pet-friendly rides</p>
+                <span class="msg-btn msg-btn--white">View more &#8594;</span>
+              </div>
+              <div class="msg-asset msg-asset--trail msg-asset--driver"></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="msg-ex__cap">Earnings</figcaption>
+      </figure>
+    </div>
+
+    <div
+      class="msg-ex-grid msg-ex-grid--wide"
+      aria-hidden="true">
+      <figure class="msg-ex">
+        <div class="msg-dash">
+          <div class="msg-dash__top">
+            <span class="msg-dash__brand">Uber for Business</span><span class="msg-grow"></span
+            ><span class="msg-avatar"></span>
+          </div>
+          <div class="msg-dash__body">
+            <div class="msg-dash__nav">
+              <span class="msg-dash__nav--on">&#8962; Home</span><span>&#9992; Travel programs</span
+              ><span>&#127860; Meal programs</span><span>&#127915; Vouchers</span
+              ><span>&#9737; Central</span>
+            </div>
+            <div class="msg-dash__main">
+              <div class="msg-chips">
+                <span class="msg-chip msg-chip--on">All</span><span class="msg-chip">Rides</span
+                ><span class="msg-chip">Uber Eats</span><span class="msg-chip">Delivery</span>
+              </div>
+              <div class="msg-trio msg-trio--2cards">
+                <div class="msg-card msg-card--trail msg-card--xs">
+                  <div class="msg-card__body">
+                    <p class="msg-card__h msg-card__h--xs">Meal program</p>
+                    <span class="msg-muted">Learn more &#8594;</span>
+                  </div>
+                  <div class="msg-asset msg-asset--trail msg-asset--blue"></div>
+                </div>
+                <div class="msg-card msg-card--trail msg-card--xs">
+                  <div class="msg-card__body">
+                    <p class="msg-card__h msg-card__h--xs">Meal program</p>
+                    <span class="msg-muted">Learn more &#8594;</span>
+                  </div>
+                  <div class="msg-asset msg-asset--trail msg-asset--blue"></div>
+                </div>
+                <div class="msg-card msg-card--trail msg-card--xs">
+                  <div class="msg-card__body">
+                    <p class="msg-card__h msg-card__h--xs">Vouchers</p>
+                    <span class="msg-muted">Learn more &#8594;</span>
+                  </div>
+                  <div class="msg-asset msg-asset--trail msg-asset--blue"></div>
+                </div>
+                <div class="msg-card msg-card--trail msg-card--xs">
+                  <div class="msg-card__body">
+                    <p class="msg-card__h msg-card__h--xs">Gift cards</p>
+                    <span class="msg-muted">Learn more &#8594;</span>
+                  </div>
+                  <div class="msg-asset msg-asset--trail msg-asset--blue"></div>
+                </div>
+              </div>
+              <p class="msg-center msg-card__label">Explore Uber for Business</p>
+            </div>
+          </div>
+        </div>
+        <figcaption class="msg-ex__cap">Uber Business</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="msg-related">
+      <a
+        class="msg-related__item"
+        routerLink="/bdl/design-system/layout/card"
+        >Cards</a
+      >
+      <a
+        class="msg-related__item"
+        routerLink="/bdl/document/feedback-status/banner"
+        >Banner</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/data-display/list-item"
+      >&#8592; List item</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-display/placeholder"
+      >Placeholder &#8594;</a
+    >
+  </nav>
+</article>

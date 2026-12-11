@@ -1,0 +1,190 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Máscaras</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      O sistema de máscaras formata o que o usuário digita (CPF, telefone, preço, data, código postal…) sobre o
+      <a class="mskd-link" routerLink="/bdl/document/input-control/text-field">Text field</a>. A arquitetura é
+      <strong>motor + modelo</strong>: o <code class="mskd-ic">bdl-input</code> é só o motor; cada máscara é um dado/função
+      isolado. Formatos novos quase nunca tocam o componente — e podem até vir do backend.
+    </p>
+  </header>
+
+  <!-- Arquitetura -->
+  <section class="bdt-section" aria-labelledby="arch-heading">
+    <h2 id="arch-heading" class="bdt-section__title">Arquitetura</h2>
+    <p class="bdt-section__desc">
+      O dado (qual máscara usar) é separado da lógica (como formatar). O fluxo, do estático ao dinâmico:
+    </p>
+    <div class="mskd-flow" aria-hidden="true">
+      <span class="mskd-flow__node">Backend / preset</span>
+      <span class="mskd-flow__arrow">→</span>
+      <span class="mskd-flow__node">MaskDescriptor <em>(JSON)</em></span>
+      <span class="mskd-flow__arrow">→</span>
+      <span class="mskd-flow__node">toBuiMask()</span>
+      <span class="mskd-flow__arrow">→</span>
+      <span class="mskd-flow__node">BdlMask <em>(runtime)</em></span>
+      <span class="mskd-flow__arrow">→</span>
+      <span class="mskd-flow__node mskd-flow__node--accent">bdl-input</span>
+    </div>
+    <ul class="bdt-list">
+      <li><strong>Motor</strong> — <code class="mskd-ic">bdl-input</code> recebe um <code class="mskd-ic">BdlMask</code> e aplica (via <a class="mskd-link" href="https://maskito.dev" target="_blank" rel="noopener">Maskito</a>). Não conhece CPF nem telefone.</li>
+      <li><strong>Modelo (runtime)</strong> — funções em <code class="mskd-ic">mask-models.ts</code> que devolvem <code class="mskd-ic">options</code> + <code class="mskd-ic">unmask</code>.</li>
+      <li><strong>Descriptor (wire)</strong> — objeto JSON serializável em <code class="mskd-ic">mask-descriptor.ts</code>, ideal para vir do backend por região.</li>
+    </ul>
+  </section>
+
+  <!-- Uso rápido -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Uso rápido</h2>
+    <p class="bdt-section__desc">Importe um modelo e passe em <code class="mskd-ic">[mask]</code>. O valor limpo chega em <code class="mskd-ic">rawValueChange</code>.</p>
+    <pre class="mskd-code"><code>{{ codeImport }}</code></pre>
+    <pre class="mskd-code"><code>{{ codeTemplate }}</code></pre>
+    <p class="bdt-section__desc">Para um molde fixo simples, dá para passar a string direto (vira <code class="mskd-ic">patternMask</code>):</p>
+    <pre class="mskd-code"><code>{{ codePattern }}</code></pre>
+  </section>
+
+  <!-- Modelos disponíveis -->
+  <section class="bdt-section" aria-labelledby="models-heading">
+    <h2 id="models-heading" class="bdt-section__title">Modelos disponíveis</h2>
+    <p class="bdt-section__desc">Todos vivem em <code class="mskd-ic">mask-models.ts</code> e são tree-shakeable.</p>
+    <table class="bdt-table" aria-label="Modelos de máscara">
+      <thead><tr><th>Função</th><th>Formato</th><th>Valor limpo</th></tr></thead>
+      <tbody>
+        <tr><td>patternMask(pattern, opts)</td><td>molde livre — <code class="mskd-ic">0/9</code>=dígito, <code class="mskd-ic">A/a</code>=letra, <code class="mskd-ic">*</code>=alfanumérico, resto=literal</td><td>alfanuméricos</td></tr>
+        <tr><td>cpfMask()</td><td>000.000.000-00</td><td>dígitos</td></tr>
+        <tr><td>cnpjMask()</td><td>00.000.000/0000-00</td><td>dígitos</td></tr>
+        <tr><td>numberMask(params)</td><td>número/moeda genérico (prefixo, separadores, precisão)</td><td>número normalizado (1234.56)</td></tr>
+        <tr><td>priceMask()</td><td>preset BRL de numberMask (R$)</td><td>número normalizado</td></tr>
+        <tr><td>dateMask(mode)</td><td>data (default dd/mm/yyyy)</td><td>texto formatado</td></tr>
+        <tr><td>timeMask(mode)</td><td>hora (default HH:MM)</td><td>texto formatado</td></tr>
+        <tr><td>phoneMask(iso, opts)</td><td>telefone por país (libphonenumber)</td><td>E.164 (+5511…) ou dígitos nacionais</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Valor limpo + Reactive Forms -->
+  <section class="bdt-section" aria-labelledby="cva-heading">
+    <h2 id="cva-heading" class="bdt-section__title">Valor limpo e Reactive Forms</h2>
+    <p class="bdt-section__desc">
+      O <code class="mskd-ic">bdl-input</code> implementa <code class="mskd-ic">ControlValueAccessor</code>. Com
+      <code class="mskd-ic">formControlName</code>/<code class="mskd-ic">ngModel</code>, o <strong>modelo do form recebe o valor limpo</strong>
+      (sem máscara); a exibição continua mascarada.
+    </p>
+    <pre class="mskd-code"><code>{{ codeCva }}</code></pre>
+    <ul class="bdt-list">
+      <li><code class="mskd-ic">valueChange</code> — emite o texto <strong>formatado</strong> (compatibilidade).</li>
+      <li><code class="mskd-ic">rawValueChange</code> — emite o valor <strong>limpo</strong> (conforme o <code class="mskd-ic">unmask</code> do modelo).</li>
+      <li><code class="mskd-ic">control.disable()</code> é respeitado.</li>
+    </ul>
+  </section>
+
+  <!-- Máscara dinâmica via backend -->
+  <section class="bdt-section" aria-labelledby="descriptor-heading">
+    <h2 id="descriptor-heading" class="bdt-section__title">Máscara dinâmica (vinda do backend)</h2>
+    <p class="bdt-section__desc">
+      Para formatos que variam por país/região, o backend manda um <code class="mskd-ic">MaskDescriptor</code> (JSON puro) e o
+      <code class="mskd-ic">toBuiMask()</code> traduz para um <code class="mskd-ic">BdlMask</code>. Assim, <strong>formato novo = só dado, sem deploy de código.</strong>
+    </p>
+    <pre class="mskd-code"><code>{{ codeDescriptorType }}</code></pre>
+    <p class="bdt-section__desc">O caminho completo, do serviço até o template:</p>
+    <pre class="mskd-code"><code>{{ codeApiFlow }}</code></pre>
+  </section>
+
+  <!-- Exemplo ao vivo: da API até a tela -->
+  <section class="bdt-section" aria-labelledby="live-heading">
+    <h2 id="live-heading" class="bdt-section__title">Exemplo ao vivo — da API até a tela</h2>
+    <p class="bdt-section__desc">
+      Clique numa região: o componente faz um <strong>GET na API</strong> (mock, ~600&nbsp;ms), recebe os descriptors em JSON
+      e os campos <strong>re-formatam sozinhos</strong> — sem nenhum <code class="mskd-ic">if</code> de país no código.
+    </p>
+
+    <div class="mskd-demo__btns" role="group" aria-label="Região">
+      <button type="button" class="mskd-demo__btn" [class.mskd-demo__btn--on]="region() === 'BR'" (click)="load('BR')">🇧🇷 BR</button>
+      <button type="button" class="mskd-demo__btn" [class.mskd-demo__btn--on]="region() === 'AR'" (click)="load('AR')">🇦🇷 AR</button>
+    </div>
+
+    @if (loading()) {
+      <p class="mskd-demo__loading">⏳ Carregando config da API…</p>
+    } @else if (config(); as c) {
+      <p class="bdt-section__desc"><strong>1.</strong> Payload recebido da API (região {{ c.region }}):</p>
+      <pre class="mskd-code"><code>{{ payloadJson() }}</code></pre>
+
+      <p class="bdt-section__desc"><strong>2.</strong> Campos já mascarados (descriptor → <code class="mskd-ic">toBuiMask</code> → <code class="mskd-ic">bdl-input</code>):</p>
+      <div class="mskd-demo__grid">
+        <div class="mskd-demo__field">
+          <label class="mskd-demo__label">{{ c.fields.currency.label }}</label>
+          <bdl-input [mask]="maskCurrency()" [placeholder]="c.fields.currency.placeholder" [ariaLabel]="c.fields.currency.label" (rawValueChange)="rawCurrency.set($event)" />
+          <p class="mskd-demo__raw">limpo: {{ rawCurrency() || '—' }}</p>
+        </div>
+        <div class="mskd-demo__field">
+          <label class="mskd-demo__label">{{ c.fields.date.label }}</label>
+          <bdl-input [mask]="maskDate()" [placeholder]="c.fields.date.placeholder" [ariaLabel]="c.fields.date.label" (rawValueChange)="rawDate.set($event)" />
+          <p class="mskd-demo__raw">limpo: {{ rawDate() || '—' }}</p>
+        </div>
+        <div class="mskd-demo__field">
+          <label class="mskd-demo__label">{{ c.fields.phone.label }}</label>
+          <bdl-input [mask]="maskPhone()" [placeholder]="c.fields.phone.placeholder" [ariaLabel]="c.fields.phone.label" (rawValueChange)="rawPhone.set($event)" />
+          <p class="mskd-demo__raw">limpo (E.164): {{ rawPhone() || '—' }}</p>
+        </div>
+        <div class="mskd-demo__field">
+          <label class="mskd-demo__label">{{ c.fields.postal.label }}</label>
+          <bdl-input [mask]="maskPostal()" [placeholder]="c.fields.postal.placeholder" [ariaLabel]="c.fields.postal.label" (rawValueChange)="rawPostal.set($event)" />
+          <p class="mskd-demo__raw">limpo: {{ rawPostal() || '—' }}</p>
+        </div>
+      </div>
+    }
+
+    <div class="bdt-callout">
+      <strong>Mesmo fluxo nas stories:</strong> <code class="mskd-ic">input--mask-api</code> (este, com API mock) e
+      <code class="mskd-ic">input--mask-descriptor</code> (descriptor inline).
+    </div>
+  </section>
+
+  <!-- Preset vs Descriptor -->
+  <section class="bdt-section" aria-labelledby="when-heading">
+    <h2 id="when-heading" class="bdt-section__title">Preset ou Descriptor?</h2>
+    <table class="bdt-table" aria-label="Preset versus descriptor">
+      <thead><tr><th></th><th>Preset (função)</th><th>Descriptor (backend)</th></tr></thead>
+      <tbody>
+        <tr><td>Quando</td><td>formato estático e conhecido no front</td><td>formato dinâmico por país/região</td></tr>
+        <tr><td>Ex.</td><td>cpfMask(), cnpjMask()</td><td>código postal, moeda, telefone por região</td></tr>
+        <tr><td>Formato novo</td><td>+1 função (evite por país)</td><td>só dado, sem código</td></tr>
+      </tbody>
+    </table>
+    <div class="bdt-callout bdt-callout--warning">
+      <strong>Cuidado com a proliferação:</strong> não crie uma função por país (cepMask, cpaMask, …). Formatos por região
+      devem ser <strong>dado</strong> (descriptor), não código.
+    </div>
+  </section>
+
+  <!-- Boas práticas -->
+  <section class="bdt-section" aria-labelledby="practices-heading">
+    <h2 id="practices-heading" class="bdt-section__title">Boas práticas</h2>
+    <ul class="bdt-list">
+      <li>Máscara <strong>formata</strong>; validação (CPF válido? checksum?) é outra coisa — trate como campo/validator separado.</li>
+      <li>No descriptor, use só o alfabeto de placeholders (<code class="mskd-ic">0 9 A a *</code> + literais). <strong>Nunca</strong> aceite regex cru do backend.</li>
+      <li><code class="mskd-ic">toBuiMask</code> degrada para <code class="mskd-ic">null</code> (sem máscara) se o descriptor faltar/for inválido — bom para loading/offline.</li>
+      <li>Telefone: o metadata do libphonenumber já cobre todos os países; trocar de país = só mandar o <code class="mskd-ic">countryIso</code>.</li>
+    </ul>
+  </section>
+
+  <!-- Related -->
+  <section class="bdt-section" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="bdt-section__title">Componentes relacionados</h2>
+    <div class="mskd-related">
+      <a class="mskd-related__item" routerLink="/bdl/document/input-control/text-field">Text field</a>
+      <a class="mskd-related__item" routerLink="/bdl/document/input-control/pin-code">PIN code</a>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/text-field">&#8592; Text field</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/time-picker">Time picker &#8594;</a>
+  </nav>
+
+</article>

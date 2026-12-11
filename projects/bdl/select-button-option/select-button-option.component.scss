@@ -1,0 +1,59 @@
+// SelectButtonOption — estilos via tokens --bdl-*; cor de marca em --bdl-destaque.
+bdl-select-button-option {
+  .select-button-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--bdl-sizing-scale100); // 4px (~.3rem)
+    flex: 1;
+    min-width: 72px;
+    padding: 0.875rem 0.5rem;
+    background: none;
+    border: 1px solid var(--bdl-border-transparent);
+    border-radius: var(--bdl-radius-400); // 12px (~.75rem)
+    cursor: pointer;
+    font-family: inherit;
+    transition:
+      background var(--bdl-timing-150) var(--bdl-ease-out),
+      border-color var(--bdl-timing-150) var(--bdl-ease-out);
+
+    &:hover {
+      background: var(--bdl-overlay-hover);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--bdl-destaque);
+      outline-offset: 2px;
+    }
+
+    &--selected {
+      border-color: var(--bdl-destaque);
+      background: var(--bdl-destaque-bg-selected);
+
+      .select-button-option__icon {
+        color: var(--bdl-destaque);
+        opacity: 1;
+      }
+
+      .select-button-option__label {
+        color: var(--bdl-destaque);
+        font-weight: 600;
+        opacity: 1;
+      }
+    }
+
+    &__icon {
+      font-size: 1.75rem;
+      color: var(--bdl-content-primary);
+      opacity: 0.5;
+    }
+
+    &__label {
+      font-size: 0.6875rem;
+      color: var(--bdl-content-primary);
+      text-align: center;
+      line-height: 1.3;
+      opacity: 0.65;
+    }
+  }
+}

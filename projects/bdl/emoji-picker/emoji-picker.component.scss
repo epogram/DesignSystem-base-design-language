@@ -1,0 +1,253 @@
+// Seletor de emojis — busca, fita de categorias, grade e prévia.
+//
+// A largura é fixa (8 colunas), e é de propósito: uma grade que reflui muda a
+// posição de cada emoji conforme o espaço, e o dedo que já sabia onde estava o
+// coração passa a errar. Oito colunas é o que cabe ancorado ao campo sem cobrir
+// a conversa atrás.
+
+.bdl-emoji-picker {
+  --bdl-emoji-picker-columns: 8;
+
+  display: flex;
+  width: 300px;
+  max-width: 100%;
+  flex-direction: column;
+  gap: var(--bdl-sizing-scale300);
+}
+
+// ── Busca e tom de pele ───────────────────────────────────────────────────────
+
+.bdl-emoji-picker__head {
+  display: flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale200);
+}
+
+.bdl-emoji-picker__search {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  align-items: center;
+  gap: var(--bdl-sizing-scale200);
+  padding-inline: var(--bdl-sizing-scale300);
+  border: 1px solid var(--bdl-border-opaque);
+  border-radius: var(--bdl-radius-300);
+  background: var(--bdl-background-secondary);
+  color: var(--bdl-content-tertiary);
+
+  // O anel cerca a caixa inteira: a lupa faz parte do campo, não é enfeite ao lado.
+  &:has(.bdl-emoji-picker__search-input:focus-visible) {
+    outline: 2px solid var(--bdl-border-selected);
+    outline-offset: 1px;
+  }
+
+  .material-symbols-rounded {
+    font-size: 18px;
+  }
+}
+
+.bdl-emoji-picker__search-input {
+  flex: 1;
+  min-width: 0;
+  padding-block: var(--bdl-sizing-scale300);
+  border: 0;
+  background: transparent;
+  color: var(--bdl-content-primary);
+  font: var(--bdl-font-ParagraphSmall);
+
+  &::placeholder {
+    color: var(--bdl-content-tertiary);
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.bdl-emoji-picker__tone {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.bdl-emoji-picker__tone-toggle,
+.bdl-emoji-picker__tone-option {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--bdl-sizing-scale100);
+  border: 1px solid transparent;
+  border-radius: var(--bdl-radius-200);
+  background: transparent;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--bdl-background-secondary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--bdl-border-selected);
+    outline-offset: 1px;
+  }
+}
+
+.bdl-emoji-picker__tone-toggle {
+  border-color: var(--bdl-border-opaque);
+}
+
+.bdl-emoji-picker__tone-option--active {
+  border-color: var(--bdl-border-selected);
+}
+
+.bdl-emoji-picker__swatch {
+  display: block;
+  inline-size: var(--bdl-sizing-scale600);
+  block-size: var(--bdl-sizing-scale600);
+  border-radius: var(--bdl-radius-100);
+}
+
+// Sai do fluxo para não empurrar a busca ao abrir: a fileira de tons é uma
+// escolha momentânea, e o campo não pode encolher por causa dela.
+.bdl-emoji-picker__tone-list {
+  position: absolute;
+  z-index: 1;
+  inset-inline-end: 0;
+  inset-block-start: calc(100% + var(--bdl-sizing-scale100));
+  display: flex;
+  gap: var(--bdl-sizing-scale0);
+  padding: var(--bdl-sizing-scale100);
+  border: 1px solid var(--bdl-border-opaque);
+  border-radius: var(--bdl-radius-300);
+  background: var(--bdl-background-primary);
+  box-shadow: var(--bdl-shadow-400);
+}
+
+// ── Fita de categorias ────────────────────────────────────────────────────────
+
+.bdl-emoji-picker__tabs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block-end: var(--bdl-sizing-scale200);
+  border-block-end: 1px solid var(--bdl-border-opaque);
+}
+
+.bdl-emoji-picker__tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--bdl-sizing-scale800);
+  block-size: var(--bdl-sizing-scale800);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--bdl-content-tertiary);
+  cursor: pointer;
+
+  .material-symbols-rounded {
+    font-size: 18px;
+  }
+
+  &:hover {
+    background: var(--bdl-background-secondary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--bdl-border-selected);
+    outline-offset: 1px;
+  }
+}
+
+// A aba ativa carrega cor E fundo: só a cor não bastaria para quem não a
+// distingue, e a fita não tem rótulo de texto para servir de segunda pista.
+.bdl-emoji-picker__tab--active {
+  background: var(--bdl-background-secondary);
+  color: var(--bdl-destaque, var(--bdl-content-accent));
+}
+
+// ── Grade ─────────────────────────────────────────────────────────────────────
+
+.bdl-emoji-picker__panel {
+  // Altura de ~5 fileiras: o rodapé de prévia precisa continuar visível enquanto
+  // se rola a lista, senão o nome do emoji sai da tela junto com ele.
+  max-height: 200px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.bdl-emoji-picker__section {
+  margin: 0 0 var(--bdl-sizing-scale200);
+  // Gruda no topo ao rolar: sem isso a pessoa perde de vista em que lista está.
+  position: sticky;
+  inset-block-start: 0;
+  background: var(--bdl-background-tertiary);
+  font: var(--bdl-font-LabelSmall);
+  color: var(--bdl-content-secondary);
+}
+
+.bdl-emoji-picker__grid {
+  display: grid;
+  grid-template-columns: repeat(var(--bdl-emoji-picker-columns), minmax(0, 1fr));
+  gap: var(--bdl-sizing-scale0);
+}
+
+.bdl-emoji-picker__emoji {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: var(--bdl-radius-300);
+  background: transparent;
+  // Fonte de emoji explícita: sem ela, o Windows cai numa fonte monocromática em
+  // parte dos símbolos, e a grade fica com metade dos itens em preto e branco.
+  font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--bdl-background-secondary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--bdl-border-selected);
+    outline-offset: -2px;
+  }
+}
+
+.bdl-emoji-picker__empty {
+  margin: 0;
+  padding-block: var(--bdl-sizing-scale600);
+  text-align: center;
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-tertiary);
+}
+
+// ── Prévia ────────────────────────────────────────────────────────────────────
+
+.bdl-emoji-picker__preview {
+  display: flex;
+  align-items: center;
+  gap: var(--bdl-sizing-scale300);
+  margin: 0;
+  padding-block-start: var(--bdl-sizing-scale300);
+  border-block-start: 1px solid var(--bdl-border-opaque);
+  font: var(--bdl-font-ParagraphSmall);
+  color: var(--bdl-content-secondary);
+}
+
+.bdl-emoji-picker__preview-emoji {
+  font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+  font-size: 22px;
+  line-height: 1;
+}
+
+// Uma linha só: nome de emoji é rótulo, e quebrado em duas linhas ele empurraria
+// a grade para cima a cada item apontado.
+.bdl-emoji-picker__preview-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

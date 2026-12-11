@@ -1,0 +1,534 @@
+<article class="bdt-page">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Styles</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Typography</h1>
+      <span class="bdt-badge">Eng beta</span>
+    </div>
+    <p class="bdt-lead">
+      Base typography is flexible and modular and can be used in various ways. Below are the principles behind how our
+      type system was created and examples of how it can be used.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div class="bdt-typo-hero" aria-hidden="true">Move</div>
+
+  <dl class="bdt-meta">
+    <dt class="bdt-meta__term">Common alternative names</dt>
+    <dd class="bdt-meta__desc">Type styles, labels, text styles, type, font</dd>
+  </dl>
+
+  <!-- Principles -->
+  <section class="bdt-section" aria-labelledby="principles-heading">
+    <h2 id="principles-heading" class="bdt-section__title">Principles</h2>
+
+    <h3 class="bdt-subsection__title">Go big</h3>
+    <p class="bdt-section__desc">
+      We prioritize larger font sizes because the Uber experience values legibility and accessibility.
+    </p>
+
+    <h3 class="bdt-subsection__title">Less is more</h3>
+    <p class="bdt-section__desc">
+      We optimize for fewer style options, so there's no decision paralysis when choosing the right type of style. We
+      include a simple set of text styles to provide the right balance of control and creative freedom.
+    </p>
+
+    <h3 class="bdt-subsection__title">Simple semantics</h3>
+    <p class="bdt-section__desc">
+      Our semantic groupings give you guidance on how the style can be used while not being overly prescriptive.
+    </p>
+  </section>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+
+    <h3 class="bdt-subsection__title">Roles</h3>
+    <p class="bdt-section__desc">
+      Type styles are defined based on four roles – Display, Heading, Label, and Paragraph.
+    </p>
+
+    <div class="bdt-role-grid">
+      <div class="bdt-role-card">
+        <div class="bdt-role-card__preview">
+          <p class="bdt-sample bdt-sample--display">We ignite opportunity by setting the world in motion. 0123456789</p>
+        </div>
+        <h4 class="bdt-role-card__title">Display</h4>
+        <p class="bdt-role-card__desc">The largest text on the screen is reserved for short, important text or numerals.</p>
+      </div>
+
+      <div class="bdt-role-card">
+        <div class="bdt-role-card__preview">
+          <p class="bdt-sample bdt-sample--heading">We ignite opportunity by setting the world in motion. 0123456789</p>
+        </div>
+        <h4 class="bdt-role-card__title">Heading</h4>
+        <p class="bdt-role-card__desc">Used to break up content into sections and provide a clear hierarchy of information.</p>
+      </div>
+
+      <div class="bdt-role-card">
+        <div class="bdt-role-card__preview">
+          <div class="bdt-sample-card">
+            <p class="bdt-sample bdt-sample--label">We ignite opportunity by setting the world in motion. 0123456789</p>
+          </div>
+        </div>
+        <h4 class="bdt-role-card__title">Label</h4>
+        <p class="bdt-role-card__desc">A short phrase or sentence that provides context or information about a specific block of text.</p>
+      </div>
+
+      <div class="bdt-role-card">
+        <div class="bdt-role-card__preview">
+          <div class="bdt-sample-card">
+            <p class="bdt-sample bdt-sample--paragraph">We ignite opportunity by setting the world in motion. 0123456789</p>
+          </div>
+        </div>
+        <h4 class="bdt-role-card__title">Paragraph</h4>
+        <p class="bdt-role-card__desc">Longer blocks of text, used for mostly text-based content.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scale -->
+  <section class="bdt-section" aria-labelledby="scale-heading">
+    <h2 id="scale-heading" class="bdt-section__title">Scale</h2>
+
+    <h3 class="bdt-subsection__title">Modular scale</h3>
+    <p class="bdt-section__desc">
+      Base uses a modular scale to create a consistent visual rhythm and a clear hierarchy across type sizes. The scale
+      is based on the intervals of a major second (an 8:9 ratio).
+    </p>
+    <p class="bdt-section__desc">
+      It starts from a base font size of 14 and multiplies by 1.125 at each step. We selected a key set of sizes from
+      this scale that work well across Uber.
+    </p>
+
+    <h3 class="bdt-subsection__title">Line height</h3>
+    <p class="bdt-section__desc">
+      Proper line height is achieved by multiplying the type size by 1.45 and rounding to the nearest interval of 4. This
+      ensures all type aligns with our 4 baseline grid.
+    </p>
+
+    <div class="bdt-display-box">
+      <p class="bdt-sample bdt-sample--heading">We ignite opportunity by setting the world in motion</p>
+    </div>
+
+    <h3 class="bdt-subsection__title">Spacing</h3>
+    <p class="bdt-section__desc">
+      Calculate the space below a text box by subtracting the font size from the line height and round the result to a
+      4-interval. Add an extra line height for spaces below Paragraphs.
+    </p>
+    <p class="bdt-formula"><code>Spacing = (Fontsize - lineheight) rounded to nearest 4.</code></p>
+
+    <!-- font-size inline = o próprio exemplo ilustrado (régua do modular scale); valores são dados demonstrados (exceção R2/T10). -->
+    <div class="bdt-scale-row" role="img" aria-label="Modular type scale: 12, 14, 16, 18, 20, 24, 28, 32, 36, 40, 44, 52 … 96">
+      <span class="bdt-scale-step" style="font-size:12px">12</span>
+      <span class="bdt-scale-step" style="font-size:14px">14</span>
+      <span class="bdt-scale-step" style="font-size:16px">16</span>
+      <span class="bdt-scale-step" style="font-size:18px">18</span>
+      <span class="bdt-scale-step" style="font-size:20px">20</span>
+      <span class="bdt-scale-step" style="font-size:24px">24</span>
+      <span class="bdt-scale-step" style="font-size:28px">28</span>
+      <span class="bdt-scale-step" style="font-size:32px">32</span>
+      <span class="bdt-scale-step" style="font-size:36px">36</span>
+      <span class="bdt-scale-step" style="font-size:40px">40</span>
+      <span class="bdt-scale-step" style="font-size:44px">44</span>
+      <span class="bdt-scale-step" style="font-size:52px">52</span>
+      <span class="bdt-scale-step bdt-scale-step--ellipsis" aria-hidden="true">…</span>
+      <span class="bdt-scale-step" style="font-size:96px">96</span>
+    </div>
+  </section>
+
+  <!-- Size -->
+  <section class="bdt-section" aria-labelledby="size-heading">
+    <h2 id="size-heading" class="bdt-section__title">Size</h2>
+    <p class="bdt-section__desc">
+      Within our roles, we use four key sizes to ensure a clear typographic scale and rhythm:
+    </p>
+    <p class="bdt-section__desc">
+      We also support additional sizes exclusively for creating more visual emphasis on an interface.
+    </p>
+
+    <div class="bdt-spec-box" role="img" aria-label="Type style naming: Display is the role, Small is the size">
+      <span class="bdt-spec-box__token">
+        <span class="bdt-spec-box__part">Display</span>
+        <span class="bdt-spec-box__dot" aria-hidden="true">•</span>
+        <span class="bdt-spec-box__part">Small</span>
+      </span>
+      <span class="bdt-spec-box__labels" aria-hidden="true">
+        <span class="bdt-spec-box__label">Role</span>
+        <span class="bdt-spec-box__label">Size</span>
+      </span>
+    </div>
+
+    <bdl-semantic-table
+      [columns]="sizeCols"
+      [data]="sizeRows"
+      aria-label="Sizes available per role"
+    />
+  </section>
+
+  <!-- Fonts -->
+  <section class="bdt-section" aria-labelledby="fonts-heading">
+    <h2 id="fonts-heading" class="bdt-section__title">Fonts</h2>
+    <p class="bdt-section__desc">
+      The default font family that Uber uses is our very own Uber Move. It comes with three distinct typefaces –
+      <strong>Display</strong>, <strong>Text</strong>, and <strong>Mono</strong>.
+    </p>
+    <p class="bdt-section__desc">
+      They are all used in different sizes and weights throughout our typography tokens.
+    </p>
+
+    <div class="bdt-font-grid">
+      <div class="bdt-font-card">
+        <span class="bdt-font-card__preview bdt-font-card__preview--display">Uber Move Display</span>
+        <span class="bdt-font-card__name">Uber Move Display</span>
+      </div>
+      <div class="bdt-font-card">
+        <span class="bdt-font-card__preview bdt-font-card__preview--text">Uber Move Text</span>
+        <span class="bdt-font-card__name">Uber Move Text</span>
+      </div>
+      <div class="bdt-font-card">
+        <span class="bdt-font-card__preview bdt-font-card__preview--mono">Uber Move Mono</span>
+        <span class="bdt-font-card__name">Uber Move Mono</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Uber Move Mono -->
+  <section class="bdt-section" aria-labelledby="mono-heading">
+    <h2 id="mono-heading" class="bdt-section__title">Uber Move Mono</h2>
+    <p class="bdt-section__desc">
+      We've created a sister version of our main typographic styles, which solely uses Uber Move Mono. It is designed
+      specifically for money and number-related use cases.
+    </p>
+
+    <p class="bdt-mono-display" aria-hidden="true">$1,234,567,890</p>
+
+    <h3 class="bdt-subsection__title">Monospaced vs Regular typefaces</h3>
+    <p class="bdt-section__desc">
+      A monospaced font is designed in a way that each character occupies the same amount of space on a horizontal line
+      of text and offers better vertical alignment than proportional numbers.
+    </p>
+    <p class="bdt-section__desc">
+      This makes it perfect for displaying numbers such as the price of a product or a payment balance.
+    </p>
+
+    <div class="bdt-compare">
+      <div class="bdt-compare__col">
+        <span class="bdt-compare__label">Uber Move</span>
+        <span class="bdt-compare__value">$11,111</span>
+        <span class="bdt-compare__value">$99,999</span>
+      </div>
+      <div class="bdt-compare__col">
+        <span class="bdt-compare__label">Uber Move Mono</span>
+        <span class="bdt-compare__value bdt-compare__value--mono">$11,111</span>
+        <span class="bdt-compare__value bdt-compare__value--mono">$99,999</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ramps -->
+  <section class="bdt-section" aria-labelledby="ramps-heading">
+    <h2 id="ramps-heading" class="bdt-section__title">Ramps</h2>
+    <p class="bdt-section__desc">
+      The design system currently supports two typographical ramps – <code>standard</code> and <code>monospaced</code>.
+      While both ramps leverage the same core sizes to ensure harmony between the styles when displayed alongside each
+      other, they are not meant to be used interchangeably.
+    </p>
+
+    <div class="bdt-ramp-grid">
+      <div class="bdt-ramp-card">
+        <div class="bdt-ramp-card__preview"><span class="bdt-ramp-card__outline">Move</span></div>
+        <span class="bdt-ramp-card__name">Standard</span>
+      </div>
+      <div class="bdt-ramp-card">
+        <div class="bdt-ramp-card__preview"><span class="bdt-ramp-card__outline bdt-ramp-card__outline--mono">Mono</span></div>
+        <span class="bdt-ramp-card__name">Monospaced (Mono)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+
+    <h3 class="bdt-subsection__title">Clear typographic hierarchy</h3>
+    <p class="bdt-section__desc">
+      A clear, logical information architecture enhances the readability and scannability of an interface, which can
+      enable users to find important content more quickly.
+    </p>
+    <p class="bdt-section__desc">
+      Typography is a powerful tool that can be used to create this architecture, by visually emphasizing and drawing
+      attention to specific elements of an interface.
+    </p>
+
+    <div class="bdt-hierarchy-demo" role="img" aria-label="Hierarchy example mapping Display, Heading, Label and Paragraph roles to a ride card">
+      <div class="bdt-hierarchy-demo__roles">
+        <span class="bdt-hierarchy-demo__role bdt-hierarchy-demo__role--display">Display</span>
+        <span class="bdt-hierarchy-demo__role bdt-hierarchy-demo__role--heading">Heading</span>
+        <span class="bdt-hierarchy-demo__role">Label</span>
+        <span class="bdt-hierarchy-demo__role">Paragraph</span>
+      </div>
+      <div class="bdt-hierarchy-demo__example">
+        <p class="bdt-hierarchy-demo__display">Your rides</p>
+        <div class="bdt-hierarchy-demo__card">
+          <p class="bdt-hierarchy-demo__heading">Economy</p>
+          <p class="bdt-hierarchy-demo__label">Uber X</p>
+          <p class="bdt-hierarchy-demo__paragraph">6 min</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Content hierarchy</h3>
+    <p class="bdt-section__desc">
+      Combining the same sizes from each class creates a simple, beautiful hierarchy.
+    </p>
+    <p class="bdt-section__desc">
+      In this example, we're using pairings to combine a heading, label, and paragraph.
+    </p>
+
+    <div class="bdt-pairing-grid">
+      <div class="bdt-pairing">
+        <div class="bdt-pairing__preview">
+          <div class="bdt-sample-card">
+            <p class="bdt-pairing__heading bdt-pairing__heading--sm">Heading Small</p>
+            <p class="bdt-pairing__label bdt-pairing__label--sm">Label small</p>
+            <p class="bdt-pairing__paragraph bdt-pairing__paragraph--sm">Paragraph small. We ignite opportunity by setting the world in motion. 0123456789</p>
+          </div>
+        </div>
+        <span class="bdt-pairing__name">Small</span>
+      </div>
+      <div class="bdt-pairing">
+        <div class="bdt-pairing__preview">
+          <div class="bdt-sample-card">
+            <p class="bdt-pairing__heading bdt-pairing__heading--md">Heading Medium</p>
+            <p class="bdt-pairing__label bdt-pairing__label--md">Label Medium</p>
+            <p class="bdt-pairing__paragraph bdt-pairing__paragraph--md">Paragraph medium. We ignite opportunity by setting the world in motion. 0123456789</p>
+          </div>
+        </div>
+        <span class="bdt-pairing__name">Medium</span>
+      </div>
+      <div class="bdt-pairing">
+        <div class="bdt-pairing__preview">
+          <div class="bdt-sample-card">
+            <p class="bdt-pairing__heading bdt-pairing__heading--lg">Heading Large</p>
+            <p class="bdt-pairing__label bdt-pairing__label--lg">Label Large</p>
+            <p class="bdt-pairing__paragraph bdt-pairing__paragraph--lg">Paragraph Large. We ignite opportunity by setting the world in motion. 0123456789</p>
+          </div>
+        </div>
+        <span class="bdt-pairing__name">Large</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Legibility -->
+  <section class="bdt-section" aria-labelledby="legibility-heading">
+    <h2 id="legibility-heading" class="bdt-section__title">Legibility</h2>
+
+    <h3 class="bdt-subsection__title">Balancing data density and legibility</h3>
+    <p class="bdt-section__desc">
+      Good paragraph legibility is crucial for users to read and understand the content. When the text is legible, users
+      can quickly scan the content and find the information they need.
+    </p>
+    <p class="bdt-section__desc">
+      You should use <strong>Paragraph Medium (16)</strong> or <strong>Paragraph Large (18)</strong> for multi-line text
+      whenever you can.
+    </p>
+
+    <div class="bdt-dodont">
+      <div class="bdt-dodont__item">
+        <div class="bdt-dodont__preview bdt-dodont__preview--do">
+          <div class="bdt-sample-card">
+            <p class="bdt-dodont__sample bdt-dodont__sample--lg">You unlocked a higher level based on your rides and Uber Eats orders in the past 6 months.</p>
+            <p class="bdt-dodont__sample bdt-dodont__sample--lg">Enjoy your new Gold benefits through April 1, 2019.</p>
+          </div>
+        </div>
+        <p class="bdt-dodont__badge bdt-dodont__badge--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <p class="bdt-dodont__caption">Use Paragraph Medium or Large for long-form text</p>
+      </div>
+      <div class="bdt-dodont__item">
+        <div class="bdt-dodont__preview bdt-dodont__preview--dont">
+          <div class="bdt-sample-card">
+            <p class="bdt-dodont__sample bdt-dodont__sample--xs">You unlocked a higher level based on your rides and Uber Eats orders in the past 6 months.</p>
+            <p class="bdt-dodont__sample bdt-dodont__sample--xs">Enjoy your new Gold benefits through April 1, 2019.</p>
+          </div>
+        </div>
+        <p class="bdt-dodont__badge bdt-dodont__badge--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</p>
+        <p class="bdt-dodont__caption">Don't use Paragraph X small for long form text. Use it sparingly for things like disclaimer text.</p>
+      </div>
+    </div>
+
+    <div class="bdt-callout bdt-callout--caution">
+      <p class="bdt-callout__title"><span class="material-symbols-rounded" aria-hidden="true">warning</span> Caution</p>
+      <p>Do not use ParagraphX Small at 12 for long-form text on small devices.</p>
+      <p>The smaller size can strain the eyes. Use sparingly at a max of 3 lines for items like legal disclaimers.</p>
+    </div>
+  </section>
+
+  <!-- Emphasis -->
+  <section class="bdt-section" aria-labelledby="emphasis-heading">
+    <h2 id="emphasis-heading" class="bdt-section__title">Using typography to create emphasis</h2>
+
+    <h3 class="bdt-subsection__title">Page headers/structure</h3>
+    <h4 class="bdt-minor-title">Branded moments</h4>
+    <p class="bdt-section__desc">
+      Use the Uber Move font for large titles and heading text. Don't apply the Uber Move font to most other UI text,
+      like labels, paragraphs, and buttons.
+    </p>
+
+    <div class="bdt-dodont">
+      <div class="bdt-dodont__item">
+        <div class="bdt-dodont__preview bdt-dodont__preview--do">
+          <div class="bdt-sample-card">
+            <p class="bdt-sample bdt-sample--heading"><span class="material-symbols-rounded" aria-hidden="true">trending_up</span> Gold</p>
+            <div class="bdt-progress" aria-hidden="true"><span class="bdt-progress__fill"></span></div>
+          </div>
+        </div>
+        <p class="bdt-dodont__badge bdt-dodont__badge--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <p class="bdt-dodont__caption">Do use the Uber Move font for large titles and heading text.</p>
+      </div>
+      <div class="bdt-dodont__item">
+        <div class="bdt-dodont__preview bdt-dodont__preview--dont">
+          <div class="bdt-sample-card">
+            <p class="bdt-sample bdt-sample--heading">We ignite opportunity by setting the world in motion.</p>
+          </div>
+        </div>
+        <p class="bdt-dodont__badge bdt-dodont__badge--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</p>
+        <p class="bdt-dodont__caption">Don't use the Uber Move font for paragraphs.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Component overrides</h3>
+    <p class="bdt-section__desc">
+      Default sizes are provided to consolidate the basics of our user interface. When designing default screens, for
+      example, in settings or lists, you should strictly follow the default sizes.
+    </p>
+    <p class="bdt-section__desc">
+      You might use large or small variances whenever you want to create higher contrast.
+    </p>
+
+    <div class="bdt-dodont">
+      <div class="bdt-dodont__item">
+        <div class="bdt-dodont__preview bdt-dodont__preview--do">
+          <div class="bdt-sample-card">
+            <p class="bdt-places__group">Favorites</p>
+            <div class="bdt-places__item"><span class="bdt-places__icon material-symbols-rounded" aria-hidden="true">home</span><span><span class="bdt-places__name">Home</span><span class="bdt-places__sub">123 Main St.</span></span></div>
+            <div class="bdt-places__item"><span class="bdt-places__icon material-symbols-rounded" aria-hidden="true">business</span><span><span class="bdt-places__name">Work</span><span class="bdt-places__sub">555 Market St.</span></span></div>
+            <p class="bdt-places__group">Other places</p>
+            <div class="bdt-places__item"><span class="bdt-places__icon material-symbols-rounded" aria-hidden="true">local_cafe</span><span><span class="bdt-places__name">The Bakery</span><span class="bdt-places__sub">222 Pan St.</span></span></div>
+            <div class="bdt-places__item"><span class="bdt-places__icon material-symbols-rounded" aria-hidden="true">local_cafe</span><span><span class="bdt-places__name">Piccino</span><span class="bdt-places__sub">222 Lombard St.</span></span></div>
+          </div>
+        </div>
+        <p class="bdt-dodont__badge bdt-dodont__badge--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <p class="bdt-dodont__caption">Use default sizes for all screens that don't require customization.</p>
+      </div>
+      <div class="bdt-dodont__item">
+        <div class="bdt-dodont__preview bdt-dodont__preview--dont">
+          <div class="bdt-sample-card">
+            <p class="bdt-places__group">Favorites</p>
+            <div class="bdt-places__item"><span class="bdt-places__icon bdt-places__icon--lg material-symbols-rounded" aria-hidden="true">home</span><span><span class="bdt-places__name bdt-places__name--lg">Home</span><span class="bdt-places__sub">123 Main st</span></span></div>
+            <div class="bdt-places__item"><span class="bdt-places__icon bdt-places__icon--lg material-symbols-rounded" aria-hidden="true">business</span><span><span class="bdt-places__name bdt-places__name--lg">Work</span><span class="bdt-places__sub">555 Market St</span></span></div>
+            <p class="bdt-places__group">Favorites</p>
+            <div class="bdt-places__item"><span class="bdt-places__icon material-symbols-rounded" aria-hidden="true">local_cafe</span><span><span class="bdt-places__name">The Bakery</span><span class="bdt-places__sub">222 Pan</span></span></div>
+            <div class="bdt-places__item"><span class="bdt-places__icon material-symbols-rounded" aria-hidden="true">local_cafe</span><span><span class="bdt-places__name">Piccino</span><span class="bdt-places__sub">222 Lombard</span></span></div>
+          </div>
+        </div>
+        <p class="bdt-dodont__badge bdt-dodont__badge--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</p>
+        <p class="bdt-dodont__caption">Don't reinvent the wheel and use design cycles to overly design consolidated UI.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Embedded links in a body of text</h3>
+    <p class="bdt-section__desc">
+      Links embedded inside a sentence can be unfriendly to screen readers and localization. It's much better to use a
+      link or button below a paragraph. But if you must, you should use an underline to indicate that the text is
+      tappable.
+    </p>
+
+    <div class="bdt-callout bdt-callout--caution">
+      Avoid using text color alone because an underline is a more visible, accessible option. Links should use label
+      weight inside paragraph weight blocks of text.
+    </div>
+
+    <div class="bdt-example-box">
+      <div class="bdt-sample-card">
+        <p class="bdt-dodont__sample">
+          Messages sent using <a class="bdt-link">Uber Eats Manager</a> are subject to the
+          <a class="bdt-link">Uber Privacy Notice</a>, <a class="bdt-link">User Generated Content Terms</a>,
+          <a class="bdt-link">Uber Eats Merchant Terms &amp; Conditions</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Using the Mono ramp -->
+  <section class="bdt-section" aria-labelledby="mono-ramp-heading">
+    <h2 id="mono-ramp-heading" class="bdt-section__title">Using the Mono ramp</h2>
+
+    <h3 class="bdt-subsection__title">Metrics</h3>
+    <p class="bdt-section__desc">
+      Use the Mono ramp when designing data-intensive views, tables, and dashboard overviews, where the monospace font
+      has significant benefits in terms of alignment and legibility.
+    </p>
+
+    <div class="bdt-dodont">
+      <div class="bdt-dodont__item">
+        <p class="bdt-dodont__badge bdt-dodont__badge--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <p class="bdt-dodont__caption">Use Move Mono only when displaying a number or amount in isolation. Use the regular Uber Move when the value is part of a string.</p>
+      </div>
+      <div class="bdt-dodont__item">
+        <p class="bdt-dodont__badge bdt-dodont__badge--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</p>
+        <p class="bdt-dodont__caption">Do not use Mono for nominal numbers where the number is used to identify something such as a phone number or an address.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Increasing legibility</h3>
+    <p class="bdt-section__desc">
+      In some cases, it can be used in cases where the legibility of every character is critical.
+    </p>
+
+    <div class="bdt-dodont">
+      <div class="bdt-dodont__item">
+        <div class="bdt-dodont__preview bdt-dodont__preview--do">
+          <div class="bdt-sample-card">
+            <p class="bdt-sample bdt-sample--heading">Payment code</p>
+            <p class="bdt-dodont__sample">Use this code when submitting your payment with OXXO Pay:</p>
+            <p class="bdt-code-chip">4400-1913-0920</p>
+          </div>
+        </div>
+        <p class="bdt-dodont__badge bdt-dodont__badge--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</p>
+        <p class="bdt-dodont__caption">Use Uber Move Mono for codes that needs to be read clearly from a distance</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom or detached typography scales -->
+  <section class="bdt-section" aria-labelledby="detached-heading">
+    <h2 id="detached-heading" class="bdt-section__title">Using custom or detached typography scales</h2>
+    <p class="bdt-section__desc">Keep every text element linked to a defined type style. Avoid detached font styles.</p>
+
+    <div class="bdt-dodont__preview bdt-dodont__preview--dont">
+      <div class="bdt-style-panel">
+        <div class="bdt-style-panel__head">
+          <span class="bdt-style-panel__glyph" aria-hidden="true">Ag</span>
+          <span class="bdt-style-panel__name">Paragraph / Large (18\28)</span>
+          <span class="bdt-style-panel__icon material-symbols-rounded" aria-hidden="true">more_horiz</span>
+        </div>
+        <div class="bdt-style-panel__row">
+          <span class="bdt-style-panel__tool material-symbols-rounded" aria-hidden="true">format_align_left</span>
+          <span class="bdt-style-panel__tool material-symbols-rounded" aria-hidden="true">format_align_center</span>
+          <span class="bdt-style-panel__tool material-symbols-rounded" aria-hidden="true">format_align_right</span>
+          <span class="bdt-style-panel__tool material-symbols-rounded" aria-hidden="true">format_line_spacing</span>
+          <span class="bdt-style-panel__tooltip">Detach style</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/design-system/styles/design-tokens">← Design tokens</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/design-system/styles/typography-tokens">Typography Tokens →</a>
+  </nav>
+
+</article>

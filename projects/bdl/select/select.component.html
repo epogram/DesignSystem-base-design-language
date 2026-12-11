@@ -1,0 +1,173 @@
+@if (rich()) {
+  <!-- controle rico: busca / multi (div com input + tags) -->
+  <div
+    class="bdl-select__control"
+    [attr.data-open]="open() ? '' : null"
+    [attr.aria-disabled]="disabled() ? true : null"
+    (click)="onControlClick()"
+  >
+    <div class="bdl-select__value">
+      @if (isSearch()) {
+        <span class="bdl-select__search-icon" aria-hidden="true"><bdl-search [size]="16" /></span>
+      }
+      @if (multi()) {
+        @for (o of selectedOptions(); track o[valueKey()]) {
+          <bdl-tag
+            class="bdl-select__tag"
+            kind="primary"
+            [size]="tagSize()"
+            (actionClick)="removeTag(o)"
+            >{{ o[labelKey()] }}</bdl-tag
+          >
+        }
+      } @else if (!isEmpty() && !isSearchable()) {
+        <span class="bdl-select__single">{{ singleLabel() }}</span>
+      } @else if (!isEmpty() && !inputValue()) {
+        <span class="bdl-select__single">{{ singleLabel() }}</span>
+      }
+      @if (isSearchable()) {
+        <input
+          #nativeInput
+          class="bdl-select__input"
+          type="text"
+          role="combobox"
+          autocomplete="off"
+          [attr.aria-expanded]="open()"
+          [attr.aria-controls]="open() ? menuId : null"
+          [attr.aria-label]="ariaLabel() || placeholder()"
+          [disabled]="disabled()"
+          [value]="inputValue()"
+          [placeholder]="isEmpty() ? placeholder() : ''"
+          (input)="onInput($event)"
+          (keydown)="onKeydown($event)"
+          (focus)="focused.set(true); openMenu()"
+          (blur)="onBlur()"
+        />
+      } @else if (isEmpty()) {
+        <span class="bdl-select__value--ph">{{ placeholder() }}</span>
+      }
+    </div>
+
+    <div class="bdl-select__icons">
+      @if (isLoading()) {
+        <span class="bdl-select__spinner" aria-label="loading" role="progressbar"></span>
+      }
+      @if (showClear()) {
+        <span class="bdl-select__clear" role="button" [attr.aria-label]="'bdl.clearValue' | translate" (click)="clearAll($event)">
+          <bdl-delete-alt [size]="18" />
+        </span>
+      }
+      <svg
+        class="bdl-select__arrow"
+        viewBox="0 0 24 24"
+        width="20"
+        height="20"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <path
+          d="M12.7071 15.2929L17.1464 10.8536C17.4614 10.5386 17.2383 10 16.7929 10L7.20711 10C6.76165 10 6.53857 10.5386 6.85355 10.8536L11.2929 15.2929C11.6834 15.6834 12.3166 15.6834 12.7071 15.2929Z"
+          fill="currentColor"
+        />
+      </svg>
+    </div>
+  </div>
+} @else {
+  <!-- controle simples: <button> (Pagination / single select) -->
+  <button
+    #controlBtn
+    type="button"
+    class="bdl-select__control"
+    [attr.aria-label]="controlLabel()"
+    [attr.data-open]="open() ? '' : null"
+    [disabled]="disabled()"
+    (click)="toggle()"
+    (blur)="onBlur()"
+  >
+    <span class="bdl-select__value" [class.bdl-select__value--ph]="isEmpty()">{{
+      isEmpty() ? placeholder() : singleLabel()
+    }}</span>
+    <div class="bdl-select__icons">
+      @if (isLoading()) {
+        <span class="bdl-select__spinner" aria-label="loading" role="progressbar"></span>
+      }
+      @if (showClear()) {
+        <span class="bdl-select__clear" role="button" [attr.aria-label]="'bdl.clearValue' | translate" (click)="clearAll($event)">
+          <bdl-delete-alt [size]="18" />
+        </span>
+      }
+      <svg
+        class="bdl-select__arrow"
+        viewBox="0 0 24 24"
+        width="20"
+        height="20"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <path
+          d="M12.7071 15.2929L17.1464 10.8536C17.4614 10.5386 17.2383 10 16.7929 10L7.20711 10C6.76165 10 6.53857 10.5386 6.85355 10.8536L11.2929 15.2929C11.6834 15.6834 12.3166 15.6834 12.7071 15.2929Z"
+          fill="currentColor"
+        />
+      </svg>
+    </div>
+  </button>
+}
+
+<!--
+  O menu mora num overlay do CDK (no fim do <body>), e não dentro do campo: a folha que rola (o modal do
+  currículo, o corpo de uma página) o cortava ou esticava, e a lista ficava pela metade. Abre para baixo
+  e, sem espaço, para cima, com a altura que couber. O fundo transparente é o antigo scrim: um clique
+  fora fecha o menu.
+-->
+<ng-template
+  cdkConnectedOverlay
+  [cdkConnectedOverlayOrigin]="host"
+  [cdkConnectedOverlayOpen]="open() && !disabled()"
+  [cdkConnectedOverlayPositions]="positions"
+  [cdkConnectedOverlayWidth]="menuWidth()"
+  [cdkConnectedOverlayFlexibleDimensions]="true"
+  [cdkConnectedOverlayGrowAfterOpen]="true"
+  [cdkConnectedOverlayMinHeight]="48"
+  [cdkConnectedOverlayViewportMargin]="4"
+  [cdkConnectedOverlayScrollStrategy]="scrollStrategy"
+  [cdkConnectedOverlayHasBackdrop]="true"
+  cdkConnectedOverlayBackdropClass="cdk-overlay-transparent-backdrop"
+  cdkConnectedOverlayPanelClass="bdl-root"
+  (backdropClick)="closeMenu()"
+  (detach)="onMenuDetach()"
+>
+  <!-- tabindex="0": a lista rola (max-height), e uma região rolável precisa ser alcançável pelo teclado. -->
+  <ul class="bdl-select__menu" role="listbox" tabindex="0" [id]="menuId" [attr.aria-label]="ariaLabel() || placeholder()">
+    @for (row of rows(); track $index) {
+      @switch (row.kind) {
+        @case ('header') {
+          <li class="bdl-select__group" role="presentation">{{ row.label }}</li>
+        }
+        @case ('empty') {
+          <!-- Uma opção desabilitada, e não `presentation`: um listbox só com texto avulso fica sem nenhuma
+               `option` (AXE `aria-required-children`) quando a busca ainda não tem resultado. -->
+          <li class="bdl-select__empty" role="option" aria-disabled="true" aria-selected="false">{{ row.label }}</li>
+        }
+        @case ('create') {
+          <li class="bdl-select__opt bdl-select__opt--create" role="option" (click)="pickRow(row)">
+            {{ 'bdl.select.create' | translate }} <strong>“{{ row.label }}”</strong>
+          </li>
+        }
+        @default {
+          <li
+            class="bdl-select__opt"
+            role="option"
+            [class.bdl-select__opt--sel]="isSelected(row)"
+            [class.bdl-select__opt--hl]="isHighlighted($index, row)"
+            [class.bdl-select__opt--disabled]="row.option?.disabled"
+            [attr.aria-selected]="isSelected(row)"
+            [attr.aria-disabled]="row.option?.disabled ? true : null"
+            (click)="pickRow(row)"
+          >
+            {{ row.label }}
+          </li>
+        }
+      }
+    }
+  </ul>
+</ng-template>

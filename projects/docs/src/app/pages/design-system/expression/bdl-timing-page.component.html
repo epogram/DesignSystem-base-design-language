@@ -1,0 +1,170 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Motion</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Timing</h1>
+    </div>
+    <p class="bdt-lead">
+      Timing is the careful combination of easing and duration. It's the secret sauce for natural
+      and lively movement, and gives motion its character.
+    </p>
+  </header>
+
+  <!-- What is easing? -->
+  <section
+    class="bdt-section"
+    aria-labelledby="easing-heading">
+    <h2
+      id="easing-heading"
+      class="bdt-section__title">
+      What is easing?
+    </h2>
+    <p class="bdt-section__desc">
+      Easing allows movement to mimic motion in the real world – objects accelerate when they start
+      to move, and decelerate when they stop. Bezier curves can be used to illustrate the severity
+      of acceleration and deceleration, showing how a change in value is distributed over time.
+    </p>
+    <p class="bdt-section__desc">
+      The bottom left corner represents the original property value, and the top right represents
+      the end property value. A bowl-shaped curve toward the top right corner shows acceleration
+      toward the new value. An arch shape shows deceleration toward the new value. And an s-shape
+      shows both acceleration and deceleration.
+    </p>
+    <p class="bdt-section__desc">
+      The cubic-bezier values used by engineers to implement easing refer to the x and y coordinates
+      of a curve's control handles.
+    </p>
+
+    <figure
+      class="ti-fig"
+      aria-hidden="true">
+      <div class="ti-bezier">
+        <span class="ti-bezier__corner ti-bezier__corner--tr">(1.00,1)</span>
+        <span class="ti-bezier__corner ti-bezier__corner--bl">(0.00,0)</span>
+        <span class="ti-bezier__box">
+          <svg
+            viewBox="0 0 100 100"
+            preserveAspectRatio="none">
+            <line
+              class="ti-bezier__line"
+              x1="6"
+              y1="94"
+              x2="94"
+              y2="6"
+              stroke-width="2" />
+          </svg>
+          <span class="ti-bezier__dot ti-bezier__dot--bl"></span>
+          <span class="ti-bezier__dot ti-bezier__dot--tr"></span>
+        </span>
+        <span class="ti-bezier__label">Cubic-bezier(0.00,0,1.00,1)</span>
+      </div>
+      <figcaption class="bdt-figcaption">
+        Control handles create a curve that determines how change is distributed over time.
+      </figcaption>
+    </figure>
+
+    <p class="bdt-section__desc">
+      Linear motion (or animation without easing) can look robotic and unnatural, but it's useful
+      for smoothly animating non-moving properties like opacity and color.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Base motion is smooth, direct, and efficient.</strong> Quintic easing is used to
+      create quick movements, with heavy acceleration and deceleration. The exaggerated curves mean
+      that the greatest change in value happens over a small portion of the set duration - which can
+      make movements using quintic easing look much faster than those using standard easing.
+    </p>
+    <p class="bdt-section__desc">
+      Duration is the total amount of time a change in value takes, and is expressed in milliseconds
+      (1000 ms = 1 second).
+    </p>
+
+    <figure
+      class="ti-fig"
+      aria-hidden="true">
+      <div class="ti-balls">
+        <span class="ti-ball"
+          ><em>Linear (no easing)</em><span class="ti-ball__box"><i></i></span
+        ></span>
+        <span class="ti-ball"
+          ><em>Standard easing</em><span class="ti-ball__box"><i></i></span
+        ></span>
+        <span class="ti-ball"
+          ><em>Quintic easing</em
+          ><span class="ti-ball__box"><i class="ti-ball__dot--accent"></i></span
+        ></span>
+      </div>
+      <figcaption class="bdt-figcaption">
+        Quintic easing appears very fast compared to standard easing and linear movement.
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- Base easing -->
+  <section
+    class="bdt-section"
+    aria-labelledby="base-easing-heading">
+    <h2
+      id="base-easing-heading"
+      class="bdt-section__title">
+      Base easing
+    </h2>
+    <p class="bdt-section__desc">
+      Base motion uses five main easing curves for different types of movement. Default durations
+      have been paired with them as a good starting point for most uses. However, it's important to
+      prototype all animations and adjust durations as necessary — Larger movements may need more
+      time.
+    </p>
+
+    @for (e of easings; track e.name) {
+      <div class="ti-easing">
+        <div class="ti-easing__body">
+          <h3 class="ti-easing__name">{{ e.name }}</h3>
+          <p class="ti-easing__curve">{{ e.curve }}</p>
+          <dl class="ti-easing__meta">
+            <div>
+              <dt>Default duration:</dt>
+              <dd>{{ e.duration }}</dd>
+            </div>
+            <div>
+              <dt>Common uses:</dt>
+              <dd>{{ e.uses }}</dd>
+            </div>
+          </dl>
+          <p class="ti-easing__desc">{{ e.desc }}</p>
+        </div>
+        <div
+          class="ti-curve"
+          aria-hidden="true">
+          <span class="ti-curve__y">Change</span>
+          <span class="ti-curve__x">Time</span>
+          <svg
+            class="ti-curve__svg"
+            viewBox="0 0 320 240"
+            preserveAspectRatio="none">
+            <path
+              class="ti-curve__path"
+              [attr.d]="e.path"
+              fill="none"
+              stroke-width="3" />
+          </svg>
+          <span class="ti-curve__cap">Highest velocity</span>
+        </div>
+      </div>
+    }
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/expression/transitions"
+      >&#8592; Transitions</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/content-design/overview"
+      >Content design &#8594;</a
+    >
+  </nav>
+</article>

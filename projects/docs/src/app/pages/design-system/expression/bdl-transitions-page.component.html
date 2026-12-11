@@ -1,0 +1,206 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Motion</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Transitions</h1>
+      <span class="bdt-badge">Design beta</span>
+    </div>
+    <p class="bdt-lead">
+      Transitions guide users through content and account for the majority of UI motion. Failing to
+      transition between views results in a sudden jump between states, which can be disorienting
+      and taxing on cognitive load.
+    </p>
+  </header>
+
+  <div class="bdt-callout bdt-callout--warning">
+    Please note that the following patterns are not yet available in code, but engineering teams may
+    be referred to the specifications below.
+  </div>
+
+  <p class="bdt-section__desc">
+    Transitions between screens help to communicate their relationship to each other, and give clues
+    to how users can navigate between them. This also means that the relationship of different
+    screens can be used to determine the appropriate transition patterns to use.
+  </p>
+  <ol class="bdt-ordered">
+    @for (n of names; track n) {
+      <li>{{ n }}</li>
+    }
+  </ol>
+
+  <div
+    class="tr-tiles"
+    aria-hidden="true">
+    <!-- 1 — Context change: media card with pagination circles -->
+    <figure class="tr-tile">
+      <span class="tr-tile__num">1</span>
+      <span class="tr-card">
+        <span class="tr-card__media"></span>
+        <span class="tr-card__line"></span>
+        <span class="tr-card__line tr-card__line--short"></span>
+        <span class="tr-card__circles"><i></i><i></i><i></i></span>
+      </span>
+    </figure>
+    <!-- 2 — Drill forward and back: list rows -->
+    <figure class="tr-tile">
+      <span class="tr-tile__num">2</span>
+      <span class="tr-card tr-card--list">
+        @for (r of listRows; track r) {
+          <span class="tr-card__row">
+            <i class="tr-card__avatar"></i>
+            <span class="tr-card__lines"><b></b><b class="tr-card__line--short"></b></span>
+            <i class="tr-card__chev"></i>
+          </span>
+        }
+      </span>
+    </figure>
+    <!-- 3 — Slide forward and back: media card with dots -->
+    <figure class="tr-tile">
+      <span class="tr-tile__num">3</span>
+      <span class="tr-card">
+        <span class="tr-card__media"></span>
+        <span class="tr-card__line"></span>
+        <span class="tr-card__line tr-card__line--short"></span>
+        <span class="tr-card__dots"><i></i><i></i><i></i></span>
+      </span>
+    </figure>
+    <!-- 4 — Enter and exit: article -->
+    <figure class="tr-tile">
+      <span class="tr-tile__num">4</span>
+      <span class="tr-card">
+        <span class="tr-card__line tr-card__line--title"></span>
+        <span class="tr-card__line"></span>
+        <span class="tr-card__line tr-card__line--short"></span>
+        <span class="tr-card__pill"></span>
+        <span class="tr-card__line tr-card__line--short"></span>
+      </span>
+    </figure>
+    <!-- 5 — Continuity transitions (highlighted): gallery grid -->
+    <figure class="tr-tile tr-tile--accent">
+      <span class="tr-tile__num tr-tile__num--accent">5</span>
+      <span class="tr-card tr-card--grid">
+        @for (g of gridCells; track $index) {
+          <i></i>
+        }
+      </span>
+    </figure>
+  </div>
+
+  @for (p of patterns; track p.id) {
+    <section
+      class="bdt-section"
+      [attr.aria-labelledby]="p.id + '-heading'">
+      <h2
+        [id]="p.id + '-heading'"
+        class="bdt-section__title">
+        {{ p.title }}
+      </h2>
+      <p class="bdt-section__desc"><strong>Content relationship:</strong> {{ p.relationship }}</p>
+      <p class="bdt-section__desc"><strong>Common uses:</strong> {{ p.uses }}</p>
+
+      <!-- Relationship diagram -->
+      <div
+        class="tr-tree"
+        aria-hidden="true">
+        <span class="tr-tree__row tr-tree__row--root">
+          <span
+            class="tr-tree__node"
+            [class.is-on]="p.highlight.includes(0)"></span>
+        </span>
+        <span class="tr-tree__row">
+          @for (idx of [1, 2, 3]; track idx) {
+            <span
+              class="tr-tree__node"
+              [class.is-on]="p.highlight.includes(idx)"></span>
+          }
+        </span>
+        <span class="tr-tree__row">
+          @for (idx of [4, 5, 6]; track idx) {
+            <span
+              class="tr-tree__node"
+              [class.is-on]="p.highlight.includes(idx)"></span>
+          }
+        </span>
+      </div>
+
+      <!-- Phone mockup -->
+      <figure
+        class="tr-fig"
+        aria-hidden="true">
+        <div class="tr-phone">
+          <div class="tr-phone__status"><span>7:58</span><span>&#9655; &#9650; 100%</span></div>
+          <p class="tr-phone__title">{{ p.screen }}</p>
+          <span class="tr-phone__line"></span>
+          <span class="tr-phone__line tr-phone__line--short"></span>
+          <span class="tr-phone__line"></span>
+          <span class="tr-phone__line tr-phone__line--short"></span>
+        </div>
+        <span class="tr-fig__note">Slow 4x</span>
+        <figcaption class="bdt-figcaption">{{ p.caption }}</figcaption>
+      </figure>
+
+      @for (d of p.desc; track $index) {
+        <p class="bdt-section__desc">{{ d }}</p>
+      }
+
+      @if (p.calloutText) {
+        <div class="bdt-callout bdt-callout--warning">
+          {{ p.calloutText }}
+        </div>
+      }
+      @for (d of p.descAfter ?? []; track $index) {
+        <p class="bdt-section__desc">{{ d }}</p>
+      }
+
+      <!-- Motion specifications -->
+      @if (p.specs) {
+        <h3 class="bdt-subsection__title">Motion specifications</h3>
+        @for (s of p.specs; track s.title) {
+          <div class="tr-spec">
+            <p class="tr-spec__name">{{ s.title }}</p>
+            <div
+              class="tr-spec__axis"
+              aria-hidden="true">
+              <span>0</span><span>100</span><span>200</span><span>300</span><span>400</span
+              ><span>500</span>
+              <span class="tr-spec__unit">MS</span>
+            </div>
+            <p class="tr-spec__text">{{ s.text }}</p>
+          </div>
+        }
+      }
+
+      <!-- Prototyping in Figma -->
+      @if (p.figma) {
+        <h3 class="bdt-subsection__title">Prototyping in Figma</h3>
+        <span class="tr-figma">
+          <span class="tr-figma__head">
+            <span class="tr-figma__kicker">Base</span>
+            <span class="tr-figma__sub">Transitions</span>
+            <span class="tr-figma__name">{{ p.title }}</span>
+            <span class="tr-figma__tag">Tutorial</span>
+          </span>
+          <span class="tr-figma__body">
+            <strong>{{ p.title }}</strong>
+            <em>Learn how to replicate this transition in Figma.</em>
+          </span>
+        </span>
+      }
+    </section>
+  }
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/expression/motion"
+      >&#8592; Motion</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/expression/timing"
+      >Timing &#8594;</a
+    >
+  </nav>
+</article>

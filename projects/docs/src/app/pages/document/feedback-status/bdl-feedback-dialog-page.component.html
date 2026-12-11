@@ -1,0 +1,1827 @@
+<article class="bdt-page dgp">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Feedback &amp; status</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Dialog</h1>
+      <span class="bdt-badge bdt-badge--partial">Partially stable</span>
+    </div>
+    <p class="bdt-lead">
+      A dialog is a container that floats on top of another surface. Dialogs focus a user's
+      attention on a single-step task, question, or message.
+    </p>
+    <p class="bdt-lead bdt-lead--cont">
+      Dialogs usually appear for a short amount of time or in some cases, until the user dismisses
+      them.
+    </p>
+  </header>
+
+  <!-- Hero -->
+  <div
+    class="dgp-hero"
+    aria-hidden="true">
+    <div class="dgp-stage dgp-stage--modal">
+      <div class="dlg">
+        <div class="dlg__body">
+          <div class="dlg__top">
+            <strong class="dlg__h">Exit signup?</strong
+            ><span class="dlg__close"
+              ><span
+                class="material-symbols-rounded"
+                aria-hidden="true"
+                >close</span
+              ></span
+            >
+          </div>
+          <p class="dlg__p">
+            You account is not yet created. Your information will not be saved if you exit now.
+          </p>
+        </div>
+        <div class="dlg__dock dlg__dock--inline">
+          <span class="dlg-btn dlg-btn--tertiary">Keep editing</span
+          ><span class="dlg-btn dlg-btn--secondary">Exit without saving</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dgp-callout">
+    The dialog is now stable and ready for production use on Figma, iOS, and Android. Stay tuned for
+    web in the coming month. More details are in the
+    <a
+      class="dgp-link"
+      href="#"
+      >Status &amp; changelog</a
+    >
+    tab.
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">
+    Alert, popup, modal, interstitial, overlay, dialog box, modal window, lightbox, popup, subscribe
+    email box
+  </p>
+
+  <h3 class="bdt-subsection__title">Questions, comments, feedback?</h3>
+  <p class="bdt-section__desc">
+    Leave a comment in Figma or reach out to us on Slack.
+    <a
+      class="dgp-link"
+      href="#"
+      >#base-design-support</a
+    >
+  </p>
+
+  <!-- Anatomy -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+    <p class="bdt-section__desc">
+      At a minimum, a dialog is made of a container, heading, and a dismiss action. It supports
+      imagery, a dismiss "X" in the top right, a content container, and a button dock on the bottom.
+      The button dock contains space for primary, secondary, and tertiary buttons.
+    </p>
+    <p class="bdt-section__desc">
+      When placing buttons in a dialog, use our action placement framework documented in the
+      <a
+        class="dgp-link"
+        href="#"
+        >button dock</a
+      >
+      component.
+    </p>
+    <div
+      class="dgp-stage dgp-stage--anatomy"
+      aria-hidden="true">
+      <span class="dgp-pin dgp-pin--overlay">Modal overlay<br /><span>(Optional)</span></span>
+      <span class="dgp-pin dgp-pin--herodock">Heading dock</span>
+      <span class="dgp-pin dgp-pin--close">Close button<br /><span>(Optional)</span></span>
+      <span class="dgp-pin dgp-pin--art">Artwork<br /><span>(Optional)</span></span>
+      <span class="dgp-pin dgp-pin--heading">Heading<br /><span>(Required)</span></span>
+      <span class="dgp-pin dgp-pin--content">Content container<br /><span>(Optional)</span></span>
+      <span class="dgp-pin dgp-pin--dock">Button dock<br /><span>(Recommended)</span></span>
+      <div class="dlg dlg--narrow dgp-anatomy__dlg">
+        <div class="dlg__art dlg__art--hero"></div>
+        <div class="dlg__close dlg__close--onart">
+          <span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+        </div>
+        <div class="dlg__body">
+          <strong class="dlg__h">Heading</strong>
+          <p class="dlg__p">You can swap this instance with any custom content</p>
+          <div class="dlg__accessory">
+            <span class="dgp-check dgp-check--on"></span
+            ><span
+              >I agree to the
+              <a
+                class="dgp-link"
+                href="#"
+                >terms and conditions.</a
+              ></span
+            >
+          </div>
+        </div>
+        <div class="dlg__dock">
+          <span class="dlg-btn dlg-btn--secondary">Edit</span
+          ><span class="dlg-btn dlg-btn--secondary">Edit</span
+          ><span class="dlg-btn dlg-btn--primary">Save</span
+          ><span class="dlg-btn dlg-btn--tertiary">Cancel</span>
+        </div>
+      </div>
+    </div>
+    <p class="dgp-cap">Anatomy narrow viewport</p>
+
+    <h3 class="bdt-subsection__title">Artwork</h3>
+    <p class="bdt-section__desc">
+      The artwork supports any type of asset, vector, or photo. They come with default sizes and
+      behavior but can be customized. See also the dialog
+      <a
+        class="dgp-link"
+        href="#"
+        >artwork behavior</a
+      >
+      section.
+    </p>
+    <h3 class="bdt-subsection__title">Content container</h3>
+    <p class="bdt-section__desc">
+      The content container is, by default, a paragraph, but it allows for any content to be placed
+      inside.
+    </p>
+  </section>
+
+  <!-- Usage -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <p class="bdt-section__desc">
+      Use a dialog to focus a user's attention on simple, <strong>single-step</strong> tasks,
+      questions, or contextual messages.
+    </p>
+    <p class="bdt-section__desc">
+      Don't use dialogs for a multi-step flow or if the content is long or complex. Consider a sheet
+      or full screen for that instead.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="When to use a dialog">
+      <thead>
+        <tr>
+          <th>Use for</th>
+          <th>Don't use for</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Single-step tasks</td>
+          <td>Multi-step flows</td>
+        </tr>
+        <tr>
+          <td>Short content</td>
+          <td>Long or complex content. Consider a sheet or full screen for that instead.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="bdt-subsection__title">Use cases</h3>
+    <ul class="bdt-list">
+      <li>
+        <a
+          class="dgp-link"
+          href="#alerts"
+          >Alerts and errors</a
+        >
+      </li>
+      <li>
+        <a
+          class="dgp-link"
+          href="#confirmations"
+          >Confirmations or decisions</a
+        >
+      </li>
+      <li>
+        <a
+          class="dgp-link"
+          href="#messages"
+          >Simple messages or acknowledgment</a
+        >
+      </li>
+      <li>
+        <a
+          class="dgp-link"
+          href="#config"
+          >Configurations or tasks</a
+        >
+      </li>
+    </ul>
+
+    <h4
+      id="alerts"
+      class="dgp-h4">
+      Alerts and errors
+    </h4>
+    <p class="bdt-section__desc">
+      An alert dialog presents critical information that needs acknowledgment, such as an error or
+      updates to the app's current conditions.
+    </p>
+    <div class="dgp-grid2">
+      <figure class="dgp-fig">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h dlg__h--lg">Don't collect cash from the rider</strong>
+              <p class="dlg__p">They'll pay for this trip in the app.</p>
+            </div>
+            <div class="dlg__dock"><span class="dlg-btn dlg-btn--primary">OK</span></div>
+          </div>
+        </div>
+        <figcaption class="dgp-fig__cap">Alert</figcaption>
+      </figure>
+      <figure class="dgp-fig">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h dlg__h--lg">This order couldn't be completed</strong>
+              <p class="dlg__p">
+                We will let your customer know the order was cancelled. You'll be receive a
+                cancellation fee for your trouble.
+              </p>
+            </div>
+            <div class="dlg__dock"><span class="dlg-btn dlg-btn--primary">OK</span></div>
+          </div>
+        </div>
+        <figcaption class="dgp-fig__cap">Error</figcaption>
+      </figure>
+    </div>
+
+    <h4
+      id="confirmations"
+      class="dgp-h4">
+      Confirmations or decisions
+    </h4>
+    <p class="bdt-section__desc">
+      Confirmation dialogs have two buttons with opposing options, making it easy for users to
+      confirm or make decisions. They explain the consequences and request confirmation before
+      proceeding. See also the best way to label buttons when there are
+      <a
+        class="dgp-link"
+        href="#"
+        >opposing actions</a
+      >.
+    </p>
+    <div class="dgp-grid2">
+      <figure class="dgp-fig">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h dlg__h--lg">Turn off notifications?</strong>
+              <p class="dlg__p">
+                You'll no longer receive notifications for discounts, including those from your
+                Reward benefits.
+              </p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Turn off</span
+              ><span class="dlg-btn dlg-btn--tertiary">Keep on</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-fig__cap">Confirmation</figcaption>
+      </figure>
+      <figure class="dgp-fig">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h dlg__h--lg">Time's up for $0 delivery fee</strong>
+              <p class="dlg__p">Would you like to continue with an updated delivery fee?</p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Continue order with a fee</span
+              ><span class="dlg-btn dlg-btn--tertiary">Cancel order</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-fig__cap">Asking for a decision</figcaption>
+      </figure>
+    </div>
+
+    <h4
+      id="messages"
+      class="dgp-h4">
+      Simple messages or acknowledgment
+    </h4>
+    <p class="bdt-section__desc">
+      Dialogs used for simple messages and acknowledgment contain quick, concise messaging that
+      users can acknowledge and dismiss.
+    </p>
+    <div class="dgp-grid2">
+      <figure class="dgp-fig">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h dlg__h--lg">How fees work</strong>
+              <div class="dgp-feerow">
+                <span class="dgp-grow"
+                  ><strong>Small order fee</strong><br /><span class="dgp-muted"
+                    >For orders below $10</span
+                  ></span
+                ><strong>$2.00</strong>
+              </div>
+              <div class="dgp-feerow">
+                <span class="dgp-grow"
+                  ><strong>Service fee</strong><br /><span class="dgp-muted"
+                    >15% of subtotal</span
+                  ></span
+                ><strong>$1.00</strong>
+              </div>
+              <div class="dgp-feerow">
+                <span class="dgp-grow"
+                  ><strong>Delivery time</strong><br /><span class="dgp-muted"
+                    >Based on distance</span
+                  ></span
+                ><strong>$0.49</strong>
+              </div>
+            </div>
+            <div class="dlg__dock"><span class="dlg-btn dlg-btn--primary">OK</span></div>
+          </div>
+        </div>
+        <figcaption class="dgp-fig__cap">Fees message</figcaption>
+      </figure>
+      <figure class="dgp-fig">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__art dlg__art--hero dlg__art--bikes"></div>
+            <div class="dlg__body">
+              <strong class="dlg__h dlg__h--lg">Say thanks with a Tip</strong>
+              <p class="dlg__p">
+                Tipping is an optional way to say thanks. 100% of your tip goes to your delivery
+                person, and you can change the amount up to 1 hour after delivery.
+              </p>
+              <p class="dlg__p">
+                The percentages you see are based on your order total before any discounts or
+                promotions.
+              </p>
+            </div>
+            <div class="dlg__dock"><span class="dlg-btn dlg-btn--primary">OK</span></div>
+          </div>
+        </div>
+        <figcaption class="dgp-fig__cap">Tips message</figcaption>
+      </figure>
+    </div>
+
+    <h4
+      id="config"
+      class="dgp-h4">
+      Configurations or tasks
+    </h4>
+    <p class="bdt-section__desc">
+      Configuration dialogs require users to configure a choice or multiple choices before being
+      dismissed. Config dialogs are great for configuring quick settings.
+    </p>
+    <div class="dgp-grid2">
+      <figure class="dgp-fig">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <div class="dlg__top">
+                <strong class="dlg__h">Set store status</strong
+                ><span class="dlg__close"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >close</span
+                  ></span
+                >
+              </div>
+              <div class="dgp-radio dgp-radio--on">
+                <span class="dgp-radio__dot"></span
+                ><span class="dgp-grow"
+                  ><strong>Open</strong><br /><span class="dgp-muted">Accepting orders</span></span
+                >
+              </div>
+              <div class="dgp-radio">
+                <span class="dgp-radio__dot"></span
+                ><span class="dgp-grow"
+                  ><strong>Busy</strong><br /><span class="dgp-muted"
+                    >Extended ready time for each new order for 1 hour</span
+                  ></span
+                >
+              </div>
+              <div class="dgp-radio">
+                <span class="dgp-radio__dot"></span
+                ><span class="dgp-grow"
+                  ><strong>Paused</strong><br /><span class="dgp-muted"
+                    >No new orders for 1 hour</span
+                  ></span
+                >
+              </div>
+            </div>
+            <div class="dlg__dock dlg__dock--inline">
+              <span class="dlg-btn dlg-btn--tertiary">Cancel</span
+              ><span class="dlg-btn dlg-btn--primary dlg-btn--sm">Save</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-fig__cap">Configuration</figcaption>
+      </figure>
+      <figure class="dgp-fig">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--wide">
+            <div class="dlg__body">
+              <div class="dlg__top">
+                <strong class="dlg__h">Add new candidate</strong
+                ><span class="dlg__close"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >close</span
+                  ></span
+                >
+              </div>
+              <strong class="dgp-field-label">First name</strong>
+              <div class="dgp-field">John</div>
+              <strong class="dgp-field-label">First name</strong>
+              <div class="dgp-field">Smith</div>
+            </div>
+            <div class="dlg__dock dlg__dock--inline">
+              <span class="dlg-btn dlg-btn--tertiary">Cancel</span
+              ><span class="dlg-btn dlg-btn--primary dlg-btn--sm">Save</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-fig__cap">Task</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Dialog versus sheet -->
+  <section
+    class="bdt-section"
+    aria-labelledby="vs-heading">
+    <h2
+      id="vs-heading"
+      class="bdt-section__title">
+      Dialog versus sheet?
+    </h2>
+    <p class="bdt-section__desc">
+      A dialog component should be used when you need to focus a user's attention on an alert or
+      choice related to a main task.
+    </p>
+    <p class="bdt-section__desc">
+      A sheet component should be used when you need to provide a user with a way to view or modify
+      details related to the surface behind it.
+    </p>
+    <div
+      class="dgp-venn"
+      aria-hidden="true">
+      <div class="dgp-venn__circle dgp-venn__circle--a">
+        <strong>Dialog</strong>
+        <ul class="dgp-venn__list">
+          <li>Simple step (no navigation)</li>
+          <li>1 surface (mostly)</li>
+          <li>Low content volume</li>
+          <li>Alerts</li>
+          <li>Confirmations</li>
+          <li>Decisions</li>
+          <li>Acknowledgment</li>
+          <li>Simple messages</li>
+        </ul>
+      </div>
+      <div class="dgp-venn__mid"><span>Configurations</span><span>Tasks</span></div>
+      <div class="dgp-venn__circle dgp-venn__circle--b">
+        <strong>Sheet</strong>
+        <ul class="dgp-venn__list">
+          <li>Multi-step (navigation)</li>
+          <li>2 surfaces (mostly)</li>
+          <li>High content volume</li>
+          <li>Filters and settings that modify the main content of the screen (Eats)</li>
+          <li>Editing detail views from a list of records (Restaurant orders)</li>
+          <li>Displaying location details of a map (Rides, U4B)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="bdt-section__desc">
+      There will be times when the use cases for these components overlap. The questions below can
+      help guide is choosing the right component for your use case.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Dialog versus sheet decision guide">
+      <thead>
+        <tr>
+          <th>Question</th>
+          <th>Answer</th>
+          <th>Component</th>
+          <th>Consideration</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Does the user need to reference the surface behind to complete the task?</td>
+          <td>Yes</td>
+          <td>Sheet</td>
+          <td>2 surfaces</td>
+        </tr>
+        <tr>
+          <td>Does the user need to collapse the content to reference the surface behind it?</td>
+          <td>Yes</td>
+          <td>Sheet</td>
+          <td>2 surfaces</td>
+        </tr>
+        <tr>
+          <td>Is the user making a selection from a small range of options (2-3)?</td>
+          <td>Yes</td>
+          <td>Dialog</td>
+          <td>Content volume</td>
+        </tr>
+        <tr>
+          <td>Is the content short and simple?</td>
+          <td>Yes</td>
+          <td>Dialog</td>
+          <td>Content volume</td>
+        </tr>
+        <tr>
+          <td>Will this experience launch other dialogs?</td>
+          <td>Yes</td>
+          <td>Sheet</td>
+          <td>Content volume</td>
+        </tr>
+        <tr>
+          <td>Is the volume of content high and requires scrolling?</td>
+          <td>Yes</td>
+          <td>Sheet</td>
+          <td>Content volume</td>
+        </tr>
+        <tr>
+          <td>Are you expecting additional actions, tasks, or content in the future?</td>
+          <td>Yes</td>
+          <td>Sheet</td>
+          <td>Content volume</td>
+        </tr>
+        <tr>
+          <td>Is the user choosing between two opposing choices (save and cancel)?</td>
+          <td>Yes</td>
+          <td>Dialog</td>
+          <td>Decisions</td>
+        </tr>
+        <tr>
+          <td>Are you confirming a user action?</td>
+          <td>Yes</td>
+          <td>Dialog</td>
+          <td>Decisions</td>
+        </tr>
+        <tr>
+          <td>Will the action have serious consequences and be difficult to reverse?</td>
+          <td>Yes</td>
+          <td>Dialog</td>
+          <td>Decisions</td>
+        </tr>
+        <tr>
+          <td>Is your content alerting of an important warning or error?</td>
+          <td>Yes</td>
+          <td>Dialog</td>
+          <td>Alerts</td>
+        </tr>
+        <tr>
+          <td>Do you need to grab the user's attention?</td>
+          <td>Yes</td>
+          <td>Dialog</td>
+          <td>Focus</td>
+        </tr>
+        <tr>
+          <td>Is it urgent the user acknowledges the content?</td>
+          <td>Yes</td>
+          <td>Dialog</td>
+          <td>Focus</td>
+        </tr>
+        <tr>
+          <td>Is the interaction complex enough to require multiple steps?</td>
+          <td>Yes</td>
+          <td>Sheet</td>
+          <td>Navigation</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Best practices -->
+  <section
+    class="bdt-section"
+    aria-labelledby="best-heading">
+    <h2
+      id="best-heading"
+      class="bdt-section__title">
+      Best practices
+    </h2>
+    <h3 class="bdt-subsection__title">Let users initiate</h3>
+    <p class="bdt-section__desc">
+      Dialogs work best when they're expected and initiated by a user's action, like clicking a
+      button or link. There may be exceptions to this for alerts when the Dialog appears as the
+      result of the user's current conditions.
+    </p>
+    <h3 class="bdt-subsection__title">Use sparingly for critical tasks</h3>
+    <p class="bdt-section__desc">
+      When dialogs appear too often for non-critical information, users instinctively close them
+      without reading the content. This can train users to dismiss important dialogs that appear in
+      the future without thinking.
+    </p>
+    <h3 class="bdt-subsection__title">Use a heading</h3>
+    <p class="bdt-section__desc">
+      When people enter a dialog task, they switch away from their previous context, so it's a good
+      idea to set the new context with a heading. Headings are crucial for screen reader users who
+      cannot see the dialog appear on top of the previous context. The dialog's heading should match
+      or contain similar words to the button label users tapped to open it. See also related
+      accessibility guidelines,
+      <a
+        class="dgp-link"
+        href="#"
+        >Page titled</a
+      >.
+    </p>
+    <h3 class="bdt-subsection__title">Keep content simple and focused</h3>
+    <p class="bdt-section__desc">
+      Dialogs shouldn't contain large amounts of content or complex data. Keep them simple and
+      focused. If the content is too long, it signals it should live on its own page.
+    </p>
+    <h3 class="bdt-subsection__title">Stick to single step</h3>
+    <p class="bdt-section__desc">
+      Don't use a dialog to navigate through multiple steps. If a flow is complex enough to have
+      numerous steps, it warrants an entire page. Consider a sheet or a full screen instead.
+    </p>
+    <div class="dgp-dodont">
+      <div class="dgp-dodont__item">
+        <div class="dgp-stage dgp-stage--do">
+          <div class="dlg dlg--wide">
+            <div class="dlg__body">
+              <strong class="dlg__h">Become a merchant on Uber Eats</strong>
+              <div class="dgp-steps">
+                <span class="dgp-step dgp-step--done"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >check</span
+                  ></span
+                ><span class="dgp-stepline"></span><span class="dgp-step dgp-step--on">2</span
+                ><span class="dgp-stepline"></span><span class="dgp-step">3</span>
+              </div>
+              <strong class="dgp-field-label">Enter your business information</strong>
+              <div class="dgp-field"></div>
+              <div class="dgp-field"></div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do use a full screen, not a dialog, for navigating through complex multi-step flows.
+        </p>
+      </div>
+      <div class="dgp-dodont__item">
+        <div class="dgp-stage dgp-stage--dont">
+          <div class="dgp-stage dgp-stage--modal dgp-stage--flush">
+            <div class="dlg dlg--wide">
+              <div class="dlg__body">
+                <div class="dlg__top">
+                  <strong class="dlg__h">Become a merchant on Uber Eats</strong
+                  ><span class="dlg__close"
+                    ><span
+                      class="material-symbols-rounded"
+                      aria-hidden="true"
+                      >close</span
+                    ></span
+                  >
+                </div>
+                <div class="dgp-steps">
+                  <span class="dgp-step dgp-step--done"
+                    ><span
+                      class="material-symbols-rounded"
+                      aria-hidden="true"
+                      >check</span
+                    ></span
+                  ><span class="dgp-stepline"></span><span class="dgp-step dgp-step--on">2</span
+                  ><span class="dgp-stepline"></span><span class="dgp-step">3</span>
+                </div>
+                <strong class="dgp-field-label">Enter your business information</strong>
+                <div class="dgp-field"></div>
+                <div class="dgp-field"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't use a dialog for navigating through complex multi-step flows.
+        </p>
+      </div>
+    </div>
+    <h3 class="bdt-subsection__title">Display one at a time</h3>
+    <p class="bdt-section__desc">
+      Don't interrupt a dialog with another or stack them. Avoid "dialog inception" by launching a
+      new dialog from an existing one. If there is no way around it, close the first dialog before
+      displaying the next.
+    </p>
+    <h3 class="bdt-subsection__title">Validate inline</h3>
+    <p class="bdt-section__desc">
+      Validate errors inside the dialog once the user submits their work. Don't layer a new dialog
+      to inform them of a mistake.
+    </p>
+    <div class="dgp-dodont">
+      <div class="dgp-dodont__item">
+        <div class="dgp-stage dgp-stage--do">
+          <div class="dgp-stage dgp-stage--modal dgp-stage--flush">
+            <div class="dlg dlg--wide">
+              <div class="dlg__body">
+                <div class="dlg__top">
+                  <strong class="dlg__h">Create new project</strong
+                  ><span class="dlg__close"
+                    ><span
+                      class="material-symbols-rounded"
+                      aria-hidden="true"
+                      >close</span
+                    ></span
+                  >
+                </div>
+                <strong class="dgp-field-label">Project Name</strong>
+                <div class="dgp-field dgp-field--error">
+                  Chase partnership <span class="dgp-ic">&#10006;</span>
+                </div>
+                <span class="dgp-err"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >warning</span
+                  >
+                  There's already a project with that name. Try a new one.</span
+                >
+              </div>
+              <div class="dlg__dock dlg__dock--inline">
+                <span class="dlg-btn dlg-btn--tertiary">Cancel</span
+                ><span class="dlg-btn dlg-btn--primary dlg-btn--sm">Create project</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do validate errors inside the dialog once the user submits their work. This allows users
+          to reference the errors while fixing them.
+        </p>
+      </div>
+      <div class="dgp-dodont__item">
+        <div class="dgp-stage dgp-stage--dont">
+          <div class="dgp-stage dgp-stage--modal dgp-stage--flush">
+            <div class="dlg dlg--wide dgp-dim-dlg">
+              <div class="dlg__body">
+                <div class="dlg__top">
+                  <strong class="dlg__h">Create new project</strong
+                  ><span class="dlg__close"
+                    ><span
+                      class="material-symbols-rounded"
+                      aria-hidden="true"
+                      >close</span
+                    ></span
+                  >
+                </div>
+                <strong class="dgp-field-label">Project Name</strong>
+                <div class="dgp-field">Chase partnership</div>
+              </div>
+            </div>
+            <div class="dlg dlg--narrow dgp-nested-dlg">
+              <div class="dlg__body">
+                <strong class="dlg__h dlg__h--lg">Something went wrong</strong>
+                <p class="dlg__p">There's already a project with that name. Try a new one.</p>
+              </div>
+              <div class="dlg__dock dlg__dock--inline">
+                <span class="dlg-btn dlg-btn--primary dlg-btn--sm">OK</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't layer a new dialog to inform users of the error. Users often need to reference the
+          errors, especially formatting ones, while fixing them.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section
+    class="bdt-section"
+    aria-labelledby="behavior-heading">
+    <h2
+      id="behavior-heading"
+      class="bdt-section__title">
+      Behavior
+    </h2>
+    <p class="bdt-section__desc">
+      A dialog floats on top of another surface and remains until dismissed.
+    </p>
+
+    <h3 class="bdt-subsection__title">Presentation</h3>
+    <p class="bdt-section__desc">
+      A dialog can be presented modally and non-modally. See also,
+      <a
+        class="dgp-link"
+        href="#"
+        >Modality</a
+      >
+      concepts.
+    </p>
+    <h4 class="dgp-h4">Modal dialog</h4>
+    <p class="bdt-section__desc">
+      A dialog presented modally blocks the surface behind it, allowing users to interact only with
+      the content in the dialog until it is dismissed. Modal dialogs have an overlay behind them to
+      signal that the background is not accessible. Use modal dialogs when the background content
+      does not need to be referenced to complete the task at hand.
+    </p>
+    <div
+      class="dgp-stage dgp-stage--modal"
+      aria-hidden="true">
+      <div class="dlg dlg--wide">
+        <div class="dlg__body">
+          <strong class="dlg__h">Are you sure you want to delete this member?</strong>
+          <p class="dlg__p">
+            Removing this member will have no impact on the trips however these trips will no longer
+            be associated with this person.
+          </p>
+          <p class="dlg__p">
+            If you add this member again, we will restore all the stored preferences.
+          </p>
+        </div>
+        <div class="dlg__dock dlg__dock--inline">
+          <span class="dlg-btn dlg-btn--tertiary">Don't delete</span
+          ><span class="dlg-btn dlg-btn--primary dlg-btn--sm">Delete</span>
+        </div>
+      </div>
+    </div>
+    <h4 class="dgp-h4">Non-modal dialog</h4>
+    <p class="bdt-section__desc">
+      Dialogs presented non-modally allow users to interact with the dialog's content and the
+      surface behind it. Non-modal dialogs do not use an overlay behind them. Use a non-modal
+      presentation when the background content needs to be referenced while completing a task inside
+      the dialog.
+    </p>
+    <div class="dgp-grid2">
+      <figure class="dgp-fig">
+        <div class="dgp-stage">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <div class="dlg__top">
+                <strong class="dlg__h">Share your feedback</strong
+                ><span class="dlg__close"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >close</span
+                  ></span
+                >
+              </div>
+              <p class="dlg__p">How would you rate your experience with Uber Central?</p>
+              <div class="dgp-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-fig__cap">Feedback</figcaption>
+      </figure>
+      <figure class="dgp-fig">
+        <div class="dgp-stage">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <div class="dlg__top">
+                <strong class="dlg__h">About cookies on this site</strong
+                ><span class="dlg__close"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >close</span
+                  ></span
+                >
+              </div>
+              <p class="dlg__p">
+                This website uses third-party cookies in order to serve you relevant ads on other
+                websites. Learn more by visiting our Cookie Policy, or opt out of third-party ad
+                cookies using the button below.
+              </p>
+            </div>
+            <div class="dlg__dock dlg__dock--inline">
+              <span class="dlg-btn dlg-btn--tertiary">Opt out</span
+              ><span class="dlg-btn dlg-btn--primary dlg-btn--sm">Accept</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-fig__cap">Cookies</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Dismissal</h3>
+    <p class="bdt-section__desc">
+      Modal dialogs require a dismiss action as a text button like "Cancel" or an "X" icon. Dialogs
+      can be dismissed by interacting with a:
+    </p>
+    <ul class="bdt-list">
+      <li>Primary button to submit their changes, e.g., "Save" or "Done"</li>
+      <li>"Cancel" button in the button dock</li>
+      <li>"X" icon button on top right</li>
+      <li>ESC on the keyboard or using an ESC button for screen readers</li>
+      <li>Overlay behind the dialog (supplemental)*</li>
+      <li>Swipe down (supplemental)*</li>
+    </ul>
+    <p class="bdt-section__desc">
+      *Besides the supplemental ESC, swipe down, and overlay dismissal, an explicit text button or
+      an "X" button is required. Supplemental actions should not be the primary way to dismiss
+      components, as it may not be intuitive to some users
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Explicit dismiss actions">
+      <thead>
+        <tr>
+          <th>Explicit dismiss actions</th>
+          <th>Behavior</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Primary button, e.g., "Save" or "Done"</td>
+          <td>Submits data completes the task and automatically dismisses the dialog.</td>
+        </tr>
+        <tr>
+          <td>A control inside the content, e.g. rating component</td>
+          <td>Submits data, completes the task and automatically dismisses the dialog.</td>
+        </tr>
+        <tr>
+          <td>"Cancel" button</td>
+          <td>
+            Closes the dialog without submitting any data and returns the user to its previous
+            context.
+          </td>
+        </tr>
+        <tr>
+          <td>X icon button (top right)</td>
+          <td>
+            Closes the dialog without submitting any data and returns the user to its previous
+            context.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <table
+      class="bdt-table"
+      aria-label="Supplementary dismiss actions">
+      <thead>
+        <tr>
+          <th>Supplementary dismiss actions</th>
+          <th>Behavior</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ESC key · Overlay · Swiping down</td>
+          <td>
+            Closes the dialog without submitting any data and returns the user to its previous
+            context
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="bdt-section__desc">
+      Dismissive text buttons should be tertiary-style buttons. They should not be red since they
+      are usually not destructive. See also,
+      <a
+        class="dgp-link"
+        href="#"
+        >Destructive buttons</a
+      >.
+    </p>
+    <h4 class="dgp-h4">"Cancel" buttons have many names</h4>
+    <p class="bdt-section__desc">
+      Not all dismiss buttons are labeled "Cancel," but they function the same as one. For example,
+      a "Cancel" button could have the label "Not now," "No thanks," or "Keep order," depending on
+      the context. If the button has a dismissive behavior and discards changes, treat it as a
+      "Cancel" with a tertiary-style button because it serves the same function. See also,
+      <a
+        class="dgp-link"
+        href="#"
+        >Buttons: Using hierarchy</a
+      >.
+    </p>
+    <h4 class="dgp-h4">Acknowledgment and dismiss</h4>
+    <p class="bdt-section__desc">
+      When the dialog is for acknowledgment, the primary action acknowledges and dismisses. In this
+      case, don't provide a "Cancel" button in addition to the primary action. This treatment feels
+      like the UI presents two opposing choices when they perform the same action.
+    </p>
+    <div class="dgp-dodont">
+      <div class="dgp-dodont__item">
+        <div class="dgp-stage dgp-stage--do">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h dlg__h--lg">Don't collect cash from the rider</strong>
+              <p class="dlg__p">They'll pay for this trip in the app.</p>
+            </div>
+            <div class="dlg__dock"><span class="dlg-btn dlg-btn--primary">OK</span></div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+      </div>
+      <div class="dgp-dodont__item">
+        <div class="dgp-stage dgp-stage--dont">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h dlg__h--lg">Don't collect cash from the rider</strong>
+              <p class="dlg__p">They'll pay for this trip in the app.</p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">OK</span
+              ><span class="dlg-btn dlg-btn--tertiary">Close</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+      </div>
+    </div>
+    <h4 class="dgp-h4">When to use X to dismiss?</h4>
+    <p class="bdt-section__desc">
+      Use an "X" to dismiss non-critical dialogs that do <strong>not</strong> ask a question that's
+      choosing between two choices, like an "accept" or "cancel".
+    </p>
+    <div
+      class="dgp-stage"
+      aria-hidden="true">
+      <div class="dlg dlg--narrow">
+        <div class="dlg__art dlg__art--hero dlg__art--grocery">
+          <span class="dlg__close dlg__close--onart"
+            ><span
+              class="material-symbols-rounded"
+              aria-hidden="true"
+              >close</span
+            ></span
+          >
+        </div>
+        <div class="dlg__body">
+          <strong class="dlg__h dlg__h--lg">Save 20% on your next grocery order</strong>
+          <p class="dlg__p">
+            10 minimum order · First grocery order only ·
+            <a
+              class="dgp-link"
+              href="#"
+              >See terms</a
+            >
+          </p>
+        </div>
+        <div class="dlg__dock"><span class="dlg-btn dlg-btn--primary">Explore grocery</span></div>
+      </div>
+    </div>
+    <h4 class="dgp-h4">
+      Don't provide an X instead of a "cancel" button when choosing between 2 answers
+    </h4>
+    <p class="bdt-section__desc">
+      When a dialog asks a question where users choose between two choices like an "accept" or
+      "cancel," do provide two opposing text buttons. Don't use an "X" button
+      <strong>instead of</strong> a "cancel" button with a label. Doing so may be unclear because
+      the "X" doesn't describe what it does or does not do if changes are saved or discarded.
+    </p>
+    <div class="dgp-dodont">
+      <div class="dgp-dodont__item">
+        <div class="dgp-stage dgp-stage--do">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h">Exit signup?</strong>
+              <p class="dlg__p">
+                You account is not yet created. Your information will not be saved if you exit now.
+              </p>
+            </div>
+            <div class="dlg__dock dlg__dock--inline">
+              <span class="dlg-btn dlg-btn--tertiary">Keep editing</span
+              ><span class="dlg-btn dlg-btn--secondary dlg-btn--sm">Exit without saving</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">
+          Do use an explicit text button for "cancel" when users choose between two opposing
+          choices.
+        </p>
+      </div>
+      <div class="dgp-dodont__item">
+        <div class="dgp-stage dgp-stage--dont">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <div class="dlg__top">
+                <strong class="dlg__h">Exit signup?</strong
+                ><span class="dlg__close"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >close</span
+                  ></span
+                >
+              </div>
+              <p class="dlg__p">
+                You account is not yet created. Your information will not be saved if you exit now.
+              </p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--secondary">Exit without saving</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't use an "X" button instead of a "cancel" button with a label when choosing between
+          answers.
+        </p>
+      </div>
+    </div>
+    <h4 class="dgp-h4">Overlay to dismiss</h4>
+    <p class="bdt-section__desc">
+      By default, clicking or tapping the overlay outside the dialog will exit or cancel. However,
+      this functionality may be set, so choosing an action is required before returning to the
+      previous context. Consider turning off overlay dismissal when users are making critical
+      decisions or when users can lose their work.
+    </p>
+    <div class="dgp-callout">
+      Overlays should not be the primary way of dismissing the dialog, as they may not be intuitive
+      to users. <strong>An explicit text button and or an "X" button is required.</strong>
+    </div>
+    <div class="dgp-dodont">
+      <div class="dgp-dodont__item">
+        <div class="dgp-stage dgp-stage--do">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__art dlg__art--hero dlg__art--grocery">
+              <span class="dlg__close dlg__close--onart"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >close</span
+                ></span
+              >
+            </div>
+            <div class="dlg__body">
+              <strong class="dlg__h dlg__h--lg">Save 20% on your next grocery order</strong>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Explore grocery</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >check</span
+          >
+          Do</span
+        >
+        <p class="bdt-dodont__caption">Do include a dismiss button in addition to the overlay.</p>
+      </div>
+      <div class="dgp-dodont__item">
+        <div class="dgp-stage dgp-stage--dont">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__art dlg__art--hero dlg__art--grocery"></div>
+            <div class="dlg__body">
+              <strong class="dlg__h dlg__h--lg">Save 20% on your next grocery order</strong>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Explore grocery</span>
+            </div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"
+          ><span
+            class="material-symbols-rounded"
+            aria-hidden="true"
+            >close</span
+          >
+          Don't</span
+        >
+        <p class="bdt-dodont__caption">
+          Don't use the overlay as the only way to dismiss a dialog. This may not be intuitive to
+          some users.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Artwork</h3>
+    <p class="bdt-section__desc">
+      The artwork supports both vectors and photos. Our artwork container component powers the
+      artwork inside the dialog to allow for standard types and t-shirt sizes.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Artwork types and sizes">
+      <thead>
+        <tr>
+          <th>Artwork type</th>
+          <th>T-shirt size</th>
+          <th>Value</th>
+          <th>Dialog support</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Icon</td>
+          <td>Small</td>
+          <td>16</td>
+          <td>Not supported</td>
+        </tr>
+        <tr>
+          <td>Icon</td>
+          <td>Medium</td>
+          <td>24</td>
+          <td>Not supported</td>
+        </tr>
+        <tr>
+          <td>Icon</td>
+          <td>Large</td>
+          <td>36</td>
+          <td>Not supported</td>
+        </tr>
+        <tr>
+          <td>Badge</td>
+          <td>Small</td>
+          <td>40</td>
+          <td>Not supported</td>
+        </tr>
+        <tr>
+          <td>Badge</td>
+          <td>Medium</td>
+          <td>48</td>
+          <td>Not supported</td>
+        </tr>
+        <tr>
+          <td>Badge</td>
+          <td>Large</td>
+          <td>56</td>
+          <td>&#9679;</td>
+        </tr>
+        <tr>
+          <td>Badge</td>
+          <td>Xlarge</td>
+          <td>64</td>
+          <td>&#9679;</td>
+        </tr>
+        <tr>
+          <td>Badge</td>
+          <td>XXlarge</td>
+          <td>80</td>
+          <td>&#9679;</td>
+        </tr>
+        <tr>
+          <td>Spot</td>
+          <td>Medium</td>
+          <td>128</td>
+          <td>&#9679;</td>
+        </tr>
+        <tr>
+          <td>Spot</td>
+          <td>Large</td>
+          <td>200</td>
+          <td>&#9679;</td>
+        </tr>
+        <tr>
+          <td>Hero</td>
+          <td>3by1</td>
+          <td>3:1</td>
+          <td>&#9679;</td>
+        </tr>
+        <tr>
+          <td>Hero</td>
+          <td>2by1</td>
+          <td>2:1</td>
+          <td>&#9679;</td>
+        </tr>
+        <tr>
+          <td>Hero</td>
+          <td>3by2</td>
+          <td>3:2</td>
+          <td>&#9679;</td>
+        </tr>
+        <tr>
+          <td>Hero</td>
+          <td>16:9</td>
+          <td>16:9</td>
+          <td>&#9679;</td>
+        </tr>
+        <tr>
+          <td>Hero</td>
+          <td>1by1</td>
+          <td>1:1</td>
+          <td>Not supported</td>
+        </tr>
+        <tr>
+          <td>All types</td>
+          <td></td>
+          <td>Custom</td>
+          <td>&#9679;</td>
+        </tr>
+      </tbody>
+    </table>
+    <h4 class="dgp-h4">Supported alignment</h4>
+    <p class="bdt-section__desc">
+      The square artwork is left-aligned by default but supports center and right alignment.
+    </p>
+  </section>
+
+  <!-- Wrapping and truncation -->
+  <section
+    class="bdt-section"
+    aria-labelledby="wrap-heading">
+    <h2
+      id="wrap-heading"
+      class="bdt-section__title">
+      Wrapping and truncation
+    </h2>
+    <p class="bdt-section__desc">
+      For narrow viewports, the headline truncates after 2 lines by default. There is also the
+      option to set the number of lines if desired. The content container has no limit.
+    </p>
+    <div
+      class="dgp-stage"
+      aria-hidden="true">
+      <div class="dlg dlg--narrow">
+        <div class="dlg__body">
+          <strong class="dlg__h dlg__h--lg">Lorem ipsum dolor sit amet, consectetur...</strong>
+          <p class="dlg__p">
+            Quisque suscipit orci condimentum ipsum luctus, a lacinia ligula aliquet. Nunc molestie,
+            nibh ut suscipit condimentum, nunc enim interdum ante, sit amet imperdiet nulla nibh non
+            velit.
+          </p>
+        </div>
+        <div class="dlg__dock"><span class="dlg-btn dlg-btn--primary">Label</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakpoints -->
+  <section
+    class="bdt-section"
+    aria-labelledby="breakpoints-heading">
+    <h2
+      id="breakpoints-heading"
+      class="bdt-section__title">
+      Breakpoints
+    </h2>
+    <h3 class="bdt-subsection__title">Narrow</h3>
+    <p class="bdt-section__desc">Viewports 599 and below (Phone)</p>
+    <table
+      class="bdt-table"
+      aria-label="Narrow breakpoint behavior">
+      <thead>
+        <tr>
+          <th>Platform</th>
+          <th>Positioning</th>
+          <th>Width</th>
+          <th>Height</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Mobile web</td>
+          <td>Bottom</td>
+          <td>Viewport width minus 16 gutters on either side</td>
+          <td>Height of browser minus 16 gutters on top and bottom.</td>
+        </tr>
+        <tr>
+          <td>iOS</td>
+          <td>Bottom</td>
+          <td>Viewport width minus 16 gutters on either side</td>
+          <td>
+            16 gutters on top and bottom unless the status bar or home indicator is present. The
+            dialog sits flush with the status bar or home indicator.
+          </td>
+        </tr>
+        <tr>
+          <td>Android</td>
+          <td>Bottom</td>
+          <td>Viewport width minus 16 gutters on either side</td>
+          <td>
+            16 gutters on top and bottom unless a status bar is present. The dialog sits flush with
+            the status bar.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="bdt-section__desc">
+      <strong>Positioning.</strong> Dialogs are positioned at the bottom in narrow viewports by
+      default. This option is more ergonomic and easier to reach with the thumb when users hold a
+      mobile device.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Keyboard up.</strong> The dialog's position is adjusted on mobile and tablet devices
+      to accommodate interacting with a keyboard. The dialog sits 16 away from the keyboard.
+    </p>
+
+    <h3 class="bdt-subsection__title">Wide</h3>
+    <p class="bdt-section__desc">
+      Viewports 600 and above. For wide viewports, dialogs are centered by default. Additional
+      placements, such as top left, top right, bottom left, and bottom right, are supported. By
+      default, they sit 40 px from the viewport edge in all positions but may be customized.
+    </p>
+    <table
+      class="bdt-table"
+      aria-label="Wide breakpoint sizes">
+      <thead>
+        <tr>
+          <th>Size</th>
+          <th>Positioning (default)</th>
+          <th>Width</th>
+          <th>Maximum height</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>xSmall</td>
+          <td>Center</td>
+          <td>480</td>
+          <td>Viewport height minus 40 gutters top and bottom</td>
+        </tr>
+        <tr>
+          <td>Small</td>
+          <td>Center</td>
+          <td>640</td>
+          <td>Viewport height minus 40 gutters top and bottom</td>
+        </tr>
+        <tr>
+          <td>Medium</td>
+          <td>Center</td>
+          <td>800</td>
+          <td>Viewport height minus 40 gutters top and bottom</td>
+        </tr>
+        <tr>
+          <td>Large</td>
+          <td>Center</td>
+          <td>Viewport width minus 40 spacing left and right</td>
+          <td>Viewport height minus 40 gutters top and bottom</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="bdt-section__desc">
+      <strong>Width.</strong> The widths of the dialogs come in 4 predefined sizes. The Xsmall
+      through medium sizes have fixed widths, and the large size is based on the viewport width
+      minus 40 spacing.
+    </p>
+    <p class="bdt-section__desc">
+      <strong>Height and scrolling.</strong> All dialog sizes have a maximum height, the viewport
+      size minus 40 px gutters on top and bottom. If the content inside is shorter than the max
+      height, the dialog height is variable and will hug the contents inside. If the content inside
+      is longer than the max height, then the title and buttons dock in place, and the image (if
+      any) scrolls away, and the content area inside will scroll vertically.
+    </p>
+  </section>
+
+  <!-- Examples -->
+  <section
+    class="bdt-section"
+    aria-labelledby="examples-heading">
+    <h2
+      id="examples-heading"
+      class="bdt-section__title">
+      Examples
+    </h2>
+    <div
+      class="dgp-ex-grid"
+      aria-hidden="true">
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body"><strong class="dlg__h">Did you drop off Anna?</strong></div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Yes, complete trip</span
+              ><span class="dlg-btn dlg-btn--tertiary">Not yet</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Driver drop off mobile web</figcaption>
+      </figure>
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h">Do you want to end this trip early?</strong>
+              <p class="dlg__p">Ending the trip now means the fare prices may adjusted.</p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Yes, end trip</span
+              ><span class="dlg-btn dlg-btn--tertiary">No, keep driving</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Earner end trip</figcaption>
+      </figure>
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h">This order couldn't be completed</strong>
+              <p class="dlg__p">
+                We will let your customer know the order was cancelled. You'll be receive a
+                cancellation fee for your trouble.
+              </p>
+            </div>
+            <div class="dlg__dock"><span class="dlg-btn dlg-btn--primary">OK</span></div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Earner order canceled</figcaption>
+      </figure>
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body dgp-center">
+              <span class="dlg__badge dlg__badge--fail"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >warning</span
+                ></span
+              ><strong class="dlg__h">Permanently remove vehicle?</strong>
+              <p class="dlg__p">This will permanently remove Hyundai Sonata from your account.</p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Remove vehicle</span
+              ><span class="dlg-btn dlg-btn--tertiary">Keep vehicle</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Earner remove vehicle</figcaption>
+      </figure>
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h">Time's up for $0 delivery fee</strong>
+              <p class="dlg__p">Would you like to continue with an updated delivery fee?</p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Continue order with a fee</span
+              ><span class="dlg-btn dlg-btn--tertiary">Cancel order</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Eats</figcaption>
+      </figure>
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h">Why do you want to cancel?</strong>
+              <div class="dgp-radio">
+                <span class="dgp-grow">Order taking too long</span
+                ><span class="dgp-radio__dot"></span>
+              </div>
+              <div class="dgp-radio">
+                <span class="dgp-grow">Selected the wrong address</span
+                ><span class="dgp-radio__dot"></span>
+              </div>
+              <div class="dgp-radio">
+                <span class="dgp-grow">Other</span><span class="dgp-radio__dot"></span>
+              </div>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Cancel order</span
+              ><span class="dlg-btn dlg-btn--tertiary">Keep order</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Eats</figcaption>
+      </figure>
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__art dlg__art--hero dlg__art--avatar"></div>
+            <div class="dlg__body">
+              <strong class="dlg__h">Remove Raymond from your favorites?</strong>
+              <p class="dlg__p">
+                Removing this driver from your favorites means we won't try to match you for future
+                trips.
+              </p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Yes, remove</span
+              ><span class="dlg-btn dlg-btn--tertiary">No, Keep</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Favorites</figcaption>
+      </figure>
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h">Turn off notifications?</strong>
+              <p class="dlg__p">
+                You'll no longer receive notifications for discounts, including those from your
+                Reward benefits.
+              </p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Turn of</span
+              ><span class="dlg-btn dlg-btn--tertiary">Keep on</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Notifications</figcaption>
+      </figure>
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h">Your ride is verified</strong>
+              <p class="dlg__p">
+                Your driver entered the right PIN. Have a great trip.
+                <a
+                  class="dgp-link"
+                  href="#"
+                  >Learn more about ride verification</a
+                >
+              </p>
+            </div>
+            <div class="dlg__dock"><span class="dlg-btn dlg-btn--primary">OK</span></div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Rides verified</figcaption>
+      </figure>
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__art dlg__art--hero dlg__art--av">
+              <span class="dlg__close dlg__close--onart"
+                ><span
+                  class="material-symbols-rounded"
+                  aria-hidden="true"
+                  >close</span
+                ></span
+              >
+            </div>
+            <div class="dlg__body">
+              <strong class="dlg__h">Ride for free in a nearby autonomous vehicle</strong>
+              <p class="dlg__p">
+                We're partnering with Motional to offer new technology in your area.
+              </p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Accept</span
+              ><span class="dlg-btn dlg-btn--tertiary">No thanks (0:30)</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Rides autonomous upgrade</figcaption>
+      </figure>
+      <figure class="dgp-ex">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--narrow">
+            <div class="dlg__body">
+              <strong class="dlg__h">Cancel your ride at no charge?</strong>
+              <p class="dlg__p">
+                You have not been matched with a driver yet. If you cancel now, you will not be
+                charged.
+              </p>
+            </div>
+            <div class="dlg__dock">
+              <span class="dlg-btn dlg-btn--primary">Yes, cancel my ride</span
+              ><span class="dlg-btn dlg-btn--tertiary">No, keep my ride</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Rides cancel ride</figcaption>
+      </figure>
+      <figure class="dgp-ex dgp-ex--wide">
+        <div class="dgp-stage dgp-stage--modal">
+          <div class="dlg dlg--wide">
+            <div class="dlg__body">
+              <div class="dlg__top">
+                <strong class="dlg__h">Rate your shipment</strong
+                ><span class="dlg__close"
+                  ><span
+                    class="material-symbols-rounded"
+                    aria-hidden="true"
+                    >close</span
+                  ></span
+                >
+              </div>
+              <p class="dlg__p">How satisfied are you with this shipment?</p>
+              <div class="dgp-stars">&#9733;&#9733;&#9733;&#9734;&#9734;</div>
+              <div class="dgp-field"></div>
+            </div>
+            <div class="dlg__dock dlg__dock--inline">
+              <span class="dlg-btn dlg-btn--tertiary">Cancel</span
+              ><span class="dlg-btn dlg-btn--primary dlg-btn--sm">Submit</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="dgp-ex__cap">Freight rate your shipment</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Related components -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="dgp-related">
+      <a
+        class="dgp-related__item"
+        routerLink="/bdl/document/data-display/popover"
+        >Popover</a
+      >
+      <a
+        class="dgp-related__item"
+        routerLink="/bdl/document/surfaces/sheet"
+        >Sheet</a
+      >
+      <a
+        class="dgp-related__item"
+        routerLink="/bdl/document/data-display/tooltip"
+        >Tooltip</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/feedback-status/banner"
+      >&#8592; Banner</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/feedback-status/snackbar"
+      >Snackbar &#8594;</a
+    >
+  </nav>
+</article>

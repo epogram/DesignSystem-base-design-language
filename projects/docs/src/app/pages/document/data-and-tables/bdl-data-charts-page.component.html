@@ -1,0 +1,745 @@
+<article class="bdt-page cht">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Data and tables</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Charts</h1>
+    </div>
+    <p class="bdt-lead">
+      Charts is a global library for data visualization that provides reusable, flexible chart
+      modules that can be used across all platforms and lines of business.
+    </p>
+  </header>
+
+  <!-- ── Anatomy ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="anatomy-heading">
+    <h2
+      id="anatomy-heading"
+      class="bdt-section__title">
+      Anatomy
+    </h2>
+
+    <!-- Annotated chart anatomy -->
+    <div
+      class="cht-anatomy"
+      aria-hidden="true">
+      <div class="cht-anatomy__main">
+        <div class="cht-card">
+          <span class="cht-card__title">Baseload Chart · Vertical · Stacked</span>
+          <div class="cht-anatomy__legend">
+            <span><i></i>Item</span><span><i></i>Item</span><span><i></i>Item</span
+            ><span><i></i>Item</span><span><i></i>Item</span>
+          </div>
+          <div class="cht-anatomy__chart">
+            <div class="cht-anatomy__y">
+              <span>000</span><span>000</span><span>000</span><span>000</span><span>000</span>
+            </div>
+            <div class="cht-bars cht-bars--stacked cht-anatomy__bars">
+              @for (h of [90, 78, 70, 62, 55, 48, 40, 34, 28]; track $index) {
+                <span
+                  class="cht-bar"
+                  [style.height.%]="h"
+                  ><i class="cht-seg cht-seg--a"></i><i class="cht-seg cht-seg--b"></i
+                  ><i class="cht-seg cht-seg--c"></i><i class="cht-seg cht-seg--d"></i
+                ></span>
+              }
+            </div>
+          </div>
+          <div class="cht-anatomy__x">
+            @for (n of [0, 1, 2, 3, 4, 5, 6, 7, 8]; track $index) {
+              <span>000</span>
+            }
+          </div>
+        </div>
+        <p class="cht-anatomy__cap"><span>X-Label</span><span>X-Label Holder</span></p>
+      </div>
+      <ul class="cht-anatomy__labels">
+        <li>Chart Holder</li>
+        <li>Graph Holder</li>
+        <li>Grid Line</li>
+        <li>Visualization</li>
+        <li>X-Axis Holder</li>
+      </ul>
+    </div>
+
+    <p class="bdt-section__desc">
+      Each chart is made up of a sum of parts, each part being its own individual module that's
+      swappable for maximum customizability. Custom charts can also be built by swapping different
+      parts together.
+    </p>
+    <p class="bdt-section__desc">
+      You'll need to decide what gridlines and axes, and you might not need to include a title or a
+      legend depending on the data and chart environment.
+    </p>
+
+    <h3 class="bdt-subsection__title">Gridlines</h3>
+    <ul class="bdt-list">
+      <li>
+        <strong>Dual Gridlines</strong> — Use when you want to make it easier for your viewer to
+        quickly see coordinate values.
+      </li>
+      <li><strong>Dotted lines</strong> — Use to make your chart clearer or easier to read.</li>
+      <li>
+        <strong>Label position</strong> — You can choose to use a grid with the label on top of the
+        grid line or centered with the grid line.
+      </li>
+    </ul>
+    <div class="cht-grid3">
+      <figure class="cht-mini">
+        <span class="cht-plot cht-plot--dual"></span>
+        <figcaption>Dual gridlines</figcaption>
+      </figure>
+      <figure class="cht-mini">
+        <span class="cht-plot cht-plot--dotted"></span>
+        <figcaption>Dotted lines</figcaption>
+      </figure>
+      <figure class="cht-mini">
+        <span class="cht-plot cht-plot--label"></span>
+        <figcaption>Label position</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Labels</h3>
+    <p class="bdt-section__desc">
+      When adding labels, provide enough room, so the labels don't overlap. Alternatively, you can
+      surface labels only when interacting with the chart if space is tight.
+    </p>
+    <div class="cht-dodont cht-dodont--3">
+      <div class="cht-dodont__item">
+        <p class="cht-dodont__tag cht-dodont__tag--dont">&#10005; Don't</p>
+        <span class="cht-plot cht-plot--line cht-plot--crowded"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <polyline
+              points="0,38 6,30 12,34 18,22 24,28 30,16 36,24 42,12 48,20 54,10 60,18 66,8 72,16 78,6 84,14 90,4 100,10" /></svg
+        ></span>
+        <p class="bdt-section__desc">Do not let the labels overlap each other.</p>
+      </div>
+      <div class="cht-dodont__item">
+        <p class="cht-dodont__tag cht-dodont__tag--do">&#10003; Do</p>
+        <span class="cht-plot cht-plot--line"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <polyline points="0,40 14,30 28,34 42,20 56,26 70,12 84,18 100,8" /></svg
+        ></span>
+        <p class="bdt-section__desc">Ensure there is enough room for the labels.</p>
+      </div>
+      <div class="cht-dodont__item">
+        <p class="cht-dodont__tag cht-dodont__tag--do">&#10003; Do</p>
+        <span class="cht-plot cht-plot--line cht-plot--cursor"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <polyline points="0,40 14,30 28,34 42,20 56,26 70,12 84,18 100,8" /></svg
+          ><i class="cht-cursor"></i
+        ></span>
+        <p class="bdt-section__desc">Surface the labels when interacting with the chart.</p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Axes</h3>
+    <ul class="bdt-list">
+      <li>
+        <strong>Axis alignment</strong> — You are free to move the axis to the right, top, or more
+        convential left and bottom!
+      </li>
+      <li><strong>Tick marks</strong> — Use only to make your chart clearer or easier to read.</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Legend</h3>
+    <ul class="bdt-list">
+      <li><strong>Line</strong> — For line charts, bump charts, or trend lines.</li>
+      <li><strong>Square</strong> — For most charts unless otherwise specified.</li>
+      <li><strong>Circle</strong> — For plot charts, bubble charts.</li>
+    </ul>
+    <div class="cht-legend">
+      <span class="cht-leg"><i class="cht-leg__line"></i> Line</span>
+      <span class="cht-leg"><i class="cht-leg__sq"></i> Square</span>
+      <span class="cht-leg"><i class="cht-leg__circle"></i> Circle</span>
+    </div>
+  </section>
+
+  <!-- ── Usage ───────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="usage-heading">
+    <h2
+      id="usage-heading"
+      class="bdt-section__title">
+      Usage
+    </h2>
+    <h3 class="bdt-subsection__title">Choosing the right chart</h3>
+    <p class="bdt-section__desc">
+      This step is arguably the hardest step in the process, but we have set up Base Charts in a way
+      that will ideally guide you to make a more accurate choice. We encourage you to get into the
+      habit of using the questions below to narrow down your options. See also
+      <a
+        class="cht-link"
+        href="#"
+        >Chart types</a
+      >
+      and
+      <a
+        class="cht-link"
+        href="#"
+        >Charts by concept</a
+      >.
+    </p>
+
+    <h4 class="cht-h4">What concept are your users trying to understand?</h4>
+    <div class="cht-concepts">
+      <span class="cht-concept cht-concept--dist">Distribution</span>
+      <span class="cht-concept cht-concept--comp">Comparison</span>
+      <span class="cht-concept cht-concept--rel">Relationship</span>
+      <span class="cht-concept cht-concept--cmps">Composition</span>
+    </div>
+
+    <h4 class="cht-h4">How many variables do you need to show?</h4>
+    <div class="cht-chips">
+      <span class="cht-chip">One variable</span>
+      <span class="cht-chip">Two variables</span>
+      <span class="cht-chip">Three variables</span>
+      <span class="cht-chip">Many variables</span>
+    </div>
+
+    <h4 class="cht-h4">Is seeing the data change over time important?</h4>
+    <div class="cht-pills">
+      <span class="cht-pill">No, it's static</span>
+      <span class="cht-pill cht-pill--mid">Yes</span>
+      <span class="cht-pill cht-pill--on">Either is ok</span>
+    </div>
+
+    <div
+      class="cht-venn"
+      aria-hidden="true">
+      <span class="cht-venn__c cht-venn__c--dist">Distribution</span>
+      <span class="cht-venn__c cht-venn__c--comp">Comparison</span>
+      <span class="cht-venn__c cht-venn__c--rel">Relationship</span>
+      <span class="cht-venn__c cht-venn__c--cmps">Composition</span>
+      <span
+        class="cht-venn__t"
+        style="top: 18%; left: 46%"
+        >100% Stacked bar chart</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 24%; left: 30%"
+        >Heatmap</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 20%; left: 14%"
+        >Histogram</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 26%; left: 62%"
+        >Treemap</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 33%; left: 48%"
+        >Stacked bar chart</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 40%; left: 30%"
+        >Bubble chart</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 46%; left: 48%"
+        >Scatterplot</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 46%; left: 64%"
+        >Waterfall chart</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 52%; left: 24%"
+        >Candlestick</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 52%; left: 44%"
+        >Table</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 62%; left: 48%"
+        >Combination chart</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 60%; left: 18%"
+        >Line chart</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 66%; left: 18%"
+        >Multiline chart</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 68%; left: 48%"
+        >Ordered bar chart</span
+      >
+      <span
+        class="cht-venn__t"
+        style="top: 73%; left: 20%"
+        >Bar chart</span
+      >
+    </div>
+    <p class="bdt-section__desc">
+      Once you know how you'd like to show the data, you can start building the environment that
+      best fits the visualization. Think about how to make the data easy to understand at a glance.
+      If it's more complex than usual, focus on making the data clear and decipherable.
+    </p>
+  </section>
+
+  <!-- ── Charts types ────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="types-heading">
+    <h2
+      id="types-heading"
+      class="bdt-section__title">
+      Charts types
+    </h2>
+
+    <h3 class="bdt-subsection__title">Bar</h3>
+    <div class="cht-gallery">
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars"
+          ><i style="height: 80%"></i><i style="height: 66%"></i><i style="height: 58%"></i
+          ><i style="height: 50%"></i><i style="height: 42%"></i><i style="height: 34%"></i
+        ></span>
+        <figcaption>Basic · Ordered</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars"
+          ><i style="height: 50%"></i><i style="height: 80%"></i><i style="height: 40%"></i
+          ><i style="height: 66%"></i><i style="height: 34%"></i><i style="height: 58%"></i
+        ></span>
+        <figcaption>Basic · Unordered</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars"
+          ><i style="height: 84%"></i><i style="height: 72%"></i><i style="height: 62%"></i
+          ><i style="height: 52%"></i><i style="height: 44%"></i><i style="height: 36%"></i
+        ></span>
+        <figcaption>Basic · Ordered · No Legend</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars"
+          ><i style="height: 86%"></i><i style="height: 48%"></i><i style="height: 62%"></i
+          ><i style="height: 96%"></i><i style="height: 40%"></i><i style="height: 72%"></i
+        ></span>
+        <figcaption>Basic · Unordered · No Legend</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars cht-bars--stacked2"
+          ><i style="height: 80%"></i><i style="height: 66%"></i><i style="height: 58%"></i
+          ><i style="height: 50%"></i><i style="height: 42%"></i
+        ></span>
+        <figcaption>Stacked · Ordered</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars cht-bars--stacked2"
+          ><i style="height: 62%"></i><i style="height: 88%"></i><i style="height: 46%"></i
+          ><i style="height: 74%"></i><i style="height: 56%"></i
+        ></span>
+        <figcaption>Stacked · Unordered</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars cht-bars--full"><i></i><i></i><i></i><i></i><i></i></span>
+        <figcaption>Stacked · 100%</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars cht-bars--grouped"
+          ><i style="height: 70%"></i><i style="height: 54%"></i><i style="height: 84%"></i
+          ><i style="height: 60%"></i><i style="height: 48%"></i><i style="height: 76%"></i
+        ></span>
+        <figcaption>Grouped</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars cht-bars--hist"
+          ><i style="height: 24%"></i><i style="height: 46%"></i><i style="height: 70%"></i
+          ><i style="height: 90%"></i><i style="height: 64%"></i><i style="height: 38%"></i
+          ><i style="height: 20%"></i
+        ></span>
+        <figcaption>Histogram</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-waterfall"
+          ><i
+            class="cht-wf cht-wf--base"
+            style="--b: 0; --h: 34"></i
+          ><i
+            class="cht-wf cht-wf--up"
+            style="--b: 34; --h: 22"></i
+          ><i
+            class="cht-wf cht-wf--down"
+            style="--b: 40; --h: 16"></i
+          ><i
+            class="cht-wf cht-wf--down"
+            style="--b: 24; --h: 16"></i
+          ><i
+            class="cht-wf cht-wf--base"
+            style="--b: 0; --h: 40"></i
+        ></span>
+        <figcaption>Waterfall</figcaption>
+      </figure>
+    </div>
+
+    <h4 class="cht-h4">Horizontal</h4>
+    <div class="cht-gallery">
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars cht-bars--h"
+          ><i style="width: 84%"></i><i style="width: 70%"></i><i style="width: 60%"></i
+          ><i style="width: 50%"></i><i style="width: 38%"></i
+        ></span>
+        <figcaption>Basic · Ordered</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars cht-bars--h"
+          ><i style="width: 54%"></i><i style="width: 88%"></i><i style="width: 42%"></i
+          ><i style="width: 72%"></i><i style="width: 60%"></i
+        ></span>
+        <figcaption>Basic · Unordered</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars cht-bars--h cht-bars--full"
+          ><i></i><i></i><i></i><i></i><i></i
+        ></span>
+        <figcaption>Stacked · 100%</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-bars cht-bars--h cht-bars--grouped"
+          ><i style="width: 70%"></i><i style="width: 54%"></i><i style="width: 84%"></i
+          ><i style="width: 60%"></i><i style="width: 48%"></i><i style="width: 76%"></i
+        ></span>
+        <figcaption>Grouped</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Line</h3>
+    <div class="cht-gallery">
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--multiline"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <polyline
+              class="s1"
+              points="0,34 20,24 40,28 60,16 80,20 100,8" />
+            <polyline
+              class="s2"
+              points="0,18 20,26 40,14 60,22 80,12 100,18" />
+            <polyline
+              class="s3"
+              points="0,42 20,38 40,40 60,34 80,36 100,30" /></svg
+        ></span>
+        <figcaption>Multiple · Granular</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--multiline"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <polyline
+              class="s1"
+              points="0,30 25,20 50,28 75,14 100,10" />
+            <polyline
+              class="s2"
+              points="0,20 25,28 50,16 75,24 100,14" />
+            <polyline
+              class="s3"
+              points="0,40 25,36 50,38 75,32 100,28" /></svg
+        ></span>
+        <figcaption>Multiple · Basic</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--line"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <polyline
+              points="0,38 10,28 20,32 30,18 40,26 50,14 60,22 70,10 80,16 90,6 100,12" /></svg
+        ></span>
+        <figcaption>Single · Granular</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--line"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <polyline points="0,30 16,40 32,26 48,12 64,18 80,28 100,16" /></svg
+        ></span>
+        <figcaption>Single · Basic</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--line cht-plot--compare"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <polyline points="0,36 12,28 24,32 36,20 48,26 60,14 72,20 84,8 100,14" />
+            <polyline
+              class="cmp"
+              points="0,42 18,38 36,40 54,34 72,36 100,30" /></svg
+        ></span>
+        <figcaption>Compare · Granular</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--bell"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <path d="M0,48 C28,48 36,6 50,6 C64,6 72,48 100,48" /></svg
+        ></span>
+        <figcaption>Bell Curve</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--bell"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <path d="M0,48 C28,48 36,6 50,6 C64,6 72,48 100,48" /></svg
+        ></span>
+        <figcaption>Bell Curve · No Legend</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--bump"
+          ><svg
+            class="cht-svg"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <polyline
+              class="s1"
+              points="0,10 25,10 50,26 75,26 100,42" />
+            <polyline
+              class="s2"
+              points="0,26 25,42 50,42 75,10 100,10" />
+            <polyline
+              class="s3"
+              points="0,42 25,26 50,10 75,42 100,26" /></svg
+        ></span>
+        <figcaption>Bump</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Circles and dots</h3>
+    <div class="cht-gallery">
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--bubble"
+          ><i style="top: 50%; left: 30%; --s: 18"></i><i style="top: 35%; left: 55%; --s: 26"></i
+          ><i style="top: 60%; left: 70%; --s: 14"></i><i style="top: 30%; left: 78%; --s: 20"></i
+          ><i style="top: 65%; left: 45%; --s: 22"></i
+        ></span>
+        <figcaption>Bubble</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--scatter"
+          ><svg
+            class="cht-svg cht-svg--trend"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <polyline points="4,44 96,8" /></svg
+          ><i style="top: 60%; left: 18%"></i><i style="top: 48%; left: 30%"></i
+          ><i style="top: 54%; left: 40%"></i><i style="top: 38%; left: 50%"></i
+          ><i style="top: 44%; left: 58%"></i><i style="top: 26%; left: 68%"></i
+          ><i style="top: 32%; left: 78%"></i><i style="top: 18%; left: 88%"></i
+        ></span>
+        <figcaption>Scatter</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-pie"></span>
+        <figcaption>Pie</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-pie cht-pie--donut"><b>0,000,000</b></span>
+        <figcaption>Donut</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Area</h3>
+    <div class="cht-gallery">
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--area-stacked"
+          ><svg
+            class="cht-svg cht-svg--fill"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <path
+              class="a3"
+              d="M0,50 L0,8 L20,12 L40,6 L60,14 L80,8 L100,12 L100,50 Z" />
+            <path
+              class="a2"
+              d="M0,50 L0,22 L20,26 L40,20 L60,26 L80,22 L100,24 L100,50 Z" />
+            <path
+              class="a1"
+              d="M0,50 L0,36 L20,38 L40,34 L60,38 L80,35 L100,37 L100,50 Z" /></svg
+        ></span>
+        <figcaption>Stacked</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--area-full"
+          ><svg
+            class="cht-svg cht-svg--fill"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <path
+              class="a3"
+              d="M0,0 L100,0 L100,50 L0,50 Z" />
+            <path
+              class="a2"
+              d="M0,50 L0,22 L20,26 L40,20 L60,26 L80,22 L100,24 L100,50 Z" />
+            <path
+              class="a1"
+              d="M0,50 L0,36 L20,38 L40,34 L60,38 L80,35 L100,37 L100,50 Z" /></svg
+        ></span>
+        <figcaption>100% Stacked</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-plot--area"
+          ><svg
+            class="cht-svg cht-svg--fill"
+            viewBox="0 0 100 50"
+            preserveAspectRatio="none">
+            <path
+              class="a1"
+              d="M0,50 L0,30 L14,26 L28,32 L42,22 L56,28 L70,18 L84,24 L100,16 L100,50 Z" /></svg
+        ></span>
+        <figcaption>Basic</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="bdt-subsection__title">Other</h3>
+    <div class="cht-gallery">
+      <figure class="cht-tile">
+        <span class="cht-plot cht-sankey"><i></i><i></i><i></i></span>
+        <figcaption>Sankey</figcaption>
+      </figure>
+      <figure class="cht-tile">
+        <span class="cht-plot cht-treemap"
+          ><i class="cht-tm cht-tm--a"></i><i class="cht-tm cht-tm--b"></i
+          ><i class="cht-tm cht-tm--c"></i><i class="cht-tm cht-tm--d"></i
+        ></span>
+        <figcaption>Treemap</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── Data table ──────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="dt-heading">
+    <h2
+      id="dt-heading"
+      class="bdt-section__title">
+      Data table
+    </h2>
+    <div
+      class="cht-figure"
+      aria-hidden="true">
+      <table class="cht-dt">
+        <thead>
+          <tr>
+            <th>Data Label</th>
+            <th>Numerical</th>
+            <th>Date Time</th>
+            <th>Category</th>
+            <th>Accounting</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Label Name 1</td>
+            <td>4,003,000.56</td>
+            <td>01-01-2019</td>
+            <td>Sheer Perfection</td>
+            <td>$4,003,000.56</td>
+          </tr>
+          <tr>
+            <td>Unique Descriptor</td>
+            <td>50,000,459.40</td>
+            <td>03-02-2019</td>
+            <td>Mediocre</td>
+            <td class="cht-neg">($50,000,459.40)</td>
+          </tr>
+          <tr>
+            <td>Cool Label</td>
+            <td>650,548,498,004.02</td>
+            <td>05-03-2019</td>
+            <td>Substandard</td>
+            <td>$1,548,498,004.02</td>
+          </tr>
+          <tr>
+            <td>V Long Thing Name</td>
+            <td>102</td>
+            <td>12-04-2019</td>
+            <td>Abysmal</td>
+            <td>$2.13</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="bdt-section__desc">
+      A Data table is a type of data display optimized for medium-to-large, rich data that users
+      might want to analyze as a whole.
+    </p>
+  </section>
+
+  <!-- ── Related components ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="related-heading">
+    <h2
+      id="related-heading"
+      class="bdt-section__title">
+      Related components
+    </h2>
+    <div class="cht-related">
+      <a
+        class="cht-related__item"
+        routerLink="/bdl/document/data-and-tables/data-table"
+        >Data table</a
+      >
+      <a
+        class="cht-related__item"
+        routerLink="/bdl/document/data-and-tables/table"
+        >Table</a
+      >
+    </div>
+  </section>
+
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/document/navigation/tree-view"
+      >&#8592; Tree view</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/document/data-and-tables/data-table"
+      >Data table &#8594;</a
+    >
+  </nav>
+</article>

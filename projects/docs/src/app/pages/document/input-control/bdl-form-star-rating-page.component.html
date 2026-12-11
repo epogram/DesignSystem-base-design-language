@@ -1,0 +1,361 @@
+<article class="bdt-page ast">
+
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Input &amp; control</p>
+    <div class="bdt-title-row">
+      <h1 class="bdt-title">Star rating</h1>
+      <span class="bdt-badge">Stable</span>
+    </div>
+    <p class="bdt-lead">
+      There are 2 types of star ratings: descriptive and interactive. Descriptive ratings are used to show data, such as the
+      average ratings for a driver, rider, or restaurant. Interactive ratings allow the user to indicate how they feel about a
+      product or service on a scale of 1 to 5.
+    </p>
+  </header>
+
+  <!-- Hero example -->
+  <div class="ast-hero" aria-hidden="true">
+    <div class="ast-hero__pattern"></div>
+    <div class="ast-card ast-hero__card">
+      <p class="ast-card__h ast-card__h--center">Rate and tip</p>
+      <span class="ast-avatar ast-avatar--lg"></span>
+      <p class="ast-card__title ast-card__title--center">How was your trip?</p>
+      <div class="ast-stars ast-stars--lg"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div>
+    </div>
+  </div>
+
+  <h3 class="bdt-subsection__title">Common alternative names</h3>
+  <p class="bdt-section__desc">Stars, reviews, feedback, 5 star rating</p>
+
+  <!-- Anatomy -->
+  <section class="bdt-section" aria-labelledby="anatomy-heading">
+    <h2 id="anatomy-heading" class="bdt-section__title">Anatomy</h2>
+
+    <div class="ast-stage ast-stage--diagram" aria-hidden="true">
+      <span class="ast-anno ast-anno--accent ast-pin-left">Container<br /><em>(Required)</em></span>
+      <div class="ast-stars ast-stars--lg ast-outlined"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off ast-star--boxed"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div>
+      <span class="ast-anno ast-anno--accent ast-pin-right">Star<br /><em>(5 total required)</em></span>
+    </div>
+    <p class="bdt-section__desc"><strong>Interactive ratings</strong> — Interactive ratings consist of five large stars grouped in a container. All five stars are required.</p>
+
+    <div class="ast-stage ast-stage--diagram" aria-hidden="true">
+      <span class="ast-anno ast-anno--accent ast-pin-left">Container<br /><em>(Required)</em></span>
+      <div class="ast-stars ast-stars--md ast-outlined"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off ast-star--boxed"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div>
+      <span class="ast-anno ast-anno--accent ast-pin-right">Star<br /><em>(5 total required)</em></span>
+    </div>
+    <p class="bdt-section__desc"><strong>Descriptive ratings - medium</strong> — Medium descriptive ratings consist of five medium stars grouped in a container. All five stars are required.</p>
+
+    <div class="ast-stage ast-stage--diagram" aria-hidden="true">
+      <span class="ast-anno ast-anno--accent ast-pin-top">Star icon <em>(Required)</em></span>
+      <span class="ast-anno ast-anno--accent ast-pin-leadtext">Leading text <em>(Required)</em></span>
+      <p class="ast-srow"><span class="ast-boxed">5.0</span> <span class="ast-star ast-star--sm"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span> <span class="ast-boxed">(2 ratings)</span></p>
+      <span class="ast-anno ast-anno--accent ast-pin-trailtext">Trailing text <em>(Optional)</em></span>
+    </div>
+    <p class="bdt-section__desc"><strong>Descriptive ratings - small</strong> — Small descriptive ratings contain a small star and leading text. The component also supports optional trailing text.</p>
+  </section>
+
+  <!-- Usage -->
+  <section class="bdt-section" aria-labelledby="usage-heading">
+    <h2 id="usage-heading" class="bdt-section__title">Usage</h2>
+    <p class="bdt-section__desc">There are two types of rating components: <strong>interactive</strong> and <strong>descriptive</strong>.</p>
+    <p class="bdt-section__desc">Interactive ratings allow users to rate an experience, while descriptive ratings display an existing rating.</p>
+    <bdl-semantic-table
+      [columns]="ratingTypeCols"
+      [data]="ratingTypeRows"
+      aria-label="Rating types"
+    />
+
+    <h3 class="bdt-subsection__title">Interactive Ratings</h3>
+    <h4 class="ast-h4">Large</h4>
+    <p class="bdt-section__desc">Use large interactive ratings to request feedback on an experience.</p>
+    <p class="bdt-section__desc">
+      Interactive ratings are shown in a row of five stars. Filled-in stars reflect the rating value selected on a scale from
+      0 to 5, with 0 being unrated and 5 being the highest-rated.
+    </p>
+
+    <h3 class="bdt-subsection__title">Descriptive Ratings</h3>
+    <p class="bdt-section__desc">Use descriptive ratings to show rating data, such as the average ratings for a driver, rider, or restaurant.</p>
+
+    <h4 class="ast-h4">Medium</h4>
+    <p class="bdt-section__desc">
+      Use medium ratings to display an existing rating. This variant is purely visual, with no interactions. Medium stars work
+      best when paired with a heading.
+    </p>
+    <div class="ast-dodont">
+      <div class="ast-dodont__item">
+        <div class="ast-stage ast-stage--do">
+          <div class="ast-card ast-card--inline">
+            <div class="ast-eats__head"><span class="ast-pill">Order #267CE</span><span class="ast-sub">Help</span></div>
+            <div class="ast-eats__row"><span class="ast-thumb"></span><span class="ast-tag">View menu</span></div>
+            <p class="ast-card__title ast-card__title--sm">Sushi Blue</p>
+            <p class="ast-sub">Order completed · Aug 30, 2021 at 9:02 PM</p>
+            <p class="ast-card__label">Your order</p>
+            <div class="ast-stars ast-stars--md"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span></div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do use medium ratings with a heading to show what the rating is.</p>
+      </div>
+      <div class="ast-dodont__item">
+        <div class="ast-stage ast-stage--dont">
+          <div class="ast-card ast-card--inline">
+            <div class="ast-eats__head"><span class="ast-pill">Order #267CE</span><span class="ast-sub">Help</span></div>
+            <div class="ast-eats__row"><span class="ast-thumb"></span><span class="ast-tag">View menu</span></div>
+            <p class="ast-card__title ast-card__title--sm">Sushi Blue</p>
+            <p class="ast-sub">Order completed · Aug 30, 2021 at 9:02 PM</p>
+            <p class="ast-card__label">Your order</p>
+            <div class="ast-stars ast-stars--md"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span></div>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't use medium ratings alone, or there may be confusion about what the rating represents. The above stars could be interpreted for the restaurant, the delivery driver, or the food.</p>
+      </div>
+    </div>
+
+    <h4 class="ast-h4">Small</h4>
+    <p class="bdt-section__desc">
+      Use a small rating component to display an existing rating where space is limited. This component uses a leading label
+      and a single star to indicate a total average rating from multiple users. An optional trailing label after the star can
+      display additional information, like the total number of ratings submitted.
+    </p>
+    <div class="ast-twocol">
+      <div class="ast-opt" aria-hidden="true"><p class="ast-srow"><strong>4.0</strong> <span class="ast-star ast-star--sm"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span></p><p class="ast-anno ast-anno--accent">Leading text</p><p class="ast-sub">Avg rating score</p></div>
+      <div class="ast-opt" aria-hidden="true"><p class="ast-srow"><strong>4.2</strong> <span class="ast-star ast-star--sm"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span> <span class="ast-sub">(531 ratings)</span></p><p class="ast-anno ast-anno--accent">Trailing text</p><p class="ast-sub">Total # of ratings</p></div>
+    </div>
+    <div class="ast-twocol">
+      <div><h5 class="ast-h5">Leading text</h5><p class="bdt-section__desc">Use text before the star to show the rating value. Leading text may also include words to put the rating into context.</p></div>
+      <div><h5 class="ast-h5">Trailing text</h5><p class="bdt-section__desc">Use text after the star to provide supporting information, such as the total number of ratings that make up the average rating score. Trailing text may also include words to put the rating into context.</p></div>
+    </div>
+    <p class="bdt-section__desc">
+      Consider how the string would be read in a sentence to differentiate where the content should go. You would say "4
+      apples," not "apples 4," and in the same way, you would say "4 stars," not "stars 4." When showing total ratings, you may
+      describe it as "4.2 stars (from) (531) ratings."
+    </p>
+    <div class="ast-dodont">
+      <div class="ast-dodont__item">
+        <div class="ast-stage ast-stage--do">
+          <div class="ast-card ast-card--inline">
+            <p class="ast-card__title ast-card__title--sm">Sushi Ave</p>
+            <p class="ast-srow"><strong>4.5</strong> <span class="ast-star ast-star--sm"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span> <span class="ast-sub">(38 ratings) · Sushi · $$</span></p>
+            <p class="ast-sub">Open until 9:00 PM</p>
+            <p class="ast-sub">Tap for hours, address, and more</p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do put the rating value before the single star for a descriptive rating. This not only helps highlight the rating from supporting information but also ensures that the rating is read smoothly such as "4.5 stars."</p>
+      </div>
+      <div class="ast-dodont__item">
+        <div class="ast-stage ast-stage--dont">
+          <div class="ast-card ast-card--inline">
+            <p class="ast-card__title ast-card__title--sm">Sushi Ave</p>
+            <p class="ast-srow"><span class="ast-star ast-star--sm"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span> <strong>4.5</strong> <span class="ast-sub">(38 ratings) · Sushi · $$</span></p>
+            <p class="ast-sub">Open until 9:00 PM</p>
+            <p class="ast-sub">Tap for hours, address, and more</p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not write rating values after the star as this makes the value compete with other information and reduces ease of scannability.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best practices -->
+  <section class="bdt-section" aria-labelledby="best-practices-heading">
+    <h2 id="best-practices-heading" class="bdt-section__title">Best practices</h2>
+    <h3 class="bdt-subsection__title">Scale of 0 to 5</h3>
+    <p class="bdt-section__desc">Ratings use a scale from 0 to 5, with 0 being unrated and 5 being the highest-rated.</p>
+    <div class="ast-dodont">
+      <div class="ast-dodont__item">
+        <div class="ast-stage ast-stage--do">
+          <div class="ast-card ast-card--inline">
+            <p class="ast-card__h ast-card__h--center">Rate and tip</p>
+            <span class="ast-avatar"></span>
+            <p class="ast-card__title ast-card__title--center">Rate your last delivery</p>
+            <div class="ast-stars ast-stars--lg"><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div>
+            <p class="ast-srow ast-srow--inline"><span class="ast-avatar ast-avatar--xs"></span> Jorge <strong>4.97 <span class="material-symbols-rounded filled" aria-hidden="true">star</span></strong></p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do always maintain the standard scale from 0 to 5.</p>
+      </div>
+      <div class="ast-dodont__item">
+        <div class="ast-stage ast-stage--dont">
+          <div class="ast-card ast-card--inline">
+            <p class="ast-card__h ast-card__h--center">Rate and tip</p>
+            <span class="ast-avatar"></span>
+            <p class="ast-card__title ast-card__title--center">Rate your last delivery</p>
+            <div class="ast-stars ast-stars--lg"><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div>
+            <p class="ast-srow ast-srow--inline"><span class="ast-avatar ast-avatar--xs"></span> Jorge <strong>5.15 <span class="material-symbols-rounded filled" aria-hidden="true">star</span></strong></p>
+          </div>
+        </div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Do not adjust the scale by adding or hiding visual stars or writing text outside of the range from 0 to 5.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behavior -->
+  <section class="bdt-section" aria-labelledby="behavior-heading">
+    <h2 id="behavior-heading" class="bdt-section__title">Behavior</h2>
+    <h3 class="bdt-subsection__title">Interactive ratings</h3>
+    <p class="bdt-section__desc">
+      Tapping or clicking on a star inside an interactive rating component selects a rating. For example, if a user taps the
+      4th star, the stars that come before it will also be selected.
+    </p>
+    <p class="bdt-section__desc">If all four stars are selected, and the user taps the first star, the stars that come after it is then unselected.</p>
+    <p class="bdt-section__desc">Stars remain editable until the user submits the rating with a final button.</p>
+
+    <h3 class="bdt-subsection__title">States</h3>
+    <div class="ast-states">
+      <div class="ast-states__row">
+        <div class="ast-states__demo" aria-hidden="true"><span class="ast-skel"></span></div>
+        <div class="ast-states__copy"><strong>Preloading</strong><p>Placeholder component in place for the stars</p></div>
+      </div>
+      <div class="ast-states__row">
+        <div class="ast-states__demo" aria-hidden="true"><div class="ast-stars ast-stars--lg"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div></div>
+        <div class="ast-states__copy"><strong>Enabled</strong><p><strong>Active star</strong> Background of <code class="ast-code">backgroundPrimary</code> · Filled in <code class="ast-code">contentPrimary</code></p><p><strong>Inactive star</strong> Background of <code class="ast-code">backgroundPrimary</code> · Outlined in 3px border <code class="ast-code">contentTertiary</code></p></div>
+      </div>
+      <div class="ast-states__row">
+        <div class="ast-states__demo" aria-hidden="true"><div class="ast-stars ast-stars--lg ast-st--hover"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div></div>
+        <div class="ast-states__copy"><strong>Hover</strong><p>Background of <code class="ast-code">backgroundPrimary</code> with a 4% black overlay</p></div>
+      </div>
+      <div class="ast-states__row">
+        <div class="ast-states__demo" aria-hidden="true"><div class="ast-stars ast-stars--lg"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star ast-st--pressed"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div></div>
+        <div class="ast-states__copy"><strong>Pressed / Mouse down</strong><p>Background of <code class="ast-code">backgroundPrimary</code> with an 8% black overlay</p></div>
+      </div>
+      <div class="ast-states__row">
+        <div class="ast-states__demo" aria-hidden="true"><div class="ast-stars ast-stars--lg ast-st--focus"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div></div>
+        <div class="ast-states__copy"><strong>Focus</strong><p>Outlined in 3px border <code class="ast-code">borderAccent</code></p></div>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Descriptive ratings</h3>
+    <p class="bdt-section__desc">Descriptive ratings are purely visual indicators with no interactions.</p>
+  </section>
+
+  <!-- Breakpoints -->
+  <section class="bdt-section" aria-labelledby="breakpoints-heading">
+    <h2 id="breakpoints-heading" class="bdt-section__title">Breakpoints</h2>
+    <p class="bdt-section__desc">Ratings work with any Base layout grids but are most commonly placed in our Compact layouts.</p>
+
+    <h3 class="bdt-subsection__title">Interactive</h3>
+    <h4 class="ast-h4">Narrow</h4>
+    <p class="bdt-section__desc">
+      For narrow viewports smaller than 599, large interactive stars should occupy the entire content width, spanning 4
+      columns. Headings or labels should stack above or below. Stars should remain on the same line and not wrap.
+    </p>
+    <div class="ast-bp ast-bp--magenta" aria-hidden="true">
+      <div class="ast-bp__cols ast-bp__cols--magenta"></div>
+      <span class="ast-bp__badge ast-bp__badge--magenta">Compact / Small (320 to 599)</span>
+      <p class="ast-card__title">Rate your trip</p>
+      <div class="ast-stars ast-stars--lg ast-stars--fill"><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div>
+      <div class="ast-dim ast-dim--accent"><span class="ast-dim__line"></span><span class="ast-dim__label">Content width</span><span class="ast-dim__line"></span></div>
+    </div>
+    <p class="ast-caption">Interactive ratings in a compact small grid with margins off (320 to 599)</p>
+
+    <div class="ast-dodont">
+      <div class="ast-dodont__item">
+        <div class="ast-stage ast-stage--do"><div class="ast-card ast-card--inline"><p class="ast-card__title">Rate your trip</p><div class="ast-stars ast-stars--lg"><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--do"><span class="material-symbols-rounded" aria-hidden="true">check</span> Do</span>
+        <p class="bdt-dodont__caption">Do provide large ratings with room to breathe and allow them to catch the user's attention to encourage rating.</p>
+      </div>
+      <div class="ast-dodont__item">
+        <div class="ast-stage ast-stage--dont"><div class="ast-card ast-card--inline ast-card--row"><p class="ast-card__title ast-card__title--sm">Rate your trip</p><div class="ast-stars ast-stars--md"><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't distract from ratings by placing other content alongside the rating. They feel less interactive with this layout.</p>
+      </div>
+    </div>
+    <div class="ast-dodont">
+      <div class="ast-dodont__item">
+        <div class="ast-stage ast-stage--dont"><div class="ast-card ast-card--inline"><p class="ast-card__title">Rate your trip</p><div class="ast-stars ast-stars--lg ast-stars--wrap"><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div></div></div>
+        <span class="bdt-dodont__tag bdt-dodont__tag--dont"><span class="material-symbols-rounded" aria-hidden="true">close</span> Don't</span>
+        <p class="bdt-dodont__caption">Don't wrap stars to the next line.</p>
+      </div>
+    </div>
+
+    <h4 class="ast-h4">Wide</h4>
+    <p class="bdt-section__desc">
+      For viewports larger than 600, Ratings can occupy fewer columns as long as the stars remain on one line. Stars should
+      not wrap to the following line. The following example shows a rating component occupying six columns.
+    </p>
+
+    <h3 class="bdt-subsection__title">Descriptive</h3>
+    <div class="ast-bp ast-bp--green" aria-hidden="true">
+      <span class="ast-bp__badge ast-bp__badge--green">Compact / Medium / Margins off (600-1135)</span>
+      <p class="ast-card__title ast-card__title--sm">Chipotle Mexican Grill (4229 University Way Ne)</p>
+      <p class="ast-sub ast-positive">Order completed · Today at 4:25 PM</p>
+      <p class="ast-srow"><strong>4.6</strong> <span class="ast-star ast-star--sm"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span> <span class="ast-sub">(208 ratings) · Salads · $$</span></p>
+      <p class="ast-card__row"><span class="ast-card__label">Your order</span><span class="ast-stars ast-stars--md"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></span></p>
+      <div class="ast-dim ast-dim--green"><span class="ast-dim__line"></span><span class="ast-dim__label">Content width</span><span class="ast-dim__line"></span></div>
+    </div>
+    <p class="ast-caption">Descriptive ratings in a compact medium grid with margins off (600-1135)</p>
+  </section>
+
+  <!-- Customizations -->
+  <section class="bdt-section" aria-labelledby="custom-heading">
+    <h2 id="custom-heading" class="bdt-section__title">Customizations</h2>
+    <h3 class="bdt-subsection__title">Text styles</h3>
+    <p class="bdt-section__desc">
+      Text sizes and colors used in the descriptive rating components may be resized to support the surrounding content.
+    </p>
+  </section>
+
+  <!-- Examples -->
+  <section class="bdt-section" aria-labelledby="examples-heading">
+    <h2 id="examples-heading" class="bdt-section__title">Examples</h2>
+    <div class="ast-ex-grid" aria-hidden="true">
+      <figure class="ast-ex">
+        <div class="ast-phone ast-phone--inline">
+          <div class="ast-map ast-map--sm"></div>
+          <div class="ast-phone__sheet">
+            <p class="ast-card__h ast-card__h--center">How was your rider?</p>
+            <p class="ast-card__title ast-card__title--center">Jenny</p>
+            <div class="ast-stars ast-stars--lg ast-stars--center"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span></div>
+            <span class="ast-btn ast-btn--primary">Rate Jenny</span>
+          </div>
+        </div>
+        <figcaption class="ast-ex__cap">Driver post trip</figcaption>
+      </figure>
+      <figure class="ast-ex">
+        <div class="ast-phone ast-phone--inline">
+          <div class="ast-phone__art"></div>
+          <div class="ast-phone__body ast-phone__body--center">
+            <p class="ast-card__title">How was Chipotle Mexican Grill?</p>
+            <p class="ast-sub">They'll get your feedback, along with your name and photo</p>
+            <div class="ast-stars ast-stars--lg ast-stars--center"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span></div>
+            <span class="ast-btn ast-btn--bare">Report issue</span>
+          </div>
+        </div>
+        <figcaption class="ast-ex__cap">Eats post experience</figcaption>
+      </figure>
+    </div>
+
+    <div class="ast-ex-grid ast-ex-grid--wide" aria-hidden="true">
+      <figure class="ast-ex">
+        <div class="ast-dash">
+          <div class="ast-dash__top"><span class="ast-dash__brand">Uber Freight <em>for Bev's Beverage Co</em></span><span class="ast-dash__topright">Dashboard · Create Shipment · Insights</span></div>
+          <div class="ast-dash__body">
+            <div class="ast-dialog">
+              <p class="ast-card__title ast-card__title--sm">Tell us your feedback <span class="ast-x"><span class="material-symbols-rounded" aria-hidden="true">close</span></span></p>
+              <p class="ast-card__label">How satisfied are you with this shipment?</p>
+              <div class="ast-stars ast-stars--md"><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star"><span class="material-symbols-rounded filled" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span><span class="ast-star ast-star--off"><span class="material-symbols-rounded" aria-hidden="true">star</span></span></div>
+              <p class="ast-field"><span>On-time pickup/dropoff</span><span class="ast-thumbs"><span class="material-symbols-rounded" aria-hidden="true">thumb_up</span> <span class="material-symbols-rounded" aria-hidden="true">thumb_down</span></span></p>
+              <p class="ast-field"><span>Carrier service quality</span><span class="ast-thumbs"><span class="material-symbols-rounded" aria-hidden="true">thumb_up</span> <span class="material-symbols-rounded" aria-hidden="true">thumb_down</span></span></p>
+              <p class="ast-field"><span>Shipment updates &amp; visibility</span><span class="ast-thumbs"><span class="material-symbols-rounded" aria-hidden="true">thumb_up</span> <span class="material-symbols-rounded" aria-hidden="true">thumb_down</span></span></p>
+              <p class="ast-field"><span>Comments</span><span class="ast-sub">0/100</span></p>
+              <span class="ast-input">Describe what could have been better…</span>
+              <p class="ast-actions"><span class="ast-btn ast-btn--bare">Cancel</span><span class="ast-btn ast-btn--primary ast-btn--sm">Done</span></p>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ast-ex__cap">Freight</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <nav class="bdt-pagination" aria-label="Page navigation">
+    <a class="bdt-pagination__prev" routerLink="/bdl/document/input-control/slider">&#8592; Slider</a>
+    <a class="bdt-pagination__next" routerLink="/bdl/document/input-control/stepper">Stepper &#8594;</a>
+  </nav>
+
+</article>

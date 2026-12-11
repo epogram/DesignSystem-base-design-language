@@ -1,0 +1,863 @@
+<article class="bdt-page">
+  <header class="bdt-header">
+    <p class="bdt-breadcrumb">Mobile screen readers</p>
+  </header>
+
+  <!-- ── Getting started ────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="getting-started-heading">
+    <h2
+      id="getting-started-heading"
+      class="bdt-section__title">
+      Getting started
+    </h2>
+
+    <h3 class="bdt-subsection__title">What's the difference between Android screen readers?</h3>
+    <p class="bdt-paragraph">
+      On devices with One UI 3.1, Android's screen reader is called <strong>TalkBack</strong>. On
+      devices with earlier software versions, it's called <strong>Voice Assistant</strong>.
+    </p>
+    <p class="bdt-paragraph">
+      They are both very similar, but there are a few differences due to Voice Assistant's outdated
+      functionality. For clarity's sake, we'll focus on TalkBack throughout this guide.
+    </p>
+
+    <h3 class="bdt-subsection__title">Turn TalkBack on and off</h3>
+    <div class="pi-settings-mockup">
+      <div class="pi-settings-group">
+        <p class="pi-settings-label">Accessibility settings</p>
+        <p class="pi-settings-desc">Go to Settings &#8594; Accessibility &#8594; TalkBack</p>
+      </div>
+      <div class="pi-settings-group">
+        <p class="pi-settings-label">Turn on</p>
+        <p class="pi-settings-desc">Then turn the setting on or off.</p>
+      </div>
+    </div>
+    <p class="bdt-paragraph">
+      Use Google Assistant to say &#8220;Turn on TalkBack&#8221; or &#8220;Turn off TalkBack.&#8221;
+      Or, use Bixby and say, &#8220;Turn on Voice Assistant&#8221; or &#8220;Turn off Voice
+      Assistant&#8221;
+    </p>
+  </section>
+
+  <!-- ── Navigating ─────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="navigating-heading">
+    <h2
+      id="navigating-heading"
+      class="bdt-section__title">
+      Navigating
+    </h2>
+    <p class="bdt-paragraph">The basic navigation principles on Android are similar to iOS.</p>
+    <ul class="bdt-list">
+      <li>
+        Touch one finger and drag over elements, and the screen reader speaks the element and all
+        potential actions of the element that your finger is on.
+      </li>
+      <li>
+        With an element highlighted, double-tap to activate a control, like a button or a menu
+        option.
+      </li>
+      <li>Swipe right to move to the next item. Swipe left to move to the previous item.</li>
+    </ul>
+    <p class="bdt-paragraph">
+      There's a tutorial when Android users enable their screen reader for the first time. If you
+      have an Android device, check out this tutorial to learn more about your device's specific
+      gestures.
+    </p>
+    <p class="bdt-paragraph">
+      Practice gestures by tapping once with four fingers (vers. 9.1 and higher only).
+    </p>
+  </section>
+
+  <!-- ── Dark screen ────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="dark-screen-heading">
+    <h2
+      id="dark-screen-heading"
+      class="bdt-section__title">
+      Dark screen
+    </h2>
+    <p class="bdt-paragraph">
+      Dark screen turns off your screen while still allowing you to navigate with TalkBack. It's a
+      great way to test how your experience might feel for someone who is blind.
+    </p>
+    <p class="bdt-paragraph">
+      In TalkBack, this feature is part of the TalkBack menu, which you have to customize to include
+      this feature. You can set this up while TalkBack is off.
+    </p>
+    <p class="bdt-paragraph">
+      Go to Settings &#8594; Accessibility &#8594; Talkback &#8594; Settings &#8594; Customize menus
+      &#8594; Customize TalkBack menu. Scroll down to Special Features, and check &#8220;Hide or
+      show screen&#8221;.
+    </p>
+    <p class="bdt-paragraph">
+      Now that you've added hide or show screen to your TalkBack menu, access the TalkBack menu by
+      tapping with 3 fingers. Swipe up or down until you reach &#8220;Hide screen&#8221;. A modal
+      appears to confirm. To turn the screen back on, through the TalkBack menu as well.
+    </p>
+  </section>
+
+  <!-- ── Android screen reader alternatives ────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="alternatives-heading">
+    <h2
+      id="alternatives-heading"
+      class="bdt-section__title">
+      Android screen reader alternatives
+    </h2>
+    <p class="bdt-paragraph">
+      Blind and visually impaired Android users may not be using their OS' built-in screen reader.
+      Because Android is so open, users can also purchase screenreading and speech synthesizing apps
+      and use those instead of TalkBack or Screen reader.
+    </p>
+    <p class="bdt-paragraph">
+      It's even more important that we build for accessibility so that everyone can use Uber, no
+      matter the software.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Use TalkBack gestures</strong>
+        <span>Android accessibility help</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TalkBack accessibility attributes ────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="attributes-heading">
+    <h2
+      id="attributes-heading"
+      class="bdt-section__title">
+      TalkBack accessibility attributes
+    </h2>
+    <p class="bdt-paragraph">
+      &#8220;TalkBack describes what's on screen using a combination of accessibility attributes.
+      Each attribute helps answer key questions: What is it called? What does it do? What state is
+      it in? And how can I interact with it?&#8221;
+    </p>
+
+    <!-- ContentDescription + Value + Role + Action diagram -->
+    <div class="pi-attr-diagram pi-attr-diagram--centered">
+      <div class="pi-attr-annotated">
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--red">
+          <span>contentDescription</span>
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--green">
+          <span>action</span>
+        </div>
+        <div class="pi-attr-annotated__sample">
+          <span class="pi-attr-icon">&#128266;</span>
+          &#8220;<code>On</code>, <code class="pi-attr-box pi-attr-box--red">Setting</code>,
+          <code class="pi-attr-box pi-attr-box--green">Switch</code>, Double-tap to
+          <code class="pi-attr-box pi-attr-box--green">activate</code>.&#8221;
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--blue">
+          <span>value / (stateDescription)</span>
+        </div>
+        <div class="pi-attr-annotated__line pi-attr-annotated__line--teal">
+          <span>role</span>
+        </div>
+        <div class="pi-toggle-mockup">
+          <div class="pi-toggle-track pi-toggle-track--on">
+            <div class="pi-toggle-thumb"></div>
+          </div>
+        </div>
+      </div>
+      <p class="bdt-caption"><strong>ContentDescription + Value + Role + Action</strong></p>
+    </div>
+
+    <!-- Attributes table -->
+    <div class="pi-table-wrap">
+      <table class="pi-table">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Definition</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>contentDescription</code></td>
+            <td>Describes what the UI element is. Required. Answers: What is it called?</td>
+          </tr>
+          <tr>
+            <td><code>value or StateDescription</code></td>
+            <td>
+              Describes the element's current state or value. Answers: What state is it in, or how
+              much?
+            </td>
+          </tr>
+          <tr>
+            <td><code>role</code></td>
+            <td>Describes what the element does. Answers: What does this element do?</td>
+          </tr>
+          <tr>
+            <td><code>onClickLabel</code></td>
+            <td>
+              Describes the action triggered by tapping the element. Answers: How to interact or
+              what additional actions are available.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── ContentDescription ────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="content-desc-heading">
+    <h2
+      id="content-desc-heading"
+      class="bdt-section__title">
+      ContentDescription
+    </h2>
+    <p class="bdt-paragraph"><strong>Purpose</strong></p>
+    <p class="bdt-paragraph">
+      Helps screen reader users answer the question &#8220;who are you?&#8221; or &#8220;what is
+      this thing called?&#8221; with an element in focus.
+    </p>
+    <p class="bdt-paragraph">
+      A contentDescription is a short, meaningful label for a UI element. Often mirrors visible text
+      but may be customized to add clarity. It should describe
+      <strong>what the element is or represents, not what it does.</strong>
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Related</strong>
+        <span>How to write good labels</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Value / StateDescription ──────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="value-heading">
+    <h2
+      id="value-heading"
+      class="bdt-section__title">
+      Value / StateDescription
+    </h2>
+    <p class="bdt-paragraph">Helps answer: What state? How much?</p>
+    <p class="bdt-paragraph">
+      Value is used to describe a UI component's current value or state. Built-in components like
+      <code>CheckBox</code>, <code>RadioButton</code> and <code>Switch</code> will speak their
+      present state to the users automatically.
+    </p>
+    <p class="bdt-paragraph"><strong>Common values</strong></p>
+    <div class="pi-table-wrap">
+      <table class="pi-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th colspan="2">Value</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>checkbox</code>, <code>radioButton</code></td>
+            <td>checked</td>
+            <td>not checked</td>
+          </tr>
+          <tr>
+            <td><code>switch</code></td>
+            <td>on</td>
+            <td>off</td>
+          </tr>
+          <tr>
+            <td>All actionable views</td>
+            <td>selected</td>
+            <td>not selected</td>
+          </tr>
+          <tr>
+            <td>All actionable views</td>
+            <td>enabled (not spoken)</td>
+            <td>disabled</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="bdt-subsection__title">State descriptions</h3>
+    <p class="bdt-paragraph">
+      State descriptions can be used for other custom components that don't have a value baked in.
+      These are new on Android, added in Android 11 (API 30).
+    </p>
+    <p class="bdt-paragraph">
+      Before this API, we had to overload the content description to provide this extra information.
+    </p>
+    <p class="bdt-paragraph">State descriptions need to be localized.</p>
+
+    <h3 class="bdt-subsection__title">Announce a value change</h3>
+    <p class="bdt-paragraph">
+      If a user changes the control's value, TalkBack will only announce the new value. For example,
+      toggling a checkbox from checked to unchecked will announce &#8220;unchecked&#8221; and skip
+      over the <code>contentDescription</code>, <code>role</code>, and <code>onclickLabel</code>.
+    </p>
+
+    <h3 class="bdt-subsection__title">Increment and decrement</h3>
+    <p class="bdt-paragraph">
+      TalkBack users can use the volume keys to increase or decrease a value on adjustable elements.
+    </p>
+    <p class="bdt-paragraph">
+      For example, you want a slider to increase or decrease by 50% each time a user presses the
+      decrease volume key. So, you may spec your values as: 0% | 50% | 100%
+    </p>
+  </section>
+
+  <!-- ── Role ──────────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="role-heading">
+    <h2
+      id="role-heading"
+      class="bdt-section__title">
+      Role
+    </h2>
+    <p class="bdt-paragraph"><strong>Answers: What are you?</strong></p>
+    <p class="bdt-paragraph">This is predefined in the code and describes what a view does.</p>
+    <p class="bdt-paragraph">
+      Roles declare what your element does and how to interact with it. Roles also have default
+      characteristics, like states and interactions.
+    </p>
+    <p class="bdt-paragraph">
+      Roles cannot be combined. You could not make a component that is both a Button and TextView.
+    </p>
+    <p class="bdt-paragraph">
+      Most actionable roles, e.g. buttons, icons, avatars, and more are a <code>Button</code> or
+      type of button such as <code>ImageButton</code>.
+    </p>
+
+    <h3 class="bdt-subsection__title">Roles and usage</h3>
+    <div class="pi-table-wrap">
+      <table class="pi-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Role spoken</th>
+            <th>OnClickLabel spoken</th>
+            <th>Value spoken</th>
+            <th>Usage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>textView</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>
+              Displays the text or headings to the user. Also can have the attribute
+              accessibilityHeading.
+            </td>
+          </tr>
+          <tr>
+            <td><code>editText</code></td>
+            <td>Edit box</td>
+            <td>Double-tap to enter text. Double-tap and hold to long press.</td>
+            <td>n/a</td>
+            <td>
+              Allows the user to enter or modify the text. Has two additional attributes hint and
+              labelFor.
+            </td>
+          </tr>
+          <tr>
+            <td><code>recyclerView</code></td>
+            <td>1 of #. In list # items.</td>
+            <td>Double-tap to activate. (if given a click event.)</td>
+            <td>n/a</td>
+            <td>
+              Container for list items that dynamically update based on what elements are visible
+              onscreen.
+            </td>
+          </tr>
+          <tr>
+            <td><code>button</code></td>
+            <td>Button</td>
+            <td>Double-tap to activate. Double-tap and hold to long press (when applicable).</td>
+            <td>(Nothing for enabled) | Disabled</td>
+            <td>Performs an action when the user taps it.</td>
+          </tr>
+          <tr>
+            <td><code>image</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>
+              Graphics that convey meaning not already in the UI text can be given a
+              contentDescription.
+            </td>
+          </tr>
+          <tr>
+            <td><code>imageButton</code></td>
+            <td>Button</td>
+            <td>Double-tap to activate</td>
+            <td>n/a</td>
+            <td>
+              Displays a button with an image and performs an action when the user clicks or taps on
+              it.
+            </td>
+          </tr>
+          <tr>
+            <td><code>checkBox</code></td>
+            <td>Checkbox</td>
+            <td>Double-tap to toggle</td>
+            <td>Checked | Not checked</td>
+            <td>Button with two states that allows more than one option to be selected</td>
+          </tr>
+          <tr>
+            <td><code>radioButton</code></td>
+            <td>Radio Button</td>
+            <td>Double-tap to toggle</td>
+            <td>Checked | Not checked</td>
+            <td>
+              Button with two states that only allows one option to be selected from the group of
+              options.
+            </td>
+          </tr>
+          <tr>
+            <td><code>radioGroup</code></td>
+            <td>Radio button</td>
+            <td>Double-tap to toggle</td>
+            <td>n/a</td>
+            <td>
+              Groups one or more radio buttons into separate groups based on our requirements.
+            </td>
+          </tr>
+          <tr>
+            <td><code>progressBar</code></td>
+            <td>Progress bar</td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>Indicate the progress of an operation.</td>
+          </tr>
+          <tr>
+            <td><code>spinner</code></td>
+            <td>Dropdown list</td>
+            <td>Double-tap to change.</td>
+            <td>n/a</td>
+            <td>
+              Drop-down list that allows the user to select one value from the list, similar to a
+              drop-down in other languages.
+            </td>
+          </tr>
+          <tr>
+            <td><code>seekBar</code></td>
+            <td>Seekbar control</td>
+            <td>Use volume keys to adjust.</td>
+            <td>[value]%</td>
+            <td>
+              Bar with a draggable thumb that allows users to touch the thumb and drag left or right
+              to set current levels.
+            </td>
+          </tr>
+          <tr>
+            <td><code>slider</code></td>
+            <td>Slider</td>
+            <td>Use volume keys to adjust</td>
+            <td>[value]%</td>
+            <td>
+              Like a seekBar, a slider is a bar with a draggable thumb, but it includes labeled
+              values for increments.
+            </td>
+          </tr>
+          <tr>
+            <td><code>alertDialog</code></td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>n/a</td>
+            <td>
+              A small window with prompt messages that prompt the user to make a decision or enter
+              additional details.
+            </td>
+          </tr>
+          <tr>
+            <td><code>switch</code></td>
+            <td>Switch</td>
+            <td>Double-tap to toggle</td>
+            <td>On | off</td>
+            <td>
+              Two-state user interface element that is used to display on or off states as a button
+              with thumb slider.
+            </td>
+          </tr>
+          <tr>
+            <td><code>ratingBar</code></td>
+            <td>Slider</td>
+            <td>Use volume keys to adjust.</td>
+            <td>[value]%</td>
+            <td>Stars that allow users to input a rating.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>TalkBack Roles</strong>
+        <span>Open source full list</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TextView role ──────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="textview-heading">
+    <h2
+      id="textview-heading"
+      class="bdt-section__title">
+      TextView role
+    </h2>
+    <p class="bdt-paragraph">
+      TextView is different than other roles because it plays a key role in how users navigate
+      screens.
+    </p>
+
+    <h3 class="bdt-subsection__title">Titles</h3>
+    <p class="bdt-paragraph">
+      <strong>Answers: Does this content mark the beginning of a new screen?</strong>
+    </p>
+    <p class="bdt-paragraph">
+      Based on WCAG success criterion 2.4.2, each screen should have a descriptive title to give
+      users information about the page content. This is normally done with the header component, but
+      Android lacks support for page titles on screens built using <code>Fragment</code>.
+    </p>
+    <p class="bdt-paragraph">
+      In Android 9 (API level 28) and higher, you can provide titles for a screen using
+      <code>accessibilityPaneTitle</code>. This also allows accessibility services to provide more
+      information to users when a page's appearance or content changes.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Page titled</strong>
+        <span>WCAG Success Criterion 2.4.2</span>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Headings</h3>
+    <p class="bdt-paragraph">
+      <strong>Answers, does this content mark the beginning of a new idea?</strong>
+    </p>
+    <p class="bdt-paragraph">
+      Based on WCAG success criteria 2.4.6, 2.4.10, and 1.3.1, each screen should be organized into
+      sections with descriptive headings.
+    </p>
+    <p class="bdt-paragraph">
+      TalkBack users can navigate by characters, words, paragraphs, links, and headings, like those
+      with full vision visually scan a page.
+    </p>
+    <p class="bdt-paragraph">
+      Unlike iOS, Android headings aren't a <code>trait</code> or <code>role</code>. They're a
+      separate accessibility attribute that needs to be assigned to <code>textViews</code>.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Headings and labels</strong>
+        <span>WCAG success criterion 2.4.6</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Section headings</strong>
+        <span>WCAG success criterion 2.4.10</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Info and relationships</strong>
+        <span>WCAG success criterion 1.3.1</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EditText role ──────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="edittext-heading">
+    <h2
+      id="edittext-heading"
+      class="bdt-section__title">
+      EditText role
+    </h2>
+    <p class="bdt-paragraph">
+      <code>EditText</code> is different than other roles because it doesn't use contentDescription.
+      Instead, it has two extra attributes that change what is spoken aloud. When writing specs for
+      editText, you'll want to add &#8220;labelFor&#8221; and &#8220;Hint&#8221; to your specs.
+    </p>
+
+    <h3 class="bdt-subsection__title">LabelFor</h3>
+    <p class="bdt-paragraph"><strong>Purpose</strong></p>
+    <p class="bdt-paragraph">Helps screen reader users understand what this text field is for.</p>
+    <p class="bdt-paragraph">
+      <code>LabelFor</code> is an attribute used only with the editText role. This attribute helps
+      users understand what the input is for and what content to type. The labelFor's content should
+      match the text above the editText input.
+    </p>
+
+    <h3 class="bdt-subsection__title">EditText hints</h3>
+    <p class="bdt-paragraph">
+      <strong>Answers: What should I input into this EditText and how should I format it?</strong>
+    </p>
+    <p class="bdt-paragraph">
+      An Android <code>hint</code> should not be confused with a VoiceOver hint. Android on click
+      labels are more similar to VoiceOver's hints because they both explain interactions.
+    </p>
+    <p class="bdt-paragraph">
+      Instead, Android hints are placeholder text for input fields that tell the user what
+      information can be entered. TalkBack always reads hints aloud.
+    </p>
+    <blockquote class="bdt-blockquote">
+      <p>
+        Defining an <code>contentDescription</code> on any <code>EditText</code> or editable
+        <code>TextView</code> may interfere with an accessibility service's ability to describe,
+        navigate, and interact with text that a user enters within the item.
+      </p>
+    </blockquote>
+  </section>
+
+  <!-- ── OnClick Labels ────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="onclick-heading">
+    <h2
+      id="onclick-heading"
+      class="bdt-section__title">
+      OnClick Labels (formerly &#8220;action&#8221;)
+    </h2>
+    <p class="bdt-paragraph"><strong>Purpose</strong></p>
+    <p class="bdt-paragraph">
+      Helps screen reader users understand how to interact with an element in focus.
+    </p>
+    <p class="bdt-paragraph"><strong>What it is</strong></p>
+    <p class="bdt-paragraph">
+      <code>onClickLabel</code> is a label that customizes what TalkBack says after announcing an
+      element's role. This label is often called a &#8220;gesture hint&#8221; or &#8220;usage
+      hint&#8221; It replaces or supplements the end of default gesture hint, e.g.:
+    </p>
+    <ul class="bdt-list">
+      <li>&#8220;Double tap to [your label]&#8221;</li>
+      <li>&#8220;Double tap and hold to [your label]&#8221;</li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">When and how it is spoken</h3>
+    <ul class="bdt-list">
+      <li>
+        Screen readers generate interaction hints based on the element's role (see the
+        <code>OnClickLabel spoken</code> column in the &#8220;Roles and usage&#8221; table).
+      </li>
+      <li>
+        If an <code>onClickLabel</code> is provided, TalkBack appends it to the interaction phrase,
+        e.g.:
+        <ul class="bdt-list">
+          <li>&#8220;Double tap to <strong>open settings</strong>&#8221;</li>
+          <li>&#8220;Double tap and hold to <strong>reorder</strong>&#8221;</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h3 class="bdt-subsection__title">Avoid redundancy</h3>
+    <p class="bdt-paragraph">
+      Do <strong>not</strong> set an <code>onClickLabel</code> that duplicates what's already
+      communicated via text or <code>contentDescription</code>.
+    </p>
+
+    <div class="pi-dodont">
+      <div class="pi-dodont-item pi-dodont-item--do">
+        <span class="pi-dodont-badge pi-dodont-badge--do">&#10003; Do</span>
+        <p>Leave the action as its default if the interaction is already clear.</p>
+        <p class="bdt-caption">
+          Voiced preview: &#8220;Center location. Button. Double-tap to activate.&#8221;
+        </p>
+        <p class="bdt-caption">ContentDescription: Center location</p>
+        <p class="bdt-caption">Value: n/a</p>
+        <p class="bdt-caption">Role: Button</p>
+        <p class="bdt-caption">OnClickLabel: Double-tap to activate (Android default)</p>
+      </div>
+      <div class="pi-dodont-item pi-dodont-item--dont">
+        <span class="pi-dodont-badge pi-dodont-badge--dont">&#10007; Don't</span>
+        <p>
+          Don't repeat what is implied from the contentDescription and role. It's redundant, which
+          means users spend more time gaining no new information.
+        </p>
+        <p class="bdt-caption">
+          Voiced preview: &#8220;Center location. Button. Double-tap to center location.&#8221;
+        </p>
+      </div>
+    </div>
+
+    <h3 class="bdt-subsection__title">Default roles that don't need customization</h3>
+    <p class="bdt-paragraph">Most common roles come with built-in interaction hints:</p>
+    <div class="pi-table-wrap">
+      <table class="pi-table">
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Default hint</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Switch</td>
+            <td>&#8220;Double tap to toggle&#8221;</td>
+          </tr>
+          <tr>
+            <td>Radio button</td>
+            <td>&#8220;Double tap to toggle&#8221;</td>
+          </tr>
+          <tr>
+            <td>Checkbox</td>
+            <td>&#8220;Double tap to toggle&#8221;</td>
+          </tr>
+          <tr>
+            <td>EditText</td>
+            <td>&#8220;Double tap to enter text&#8221;</td>
+          </tr>
+          <tr>
+            <td>Dropdown</td>
+            <td>&#8220;Double tap to change&#8221;</td>
+          </tr>
+          <tr>
+            <td>Slider</td>
+            <td>&#8220;Use volume keys to adjust&#8221;</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="bdt-paragraph">
+      Only override these if the interaction is <strong>non-standard or non-obvious</strong>.
+    </p>
+
+    <h3 class="bdt-subsection__title">Power users vs. new users</h3>
+    <ul class="bdt-list">
+      <li>
+        Spoken hints are on by default but can be turned off via
+        <strong>Verbosity settings</strong>.
+      </li>
+      <li>
+        Never rely on these hints for essential information. They're meant to aid interaction, not
+        replace content.
+      </li>
+    </ul>
+    <blockquote class="bdt-blockquote">
+      <p>
+        Spoken hints are turned on by default but power users often turn them off under Verbosity.
+        They should <strong>not</strong> be used for essential messaging or information.
+      </p>
+    </blockquote>
+  </section>
+
+  <!-- ── Live regions ──────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="live-regions-heading">
+    <h2
+      id="live-regions-heading"
+      class="bdt-section__title">
+      Live regions
+    </h2>
+    <p class="bdt-paragraph">
+      Set a container as a Live Region, and TalkBack will automatically announce its content
+      whenever that content changes. Use for global items that dynamically update from different
+      places on a screen. There are two options for live regions, <code>polite</code> and
+      <code>assertive</code>.
+    </p>
+    <h3 class="bdt-subsection__title">Polite</h3>
+    <p class="bdt-paragraph">
+      Polite means TalkBack will wait to announce the update until after it's finished speaking its
+      current item. Usually, it's best to use this option.
+    </p>
+    <h3 class="bdt-subsection__title">Assertive</h3>
+    <p class="bdt-paragraph">
+      Assertive means it will stop what it's saying and speak the live region immediately.
+    </p>
+    <blockquote class="bdt-blockquote">
+      <p>Use live regions sparingly. Avoid more than one per screen.</p>
+    </blockquote>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>android:accessibility...</strong>
+        <span>Android</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Code ───────────────────────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="code-heading">
+    <h2
+      id="code-heading"
+      class="bdt-section__title">
+      Code
+    </h2>
+    <p class="bdt-paragraph">
+      Learn how to support TalkBack within the user interfaces you create.
+    </p>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Uber Android...</strong>
+        <span>Uber's internal guide by Ranjith Kumar</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Android's developer...</strong>
+        <span>Principles for improving app accessibility</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Additional resources ──────────────────────────────────────────────── -->
+  <section
+    class="bdt-section"
+    aria-labelledby="resources-heading">
+    <h2
+      id="resources-heading"
+      class="bdt-section__title">
+      Additional resources
+    </h2>
+    <div class="pi-wcag-cards">
+      <div class="pi-wcag-card">
+        <strong>Resolving common TalkBack...</strong>
+        <span>by Sigute | Microsoft Mobile Engineering</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Mobilizing Android accessibilit...</strong>
+        <span>by Diane Ko and Julia Fu</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Intro to TalkBack</strong>
+        <span>by Deque Systems</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Checklist: Android mobile...</strong>
+        <span>by Deque Systems</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Android ally missing manual</strong>
+        <span>by Ted.</span>
+      </div>
+      <div class="pi-wcag-card">
+        <strong>Android Live Regions</strong>
+        <span>by Rob Whitaker</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Pagination ─────────────────────────────────────────────────────────── -->
+  <nav
+    class="bdt-pagination"
+    aria-label="Page navigation">
+    <a
+      class="bdt-pagination__prev"
+      routerLink="/bdl/design-system/product-inclusion/voiceover"
+      >&#8592; VoiceOver</a
+    >
+    <a
+      class="bdt-pagination__next"
+      routerLink="/bdl/design-system/product-inclusion/screen-reader-content"
+      >Screen reader content &#8594;</a
+    >
+  </nav>
+</article>
